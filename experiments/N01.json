@@ -1,0 +1,158 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/personal/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/personal/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/personal/preserve-notes.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/personal/check_notes.py"
+    }
+  ],
+  "finding": "A temporary Windows read failure let one new note erase 499 earlier notes. The patch preserved the original bytes and a retry retained all 500.",
+  "id": "N01",
+  "limits": "Disposable “Things I couldn’t find” notes. The read fails and the write can succeed. Frequency in everyday use is unknown.",
+  "metrics": {
+    "patched": {
+      "future_format": {
+        "after": 42829,
+        "before": 42829,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true
+      },
+      "mixed": {
+        "after": 42853,
+        "before": 42853,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true
+      },
+      "partial_delete_all": {
+        "after": 42853,
+        "before": 42853,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true
+      },
+      "tests": 12,
+      "truncated": {
+        "after": 42828,
+        "before": 42828,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true
+      },
+      "windows_lock": {
+        "after": 42829,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true,
+        "winerror": null
+      },
+      "windows_share": {
+        "after": 42829,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true,
+        "winerror": null
+      }
+    },
+    "upstream": {
+      "future_format": {
+        "after": 54920,
+        "before": 42829,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 200,
+        "unchanged": false
+      },
+      "mixed": {
+        "after": 54920,
+        "before": 42853,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 200,
+        "unchanged": false
+      },
+      "partial_delete_all": {
+        "after": 34,
+        "before": 42853,
+        "original_ids_retained": 0,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 200,
+        "unchanged": false
+      },
+      "tests": 8,
+      "truncated": {
+        "after": 140,
+        "before": 42828,
+        "original_ids_retained": 0,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 200,
+        "unchanged": false
+      },
+      "windows_lock": {
+        "after": 140,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 0,
+        "retry_count": 2,
+        "retry_preserved_all": false,
+        "status": 200,
+        "unchanged": false,
+        "winerror": null
+      },
+      "windows_share": {
+        "after": 140,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 0,
+        "retry_count": 2,
+        "retry_preserved_all": false,
+        "status": 200,
+        "unchanged": false,
+        "winerror": null
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise real UI retry and make sure the note draft survives a failed save.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Preserve search notes"
+}

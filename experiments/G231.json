@@ -1,0 +1,191 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T36"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/account.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/account.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/bounds.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/bounds.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/check.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/components.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/draft.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/draft.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/inventory.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/overlap.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/overlap.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/queries.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/queries.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/search.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/search.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/shared.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/shared.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/support.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/support.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/survey.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    }
+  ],
+  "finding": "The complete Texas map reconciled the ten surveyed members with a 501-byte map descriptor, 246 bytes compressed, and 1,796 bytes of ZIP framing. Its map, place and cell files matched the earlier US base. The smaller ranked place database retained all 222,333 projected rows and reduced that member from 31,490,048 to 15,454,208 installed bytes and from 9,097,940 to 6,266,133 compressed bytes.",
+  "id": "G231",
+  "limits": "This verifies a shared member and place projection. These savings are already included wherever a compact common base is used. Texas address data travel separately.",
+  "metrics": {
+    "archives": {
+      "address_indexes": {
+        "bytes": 498058820,
+        "installed": 1557028864,
+        "sha256": "41c11b2860aba7b07d6e8e45705bb8d5fe159453ea5e689d37a292696c386e17"
+      },
+      "maps": {
+        "bytes": 3469355657,
+        "installed": 5779706419,
+        "sha256": "1552fe988b213ffba4368f06d4af2b765b30f27b23e98299cc5d1315f6ec4cfa"
+      }
+    },
+    "base": {
+      "map.sqlite": {
+        "r21_bytes": 36864,
+        "r21_download": 622,
+        "r21_sha256": "f3405bdb99b5d5d0a21d2ceb0e106e857c0c3581b2cdf33f0059ab7e311a223c",
+        "same_r18": true,
+        "source_bytes": 36864,
+        "source_download": 622,
+        "source_sha256": "f3405bdb99b5d5d0a21d2ceb0e106e857c0c3581b2cdf33f0059ab7e311a223c"
+      },
+      "places.sqlite": {
+        "r21_bytes": 15454208,
+        "r21_download": 6266133,
+        "r21_sha256": "01860b82ab2203c49b55f851c474333110cdfb489ef1db18d4c880894e9e4411",
+        "same_r18": true,
+        "source_bytes": 31490048,
+        "source_download": 9097940,
+        "source_sha256": "32abd967a9799ec2e66e3b468b76faa34f5db1e8fda4ba7f5c3d6ac6d2694fa3"
+      },
+      "socal-cells.json": {
+        "r21_bytes": 2,
+        "r21_download": 4,
+        "r21_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "same_r18": true,
+        "source_bytes": 2,
+        "source_download": 4,
+        "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "coverage": {
+      "kinds": {
+        "ZIP code area": 33791,
+        "county": 3222,
+        "town or neighborhood": 185320
+      },
+      "logical_sha256": "332771490ea1fd853ee62a0604dc61efdd21441e2c204409d1d99d946f72f396",
+      "rows": 222333
+    },
+    "metadata_bytes": 501,
+    "zip_framing": 1796
+  },
+  "needs": "",
+  "next_test": "Exercise actual map additions, activation order, search and removal with the same base and Texas-specific files.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Reconcile Texas map members and check ranked place coverage",
+  "updates": [
+    "G214",
+    "G216",
+    "G220"
+  ]
+}

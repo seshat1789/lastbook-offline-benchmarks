@@ -1,0 +1,445 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G23"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/build_split.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/check_views.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/layer.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/order-de.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/order-ri.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/overlap.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/overlap.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/shared-de.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/shared-ri.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/shared.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/smoke.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/smoke.txt"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/views.json"
+    }
+  ],
+  "finding": "Sharing 4,137,601 identical background features reduced combined geometry from 598,221,033 to 310,371,441 bytes. Both loading orders agreed on 105,644 results. Warm medians increased in both states.",
+  "id": "G25",
+  "limits": "Geometry components only. Requires both regions installed together. Empty-cache median improved in Rhode Island and worsened in Delaware. The saving overlaps G23 and G24.",
+  "metrics": {
+    "identical": {
+      "de": {
+        "base": {
+          "features": 4137601,
+          "geometry_bytes": 332342203
+        },
+        "detail": {
+          "features": 427007,
+          "geometry_bytes": 14949445
+        }
+      },
+      "identical_index_leaves": {
+        "base": 4137601,
+        "detail": 0
+      },
+      "ri": {
+        "base": {
+          "features": 4137601,
+          "geometry_bytes": 332342203
+        },
+        "detail": {
+          "features": 272029,
+          "geometry_bytes": 11456299
+        }
+      },
+      "shared_columns": {
+        "base": {
+          "geometry_bytes": 332342203,
+          "same_values": 4137601,
+          "shared_id": 4137601
+        },
+        "detail": {
+          "geometry_bytes": 0,
+          "same_values": 0,
+          "shared_id": 0
+        }
+      }
+    },
+    "loading_order": {
+      "de": {
+        "order": [
+          "de",
+          "base",
+          "ri"
+        ],
+        "overlap": 28684,
+        "queries": 132,
+        "raw": 134328,
+        "rejected_duplicate_page_queries": 130,
+        "union_hash": "2728f5ece8ab70a70c2f771d74ff479ddf82c814101e35f1b10e18bb505b2738",
+        "unique": 105644
+      },
+      "ri": {
+        "order": [
+          "base",
+          "ri",
+          "de"
+        ],
+        "overlap": 28684,
+        "queries": 132,
+        "raw": 134328,
+        "rejected_duplicate_page_queries": 130,
+        "union_hash": "2728f5ece8ab70a70c2f771d74ff479ddf82c814101e35f1b10e18bb505b2738",
+        "unique": 105644
+      }
+    },
+    "sizes": {
+      "layers": {
+        "base": {
+          "draft": {
+            "lbgeom": {
+              "sha256": "de3c8e9feeff9205d1a2e8b33f761c79d5fb04a5c7f6ef6fdd1b99723a07ff33",
+              "size": 341100238
+            },
+            "lbix": {
+              "sha256": "d48b57af4d2a10eb0f6d3e73ea9f7812f1b346a630afd3bcdfa0a20912d12f7b",
+              "size": 94230626
+            }
+          },
+          "intermediate": {
+            "gx03": {
+              "sha256": "94c30bd1a2cc90411e6d0685822de05b1cabfcc52bff6a98173e6420deedca9a",
+              "size": 286822209
+            },
+            "ix03": {
+              "sha256": "8bc49e78d766b2e0c46a294754f551cef2d7f31ec85fa6965c00a55eaae9fddc",
+              "size": 64726034
+            }
+          },
+          "readback": {
+            "gx03_sha256": "94c30bd1a2cc90411e6d0685822de05b1cabfcc52bff6a98173e6420deedca9a",
+            "ix03_sha256": "8bc49e78d766b2e0c46a294754f551cef2d7f31ec85fa6965c00a55eaae9fddc",
+            "node": "v24.22.1",
+            "rows": 4137601,
+            "seconds": 38.8346468,
+            "verified_pages": 32326,
+            "zlib": "1.3.2.1-motley-285e94b"
+          },
+          "rg04": {
+            "sha256": "d9b16864eceae2e7a57a249a5b8b97b8c270a4baf509ba91faba2c75e5f58fb1",
+            "size": 286720937
+          },
+          "source": {
+            "bytes": 341100238,
+            "capacity": 128,
+            "exactRowsChecked": 4137601,
+            "indexBytes": 94230626,
+            "maxInflated": 135159,
+            "mode": "base",
+            "records": 4137601,
+            "seconds": 55.4603831,
+            "styles": 20
+          }
+        },
+        "de": {
+          "draft": {
+            "lbgeom": {
+              "sha256": "e1f62000b3da00e0489e1d954d61a9136fa37e7314eeb18c265021b3f3cc6c5a",
+              "size": 18452130
+            },
+            "lbix": {
+              "sha256": "302af55107807fc270bfb77b52a447f288cf7281d9634431aeb3f100b0db7862",
+              "size": 9724802
+            }
+          },
+          "intermediate": {
+            "gx03": {
+              "sha256": "e9d492a29b88874e6960e36fc93dbedca79842d5843a467a222f15567dc4c9cc",
+              "size": 13242644
+            },
+            "ix03": {
+              "sha256": "dd59dd3de42674518ac2c30a23befd8cdb50254d0b26960d72d9f3a011ee85fa",
+              "size": 6470346
+            }
+          },
+          "readback": {
+            "gx03_sha256": "e9d492a29b88874e6960e36fc93dbedca79842d5843a467a222f15567dc4c9cc",
+            "ix03_sha256": "dd59dd3de42674518ac2c30a23befd8cdb50254d0b26960d72d9f3a011ee85fa",
+            "node": "v24.22.1",
+            "rows": 427007,
+            "seconds": 2.4358546999999997,
+            "verified_pages": 3336,
+            "zlib": "1.3.2.1-motley-285e94b"
+          },
+          "rg04": {
+            "sha256": "c70bd46bae63494c7044311faba2aafe68d5ff76175f0cf8928de55249de0225",
+            "size": 13539201
+          },
+          "source": {
+            "bytes": 18452130,
+            "capacity": 128,
+            "exactRowsChecked": 427007,
+            "indexBytes": 9724802,
+            "maxInflated": 31634,
+            "mode": "detail",
+            "records": 427007,
+            "seconds": 10.3352986,
+            "styles": 48
+          }
+        },
+        "ri": {
+          "draft": {
+            "lbgeom": {
+              "sha256": "c9953e8dfa8fc7242df1f73fe901238fc940b9a3815c5832f055b7be027d6849",
+              "size": 13538214
+            },
+            "lbix": {
+              "sha256": "18399e386ea0140bfbd1bc74f7171e8debe5d3c6488e6f29242fbbdeec0fef26",
+              "size": 6195310
+            }
+          },
+          "intermediate": {
+            "gx03": {
+              "sha256": "d4f37eed7482afc95c590cf4afe6b2bbec5aaae0e51a31de4041c6953ba1d960",
+              "size": 10129792
+            },
+            "ix03": {
+              "sha256": "897f9283557a9767bcbb83b273cc98730099a4c4058f19c6fc072c6f09ec5c03",
+              "size": 4113870
+            }
+          },
+          "readback": {
+            "gx03_sha256": "d4f37eed7482afc95c590cf4afe6b2bbec5aaae0e51a31de4041c6953ba1d960",
+            "ix03_sha256": "897f9283557a9767bcbb83b273cc98730099a4c4058f19c6fc072c6f09ec5c03",
+            "node": "v24.22.1",
+            "rows": 272029,
+            "seconds": 1.6482588,
+            "verified_pages": 2126,
+            "zlib": "1.3.2.1-motley-285e94b"
+          },
+          "rg04": {
+            "sha256": "2729c8409f6898245be58e62a98844d2499bf94feadb56c802f3e816e6caebbf",
+            "size": 10111303
+          },
+          "source": {
+            "bytes": 13538214,
+            "capacity": 128,
+            "exactRowsChecked": 272029,
+            "indexBytes": 6195310,
+            "maxInflated": 24655,
+            "mode": "detail",
+            "records": 272029,
+            "seconds": 7.9966533,
+            "styles": 40
+          }
+        }
+      },
+      "original": {
+        "de": 300977872,
+        "ri": 297243161
+      },
+      "original_total": 598221033,
+      "percent_saved": 48.1176,
+      "saved": 287849592,
+      "shared_total": 310371441,
+      "solo": {
+        "de": 300260138,
+        "ri": 296832240
+      }
+    },
+    "timings": {
+      "de": {
+        "empty": {
+          "pages": [
+            [
+              4704,
+              4656
+            ],
+            [
+              5136,
+              5064
+            ]
+          ],
+          "solo": {
+            "median_ms": 7.32,
+            "n": 144,
+            "p95_ms": 14.669,
+            "total_ms": 1167.081
+          },
+          "split": {
+            "median_ms": 8.953,
+            "n": 144,
+            "p95_ms": 15.321,
+            "total_ms": 1300.44
+          }
+        },
+        "repeat": {
+          "pages": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "solo": {
+            "median_ms": 1.829,
+            "n": 144,
+            "p95_ms": 5.379,
+            "total_ms": 322.831
+          },
+          "split": {
+            "median_ms": 1.957,
+            "n": 144,
+            "p95_ms": 3.417,
+            "total_ms": 273.674
+          }
+        }
+      },
+      "ri": {
+        "empty": {
+          "pages": [
+            [
+              5568,
+              5400
+            ],
+            [
+              5616,
+              5376
+            ]
+          ],
+          "solo": {
+            "median_ms": 8.432,
+            "n": 144,
+            "p95_ms": 27.869,
+            "total_ms": 1631.207
+          },
+          "split": {
+            "median_ms": 8.122,
+            "n": 144,
+            "p95_ms": 30.179,
+            "total_ms": 1729.507
+          }
+        },
+        "repeat": {
+          "pages": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "solo": {
+            "median_ms": 2.02,
+            "n": 144,
+            "p95_ms": 8.009,
+            "total_ms": 446.111
+          },
+          "split": {
+            "median_ms": 2.424,
+            "n": 144,
+            "p95_ms": 8.94,
+            "total_ms": 431.177
+          }
+        }
+      }
+    },
+    "views": {
+      "de": {
+        "low_and_mixed": {
+          "base_rows": 15206,
+          "detail_rows": 19021,
+          "mixed_queries": 6,
+          "ordered_sha256": "aa12b952c758e2dcfc75d9cf34925bf3f721b27e19fe397656ec32b07f61aae5",
+          "queries": 12,
+          "total": 34227
+        },
+        "previous_trace": {
+          "base_rows": 1114,
+          "detail_rows": 16558,
+          "mixed_queries": 54,
+          "ordered_sha256": "2d7983ba572c5da84d972a0c8b85d4936fbe169cceebbf29f7344b5c80699452",
+          "queries": 54,
+          "total": 17672
+        }
+      },
+      "ri": {
+        "low_and_mixed": {
+          "base_rows": 11192,
+          "detail_rows": 20166,
+          "mixed_queries": 6,
+          "ordered_sha256": "90512fdbd042a56a0e2fe361be350bce80af373029c26414e42a6d5f3c6f4c86",
+          "queries": 12,
+          "total": 31358
+        },
+        "previous_trace": {
+          "base_rows": 1172,
+          "detail_rows": 21215,
+          "mixed_queries": 52,
+          "ordered_sha256": "8a0df740bc8149422ce548eb035be1ded21ac8fcf5d84a9112f1e99eed47be2c",
+          "queries": 54,
+          "total": 22387
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test independent installation, partial updates, removal of either region and version mismatch before sharing files.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Share an exact background between Rhode Island and Delaware",
+  "updates": [
+    "G20"
+  ]
+}

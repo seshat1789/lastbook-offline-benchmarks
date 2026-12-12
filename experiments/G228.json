@@ -1,0 +1,335 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G226",
+    "G227"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/paired.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/report.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/run.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/generate.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/pairs.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/series.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/joined-selection.json"
+    }
+  ],
+  "finding": "Opening a reader for each of 24 views reduced median route CPU from 1,808.75 ms on UX21 to 1,340.25 ms on UV21. All eight paired passes favored UV21. Complete-view p95 fell from 141.6 to 102.9 ms. With three retained readers CPU fell from 601.75 to 535.25 ms in the median, but the median view took 7.22 ms versus 6.88 ms.",
+  "id": "G228",
+  "limits": "Two retained New York views slowed in every pass, including one with no file reads. Of 1,536 short CPU readings, 381 were zero. Use route CPU for this single-processor desktop trace. These timings cover geometry only. Screen updates, battery and physical storage were unmeasured.",
+  "metrics": {
+    "checks": {
+      "core": 6,
+      "flags": [
+        "--single-threaded",
+        "--single-threaded-gc",
+        "--v8-pool-size=1",
+        "--max-old-space-size=80",
+        "--max-semi-space-size=4",
+        "--expose-gc"
+      ],
+      "joinedRangeAndAnswerDigest": "8be6cf09409c4bc4e785f7f7e2e426dac2972b166d32ab7aab871b9e42f2d2d1",
+      "node": "v24.22.1",
+      "stockRangeAndAnswerDigest": "1197aa6d04fccb346e4dbf29ca377dd42ce7c2d1029beffea80dd71865de5010",
+      "viewThreadMsHistogram": {
+        "0": 381,
+        "108": 1,
+        "109": 21,
+        "110": 11,
+        "124": 1,
+        "125": 12,
+        "126": 4,
+        "141": 3,
+        "15": 78,
+        "155": 1,
+        "156": 8,
+        "157": 4,
+        "16": 136,
+        "171": 3,
+        "172": 17,
+        "187": 7,
+        "188": 7,
+        "202": 1,
+        "203": 7,
+        "204": 2,
+        "218": 3,
+        "219": 2,
+        "234": 2,
+        "235": 1,
+        "30": 2,
+        "31": 95,
+        "32": 47,
+        "46": 43,
+        "47": 215,
+        "48": 4,
+        "61": 3,
+        "62": 104,
+        "63": 105,
+        "77": 8,
+        "78": 95,
+        "79": 20,
+        "93": 21,
+        "94": 58,
+        "95": 3
+      }
+    },
+    "input_hashes": {
+      "round21/integrated/open-joined/base/rg/national.uv21": {
+        "sha256": "7594e6c42a4f1282b6b0ac323be47c7a7c23576052682a45e8353a2835feceb3",
+        "size": 238853959
+      },
+      "round21/integrated/open-joined/de/rg/national.uv21": {
+        "sha256": "350a381f680d10a84b32395505db1d7deffd21374769dd926c4158b8caf5096a",
+        "size": 10865664
+      },
+      "round21/integrated/open-joined/ny/rg/national.uv21": {
+        "sha256": "ff9fd9ecfa223a723601aacf0e501d331a63e63e7dc2f428838a122b95432584",
+        "size": 120931894
+      },
+      "round21/integrated/open-joined/ri/rg/national.uv21": {
+        "sha256": "f7285d8bdd9b5ca5ad48b614ba780e250ffa6ae5e9d644f433ae1f4e215681fc",
+        "size": 8330784
+      },
+      "round21/integrated/reopened/base/rg/national.ux21": {
+        "sha256": "7318f2ac62a2410f5ca3f5ddd20ec18e661f28f6b2a4f3e720f80970de182195",
+        "size": 238824060
+      },
+      "round21/integrated/reopened/de/rg/national.ux21": {
+        "sha256": "d542f5738847808469c8779f1c21528686d9f40d10462f0ad46a0a3fcc3929ba",
+        "size": 10880612
+      },
+      "round21/integrated/reopened/ny/rg/national.ux21": {
+        "sha256": "d1a51c7d1b353c46e7c1ae748f47c77f2939ef5a70a1bc71040aa78ace7d334f",
+        "size": 120904542
+      },
+      "round21/integrated/reopened/ri/rg/national.ux21": {
+        "sha256": "9665ed1e696ade00454f257ce2c09138f0c405f79cd48967ea2fcca45f882f73",
+        "size": 8345396
+      }
+    },
+    "ms": {
+      "cold": {
+        "joined": {
+          "cpuP95": 98.25,
+          "firstMedian": 34.38221,
+          "firstP95": 58.3104,
+          "fullMedian": 52.45708,
+          "fullP95": 102.86722,
+          "laterCpu": 1016.0,
+          "laterFullP95": 85.18982,
+          "openMedian": 2.06934,
+          "processMs": 1343.5,
+          "threadMax": 1484.0,
+          "threadMin": 1218.0,
+          "threadMs": 1340.25,
+          "wall": 1462.88108
+        },
+        "stock": {
+          "cpuP95": 113.25,
+          "firstMedian": 54.11315,
+          "firstP95": 83.26603,
+          "fullMedian": 72.25415,
+          "fullP95": 141.56873,
+          "laterCpu": 1402.25,
+          "laterFullP95": 106.07237,
+          "openMedian": 45.0263,
+          "processMs": 1812.75,
+          "threadMax": 1929.0,
+          "threadMin": 1687.0,
+          "threadMs": 1808.75,
+          "wall": 1972.5649
+        }
+      },
+      "session": {
+        "joined": {
+          "cpuP95": 89.75,
+          "firstMedian": 0.29778,
+          "firstP95": 38.98963,
+          "fullMedian": 7.21814,
+          "fullP95": 97.59548,
+          "laterCpu": 207.5,
+          "laterFullP95": 37.7521,
+          "openMedian": 2.0103,
+          "processMs": 539.0,
+          "threadMax": 632.5,
+          "threadMin": 500.0,
+          "threadMs": 535.25,
+          "wall": 552.75537
+        },
+        "stock": {
+          "cpuP95": 125.25,
+          "firstMedian": 0.32838,
+          "firstP95": 73.25757,
+          "fullMedian": 6.88261,
+          "fullP95": 127.58385,
+          "laterCpu": 226.75,
+          "laterFullP95": 41.39078,
+          "openMedian": 53.95943,
+          "processMs": 601.75,
+          "threadMax": 664.0,
+          "threadMin": 547.0,
+          "threadMs": 601.75,
+          "wall": 715.69952
+        }
+      }
+    },
+    "ny_regressions": [
+      {
+        "bytesJoined": "25858",
+        "bytesStock": "25858",
+        "callsJoined": "9",
+        "callsStock": "14",
+        "cohort": "session",
+        "completeFewer": "0",
+        "completeJoined": "14.66947",
+        "completeMore": "8",
+        "completeStock": "10.70085",
+        "firstFewer": "1",
+        "firstJoined": "0.7823",
+        "firstMore": "7",
+        "firstStock": "0.36507",
+        "index": "1",
+        "opened": "0",
+        "perCPUFewer": "2",
+        "perCPUJoined": "15.25",
+        "perCPUMore": "5",
+        "perCPUStock": "15.0",
+        "rows": "9450",
+        "state": "ny",
+        "zoom": "15"
+      },
+      {
+        "bytesJoined": "0",
+        "bytesStock": "0",
+        "callsJoined": "0",
+        "callsStock": "0",
+        "cohort": "session",
+        "completeFewer": "0",
+        "completeJoined": "7.36403",
+        "completeMore": "8",
+        "completeStock": "2.0118",
+        "firstFewer": "1",
+        "firstJoined": "0.40627",
+        "firstMore": "7",
+        "firstStock": "0.17783",
+        "index": "2",
+        "opened": "0",
+        "perCPUFewer": "1",
+        "perCPUJoined": "3.75",
+        "perCPUMore": "2",
+        "perCPUStock": "0.0",
+        "rows": "3931",
+        "state": "ny",
+        "zoom": "16"
+      }
+    ],
+    "paired_wins": {
+      "cold": {
+        "firstMedian": 8,
+        "fullMedian": 8,
+        "fullP95": 8,
+        "laterCpu": 8,
+        "laterFullP95": 5,
+        "threadMs": 8
+      },
+      "session": {
+        "firstMedian": 5,
+        "fullMedian": 4,
+        "fullP95": 7,
+        "laterCpu": 5,
+        "laterFullP95": 6,
+        "threadMs": 7
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Profile decoding and cache state on the two repeated New York regressions and time the full renderer on a constrained device.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Compare CPU and complete geometry views using both extracted packages",
+  "updates": []
+}

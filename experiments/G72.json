@@ -1,0 +1,116 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/check_pair.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/pack_hg.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/recheck.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/sizes.json"
+    }
+  ],
+  "finding": "Both physical ZIPs total 1,813,166,557 bytes and extract to 1,883,816,080. The marker accounts for all 79 bytes above G71. All 13 members passed the independent recheck and nine inconsistent marker variants were rejected.",
+  "id": "G72",
+  "limits": "Experimental geometry, terrain, building and address readers. Keeping both archives during extraction requires 3,696,982,637 logical bytes before software or allocation overhead. G64 records slower HG11 reads.",
+  "metrics": {
+    "members": {
+      "EXPERIMENTAL-map.json": {
+        "bytes": -79,
+        "deflated": -32
+      },
+      "derived/geo/national.hg11": {
+        "bytes": 57733858,
+        "deflated": 53608173
+      }
+    },
+    "reopen": {
+      "marker_checks_passed": true,
+      "rejected_marker_changes": [
+        "geometry.layout",
+        "geometry.path",
+        "native_support.render_geometry",
+        "addresses.sha256",
+        "addresses.archive",
+        "source.attribution",
+        "buildings.layout",
+        "release",
+        "warning"
+      ],
+      "streamed_members": 13,
+      "verified_totals": {
+        "extracted_bytes": 1883816080,
+        "zip_bytes": 1813166557
+      }
+    },
+    "savings": {
+      "extracted_bytes": 57733779,
+      "zip_bytes": 53608141
+    },
+    "simultaneous_logical": 3696982637,
+    "totals": {
+      "extracted_bytes": 1883816080,
+      "zip_bytes": 1813166557
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat browser use and timing with an updated cache and verify upgrade compatibility separately.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Rebuild and reopen the complete German pair with HG11",
+  "updates": [
+    "G53",
+    "G63",
+    "G64",
+    "G71"
+  ]
+}

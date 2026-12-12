@@ -1,0 +1,67 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G95"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/packages.json"
+    }
+  ],
+  "finding": "Replacing geometry in G33 projects a 37,975,320-byte steady reduction. During the two-state update the extra peak is 262,284,818 bytes with Rhode Island first and 263,401,955 with Delaware first. Retaining both older readers can raise the additional requirement to 272,396,121.",
+  "id": "G96",
+  "limits": "Uses G33 support files, old addresses and 999 extra marker bytes. G86 measured a different full selection. These sums exclude downloads, staging, journals, repair space and allocation rounding.",
+  "metrics": {
+    "DE_first": {
+      "additional_peak": 263401955,
+      "after_first_collection": 892964724,
+      "through_first_commit": 906503925,
+      "through_second_commit": 901958890
+    },
+    "G33_installed": 643101970,
+    "RI_first": {
+      "additional_peak": 262284818,
+      "after_first_collection": 893591144,
+      "through_first_commit": 903702447,
+      "through_second_commit": 905386788
+    },
+    "UG11_substituted": 605126650,
+    "max_if_old_readers_pin_both": 915498091,
+    "new_markers": 999
+  },
+  "needs": "",
+  "next_test": "Measure actual high-water space with the current address layout and enforce reader-aware cleanup.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Estimate upgrade space with a shared base and retained readers",
+  "updates": [
+    "G37",
+    "G70",
+    "G86"
+  ]
+}

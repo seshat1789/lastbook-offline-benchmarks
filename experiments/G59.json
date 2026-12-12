@@ -1,0 +1,125 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G58"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/runs.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/checks.json"
+    }
+  ],
+  "finding": "At one quarter of the cache limits, prioritization cut main-route reads from 13,399 to 5,579 and held-out reads from 4,157 to 1,916. Held-out first-eight p95 rose from 57 to 59 ms.",
+  "id": "G59",
+  "limits": "One extra run per reader and reduced cache budgets. View-boundary memory samples can miss peaks. This does not reproduce physical device memory pressure.",
+  "metrics": {
+    "candidate-small": {
+      "extra": {
+        "bytes": 30165034,
+        "cpu_ms": 873,
+        "first_p95_ms": 50.353,
+        "heap_sample": 31582960,
+        "p95_ms": 124.351,
+        "process_cpu_ms": 1061,
+        "reads": 2777,
+        "rss_sample": 103284736,
+        "trip_ms": 906.05,
+        "views": 24
+      },
+      "main": {
+        "bytes": 84937504,
+        "cpu_ms": 3316,
+        "first_p95_ms": 70.968,
+        "heap_sample": 32062128,
+        "p95_ms": 159.672,
+        "process_cpu_ms": 4566,
+        "reads": 8663,
+        "rss_sample": 105353216,
+        "trip_ms": 3432.202,
+        "views": 75
+      }
+    },
+    "control-small": {
+      "extra": {
+        "bytes": 30283325,
+        "cpu_ms": 905,
+        "first_p95_ms": 56.969,
+        "heap_sample": 23467184,
+        "p95_ms": 133.663,
+        "process_cpu_ms": 1250,
+        "reads": 4157,
+        "rss_sample": 103989248,
+        "trip_ms": 977.809,
+        "views": 24
+      },
+      "main": {
+        "bytes": 85913325,
+        "cpu_ms": 3705,
+        "first_p95_ms": 116.868,
+        "heap_sample": 27242344,
+        "p95_ms": 221.008,
+        "process_cpu_ms": 4959,
+        "reads": 13399,
+        "rss_sample": 101863424,
+        "trip_ms": 3935.843,
+        "views": 75
+      }
+    },
+    "front-small": {
+      "extra": {
+        "bytes": 22063289,
+        "cpu_ms": 686,
+        "first_p95_ms": 58.977,
+        "heap_sample": 24797712,
+        "p95_ms": 94.634,
+        "process_cpu_ms": 1095,
+        "reads": 1916,
+        "rss_sample": 103071744,
+        "trip_ms": 776.266,
+        "views": 24
+      },
+      "main": {
+        "bytes": 61066109,
+        "cpu_ms": 2622,
+        "first_p95_ms": 86.875,
+        "heap_sample": 28662904,
+        "p95_ms": 113.529,
+        "process_cpu_ms": 4015,
+        "reads": 5579,
+        "rss_sample": 103514112,
+        "trip_ms": 2787.635,
+        "views": 75
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with a whole-process memory cap, battery measurements and abrupt map changes.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Repeat prioritized geometry reads with smaller caches",
+  "updates": []
+}

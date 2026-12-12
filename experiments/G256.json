@@ -1,0 +1,148 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/AK.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/DC.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/FL.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/VT.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/WY.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/forecast.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/forecast.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/measure.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/sparse.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/sparse.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/summary.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    }
+  ],
+  "finding": "The 52 source layers total 8,491,536,384 bytes. A ratio fitted to the published compressed member sizes of Rhode Island, Delaware and Texas predicted 3,686,416,762 bytes for the B21 layers and 3,629,967,195 bytes after level-3 compression. Fitting to installed source bytes instead gave a larger installed estimate of 3,829,673,568 bytes.",
+  "id": "G256",
+  "limits": "Texas contributes most calibration bytes. The five nominated regions deliberately include extremes. Neither the forecast nor their errors describe a probability sample. These estimates omit packaging and reader costs.",
+  "metrics": {
+    "forecast_sha256": "5f0f1211649226d53dd87a7c9ba3c1e99f73af4fb9832539d9ea273a2dd17b0a",
+    "held_out_plan": {
+      "AK": {
+        "crc32": 2557019617,
+        "official": 3295214,
+        "predicted_deflate3": 1802713,
+        "predicted_installed": 1830747,
+        "predicted_raw_only": 2000617,
+        "raw": 4435968
+      },
+      "DC": {
+        "crc32": 1779985526,
+        "official": 28898832,
+        "predicted_deflate3": 15809683,
+        "predicted_installed": 16055539,
+        "predicted_raw_only": 13782642,
+        "raw": 30560256
+      },
+      "FL": {
+        "crc32": 3204722281,
+        "official": 259456969,
+        "predicted_deflate3": 141941110,
+        "predicted_installed": 144148435,
+        "predicted_raw_only": 132412007,
+        "raw": 293597184
+      },
+      "VT": {
+        "crc32": 3851698674,
+        "official": 29841927,
+        "predicted_deflate3": 16325621,
+        "predicted_installed": 16579501,
+        "predicted_raw_only": 21378704,
+        "raw": 47403008
+      },
+      "WY": {
+        "crc32": 3054307779,
+        "official": 12321090,
+        "predicted_deflate3": 6740498,
+        "predicted_installed": 6845319,
+        "predicted_raw_only": 7610841,
+        "raw": 16875520
+      }
+    },
+    "ratios": {
+      "deflate3": [
+        24704199,
+        45157295
+      ],
+      "installed": [
+        75265121,
+        135471885
+      ],
+      "raw_only": [
+        75265121,
+        166885376
+      ]
+    },
+    "totals": {
+      "official": 6635288976,
+      "predicted_deflate3": 3629967195,
+      "predicted_installed": 3686416762,
+      "predicted_raw_only": 3829673568,
+      "raw": 8491536384
+    }
+  },
+  "needs": "",
+  "next_test": "Check every available holdout against the frozen predictions, including the fallback to the original layout for unsupported rows.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Predict B21 building layer sizes before opening new states",
+  "updates": [
+    "G218",
+    "G242"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G251"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/run.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/paired.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/report.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/README.md"
+    }
+  ],
+  "finding": "The retained-route follow-up found lower median CPU for reuse in each of three pairwise comparisons. Against the scratch variant it fell from 508.5 to 477 ms while p95 rose from 77.36 to 93.14 ms. Reuse recorded eight major collections instead of sixteen per comparison. All eight occurred on the opening New York view.",
+  "id": "G252",
+  "limits": "This has a different schedule from G251. The eight route passes per reader came from two process pairs with four runs each. Runtime collection was forced before each timed route. Collection timing and CPU depend on the host. A lower route total did not guarantee lower tail latency against each alternative.",
+  "metrics": {
+    "capture": {
+      "core": 6,
+      "flags": [
+        "--single-threaded",
+        "--single-threaded-gc",
+        "--v8-pool-size=1",
+        "--max-old-space-size=80",
+        "--max-semi-space-size=4",
+        "--expose-gc"
+      ],
+      "loops": 4,
+      "node": "v24.22.1",
+      "retainedDigest": "27aec79110e54664f9f16143009073611e3cfbe78139e27ed802ac21212ebbac"
+    },
+    "medians": {
+      "joined_joined": {
+        "afterP95": 39.33505,
+        "afterSum": 247.31605,
+        "allMajor": 16.0,
+        "ny0": 108.10205,
+        "ny6": 38.56975,
+        "other": 44.33069,
+        "p95": 108.10205,
+        "pan": 17.88955,
+        "peakKiB": 115660.0,
+        "secondMajor": 5.0,
+        "sixMajor": 0.0,
+        "threadMs": 617.5,
+        "wallMs": 623.84525,
+        "zeroMajor": 0.0,
+        "zoom": 10.51775
+      },
+      "joined_reuse": {
+        "afterP95": 34.7065,
+        "afterSum": 205.3845,
+        "allMajor": 8.0,
+        "ny0": 103.93205,
+        "ny6": 39.63855,
+        "other": 41.76137,
+        "p95": 103.93205,
+        "pan": 10.7292,
+        "peakKiB": 100050.0,
+        "secondMajor": 0.0,
+        "sixMajor": 0.0,
+        "threadMs": 508.5,
+        "wallMs": 523.1987,
+        "zeroMajor": 8.0,
+        "zoom": 2.604
+      },
+      "single_reuse": {
+        "afterP95": 32.7325,
+        "afterSum": 189.049,
+        "allMajor": 8.0,
+        "ny0": 93.1392,
+        "ny6": 38.61955,
+        "other": 35.87535,
+        "p95": 93.1392,
+        "pan": 9.1692,
+        "peakKiB": 98274.0,
+        "secondMajor": 0.0,
+        "sixMajor": 0.0,
+        "threadMs": 477.0,
+        "wallMs": 490.64345,
+        "zeroMajor": 8.0,
+        "zoom": 2.39915
+      },
+      "single_single": {
+        "afterP95": 40.007,
+        "afterSum": 224.5193,
+        "allMajor": 16.0,
+        "ny0": 77.3559,
+        "ny6": 48.74285,
+        "other": 41.20867,
+        "p95": 77.3559,
+        "pan": 9.5491,
+        "peakKiB": 100970.0,
+        "secondMajor": 0.0,
+        "sixMajor": 8.0,
+        "threadMs": 508.5,
+        "wallMs": 516.3784,
+        "zeroMajor": 0.0,
+        "zoom": 2.1339
+      },
+      "thin_reuse": {
+        "afterP95": 34.6661,
+        "afterSum": 193.4657,
+        "allMajor": 8.0,
+        "ny0": 91.3537,
+        "ny6": 37.1754,
+        "other": 38.21415,
+        "p95": 91.3537,
+        "pan": 9.0386,
+        "peakKiB": 98462.0,
+        "secondMajor": 0.0,
+        "sixMajor": 0.0,
+        "threadMs": 492.5,
+        "wallMs": 499.52225,
+        "zeroMajor": 8.0,
+        "zoom": 2.29
+      },
+      "thin_thin": {
+        "afterP95": 51.0066,
+        "afterSum": 253.779,
+        "allMajor": 16.0,
+        "ny0": 87.64185,
+        "ny6": 51.0066,
+        "other": 45.88403,
+        "p95": 87.64185,
+        "pan": 10.57455,
+        "peakKiB": 108550.0,
+        "secondMajor": 0.0,
+        "sixMajor": 8.0,
+        "threadMs": 578.5,
+        "wallMs": 571.37775,
+        "zeroMajor": 0.0,
+        "zoom": 2.3969
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat long routes from a fresh process with device-level first-view and later-view timing. Track peak memory and visible stalls separately.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Check the retained-reader result with paired geometry runs",
+  "updates": [
+    "G229",
+    "G247"
+  ]
+}

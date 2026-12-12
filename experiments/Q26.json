@@ -1,0 +1,92 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "Q25"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/610.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/live-610.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/live.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/live.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/main.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/order.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/order.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/order-610.json"
+    }
+  ],
+  "finding": "The original matched one of 24 slide permutations. Following a complete presentation list matched all 24 on both snapshots, with six controls retaining numeric order. After refreshing the text, a subsequent build reused it. Replacing cached text under matching metadata also triggered repair. Both sources passed all 29 focused tests after the change.",
+  "id": "Q26",
+  "limits": "Generated decks including a blank slide. This separate extraction change applies to main and #610. The Q24 standalone link patch and I12 suite exclude it. Existing installed text still requires rebuilding.",
+  "metrics": {
+    "controls": {
+      "numeric_fallback": [
+        "missing",
+        "broken",
+        "external",
+        "partial",
+        "duplicate",
+        "unknown"
+      ],
+      "original_matches": 1,
+      "permutations": 24,
+      "proposed_matches": 24,
+      "unversioned_rewrites": 24
+    },
+    "digest": "8dca392b0508ddad2edbbc9ff7a7f7cea8c5f34cbee5ecb8a306a519834bbc11",
+    "tests": {
+      "original": {
+        "failures": 1,
+        "skips": 0,
+        "tests": 29
+      },
+      "proposed": {
+        "failures": 0,
+        "skips": 0,
+        "tests": 29
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with larger decks from multiple authoring tools, including hidden slides, duplicates and partially saved presentations.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Extract slides in presentation order and refresh cached text",
+  "updates": [
+    "Q23"
+  ]
+}

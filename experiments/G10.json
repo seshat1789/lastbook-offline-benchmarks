@@ -1,0 +1,144 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "G04"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/spans.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/tiles.mjs"
+    }
+  ],
+  "finding": "Repacking geometry alone cut 2,741,787,482 → 1,715,446,910 bytes, a further 37.43%. Independent readback reproduced both prior file hashes across 65,182,057 rows.",
+  "id": "G10",
+  "limits": "Only geometry. Includes its index, styles and directories. 136 of 509,235 page pairs grew. This change displaces the prior geometry pair in a country build.",
+  "metrics": {
+    "build": {
+      "full": {
+        "combined": 1715446910,
+        "fixed": 56624552,
+        "oldG": 1753143808,
+        "oldI": 988643674,
+        "saved": 1026340572,
+        "styles": 36692,
+        "tree": 50463600
+      },
+      "pages": 509235,
+      "seconds": 305.7163221,
+      "selected": {
+        "newG": 1202382707,
+        "newI": 456439651,
+        "oldG": 1746996264,
+        "oldI": 932069198,
+        "saving": 1020243104
+      },
+      "stride": 1,
+      "tested": 65182057
+    },
+    "geometry_bytes": {
+      "draft": 4007304400,
+      "ix03_gx03": 2741787482,
+      "rg04": 1715446910,
+      "saved_pct_vs_draft": 57.191999,
+      "saved_pct_vs_ix03_gx03": 37.433265,
+      "saved_vs_ix03_gx03": 1026340572
+    },
+    "independent_readback": {
+      "gx03_sha256": "c53fb4586b791a4b9fe91958155932e8064e9308fc2be0af23b96a439708a060",
+      "ix03_sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03",
+      "node": "v24.22.1",
+      "rows": 65182057,
+      "seconds": 528.4857592,
+      "verified_pages": 509235,
+      "zlib": "1.3.2.1-motley-285e94b"
+    },
+    "layout": {
+      "bytes": {
+        "gx03": {
+          "maximum": 123374,
+          "mean": 3430.6288,
+          "median": 2951,
+          "p95": 6127
+        },
+        "ix03": {
+          "maximum": 3792,
+          "mean": 1830.3322,
+          "median": 1824,
+          "p95": 1824
+        },
+        "rg04_geometry": {
+          "maximum": 122440,
+          "mean": 2361.1549,
+          "median": 1923,
+          "p95": 4778
+        },
+        "rg04_index": {
+          "maximum": 3106,
+          "mean": 896.3242,
+          "median": 866,
+          "p95": 1109
+        }
+      },
+      "larger_encoded_pairs": 136,
+      "logical_4k_spans": {
+        "ix03_gx03_pair": {
+          "maximum": 33,
+          "mean": 3.2842,
+          "median": 3,
+          "p95": 4
+        },
+        "ix03_index": {
+          "maximum": 2,
+          "mean": 1.4469,
+          "median": 1,
+          "p95": 2
+        },
+        "rg04_index": {
+          "maximum": 2,
+          "mean": 1.2183,
+          "median": 1,
+          "p95": 2
+        },
+        "rg04_pair": {
+          "maximum": 31,
+          "mean": 1.795,
+          "median": 2,
+          "p95": 3
+        }
+      },
+      "pages": 509235,
+      "rg04_sha256": "d90ae151a8e60550176e48a48c572784935bb7714c15567a3a5ffd9c94deab35"
+    },
+    "rg04_sha256": "d90ae151a8e60550176e48a48c572784935bb7714c15567a3a5ffd9c94deab35"
+  },
+  "needs": "The matched IX03/GX03 research files or earlier German map archive, Python and Node.",
+  "next_test": "See the complete pair in G12 and measure native render latency.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "RG04 geometry",
+  "updates": []
+}

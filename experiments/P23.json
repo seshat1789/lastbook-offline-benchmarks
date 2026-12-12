@@ -1,0 +1,73 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "P22"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/menu.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/compat.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/results.json"
+    }
+  ],
+  "finding": "Name search located each of four sampled services in both copies, including two automatic selections. The All preset still omitted the four service classes covering 33,053 German records. Across all classes, 333,548 of 611,565 records lay outside that picker on #644 and 328,134 on the combined source, where Vets already exists.",
+  "id": "P23",
+  "limits": "Counts describe the All preset and layer selection. Other routes still expose records. The Node driver exercised a minimal DOM. It made no browser pixel comparison.",
+  "metrics": {
+    "map_only": {
+      "already_exposes_vets": false,
+      "auto_selected_target_markers": 2,
+      "eligible_service_classes": 20,
+      "matched_real_target_markers": 4,
+      "missing_service_classes": 24,
+      "offered_controls": 19,
+      "percent_outside_all": 54.54,
+      "records_outside_all": 333548
+    },
+    "setup_source": {
+      "already_exposes_vets": true,
+      "auto_selected_target_markers": 2,
+      "eligible_service_classes": 21,
+      "matched_real_target_markers": 4,
+      "missing_service_classes": 23,
+      "offered_controls": 20,
+      "percent_outside_all": 53.655,
+      "records_outside_all": 328134
+    },
+    "target_classes": {
+      "ambulance_station": 3398,
+      "assembly_point": 4925,
+      "water_point": 16865,
+      "water_tank": 7865
+    },
+    "target_rows": 33053
+  },
+  "needs": "",
+  "next_test": "Decide whether each service needs a separate opt-in control. Verify existing Vets and saved layer selections.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Distinguish named service lookup from layer selection",
+  "updates": [
+    "P17",
+    "P19"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "area": "Building and verification",
+  "confidence": "moderate",
+  "decision": "separate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/cleanup.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/cleanup_probe.py"
+    }
+  ],
+  "finding": "Unmodified #610 passed the cross-map lookup but Windows could not remove KS.sqlite during teardown. Explicitly closing the fixture connection cleared that failure.",
+  "id": "I04",
+  "limits": "One existing test and one temporary database. This result is outside the 39 focused checks.",
+  "metrics": {
+    "explicit_close": "passed",
+    "platform": "win32",
+    "python": "3.12.14",
+    "stock": "TemporaryDirectory cleanup failed on KS.sqlite (WinError 32)",
+    "test": "app.tests.test_map_sets.MapSetsTest.test_addresses_search_every_unit_and_shared_indexes"
+  },
+  "needs": "",
+  "next_test": "Repeat the fixture across Python versions before changing the test.",
+  "replaces": [],
+  "round": "F",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Release the test fixture connection",
+  "updates": []
+}

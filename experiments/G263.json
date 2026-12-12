@@ -1,0 +1,72 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G262"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/results.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/replay.md"
+    }
+  ],
+  "finding": "Changing four heights in each of 32 parent grids invalidated all 128 older dependent child records even though the child values stayed the same. A sparse correction packet used 174 bytes against 4,157,078 bytes of replacement family records. The dense fixture used 2,097,957 against 11,472,946 bytes.",
+  "id": "G263",
+  "limits": "These deliberately repetitive changes measure parts of synthetic update packets. They do not predict ordinary changes, total ZIP costs or the rate of dependent rewrites in real releases.",
+  "metrics": {
+    "eligible": 4672,
+    "groups": 32,
+    "node": "v24.22.1",
+    "origin": "c2c16b77e41d2d72ada84e90b98ef7da3bc2ba4042d4cb94d6377ec643721907",
+    "pins": {
+      "round21/terrain/deliver/t21.mjs": "6b3bea0e6e0b0a2ef7e3d723ea3a486d25cc92aef9e7bbec83bfe5b923a0816a",
+      "round22/predict/deliver/codec.mjs": "56b75f0c954c186934c21d985fde4b68f3ba4161614b2f8e5c30ebfd3205b98a"
+    },
+    "results": {
+      "dense": {
+        "changedSamples": 2088853,
+        "childBytes": 9084025,
+        "dependentChanged": 128,
+        "fivePerFamilyBytes": 11472946,
+        "independentBytes": 2384687,
+        "literalSHA": "8e5de027ca9ee3be574a386239709b4d55c624b09a051ed8d01fb205a8f5d46a",
+        "newRecordDigest": "bc41c84bd71b979d8ac94b1dcd993598f8bf7de094cfcc7a865ebe9838cc03b9",
+        "sampleBytes": 2097957,
+        "sampleSHA": "946b3e42fda22a696eea523b1d9cdca9339853a4653c6d2c03686c23999b8de0",
+        "staleRejected": 128
+      },
+      "sparse": {
+        "changedSamples": 128,
+        "childBytes": 2878544,
+        "dependentChanged": 128,
+        "fivePerFamilyBytes": 4157078,
+        "independentBytes": 1276464,
+        "literalSHA": "5975f4c27a8e6a0b54e9e20c770e8b56612cb641bb3fc2ef0f377b6e87bc8f88",
+        "newRecordDigest": "ed396d0fee116e9c23fd02012bdf6cf8e79e9fddab5ce326b4c7af9b53863b4c",
+        "sampleBytes": 174,
+        "sampleSHA": "680c2502f3f37c92b7bde2126ac2542f7ae1345c856f1e0fbe4bc6dad6c33e1e",
+        "staleRejected": 128
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare against real edition changes and keep child validity checks when reconstructing the new layout.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Check how a changed parent affects unchanged child elevations",
+  "updates": [
+    "T32",
+    "T44"
+  ]
+}

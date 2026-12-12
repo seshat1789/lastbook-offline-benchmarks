@@ -1,0 +1,153 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "A05"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/repack.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/tight.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/tight-transfer.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/transfer.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/size.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/read_v2.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/rotation.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/bench.py"
+    }
+  ],
+  "finding": "Repacking reached 347.27 MB installed and a 323.95 MB ZIP. That saves another 21.24% installed versus A01. All 4,128 comparisons matched. Median lookup changed 2.749 → 2.762 ms.",
+  "id": "A06",
+  "limits": "All 415,848 encoded pages matched A05. Prefix and nearby searches slowed slightly. Separate one-member ZIP outside the G07 pair.",
+  "metrics": {
+    "baseline_bytes": 348754944,
+    "baseline_zip_bytes": 326736543,
+    "comparison": {
+      "comparison_count": 4128,
+      "mismatched_index_and_kind": [],
+      "nonempty": 902,
+      "overall": {
+        "pages": {
+          "max_ms": 431.962,
+          "median_ms": 2.749,
+          "p95_ms": 11.825
+        },
+        "slabs": {
+          "max_ms": 651.696,
+          "median_ms": 2.855,
+          "p95_ms": 13.688
+        },
+        "stock": {
+          "max_ms": 2766.654,
+          "median_ms": 3.359,
+          "p95_ms": 34.132
+        },
+        "tight": {
+          "max_ms": 808.536,
+          "median_ms": 2.762,
+          "p95_ms": 11.54
+        }
+      }
+    },
+    "initial_bytes": 440896512,
+    "near": {
+      "n": 120,
+      "nonempty": 120,
+      "pages": {
+        "max_ms": 42.129,
+        "median_ms": 2.935,
+        "p95_ms": 10.219
+      },
+      "slabs": {
+        "max_ms": 24.375,
+        "median_ms": 3.171,
+        "p95_ms": 9.986
+      },
+      "stock": {
+        "max_ms": 87.136,
+        "median_ms": 2.567,
+        "p95_ms": 30.863
+      },
+      "tight": {
+        "max_ms": 19.221,
+        "median_ms": 3.134,
+        "p95_ms": 9.722
+      }
+    },
+    "prefix": {
+      "n": 120,
+      "nonempty": 120,
+      "pages": {
+        "max_ms": 95.515,
+        "median_ms": 3.68,
+        "p95_ms": 22.84
+      },
+      "slabs": {
+        "max_ms": 114.15,
+        "median_ms": 4.319,
+        "p95_ms": 32.245
+      },
+      "stock": {
+        "max_ms": 106.539,
+        "median_ms": 2.867,
+        "p95_ms": 51.357
+      },
+      "tight": {
+        "max_ms": 69.77,
+        "median_ms": 3.843,
+        "p95_ms": 24.137
+      }
+    },
+    "repack": {
+      "all_packed_pages_match": true,
+      "blocks": 415848,
+      "db_bytes": 347267072,
+      "elapsed_seconds": 13.0,
+      "larger_than_single_page": 2084,
+      "output_digest": "791466d6deeaa611ca11489cd5c213b845dd32f70126d71d90cf181538d0fa88",
+      "packed_bytes": 309935252,
+      "page_size": 8192,
+      "prior_digest": "022ef22afbb638ef2f7cfec0fcffe1ed4544c87509550e31cbe31beb62bb9d0b",
+      "slabs": 34901
+    },
+    "transfer": {
+      "level": 3,
+      "seconds_including_zip_test": 27.95,
+      "zip_bytes": 323953549
+    }
+  },
+  "needs": "",
+  "next_test": "Rebuild the complete Germany pair with this variant and a compatible reader.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Tighter block layout"
+}

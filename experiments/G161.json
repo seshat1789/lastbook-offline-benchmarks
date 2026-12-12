@@ -1,0 +1,305 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G159"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/kit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/kit.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/migration.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/migrate.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/migrate.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/report.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/prior.json"
+    }
+  ],
+  "finding": "A 37,627-byte ZIP of conversion code, rules and catalogues let the existing G86 data reproduce the identities of all 27 new files. The three roles took 62.8 process CPU seconds and 86.6 seconds elapsed on this host. Peak reported Node memory was about 162 MiB. This trades bandwidth for local work.",
+  "id": "G161",
+  "limits": "Same edition and exact prior extraction only. The 245,945,204-byte base geometry went into a digest calculation. It was never written to disk. The transfer excludes runtimes and a compatible reader. Node memory excludes Python. This is an alternative to G160.",
+  "metrics": {
+    "cost": {
+      "cpu_ms": 62798,
+      "elapsed_ms": 86616,
+      "max_node_rss_kib": 166172
+    },
+    "roles": {
+      "base": {
+        "files": 7,
+        "geometry": {
+          "cpu_ms": 53641,
+          "elapsed_ms": 69452,
+          "host_read_bytes": 260835704,
+          "host_reads": 1266,
+          "largest_path_payload": 95067,
+          "model_sha256": "7c0b81bb5e8ae895979d04065a94867dd73d38e601e2d0c0375a3fc8d24b0c80",
+          "node": "v24.22.1",
+          "output": {
+            "bytes": 245945204,
+            "sha256": "f40be3c6ef4402a4e5eca5168781f16729227a30b5a9e6f47a2eb19480731ea8"
+          },
+          "pages": 32326,
+          "peak_process_rss_kib": 166172,
+          "role": "base",
+          "rows": 4137601,
+          "source": {
+            "bytes": 251606047,
+            "sha256": "f28f5ad5813126a190965b9d95a1de0516b5824109f579e554534b6bf8bc000b"
+          },
+          "trained_pages": 1024,
+          "training_read_bytes": 7938281,
+          "written_to_scratch": false
+        },
+        "installed_bytes": 442010004,
+        "output_set_sha256": "e3775e3f518cc80af194fe48e9243f616e874dec41c462a667cc9a2287d50f3a",
+        "python_cpu_ms": 156,
+        "role": "base",
+        "sqlite": "3.53.1",
+        "total_elapsed_ms": 73189,
+        "unchanged_support": 5
+      },
+      "de": {
+        "address": {
+          "cpu_ms": 547,
+          "elapsed_ms": 656,
+          "output": {
+            "bytes": 4841472,
+            "sha256": "06276c62f768e4b2cfd17ccae6da1085d500aba4749ac4971ef477743385261b"
+          },
+          "verified": {
+            "blocks": 19333,
+            "integrity": "ok",
+            "locality": 125,
+            "metadata": true,
+            "number": 37977,
+            "slab_bytes": 3609035,
+            "slab_payload_sha256": "f4a0919f1403030ec3024f646d9693bb0650fb0b6cf096ff26f30ca8f6cab9dc",
+            "slabs": 445,
+            "streets": 19134
+          }
+        },
+        "files": 10,
+        "geometry": {
+          "cpu_ms": 4563,
+          "elapsed_ms": 5906,
+          "host_read_bytes": 13595589,
+          "host_reads": 526,
+          "largest_path_payload": 19715,
+          "model_sha256": "462f7ba440a85b5579c6a61741981a5473c56bda86a61fca6a1097f0ec8d59ab",
+          "node": "v24.22.1",
+          "output": {
+            "bytes": 11387450,
+            "sha256": "897a30e9d0ad25ba2ca6f3cefbe13ddeab79a6f26c88e59f6788f4f69ccdeceb"
+          },
+          "pages": 3336,
+          "peak_process_rss_kib": 88676,
+          "role": "de",
+          "rows": 427007,
+          "source": {
+            "bytes": 11795276,
+            "sha256": "58980d47fc72ca5d0878d769b9f2fed5d4b39419b4c03ac17e08aee77bcd1fc1"
+          },
+          "trained_pages": 512,
+          "training_read_bytes": 1765361,
+          "written_to_scratch": true
+        },
+        "installed_bytes": 92401544,
+        "output_set_sha256": "51fd0e264ffa2bd8f208bf6234997e951f1d5683a13a7359d0ff3c3c877a1e85",
+        "python_cpu_ms": 641,
+        "role": "de",
+        "sqlite": "3.53.1",
+        "total_elapsed_ms": 7885,
+        "unchanged_support": 7
+      },
+      "ri": {
+        "address": {
+          "cpu_ms": 391,
+          "elapsed_ms": 435,
+          "output": {
+            "bytes": 3137536,
+            "sha256": "723d5eb00657bbbd24a7d1a3fc76a67fd847985418ad1221ab90b33e7489c99d"
+          },
+          "verified": {
+            "blocks": 14202,
+            "integrity": "ok",
+            "locality": 120,
+            "metadata": true,
+            "number": 10603,
+            "slab_bytes": 2462033,
+            "slab_payload_sha256": "884817a2f7cae7568b50ea9d67d85a56b709694447e7620a6c4a77d34a6281a6",
+            "slabs": 303,
+            "streets": 14013
+          }
+        },
+        "files": 10,
+        "geometry": {
+          "cpu_ms": 3344,
+          "elapsed_ms": 4387,
+          "host_read_bytes": 11127126,
+          "host_reads": 523,
+          "largest_path_payload": 14235,
+          "model_sha256": "443eec3eae9447fee41c40a83df096d17e31914434d379a7fa4b93acf96efc9b",
+          "node": "v24.22.1",
+          "output": {
+            "bytes": 8695295,
+            "sha256": "3c3dc403625db8f38b896af44d41e2e0c4d7ea24a3b1e6dafaee39f357c95693"
+          },
+          "pages": 2126,
+          "peak_process_rss_kib": 72364,
+          "role": "ri",
+          "rows": 272029,
+          "source": {
+            "bytes": 8993799,
+            "sha256": "b487173ba11afafb9c95dd6fdb4f2e66d074769bd78e36068ba849b2f49a6a7e"
+          },
+          "trained_pages": 512,
+          "training_read_bytes": 2114631,
+          "written_to_scratch": true
+        },
+        "installed_bytes": 60111688,
+        "output_set_sha256": "737993b375b4171074820c896cae51ac1b9cd6ec64eb02f6eed312b77afb0457",
+        "python_cpu_ms": 453,
+        "role": "ri",
+        "sqlite": "3.53.1",
+        "total_elapsed_ms": 5542,
+        "unchanged_support": 7
+      }
+    },
+    "toolkit": {
+      "archive": "RESEARCH-ONLY-transfer-study.zip",
+      "header_bytes": 1404,
+      "members": {
+        "archives.json": {
+          "bytes": 17594,
+          "crc32": "2dd77273",
+          "deflated": 3947,
+          "sha256": "50470c113df1d77593c42a997014edfa2a2d841b8ae08d3440d470b00f82232e"
+        },
+        "directory.py": {
+          "bytes": 3957,
+          "crc32": "c6cfcceb",
+          "deflated": 1570,
+          "sha256": "704d234d901e097691bef61962be2666386fa17dd260f30840935dba0cc5f85e"
+        },
+        "fast.mjs": {
+          "bytes": 10073,
+          "crc32": "6b703a92",
+          "deflated": 4004,
+          "sha256": "b8829c2fbce55536cea3ec6582dea8b057a7f82e42ad9984b52fde63bb3a6568"
+        },
+        "migrate.mjs": {
+          "bytes": 5468,
+          "crc32": "db38fa82",
+          "deflated": 2457,
+          "sha256": "f02560624a76f50d609e298f6b20385bb8ab832cf2eb5686e22de7f75b9181a4"
+        },
+        "migrate.py": {
+          "bytes": 4757,
+          "crc32": "2c5e88cb",
+          "deflated": 2010,
+          "sha256": "40dfe2627a8da749d7e1f50324c90badeaab0332b93c21d36ed7385aa3928eee"
+        },
+        "new/entropy.mjs": {
+          "bytes": 4047,
+          "crc32": "82c84ab0",
+          "deflated": 1593,
+          "sha256": "5b7ec1082b3bd4d62e1143500a1769ab022366652d4caf5673e847caa74ccdf6"
+        },
+        "new/paths.mjs": {
+          "bytes": 16576,
+          "crc32": "a9a028de",
+          "deflated": 6502,
+          "sha256": "ac254d0337fcca929939ee8f7d3ceacc000c06e5c8a547f40b86a5fc529defa4"
+        },
+        "new/reader.mjs": {
+          "bytes": 1571,
+          "crc32": "1aa8cdd2",
+          "deflated": 730,
+          "sha256": "340d6c17b8f99785968066e487d5c6305a32d37a57c6a0595e676762b85288fb"
+        },
+        "old/entropy.mjs": {
+          "bytes": 2907,
+          "crc32": "a26274d2",
+          "deflated": 1312,
+          "sha256": "3c93441fe248093051cf90bf83a3b72fafd18ab61d85ebd8da202e6959f11b8e"
+        },
+        "old/paths.mjs": {
+          "bytes": 8726,
+          "crc32": "c3c122b4",
+          "deflated": 3513,
+          "sha256": "16b20f04166b1759d032e85c69119808ceab66c49ad4d04a547371e8e8187d1c"
+        },
+        "old/reader.mjs": {
+          "bytes": 2906,
+          "crc32": "7bcfca99",
+          "deflated": 1335,
+          "sha256": "fe5e6067e887e71df2a8b804f1f7a880b1c335a31ecfbe5f07530a5dad9b7c85"
+        },
+        "prior.json": {
+          "bytes": 17007,
+          "crc32": "c60717c5",
+          "deflated": 3812,
+          "sha256": "40274b719d7a3b55af5b6c53e5c5940d5d95fa2178155db9ef053c13ab1cd7db"
+        },
+        "width_builder.py": {
+          "bytes": 9888,
+          "crc32": "24558e47",
+          "deflated": 3438,
+          "sha256": "7289ff73a0c43738a5700770b88f5d89bfcccd79ded9a8a4bee9cc86415c42c4"
+        }
+      },
+      "sha256": "e3b2601acbe6293fdefd31b578d6d69b5696409afca317882cf811f65b0fd6c0",
+      "unpacked_bytes": 105477,
+      "zip_bytes": 37627
+    }
+  },
+  "needs": "",
+  "next_test": "Measure physical base writing, retry, temporary space, SQLite version compatibility and battery cost before considering local conversion.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Convert the earlier two-state extraction locally with a small transfer",
+  "updates": [
+    "G86",
+    "G143",
+    "A38"
+  ]
+}

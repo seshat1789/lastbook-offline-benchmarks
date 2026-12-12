@@ -1,0 +1,198 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/spot.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/SPOT.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/README.md"
+    }
+  ],
+  "finding": "On 320 Texas points the 32-row layout read 1,834,935 bytes instead of 13,827,837. The existing elevation calculation matched at these points and at 100 edges. Sample storage grew 3.34%. Process CPU for point queries fell from 1.357 to 0.331 seconds, while full grid CPU rose from 1.336 to 1.887 seconds.",
+  "id": "T65",
+  "limits": "This uses the original interpolation function with isolated fixture tiles. It leaves out the application path, and opening the wider directory costs extra. The coordinate field has a limited range. CPU figures are indicative.",
+  "metrics": {
+    "elevations_sha256": "8fc0aad1c84d879d5abaadfeb731f707ea88f74914b25c92207f3c3a898099b8",
+    "logic_sha256": "4787122b4e44fa087208b84eef923a0dfe6e076be2e542517ee751b8aefe75d6",
+    "node": "v24.22.1",
+    "profiles": {
+      "B16A": {
+        "bytes": 14766066,
+        "edge": {
+          "bytes": 445961,
+          "cpu_us": 31000,
+          "max_bytes": 8661,
+          "queries": 100,
+          "ranges": 100,
+          "records": 160
+        },
+        "full": {
+          "bytes": 14643178,
+          "cpu_us": 1903000,
+          "max_bytes": 87480,
+          "queries": 320,
+          "ranges": 320,
+          "records": 5120
+        },
+        "open_bytes": 122888,
+        "rows": 16,
+        "sha256": "e31a79255905ab8cf58a51696982a67b2699d27a5bd62147e890cf013d1bd0aa",
+        "spot": {
+          "bytes": 964809,
+          "cpu_us": 203000,
+          "max_bytes": 10398,
+          "queries": 320,
+          "ranges": 320,
+          "records": 340
+        }
+      },
+      "B32A": {
+        "bytes": 14297232,
+        "edge": {
+          "bytes": 864424,
+          "cpu_us": 171000,
+          "max_bytes": 16983,
+          "queries": 100,
+          "ranges": 100,
+          "records": 160
+        },
+        "full": {
+          "bytes": 14235784,
+          "cpu_us": 1887000,
+          "max_bytes": 86470,
+          "queries": 320,
+          "ranges": 320,
+          "records": 2560
+        },
+        "open_bytes": 61448,
+        "rows": 32,
+        "sha256": "667a28c90d92b8379b01a765a25dcba039ef1ad4d1f1b7d5cce46ccd778546ec",
+        "spot": {
+          "bytes": 1834935,
+          "cpu_us": 331000,
+          "max_bytes": 20537,
+          "queries": 320,
+          "ranges": 320,
+          "records": 331
+        }
+      },
+      "B64A": {
+        "bytes": 14040763,
+        "edge": {
+          "bytes": 1700282,
+          "cpu_us": 171000,
+          "max_bytes": 33830,
+          "queries": 100,
+          "ranges": 100,
+          "records": 160
+        },
+        "full": {
+          "bytes": 14010035,
+          "cpu_us": 1776000,
+          "max_bytes": 85895,
+          "queries": 320,
+          "ranges": 320,
+          "records": 1280
+        },
+        "open_bytes": 30728,
+        "rows": 64,
+        "sha256": "adb42b0e5332cb91b2f4022707ce6c4416723ce222255684975134cc701f23e6",
+        "spot": {
+          "bytes": 3559240,
+          "cpu_us": 410000,
+          "max_bytes": 37575,
+          "queries": 320,
+          "ranges": 320,
+          "records": 327
+        }
+      },
+      "T21A": {
+        "bytes": 13835525,
+        "edge": {
+          "bytes": 4193985,
+          "cpu_us": 532000,
+          "max_bytes": 63541,
+          "queries": 100,
+          "ranges": 100,
+          "records": 100
+        },
+        "full": {
+          "bytes": 13827837,
+          "cpu_us": 1336000,
+          "max_bytes": 85394,
+          "queries": 320,
+          "ranges": 320,
+          "records": 320
+        },
+        "open_bytes": 7688,
+        "rows": 256,
+        "sha256": "f37acf53c58375fa95d7d6dc0536e4a386350b6f7dd2217387c563d04d5c1835",
+        "spot": {
+          "bytes": 13827837,
+          "cpu_us": 1357000,
+          "max_bytes": 85394,
+          "queries": 320,
+          "ranges": 320,
+          "records": 320
+        }
+      },
+      "T27A": {
+        "bytes": 13479213,
+        "edge": {
+          "bytes": 4083875,
+          "cpu_us": 720000,
+          "max_bytes": 62016,
+          "queries": 100,
+          "ranges": 100,
+          "records": 100
+        },
+        "full": {
+          "bytes": 13471525,
+          "cpu_us": 1787000,
+          "max_bytes": 84734,
+          "queries": 320,
+          "ranges": 320,
+          "records": 320
+        },
+        "open_bytes": 7688,
+        "rows": 256,
+        "sha256": "43a07b49f3a984def491f6922a56bae5296bde88249f4c6c907c099e5ffcd10a",
+        "spot": {
+          "bytes": 13471525,
+          "cpu_us": 1863000,
+          "max_bytes": 84734,
+          "queries": 320,
+          "ranges": 320,
+          "records": 320
+        }
+      }
+    },
+    "rows": 320,
+    "samples": 20971520,
+    "source_sha256": "87d5b09c65d854ca483cc60896322ad4de786df674045205ce9def7b513a58e8"
+  },
+  "needs": "",
+  "next_test": "Use a route with repeated points and full grid requests. Include tile caching and measure latency for a visible elevation.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Read the four samples for a spot elevation from independent bands",
+  "updates": [
+    "T21",
+    "T27"
+  ]
+}

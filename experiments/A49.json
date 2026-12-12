@@ -1,0 +1,228 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "A46",
+    "A48"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/street_find.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/experiment.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/receipt.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ordered.json"
+    }
+  ],
+  "finding": "The centered German sample read 47,054,656 logical bytes against 17,932,096 previously. Mean thread CPU for 56 calls rose from 699 to 1,063 ms. Across 141 public centered queries, p95 rose from 9.98 to 20.90 ms. Centered US sample reads rose more modestly from 54,734,568 to 55,004,904 bytes.",
+  "id": "A49",
+  "limits": "Read counts, CPU batches and wall-time measurements used separate workloads. Logical traffic is not physical storage activity. Timings came from shared Windows hardware. Keep the narrower directory alone as a control.",
+  "metrics": {
+    "de_centered": {
+      "cpu": {
+        "calls_per_batch": 56,
+        "thread_cpu_ms": {
+          "origin": [
+            984.375,
+            1062.5,
+            1125.0,
+            1078.125
+          ],
+          "width": [
+            671.875,
+            671.875,
+            734.375,
+            718.75
+          ]
+        }
+      },
+      "public": {
+        "origin": {
+          "max_ms": 63.332,
+          "median_ms": 2.2352,
+          "n": 141,
+          "p95_ms": 20.8996,
+          "total_ms": 696.43
+        },
+        "width": {
+          "max_ms": 57.004,
+          "median_ms": 2.0732,
+          "n": 141,
+          "p95_ms": 9.9795,
+          "total_ms": 499.07
+        }
+      },
+      "sample": [
+        17932096,
+        47054656
+      ],
+      "stress": [
+        21498608,
+        50473712
+      ]
+    },
+    "de_stock_order": {
+      "cpu": {
+        "calls_per_batch": 152,
+        "thread_cpu_ms": {
+          "origin": [
+            828.125,
+            843.75,
+            812.5,
+            812.5
+          ],
+          "width": [
+            843.75,
+            765.625,
+            796.875,
+            718.75
+          ]
+        }
+      },
+      "public": {
+        "origin": {
+          "max_ms": 56.509,
+          "median_ms": 2.0357,
+          "n": 1032,
+          "p95_ms": 7.1857,
+          "total_ms": 3067.05
+        },
+        "width": {
+          "max_ms": 49.47,
+          "median_ms": 2.0117,
+          "n": 1032,
+          "p95_ms": 7.103,
+          "total_ms": 2944.33
+        }
+      },
+      "sample": [
+        23740224,
+        25698112
+      ],
+      "stress": [
+        51426784,
+        64673248
+      ]
+    },
+    "us_centered": {
+      "cpu": {
+        "calls_per_batch": 56,
+        "thread_cpu_ms": {
+          "origin": [
+            593.75,
+            546.875,
+            687.5,
+            578.125
+          ],
+          "width": [
+            671.875,
+            593.75,
+            546.875,
+            578.125
+          ]
+        }
+      },
+      "public": {
+        "origin": {
+          "max_ms": 52.144,
+          "median_ms": 4.9654,
+          "n": 624,
+          "p95_ms": 16.5804,
+          "total_ms": 4041.99
+        },
+        "width": {
+          "max_ms": 50.354,
+          "median_ms": 4.795,
+          "n": 624,
+          "p95_ms": 15.0656,
+          "total_ms": 3902.38
+        }
+      },
+      "sample": [
+        54734568,
+        55004904
+      ],
+      "stress": [
+        31383360,
+        31473472
+      ]
+    },
+    "us_stock_order": {
+      "cpu": {
+        "calls_per_batch": 152,
+        "thread_cpu_ms": {
+          "origin": [
+            1093.75,
+            1140.625,
+            937.5,
+            1156.25
+          ],
+          "width": [
+            1093.75,
+            1093.75,
+            921.875,
+            1062.5
+          ]
+        }
+      },
+      "public": {
+        "origin": {
+          "max_ms": 43.269,
+          "median_ms": 4.1577,
+          "n": 624,
+          "p95_ms": 15.0448,
+          "total_ms": 3611.66
+        },
+        "width": {
+          "max_ms": 41.186,
+          "median_ms": 4.0348,
+          "n": 624,
+          "p95_ms": 13.2884,
+          "total_ms": 3484.66
+        }
+      },
+      "sample": [
+        54111976,
+        54349544
+      ],
+      "stress": [
+        55344568,
+        55508408
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Try placing frequently needed locality origins next to the packets, then rerun the same centered and broad queries.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Check the cost of the new address layout on centered German queries",
+  "updates": [
+    "A39",
+    "A40",
+    "A42"
+  ]
+}

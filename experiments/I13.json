@@ -1,0 +1,70 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/maintenance/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/maintenance/append.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/maintenance/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/maintenance/register.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/maintenance/selfcheck.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/maintenance/register.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/history/Lastbook-register.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/history/Lastbook-register.md"
+    }
+  ],
+  "finding": "The checker opened 1,937 ZIP members once each, down from 5,785 opens. Both versions covered the same members and verified the frozen 368-study Markdown and 1,892 recorded member hashes. Six negative controls caught a damaged member, faulty manifests, a changed historical study and a detached review copy.",
+  "id": "I13",
+  "limits": "This compares the local research checker on the frozen round 16 evidence. Early manifests cover more entries than the individual JSON hash lists. Logical member opens do not measure app startup, physical reads or battery use.",
+  "metrics": {
+    "after": 1937,
+    "before": 5785,
+    "candidate_checker_sha256": "d946eded9a3cbeff32d7a2bff6cf5ac98f42907af69be0f633b77739d272e639",
+    "distinct_members": 1937,
+    "markdown_sha256": "78f1a2dec5079cd5cd44fb3365f3df09449fa6e6d7bee0b013a6da5b018a88ef",
+    "prior_checker_sha256": "7d8f54dfc8e45774a50733cd0161041318c0f124db6f082bd282b7f0e34d8c69",
+    "recorded_hashes": 1892,
+    "rejected": [
+      "bad CRC",
+      "wrong digest",
+      "omitted digest",
+      "duplicate digest",
+      "changed study",
+      "detached review copy"
+    ],
+    "same_members": true,
+    "studies": 368
+  },
+  "needs": "",
+  "next_test": "Repeat the portable comparison on another machine and keep the prior study check when adding new evidence.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Verify the same research archive members in one pass",
+  "updates": []
+}

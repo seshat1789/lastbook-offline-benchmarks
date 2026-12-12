@@ -1,0 +1,84 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/results.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/model.py"
+    }
+  ],
+  "finding": "In 52 pinned US map directories, the places member lengths in Arizona, California and Nevada rule out the unchanged full Rhode Island and Delaware base. The other 49 signatures warrant comparison. All 52 national, terrain and water members had distinct whole-file signatures.",
+  "id": "G102",
+  "limits": "Matching length and CRC cannot establish equality. Different whole-file signatures can still contain shared low-zoom records. Coverage is pinned to 13 November 2026.",
+  "metrics": {
+    "axes": {
+      "download": {
+        "confirmed_geometry_redundancy": 502946964,
+        "current_published_inventory": 89684451995,
+        "physical_pair": 534821164,
+        "physical_pair_common": 414845448
+      },
+      "installed": {
+        "confirmed_geometry_redundancy": 503212094,
+        "current_published_inventory": 172485263824,
+        "physical_pair": 603053091,
+        "physical_pair_common": 447670847
+      }
+    },
+    "census": {
+      "eligible_for_model": 46,
+      "out_of_range": [
+        "CA",
+        "HI",
+        "MI",
+        "NC",
+        "PR",
+        "TX"
+      ],
+      "places_excluded": [
+        "AZ",
+        "CA",
+        "NV"
+      ],
+      "private_unobserved": 43,
+      "unique_whole_member_signatures": {
+        "map-db": 1,
+        "national": 52,
+        "places": 4,
+        "socal-cells": 1,
+        "terrain": 52,
+        "water": 52
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the candidate places files byte for byte and separate shared geometry from state-specific data.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Check which US dependencies could actually be shared",
+  "updates": [
+    "G24",
+    "G36",
+    "G86"
+  ]
+}

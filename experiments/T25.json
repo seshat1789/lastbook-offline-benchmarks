@@ -1,0 +1,97 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T24"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/FORMAT.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/ring.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/reference.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/ring.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/water.py"
+    }
+  ],
+  "finding": "The existing Node reader and an independent Python decoder agreed on all 191,794,088 reconstructed geometry bytes. All 380 sampled windows matched the state traversal and #610 ID order over 22,642 hits. The point stores retained 5,277 resources and matched 2,501 hits in 20 prefix searches.",
+  "id": "T25",
+  "limits": "A first Python pass overflowed when reading past an escape code. Masking the 32-bit field corrected it and the small controls retained that case. These checks cover record order and geometry. No rendered pixels were compared.",
+  "metrics": {
+    "controls": {
+      "closed": true,
+      "desktop_view_rows": 2,
+      "escape": true,
+      "missing_parent_refused": true,
+      "outside_slot_refused": true,
+      "raw_fallback": true,
+      "regional_parent_refused": true,
+      "trailing_rejected": true
+    },
+    "geometry": {
+      "base": {
+        "bytes": 186558804,
+        "n": 137512,
+        "sha256": "bca584babacc4d945859c34464ec5e13bbea5db05c9e25105a4173f7811e287c"
+      },
+      "de": {
+        "bytes": 2636444,
+        "n": 19294,
+        "sha256": "4bfe737e5da0be36b6371523008036902220bea09494e7a91e284f37934c41a8"
+      },
+      "ri": {
+        "bytes": 2598840,
+        "n": 19016,
+        "sha256": "a416a248d361fa05df66161abc4222f9a03951bf58edba5f1d36b88491755110"
+      }
+    },
+    "windows": {
+      "boxes": 380,
+      "features": 175822,
+      "leaf_entries": 313334,
+      "rows": 22642,
+      "terms": 20
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the decoder checks in the client and compare visible boundary tiles with the existing draw order.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Verify geometry bytes, regional traversal and water-point results independently",
+  "updates": []
+}

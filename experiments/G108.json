@@ -1,0 +1,89 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G107"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/ordinary/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/reserved/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/metrics.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/run.py"
+    }
+  ],
+  "finding": "Observed peak file allocation fell from 1,884,774,488 to 1,883,832,320 bytes with exact reservation. It raised final allocation by 8,104 bytes and required reserving geometry space earlier. The peak saving was only 942,168 bytes.",
+  "id": "G108",
+  "limits": "File allocation samples exclude journals, directory metadata, old versions and transient filesystem activity between calls. A whole-volume free-space difference can be larger.",
+  "metrics": {
+    "ordinary": {
+      "external_read_bytes": 1961846134,
+      "external_reads": {
+        "RESEARCH-ONLY-germany-support.zip": 177022558,
+        "RESEARCH-ONLY-germany-v3-addresses.zip": 257475263,
+        "derived/geo/national.hg11": 1527347481,
+        "loose.json": 832
+      },
+      "final_allocated": 1883824216,
+      "installed_bytes": 1883816912,
+      "observations": 2283,
+      "peak_allocated": 1884774488,
+      "peak_logical": 1883816912,
+      "peak_memory": {
+        "commit_peak": 18894848,
+        "python_peak": 5365624,
+        "rss_peak": 27914240
+      },
+      "released": 426109213,
+      "source_transfer": 1813996918,
+      "writes": 2213,
+      "written": 2309926125
+    },
+    "reserved": {
+      "external_read_bytes": 1961846134,
+      "external_reads": {
+        "RESEARCH-ONLY-germany-support.zip": 177022558,
+        "RESEARCH-ONLY-germany-v3-addresses.zip": 257475263,
+        "derived/geo/national.hg11": 1527347481,
+        "loose.json": 832
+      },
+      "final_allocated": 1883832320,
+      "installed_bytes": 1883816912,
+      "observations": 2303,
+      "peak_allocated": 1883832320,
+      "peak_logical": 1883816912,
+      "peak_memory": {
+        "commit_peak": 19218432,
+        "python_peak": 5366603,
+        "rss_peak": 28258304
+      },
+      "released": 426109213,
+      "source_transfer": 1813996918,
+      "writes": 2213,
+      "written": 2309926125
+    }
+  },
+  "needs": "",
+  "next_test": "Compare other filesystems and retain an explicit safety margin when quoting free space.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Compare actual allocated bytes with and without reservation",
+  "updates": []
+}

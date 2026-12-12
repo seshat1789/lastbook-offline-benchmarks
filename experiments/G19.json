@@ -1,0 +1,113 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G13",
+    "G18"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/integrated.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/integrated.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/stream.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/stream.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/layout.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/tree.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    }
+  ],
+  "finding": "Changing leaf encoding retained only 5,916,654 bytes of the tree saving. In-memory median cold lookup improved from 15.636 to 14.589 ms and p95 from 61.987 to 51.680 ms against Fast RG04.",
+  "id": "G19",
+  "limits": "Compressed pages in memory, 72 views and four rounds. HB01 overlaps HT01. The complete file was serialized into a hash sink. Direct decoding needs more memory and startup work.",
+  "metrics": {
+    "direct_pages": 430563,
+    "fallback_pages": 78672,
+    "hybrid": {
+      "bytes": 1709530256,
+      "directory_bytes": 3055414,
+      "geometry_bytes": 1202382707,
+      "header_bytes": 30299836,
+      "index_bytes": 473792299,
+      "magic": "HB01",
+      "saved_bytes": 5916654,
+      "sha256": "6739acd74779bb200dd7c5ca9b07539a14a472ccbc9e5bd802b7590e5860e9ca"
+    },
+    "integrated": {
+      "comparisons": 648,
+      "compressed_inputs": 3540,
+      "fast_sha256": "b8829c2fbce55536cea3ec6582dea8b057a7f82e42ad9984b52fde63bb3a6568",
+      "full_page_hybrid": {
+        "cpu_ms": 4969,
+        "geometry_reads": 25688,
+        "index_reads": 25692,
+        "median_ms": 14.589,
+        "p95_ms": 51.68,
+        "round_totals_ms": [
+          1412.915,
+          1608.766,
+          1416.533,
+          1243.008
+        ],
+        "total_ms": 5681.222,
+        "views": 288
+      },
+      "geometry_words": 16288876,
+      "hits": 368454,
+      "hybrid_pages": 3160,
+      "node": "v24.22.1",
+      "optimized_rg04": {
+        "cpu_ms": 6015,
+        "geometry_reads": 25688,
+        "index_reads": 25692,
+        "median_ms": 15.636,
+        "p95_ms": 61.987,
+        "round_totals_ms": [
+          1541.262,
+          1754.349,
+          1532.248,
+          1529.353
+        ],
+        "total_ms": 6357.213,
+        "views": 288
+      },
+      "rounds": 4,
+      "trace_sha256": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8"
+    }
+  },
+  "needs": "",
+  "next_test": "Compare retained-file latency, opening cost and memory directly against the grouped reader.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Read bounding boxes from split index lanes",
+  "updates": []
+}

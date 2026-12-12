@@ -1,0 +1,71 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "superseded",
+  "depends_on": [
+    "G05",
+    "A01",
+    "T06"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/germany.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/germany.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/geometry-transfer.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/address-build.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/README.md"
+    }
+  ],
+  "finding": "With geometry, addresses and terrain together, the model reaches 3.586 GB installed and 3.112 GB transfer. Installed size is 37.48% below compact Germany and 75.63% below the original.",
+  "id": "G06",
+  "limits": "The component calculations overlap all three underlying improvements. The geometry reader targets a separate draft. The complete app has yet to open this combination.",
+  "metrics": {
+    "old_terrain_zip_member_bytes": 48233267,
+    "original_bytes": 14713651785,
+    "steps_bytes": [
+      {
+        "installed": 5735579761,
+        "stage": "prior compact Germany",
+        "transfer": 4372357396
+      },
+      {
+        "installed": 4470062843,
+        "stage": "replace geometry pair only",
+        "transfer": 3497859978
+      },
+      {
+        "installed": 3603401467,
+        "stage": "also replace address database",
+        "transfer": 3128828271
+      },
+      {
+        "installed": 3585891067,
+        "stage": "also use LBT2 terrain",
+        "transfer": 3111789453
+      }
+    ],
+    "terrain_deflate3_bytes": 31194449
+  },
+  "needs": "",
+  "next_test": "Build an integrated pack and verify reader coverage, actual sizes and rollback.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [
+    "G07"
+  ],
+  "title": "Combined Germany estimate"
+}

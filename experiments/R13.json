@@ -1,0 +1,228 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "R10",
+    "R12"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/personal/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/personal/browser_check.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/personal/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/personal/map_check.cjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/reader-on-guard.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geographic-pair.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geo_fixture.py"
+    }
+  ],
+  "finding": "The stock Map screen rejected three invalid imports and accepted the replacement. Find, roads, marker clicks and updated place cards worked across both maps after restarting Chromium and the local server.",
+  "id": "R13",
+  "limits": "Generated maps, headless Windows browser, #610 plus the validator and separate LBIX reader. The optional home-area file returned 404. No RG04, native shell or phone.",
+  "metrics": {
+    "browser": "151.0.7922.34",
+    "http_errors": [
+      [
+        "/ui/home-area.json",
+        404
+      ]
+    ],
+    "invalid": [
+      {
+        "filename": "crossed.lbix.zip",
+        "message": "The staged map has an invalid geometry pair (Spatial index checksum mismatch).",
+        "status": 400,
+        "unchanged": true
+      },
+      {
+        "filename": "crossed.lbgeom.zip",
+        "message": "The staged map has an invalid geometry pair (Geometry blocks checksum mismatch).",
+        "status": 400,
+        "unchanged": true
+      },
+      {
+        "filename": "oversized.zip",
+        "message": "The staged map has an invalid geometry pair (Oversized inflated geometry block).",
+        "status": 400,
+        "unchanged": true
+      }
+    ],
+    "steps": {
+      "after": {
+        "beforeExplore": [],
+        "chosen": {
+          "pixels": {
+            "marker": 206,
+            "road": 202
+          },
+          "state": "RI",
+          "title": "Juniper"
+        },
+        "de": {
+          "pixels": {
+            "marker": 206,
+            "road": 209
+          },
+          "state": "DE",
+          "title": "Harbor Grove"
+        },
+        "exact": [
+          "Town · RI",
+          "Town · DE"
+        ],
+        "list": "Detailed maps: DE, RI",
+        "prefix": [
+          "Town · DE",
+          "Town · RI"
+        ],
+        "ri": {
+          "pixels": {
+            "marker": 206,
+            "road": 248
+          },
+          "state": "RI",
+          "title": "Lantern Renewed"
+        },
+        "version": "c29894246ef7aa5ebbc8d912",
+        "zoom13RoadTiles": [
+          "/api/map/tile/13/2377/3125",
+          "/api/map/tile/13/2377/3126",
+          "/api/map/tile/13/2470/3046",
+          "/api/map/tile/13/2471/3046"
+        ]
+      },
+      "before": {
+        "beforeExplore": [],
+        "chosen": {
+          "pixels": {
+            "marker": 206,
+            "road": 159
+          },
+          "state": "RI",
+          "title": "Juniper"
+        },
+        "de": {
+          "pixels": {
+            "marker": 206,
+            "road": 209
+          },
+          "state": "DE",
+          "title": "Harbor Grove"
+        },
+        "exact": [
+          "Town · RI",
+          "Town · DE"
+        ],
+        "list": "Detailed maps: DE, RI original",
+        "prefix": [
+          "Town · DE",
+          "Town · RI"
+        ],
+        "ri": {
+          "pixels": {
+            "marker": 206,
+            "road": 249
+          },
+          "state": "RI",
+          "title": "Lantern Legacy"
+        },
+        "version": "2dc084a866a565a7cdfd594f",
+        "zoom13RoadTiles": [
+          "/api/map/tile/13/2377/3125",
+          "/api/map/tile/13/2377/3126",
+          "/api/map/tile/13/2470/3046",
+          "/api/map/tile/13/2471/3046"
+        ]
+      },
+      "restart": {
+        "beforeExplore": [
+          "/api/map/tile/13/2470/3046",
+          "/api/map/tile/13/2471/3046"
+        ],
+        "chosen": {
+          "pixels": {
+            "marker": 206,
+            "road": 159
+          },
+          "state": "RI",
+          "title": "Juniper"
+        },
+        "de": {
+          "pixels": {
+            "marker": 206,
+            "road": 248
+          },
+          "state": "DE",
+          "title": "Harbor Grove"
+        },
+        "exact": [
+          "Town · RI",
+          "Town · DE"
+        ],
+        "list": "Detailed maps: DE, RI",
+        "prefix": [
+          "Town · DE",
+          "Town · RI"
+        ],
+        "ri": {
+          "pixels": {
+            "marker": 206,
+            "road": 249
+          },
+          "state": "RI",
+          "title": "Lantern Renewed"
+        },
+        "version": "c29894246ef7aa5ebbc8d912",
+        "zoom13RoadTiles": [
+          "/api/map/tile/13/2377/3125",
+          "/api/map/tile/13/2377/3126",
+          "/api/map/tile/13/2470/3046",
+          "/api/map/tile/13/2471/3046"
+        ]
+      }
+    },
+    "tables": [
+      "meta",
+      "poi"
+    ],
+    "ui_files": 38,
+    "valid": {
+      "filename": "replacement.zip",
+      "message": "Added.",
+      "status": 200
+    },
+    "web_hash": "37ded664ccc542a62b52b5a8cae0f2607264641a9dd43855970907bb0225f4d3"
+  },
+  "needs": "",
+  "next_test": "Repeat on a packaged desktop build and real map pair before adopting the compact reader.",
+  "replaces": [],
+  "round": "G",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Open the replacement through the browser Map screen",
+  "updates": [
+    "R11",
+    "R12"
+  ]
+}

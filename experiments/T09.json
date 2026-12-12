@@ -1,0 +1,42 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "T08"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/publish/results.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/publish/publish_terrain.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/publish/test_publish.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/publish/README.md"
+    }
+  ],
+  "finding": "The exporter omitted a 16.81 MB synthetic progress table and matched all 637 original PNGs. The actual German file already lacked this table.",
+  "id": "T09",
+  "limits": "The actual German reduction of 552,960 bytes comes from the same layout as T05. Counting it twice would inflate the result.",
+  "metrics": {
+    "matched_pngs": 637,
+    "real_reduction_bytes": 552960,
+    "source_has_progress": false,
+    "synthetic_done_bytes": 16814080
+  },
+  "needs": "Publisher-side operation on a separate output.",
+  "next_test": "Audit and compare a closed national build while retaining its private resume database.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Publish a clean copy"
+}

@@ -1,0 +1,379 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G208",
+    "G212",
+    "G213"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/cases.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/client.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/cpu.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ordered.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/pairs.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/passes.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/report.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/series.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timed.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/paired.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/report.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/run.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/generate.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/pairs.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/series.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/summary.json"
+    }
+  ],
+  "finding": "Across 24 new readers, UV21 reduced application requests from 63,987,423 to 7,620,364 bytes and calls from 1,541 to 863. Reusing three readers reduced requested bytes from 8,209,940 to 1,933,726. All 216 tiles retained their order, as did 276 combined and 30 crossing queries. The four physical geometry files grew by 27,691 bytes.",
+  "id": "G226",
+  "limits": "This comparison records logical requests. G228 measures CPU separately. Physical storage remains unmeasured. Modeled p95 for crossing queries rose from 109.429 to 110.915 ms with 64 KiB pages and a 1 MiB cache. Four level-3 streams grew 156,431 bytes. G227 covers actual archives for the two complete states.",
+  "metrics": {
+    "checks": {
+      "crossing": {
+        "copies": 30579,
+        "ids": 29667,
+        "queries": 30,
+        "sha": "55f381fa7019901919b2e42f3ebede9af560b273766ea5f87bad71a1c6d86f4a",
+        "total": 64471
+      },
+      "original_trace": {
+        "copies": 97,
+        "ids": 97,
+        "queries": 276,
+        "sha": "fce351c0c436fc47f784cddbf62efc5dd581747080ec877627a2f9fb37f0e5d1",
+        "total": 268838
+      }
+    },
+    "observations": {
+      "joined": {
+        "cold": {
+          "bytes": 7620364,
+          "calls": 863,
+          "firstBytes": 5725503,
+          "firstCalls": 406,
+          "firstModelMs4": 1210.596,
+          "firstModelMs64": 1544.268,
+          "groups": 254,
+          "merged": 581,
+          "miss4": 2239,
+          "miss64": 437,
+          "modelMs4": 2280.838,
+          "modelMs64": 2159.569,
+          "openBytes": 4475430,
+          "openCalls": 96,
+          "p95Bytes": 413954,
+          "p95Calls": 53,
+          "p95Ms4": 145.661,
+          "p95Ms64": 145.4,
+          "rows": 98601,
+          "seek4": 638,
+          "seek64": 338,
+          "table": 75,
+          "tiles": 216,
+          "tree": 113,
+          "units": 24
+        },
+        "crossing": {
+          "bytes": 6185213,
+          "calls": 773,
+          "firstBytes": 6185213,
+          "firstCalls": 773,
+          "firstModelMs4": 1516.709,
+          "firstModelMs64": 1743.176,
+          "groups": 178,
+          "merged": 464,
+          "miss4": 1695,
+          "miss64": 372,
+          "modelMs4": 1516.709,
+          "modelMs64": 1743.176,
+          "openBytes": 319060,
+          "openCalls": 8,
+          "p95Bytes": 309517,
+          "p95Calls": 44,
+          "p95Ms4": 76.599,
+          "p95Ms64": 110.915,
+          "rows": 64471,
+          "seek4": 413,
+          "seek64": 256,
+          "table": 5,
+          "tiles": 30,
+          "tree": 23,
+          "units": 30
+        },
+        "session": {
+          "bytes": 1933726,
+          "calls": 337,
+          "firstBytes": 975624,
+          "firstCalls": 112,
+          "firstModelMs4": 322.265,
+          "firstModelMs64": 412.958,
+          "groups": 119,
+          "merged": 278,
+          "miss4": 606,
+          "miss64": 145,
+          "modelMs4": 846.287,
+          "modelMs64": 722.109,
+          "openBytes": 536290,
+          "openCalls": 12,
+          "p95Bytes": 365995,
+          "p95Calls": 51,
+          "p95Ms4": 140.695,
+          "p95Ms64": 117.672,
+          "rows": 98601,
+          "seek4": 249,
+          "seek64": 114,
+          "table": 18,
+          "tiles": 216,
+          "tree": 41,
+          "units": 24
+        }
+      },
+      "stock": {
+        "cold": {
+          "bytes": 63987423,
+          "calls": 1541,
+          "firstBytes": 62173592,
+          "firstCalls": 710,
+          "firstModelMs4": 3517.989,
+          "firstModelMs64": 3750.706,
+          "groups": 0,
+          "merged": 0,
+          "miss4": 15920,
+          "miss64": 1287,
+          "modelMs4": 4885.333,
+          "modelMs64": 4354.793,
+          "openBytes": 61275378,
+          "openCalls": 384,
+          "p95Bytes": 3436508,
+          "p95Calls": 121,
+          "p95Ms4": 311.247,
+          "p95Ms64": 251.744,
+          "rows": 98601,
+          "seek4": 759,
+          "seek64": 327,
+          "table": 0,
+          "tiles": 216,
+          "tree": 0,
+          "units": 24
+        },
+        "crossing": {
+          "bytes": 9405409,
+          "calls": 1228,
+          "firstBytes": 9405409,
+          "firstCalls": 1228,
+          "firstModelMs4": 3185.572,
+          "firstModelMs64": 1818.204,
+          "groups": 0,
+          "merged": 0,
+          "miss4": 2451,
+          "miss64": 364,
+          "modelMs4": 3185.572,
+          "modelMs64": 1818.204,
+          "openBytes": 3645358,
+          "openCalls": 32,
+          "p95Bytes": 303794,
+          "p95Calls": 74,
+          "p95Ms4": 178.435,
+          "p95Ms64": 109.429,
+          "rows": 64471,
+          "seek4": 928,
+          "seek64": 288,
+          "table": 0,
+          "tiles": 30,
+          "tree": 0,
+          "units": 30
+        },
+        "session": {
+          "bytes": 8209940,
+          "calls": 592,
+          "firstBytes": 7288952,
+          "firstCalls": 170,
+          "firstModelMs4": 598.466,
+          "firstModelMs64": 605.78,
+          "groups": 0,
+          "merged": 0,
+          "miss4": 2107,
+          "miss64": 224,
+          "modelMs4": 1296.211,
+          "modelMs64": 899.203,
+          "openBytes": 6951754,
+          "openCalls": 48,
+          "p95Bytes": 1999584,
+          "p95Calls": 99,
+          "p95Ms4": 232.575,
+          "p95Ms64": 165.586,
+          "rows": 98601,
+          "seek4": 317,
+          "seek64": 104,
+          "table": 0,
+          "tiles": 216,
+          "tree": 0,
+          "units": 24
+        }
+      }
+    },
+    "sizes": {
+      "candidate": {
+        "deflate3": 379097019,
+        "size": 378982301
+      },
+      "control": {
+        "deflate3": 378940588,
+        "size": 378954610
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the first visible tile and revisit latency on the assembled files with the same CPU and storage controls.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Apply the seekable reader and grouped reads to the UX21 package",
+  "updates": []
+}

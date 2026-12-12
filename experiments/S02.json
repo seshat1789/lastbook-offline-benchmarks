@@ -1,0 +1,56 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "alternative",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/installer/results.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/installer/README.md"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/installer/test_stored.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/installer/stored_stage.py"
+    }
+  ],
+  "finding": "A Windows restart fetched each of 33 parts once. Logical space fell from 256 to 132 MiB and the old library survived.",
+  "id": "S02",
+  "limits": "The public catalog examined offered single ZIPs. Peak space was sampled at part boundaries.",
+  "metrics": {
+    "archiveBytes": 134218777,
+    "normalPendingSwitchAndConfirm": true,
+    "ordinaryPeak": {
+      "allocated": 268439624,
+      "bytes": 268436570,
+      "fileCount": 6
+    },
+    "partBytes": 4194304,
+    "processKilledAfterBytesInLargeFile": 23068293,
+    "repairFetches": [
+      3
+    ],
+    "stagedPeak": {
+      "allocated": 138420424,
+      "bytes": 138414258,
+      "fileCount": 10
+    },
+    "testsPassed": 13
+  },
+  "needs": "Publisher-provided part SHA-256 values.",
+  "next_test": "Test a real pinned Small release with cancellation and activation.",
+  "replaces": [
+    "S01"
+  ],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Publisher-pinned parts"
+}

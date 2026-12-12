@@ -1,0 +1,68 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "S32",
+    "S33"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/active.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/planning.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/replay.py"
+    }
+  ],
+  "finding": "An array or object in place of the active map name raised TypeError in unmodified #610. The optional active-choice check with planning returned a map error. Both malformed inputs also passed refusal and retry at copy time.",
+  "id": "S34",
+  "limits": "The tests intentionally malformed a local generated list. They do not estimate how often a reader encounters a damaged file.",
+  "metrics": {
+    "array": {
+      "copy_refusal_and_retry": true,
+      "preflight_with_planning": "map",
+      "stock_preflight": "TypeError"
+    },
+    "object": {
+      "copy_refusal_and_retry": true,
+      "preflight_with_planning": "map",
+      "stock_preflight": "TypeError"
+    },
+    "tests": {
+      "test_map_choice_must_be_a_name": "passed",
+      "test_map_copy_uses_one_validated_list": "passed",
+      "test_refreshing_a_base_pack_does_not_copy_its_us_map_as_a_separate_one": "passed",
+      "test_upgrade_stops_on_a_damaged_map_list_and_can_retry": "passed"
+    }
+  },
+  "needs": "",
+  "next_test": "Check the user-facing repair path and how it treats a missing active name in older libraries.",
+  "replaces": [],
+  "round": "R",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Handle a malformed active-map selection without an exception",
+  "updates": [
+    "S25",
+    "S26"
+  ]
+}

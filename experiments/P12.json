@@ -1,0 +1,206 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/features.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/links.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/results.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/roofs.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/study.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/test_links.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/tg/container.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/tg/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/tg/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/tg/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/tg/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/views.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/views.py"
+    }
+  ],
+  "finding": "Linking 169,952 of 211,311 sampled building shapes to 2D geometry reduced compressed payloads from 4,573,407 to 2,402,033 bytes. All 314 original tile responses matched exactly. Only 1,645 candidate matches needed no coordinate correction.",
+  "id": "P12",
+  "limits": "Overlapping samples include urban centers and large tiles. Matching is geometric. References depend on the exact TG07 page layout. The sample excludes database and archive overhead. No national build was attempted.",
+  "metrics": {
+    "coverage": {
+      "keys": 314,
+      "totals": {
+        "abs_error_sum_xy": 2356439,
+        "catalog_buildings": 434716,
+        "catalog_bytes": 38173330,
+        "catalog_pages": 11728,
+        "catalog_single_closed": 434714,
+        "exact_without_residual": 1645,
+        "linked": 169971,
+        "linked_parts": 1324,
+        "linked_points": 1247932,
+        "original_bytes": 6975769,
+        "parts": 36557,
+        "points": 1618607,
+        "points_exact_without_residual": 116306,
+        "r8_bytes": 4573407,
+        "raw_bytes": 16329832,
+        "reversed": 91186,
+        "rotated": 117471,
+        "same_start_and_order": 25531,
+        "shapes": 211311
+      },
+      "variants": {
+        "four_pages": {
+          "accepted": 216,
+          "bytes": 1817841,
+          "bytes_max": 13694,
+          "bytes_p50": 7614.5,
+          "bytes_p95": 11787,
+          "checked_variants": 216,
+          "linked": 38199,
+          "mean_key_saving_pct": 13.319,
+          "pages": 761,
+          "pages_max": 4,
+          "pages_p50": 4.0,
+          "pages_p95": 4,
+          "payload": 4139056,
+          "reads": 761,
+          "reads_max": 4,
+          "reads_p50": 4.0,
+          "reads_p95": 4,
+          "saved": 434351,
+          "sum_saving_pct": 9.497
+        },
+        "limited_io": {
+          "accepted": 130,
+          "bytes": 1235402,
+          "bytes_max": 13694,
+          "bytes_p50": 0.0,
+          "bytes_p95": 11562,
+          "checked_variants": 216,
+          "linked": 30972,
+          "mean_key_saving_pct": 4.35,
+          "pages": 517,
+          "pages_max": 4,
+          "pages_p50": 0.0,
+          "pages_p95": 4,
+          "payload": 4208473,
+          "reads": 517,
+          "reads_max": 4,
+          "reads_p50": 0.0,
+          "reads_p95": 4,
+          "saved": 364934,
+          "sum_saving_pct": 7.979
+        },
+        "links": {
+          "accepted": 294,
+          "bytes": 15916035,
+          "bytes_max": 252787,
+          "bytes_p50": 28477.0,
+          "bytes_p95": 142608,
+          "checked_variants": 311,
+          "linked": 169952,
+          "mean_key_saving_pct": 41.019,
+          "pages": 6623,
+          "pages_max": 92,
+          "pages_p50": 11.0,
+          "pages_p95": 60,
+          "payload": 2402033,
+          "reads": 6628,
+          "reads_max": 92,
+          "reads_p50": 11.0,
+          "reads_p95": 60,
+          "saved": 2171374,
+          "sum_saving_pct": 47.478
+        }
+      }
+    },
+    "groups": {
+      "deduplicated": {
+        "after": 2402033,
+        "before": 4573407,
+        "keys": 314
+      },
+      "largest": {
+        "after": 530509,
+        "before": 797959,
+        "keys": 8
+      },
+      "stratified_by_r8_byte": {
+        "after": 1138350,
+        "before": 2266220,
+        "keys": 128
+      },
+      "uniform_by_key": {
+        "after": 87007,
+        "before": 186255,
+        "keys": 128
+      },
+      "urban": {
+        "after": 761861,
+        "before": 1511329,
+        "keys": 54
+      }
+    },
+    "negative": {
+      "missing_shape": "no matching 2D ring",
+      "wrong_shape": "incompatible 2D geometry"
+    },
+    "selected_keys": 314
+  },
+  "needs": "",
+  "next_test": "Test a coordinated update of geometry and buildings and reject layer mismatches before selection.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Reuse German 2D outlines for exact 3D building tiles",
+  "updates": [
+    "P02",
+    "P03",
+    "P05"
+  ]
+}

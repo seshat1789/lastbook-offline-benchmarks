@@ -1,0 +1,175 @@
+{
+  "area": "Installation",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/check.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/results.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/upstream.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/usb-resume.patch"
+    }
+  ],
+  "finding": "After stopping at 48 MiB, restarting a 64 MiB copy wrote 16 MiB instead of 64. It read 48 MiB of existing data. A damaged prefix required 32 MiB of writes.",
+  "id": "S09",
+  "limits": "Setup’s copy path on Windows, separate from installation. Both source and destination still get full verification. Simulated 84 MiB free succeeded, 79 MiB did not. No physical USB timing.",
+  "metrics": {
+    "bad_prefix": {
+      "drive_readback": 67108864,
+      "drive_write": 33554432,
+      "prefix_read": 41943040,
+      "source_read": 67108864,
+      "status": "done"
+    },
+    "extra_tail": {
+      "drive_readback": 67108864,
+      "drive_write": 0,
+      "prefix_read": 67108864,
+      "source_read": 67108864,
+      "status": "done"
+    },
+    "fresh_candidate": {
+      "drive_readback": 67108864,
+      "drive_write": 67108864,
+      "prefix_read": 0,
+      "source_read": 67108864,
+      "status": "done"
+    },
+    "fresh_stock": {
+      "drive_readback": 67108864,
+      "drive_write": 67108864,
+      "prefix_read": 0,
+      "source_read": 67108864,
+      "status": "done"
+    },
+    "hardlink": {
+      "drive_readback": 0,
+      "drive_write": 0,
+      "prefix_read": 0,
+      "reason": "The unfinished file is not a regular file with one name. Choose another drive or folder.",
+      "source_read": 0,
+      "status": "failed"
+    },
+    "odd_boundary": {
+      "drive_readback": 67108864,
+      "drive_write": 16777079,
+      "prefix_read": 50331785,
+      "source_read": 67108864,
+      "status": "done"
+    },
+    "preflight_candidate": {
+      "drive_is_file": 1,
+      "need_bytes": 33558528,
+      "rows": 8192
+    },
+    "preflight_stock": {
+      "drive_is_file": 8192,
+      "need_bytes": 33558528,
+      "rows": 8192
+    },
+    "readback_mismatch": {
+      "drive_readback": 67108864,
+      "drive_write": 16777216,
+      "prefix_read": 50331648,
+      "reason": "The drive gave back different bytes for library-data/big.bin than were written to it. It may be faulty, or smaller than it claims. Use another drive.",
+      "source_read": 67108864,
+      "status": "failed"
+    },
+    "restart_candidate": {
+      "drive_readback": 67108864,
+      "drive_write": 16777216,
+      "prefix_read": 50331648,
+      "source_read": 67108864,
+      "status": "done"
+    },
+    "restart_stock": {
+      "drive_readback": 67108864,
+      "drive_write": 67108864,
+      "prefix_read": 0,
+      "source_read": 67108864,
+      "status": "done"
+    },
+    "separate_candidate": {
+      "drive_readback": 16777216,
+      "drive_write": 0,
+      "prefix_read": 0,
+      "source_read": 16777216,
+      "status": "done"
+    },
+    "separate_stock": {
+      "drive_readback": 16777216,
+      "drive_write": 16777216,
+      "prefix_read": 0,
+      "source_read": 16777216,
+      "status": "done"
+    },
+    "source_mismatch": {
+      "drive_readback": 0,
+      "drive_write": 67108864,
+      "prefix_read": 8388608,
+      "reason": "The library’s library-data/big.bin does not match its published copy, so it was not copied. Check and repair the library, then copy again.",
+      "source_read": 67108864,
+      "status": "failed"
+    },
+    "stale_candidate": {
+      "drive_readback": 33554432,
+      "drive_write": 16777216,
+      "prefix_read": 0,
+      "source_read": 33554432,
+      "status": "done"
+    },
+    "stale_stock": {
+      "drive_readback": 16777216,
+      "drive_write": 16777216,
+      "prefix_read": 0,
+      "source_read": 16777216,
+      "status": "done"
+    },
+    "tight_candidate": {
+      "drive_readback": 67108864,
+      "drive_write": 16777216,
+      "prefix_read": 50331648,
+      "source_read": 67108864,
+      "status": "done"
+    },
+    "tight_stock": {
+      "drive_readback": 0,
+      "drive_write": 0,
+      "need_bytes": 67121152,
+      "prefix_read": 0,
+      "source_read": 0,
+      "status": "no_space"
+    },
+    "too_small": {
+      "drive_readback": 0,
+      "drive_write": 0,
+      "need_bytes": 16789504,
+      "prefix_read": 0,
+      "source_read": 0,
+      "status": "no_space"
+    }
+  },
+  "needs": "",
+  "next_test": "Compare power interruption and actual read and write costs on removable drives.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Resume an interrupted drive copy",
+  "updates": []
+}

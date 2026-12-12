@@ -1,0 +1,262 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/check.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/combined-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/combined-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/de.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/guard-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/guard-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ordering.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ordering.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ri.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/stale.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/timed.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/transport.py"
+    }
+  ],
+  "finding": "Late replies overwrote the current display on both snapshots. Returning to Providence changed the place count from 95 to 82 and Wilmington from 45 to 31. After hiding all layers, old replies restored 30 or 21 places. The combined fix preserved the canvas, order and status in all eight paired comparisons.",
+  "id": "P39",
+  "limits": "The browser delivered held responses on a controlled schedule against regional data. That reproduces a failure but gives no incidence rate. The narrower guard alone has isolated function checks. Temporary stale content during movement remains possible.",
+  "metrics": {
+    "browser": "151.0.7922.34",
+    "ordering": {
+      "duplicate": {
+        "failed": false,
+        "output": [
+          "A"
+        ],
+        "requests": 2
+      },
+      "generation": {
+        "failed": false,
+        "output": [
+          "B"
+        ],
+        "requests": 2
+      },
+      "lateCleanup": {
+        "failed": false,
+        "output": [
+          "B"
+        ],
+        "requests": 3
+      },
+      "lateError": {
+        "failed": false,
+        "output": [
+          "A"
+        ],
+        "requests": 2
+      },
+      "leave": {
+        "failed": false,
+        "output": [],
+        "requests": 1
+      },
+      "none": {
+        "failed": false,
+        "output": [],
+        "requests": 2
+      },
+      "otherBox": {
+        "failed": false,
+        "output": [
+          "B"
+        ],
+        "requests": 2
+      },
+      "otherKind": {
+        "failed": false,
+        "output": [
+          "B"
+        ],
+        "requests": 2
+      },
+      "rejectTwice": {
+        "failed": true,
+        "output": [],
+        "requests": 2
+      },
+      "retry": {
+        "failed": false,
+        "output": [
+          "A"
+        ],
+        "requests": 2
+      },
+      "return": {
+        "failed": false,
+        "output": [
+          "A"
+        ],
+        "requests": 2
+      },
+      "singleReject": {
+        "failed": true,
+        "output": [],
+        "requests": 1
+      }
+    },
+    "visible": [
+      {
+        "action": "off",
+        "before": 0,
+        "combined": 0,
+        "original": 21,
+        "snapshot": "610",
+        "state": "de"
+      },
+      {
+        "action": "return",
+        "before": 45,
+        "combined": 45,
+        "original": 31,
+        "snapshot": "610",
+        "state": "de"
+      },
+      {
+        "action": "off",
+        "before": 0,
+        "combined": 0,
+        "original": 30,
+        "snapshot": "610",
+        "state": "ri"
+      },
+      {
+        "action": "return",
+        "before": 95,
+        "combined": 95,
+        "original": 82,
+        "snapshot": "610",
+        "state": "ri"
+      },
+      {
+        "action": "off",
+        "before": 0,
+        "combined": 0,
+        "original": 21,
+        "snapshot": "main",
+        "state": "de"
+      },
+      {
+        "action": "return",
+        "before": 45,
+        "combined": 45,
+        "original": 31,
+        "snapshot": "main",
+        "state": "de"
+      },
+      {
+        "action": "off",
+        "before": 0,
+        "combined": 0,
+        "original": 30,
+        "snapshot": "main",
+        "state": "ri"
+      },
+      {
+        "action": "return",
+        "before": 95,
+        "combined": 95,
+        "original": 82,
+        "snapshot": "main",
+        "state": "ri"
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat rapid pans with a slow local drive and layer changes. Check the guard independently before adding duplicate request sharing.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Discard obsolete pins after returning to a view or hiding all layers",
+  "updates": []
+}

@@ -1,0 +1,84 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/check.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/results.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/upstream.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/retry/usb-resume.patch"
+    }
+  ],
+  "finding": "A one-byte-corrupt 16 MiB pack map was copied as complete. Keeping the trusted manifest digest prevented the candidate from publishing it.",
+  "id": "R09",
+  "limits": "This applies to pack-owned data. Separate maps can still have a damaged source. One patch also contains S09.",
+  "metrics": {
+    "owned_candidate": {
+      "drive_readback": 0,
+      "drive_write": 16777216,
+      "prefix_read": 0,
+      "reason": "The library’s derived/geo/map.sqlite does not match its published copy, so it was not copied. Check and repair the library, then copy again.",
+      "source_read": 16777216,
+      "status": "failed"
+    },
+    "owned_stock": {
+      "drive_readback": 16777216,
+      "drive_write": 16777216,
+      "prefix_read": 0,
+      "source_read": 16777216,
+      "status": "done"
+    },
+    "separate_candidate": {
+      "drive_readback": 16777216,
+      "drive_write": 0,
+      "prefix_read": 0,
+      "source_read": 16777216,
+      "status": "done"
+    },
+    "separate_stock": {
+      "drive_readback": 16777216,
+      "drive_write": 16777216,
+      "prefix_read": 0,
+      "source_read": 16777216,
+      "status": "done"
+    },
+    "stale_candidate": {
+      "drive_readback": 33554432,
+      "drive_write": 16777216,
+      "prefix_read": 0,
+      "source_read": 33554432,
+      "status": "done"
+    },
+    "stale_stock": {
+      "drive_readback": 16777216,
+      "drive_write": 16777216,
+      "prefix_read": 0,
+      "source_read": 16777216,
+      "status": "done"
+    }
+  },
+  "needs": "",
+  "next_test": "Test map ownership changes and independent integrity checks for separate data.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Verify pack-owned maps during copy",
+  "updates": []
+}

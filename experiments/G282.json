@@ -1,0 +1,530 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G281"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/address-output.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/addresses.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/bounded.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/ca.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/ca.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/combinations.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/freeze.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/frozen.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/package.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-extra.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-physical.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-predictions.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-scenario.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-terrain.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/scenario.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/scenario.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/result.json"
+    }
+  ],
+  "finding": "Keeping Hawaii and Puerto Rico national layers unchanged, the three layers now project to 25.442 GB saved with independent bases or 40.788 GB with compatible reuse. The overlapping physical controls account for 3.895 GB of component savings.",
+  "id": "G282",
+  "limits": "This preserves the earlier coefficients and outer packaging assumptions. Six geometry, nine building and six water regions are purposive and overlapping. The nationwide terrain combination retains the original round 23 one-parent projection and does not add California terrain savings twice.",
+  "metrics": {
+    "frozen": {
+      "CA": {
+        "address": [
+          1720041472,
+          526161211
+        ],
+        "clipped": false,
+        "extrapolated": true,
+        "map": [
+          5404574262,
+          3218756405
+        ],
+        "published": {
+          "buildings": [
+            609193984,
+            559876174
+          ],
+          "national": [
+            2877300796,
+            1072507841
+          ],
+          "water": [
+            284246016,
+            127355477
+          ]
+        },
+        "regional": {
+          "buildings": [
+            311054563,
+            306291429
+          ],
+          "national": [
+            190193788,
+            185723729
+          ],
+          "water": [
+            19775587,
+            12039725
+          ]
+        },
+        "terrain": [
+          1373298688,
+          1373298688
+        ]
+      },
+      "archive": "4b700c303c301704d73b0e8b4d824ad3dc71925c328ce795f733106145bbd490",
+      "assumptions": "Before packaging changes. The national layer is extrapolated. Round 24 planning held it unchanged. No state-specific terrain forecast.",
+      "common": {
+        "buildings": [
+          0,
+          0
+        ],
+        "national": [
+          238853959,
+          238926069
+        ],
+        "water": [
+          72173600,
+          71336597
+        ]
+      },
+      "extrapolated_savings": [
+        2938689299,
+        945421943
+      ],
+      "first": {
+        "buildings": [
+          311054563,
+          306291429
+        ],
+        "national": [
+          429047747,
+          424649798
+        ],
+        "water": [
+          91949187,
+          83376322
+        ]
+      },
+      "predictions": "ea79f3f51f07b1c43bbd97cca8d30a933d2899fc629ebe82a3a0f78e8707e844",
+      "standalone_original_terrain": [
+        2465884963,
+        2273334462
+      ]
+    },
+    "guarded": {
+      "increase_in_saving": {
+        "standalone_saved": [
+          2441706109,
+          641146195
+        ],
+        "with_sharing_saved": [
+          2680560068,
+          880072264
+        ]
+      },
+      "layers": {
+        "buildings": {
+          "additional_reuse": [
+            0,
+            0
+          ],
+          "converted": 51,
+          "independent_saved": [
+            4804768795,
+            3004739401
+          ],
+          "measured_regions": 9,
+          "original": [
+            8491536384,
+            6635288976
+          ]
+        },
+        "national": {
+          "additional_reuse": [
+            11703843991,
+            11707377381
+          ],
+          "converted": 50,
+          "independent_saved": [
+            77107271088,
+            19970815417
+          ],
+          "measured_regions": 6,
+          "original": [
+            94692781104,
+            35793036908
+          ]
+        },
+        "water": {
+          "additional_reuse": [
+            3680853600,
+            3638166447
+          ],
+          "converted": 52,
+          "independent_saved": [
+            10876163763,
+            2466683729
+          ],
+          "measured_regions": 6,
+          "original": [
+            16097292288,
+            7022713208
+          ]
+        }
+      },
+      "map_remaining": [
+        63539061074,
+        59382132671
+      ],
+      "map_remaining_shared": [
+        48154363483,
+        44036588843
+      ],
+      "median_standalone_saved": [
+        1782973337.0,
+        473240118.5
+      ],
+      "standalone_saved": [
+        92788203646,
+        25442238547
+      ],
+      "with_frozen_terrain": {
+        "map_remaining": 40080529428,
+        "map_remaining_shared": 24734985600
+      },
+      "with_sharing_saved": [
+        108172901237,
+        40787782375
+      ]
+    },
+    "maps": [
+      156327264720,
+      84824371218
+    ],
+    "measured": {
+      "increase_in_saving": {
+        "standalone_saved": [
+          2932142359,
+          938710095
+        ],
+        "with_sharing_saved": [
+          3243169918,
+          1248972761
+        ]
+      },
+      "layers": {
+        "buildings": {
+          "additional_reuse": [
+            0,
+            0
+          ],
+          "converted": 8,
+          "independent_saved": [
+            871682009,
+            649633924
+          ],
+          "measured_regions": 9,
+          "original": [
+            8491536384,
+            6635288976
+          ]
+        },
+        "national": {
+          "additional_reuse": [
+            1194269795,
+            1194630345
+          ],
+          "converted": 6,
+          "independent_saved": [
+            11163950652,
+            2908474975
+          ],
+          "measured_regions": 6,
+          "original": [
+            94692781104,
+            35793036908
+          ]
+        },
+        "water": {
+          "additional_reuse": [
+            360868000,
+            356682985
+          ],
+          "converted": 6,
+          "independent_saved": [
+            1477800052,
+            336793713
+          ],
+          "measured_regions": 6,
+          "original": [
+            16097292288,
+            7022713208
+          ]
+        }
+      },
+      "map_remaining": [
+        142813832007,
+        80929468606
+      ],
+      "map_remaining_shared": [
+        141258694212,
+        79378155276
+      ],
+      "median_standalone_saved": [
+        0.0,
+        0.0
+      ],
+      "standalone_saved": [
+        13513432713,
+        3894902612
+      ],
+      "with_sharing_saved": [
+        15068570508,
+        5446215942
+      ]
+    },
+    "state_errors": {
+      "all": {
+        "absolute_errors": [
+          12904424,
+          10780506
+        ],
+        "error": [
+          6546940,
+          6711848
+        ],
+        "observed": [
+          838598437,
+          821029397
+        ],
+        "predicted": [
+          832051497,
+          814317549
+        ]
+      },
+      "buildings": {
+        "error": [
+          -3178742,
+          -2034329
+        ],
+        "observed": [
+          307875821,
+          304257100
+        ],
+        "predicted": [
+          311054563,
+          306291429
+        ]
+      },
+      "national": {
+        "error": [
+          8541574,
+          8520349
+        ],
+        "observed": [
+          198735362,
+          194244078
+        ],
+        "predicted": [
+          190193788,
+          185723729
+        ]
+      },
+      "packaging_change": [
+        2625,
+        1851
+      ],
+      "water": {
+        "error": [
+          1184108,
+          225828
+        ],
+        "observed": [
+          20959695,
+          12265553
+        ],
+        "predicted": [
+          19775587,
+          12039725
+        ]
+      }
+    },
+    "stress": {
+      "increase_in_saving": {
+        "standalone_saved": [
+          2932142359,
+          938710095
+        ],
+        "with_sharing_saved": [
+          3243169918,
+          1248972761
+        ]
+      },
+      "layers": {
+        "buildings": {
+          "additional_reuse": [
+            0,
+            0
+          ],
+          "converted": 49,
+          "independent_saved": [
+            4065795751,
+            2280761229
+          ],
+          "measured_regions": 9,
+          "original": [
+            8491536384,
+            6635288976
+          ]
+        },
+        "national": {
+          "additional_reuse": [
+            11703843991,
+            11707377381
+          ],
+          "converted": 50,
+          "independent_saved": [
+            76544426230,
+            19424050520
+          ],
+          "measured_regions": 6,
+          "original": [
+            94692781104,
+            35793036908
+          ]
+        },
+        "water": {
+          "additional_reuse": [
+            3536506400,
+            3495493253
+          ],
+          "converted": 50,
+          "independent_saved": [
+            10266435453,
+            2224797054
+          ],
+          "measured_regions": 6,
+          "original": [
+            16097292288,
+            7022713208
+          ]
+        }
+      },
+      "map_remaining": [
+        65450607286,
+        60894762415
+      ],
+      "map_remaining_shared": [
+        50210256895,
+        45691891781
+      ],
+      "median_standalone_saved": [
+        1738187433.5,
+        444035645.0
+      ],
+      "standalone_saved": [
+        90876657434,
+        23929608803
+      ],
+      "with_frozen_terrain": {
+        "map_remaining": 41593159172,
+        "map_remaining_shared": 26390288538
+      },
+      "with_sharing_saved": [
+        106117007825,
+        39132479437
+      ]
+    },
+    "terrain": {
+      "chain_all": 20746402570,
+      "one_all": 19301603243
+    }
+  },
+  "needs": "",
+  "next_test": "Check Hawaii and Puerto Rico, then use a probability sample across the remaining regions before treating the catalog projection as a forecast with known precision.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Replace the California extrapolation with physical measurements",
+  "updates": [
+    "G267"
+  ]
+}

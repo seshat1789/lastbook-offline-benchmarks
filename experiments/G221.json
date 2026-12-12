@@ -1,0 +1,110 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G206",
+    "G220"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/assemble.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-pack.json"
+    }
+  ],
+  "finding": "The incomplete New York subset with the full new base used 549,335,297 ZIP bytes and 566,419,713 extracted bytes. Adding it to Rhode Island and Delaware gave seven ZIPs, 34 members, 631,060,459 ZIP bytes and 654,140,242 extracted bytes. The New York extension adds 161,015,887 transfer bytes when the base is present.",
+  "id": "G221",
+  "limits": "This uses the G206 national subset and A45 addresses. New York can use only the shared geometry from the full base. Missing state data precludes a full-package savings estimate.",
+  "metrics": {
+    "missing": [
+      "NY buildings",
+      "NY crops",
+      "NY terrain",
+      "NY water",
+      "NY resource atlas",
+      "unverified NY places",
+      "unverified NY map support"
+    ],
+    "roles": {
+      "base": {
+        "compressed": {
+          "EXPERIMENTAL-integrated.json": 772,
+          "derived/geo/map.sqlite": 622,
+          "derived/geo/places.sqlite": 6266133,
+          "derived/geo/socal-cells.json": 4,
+          "outlines.wo21": 71336597,
+          "rg/national.ux21": 238848451,
+          "terrain-t21.sqlite": 71865977
+        },
+        "download": 388319410,
+        "entries": 7,
+        "installed": 398596340
+      },
+      "ny": {
+        "compressed": {
+          "EXPERIMENTAL-integrated.json": 1478,
+          "derived/geo/national-find.sqlite": 4241712,
+          "derived/geo/national-status.json": 52,
+          "rg/national.ux21": 120891257
+        },
+        "download": 125135041,
+        "entries": 4,
+        "installed": 129009677
+      },
+      "nyAddress": {
+        "compressed": {
+          "derived/geo/addresses/NY.sqlite": 35880620
+        },
+        "download": 35880846,
+        "entries": 1,
+        "installed": 38813696
+      }
+    },
+    "selections": {
+      "NY incomplete": {
+        "archives": 3,
+        "download": 549335297,
+        "entries": 12,
+        "installed": 566419713
+      },
+      "RI+DE+NY incomplete": {
+        "archives": 7,
+        "download": 631060459,
+        "entries": 34,
+        "installed": 654140242
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the extraction with a complete verified New York source and retain explicit checks for unavailable state layers.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Keep the partial New York package separate from the complete state totals",
+  "updates": []
+}

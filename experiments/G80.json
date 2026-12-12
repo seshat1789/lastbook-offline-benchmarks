@@ -1,0 +1,321 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/bank.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/build.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/joint.c"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/joint.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/metadata.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/ordered-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/ordered-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/rg04.c"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/rg04.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/split.c"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/base/split.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/borrow.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/check-bank.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/combined.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/hooks.txt"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/repeat.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/route.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/route.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/runs.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/scan.txt"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/web.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/worker.mjs"
+    }
+  ],
+  "finding": "All 24 processes matched 362,693 ordered features across 519 requested tiles. The streaming reader with a previous-view buffer used 2,627 calls and 28,393,765 bytes against 4,045 and 38,102,751 on equally scheduled RG04. Direct times were close at 1,156 and 1,163 ms. Pan work alone slowed from 138 to 168 ms.",
+  "id": "G80",
+  "limits": "A held-out four-city route. Peak process RSS rose from 81.5 to 85.2 MiB. Four direct runs per reader on a busy Windows host. Timings exclude opening, rendering and output verification.",
+  "metrics": {
+    "bank": {
+      "direct": {
+        "fileReadMs": 35.654,
+        "firstP95": 44.609,
+        "ms": 1155.73,
+        "p50": 15.135,
+        "p95": 50.152,
+        "passMs": [
+          1111.428,
+          904.944,
+          1199.233,
+          1407.316
+        ],
+        "processMs": 1623.5,
+        "threadMs": 1132
+      },
+      "io": {
+        "bytes": 28393765,
+        "features": 362693,
+        "reads": 2627,
+        "tiles": 519,
+        "words": 11949998
+      },
+      "pan": {
+        "fileReadMs": 5.737,
+        "firstP95": 19.29,
+        "ms": 168.447,
+        "p50": 7.096,
+        "p95": 19.29,
+        "passMs": [
+          157.734,
+          130.566,
+          167.578,
+          217.909
+        ],
+        "processMs": 206.25,
+        "threadMs": 148.75
+      },
+      "resources": {
+        "extraBuffer": 262144,
+        "peakRSS": 89374720,
+        "workspace": 2949120
+      }
+    },
+    "rg": {
+      "direct": {
+        "fileReadMs": 87.602,
+        "firstP95": 58.136,
+        "ms": 1163.223,
+        "p50": 10.492,
+        "p95": 64.12,
+        "passMs": [
+          1323.028,
+          1014.638,
+          877.768,
+          1437.458
+        ],
+        "processMs": 1620.5,
+        "threadMs": 1102
+      },
+      "io": {
+        "bytes": 38102751,
+        "features": 362693,
+        "reads": 4045,
+        "tiles": 519,
+        "words": 11949998
+      },
+      "pan": {
+        "fileReadMs": 16.826,
+        "firstP95": 19.019,
+        "ms": 137.636,
+        "p50": 5.114,
+        "p95": 19.019,
+        "passMs": [
+          174.747,
+          117.791,
+          96.322,
+          161.686
+        ],
+        "processMs": 167.25,
+        "threadMs": 104.25
+      },
+      "resources": {
+        "extraBuffer": 0,
+        "peakRSS": 85426176,
+        "workspace": 1179648
+      }
+    },
+    "stream": {
+      "direct": {
+        "fileReadMs": 42.197,
+        "firstP95": 48.179,
+        "ms": 1235.673,
+        "p50": 16.145,
+        "p95": 51.036,
+        "passMs": [
+          1135.497,
+          905.161,
+          1440.884,
+          1461.15
+        ],
+        "processMs": 1659,
+        "threadMs": 1140.5
+      },
+      "io": {
+        "bytes": 31225960,
+        "features": 362693,
+        "reads": 3224,
+        "tiles": 519,
+        "words": 11949998
+      },
+      "pan": {
+        "fileReadMs": 6.499,
+        "firstP95": 21.418,
+        "ms": 182.697,
+        "p50": 7.275,
+        "p95": 21.418,
+        "passMs": [
+          183.131,
+          124.798,
+          220.257,
+          202.602
+        ],
+        "processMs": 239.25,
+        "threadMs": 164
+      },
+      "resources": {
+        "extraBuffer": 0,
+        "peakRSS": 90832896,
+        "workspace": 2949120
+      }
+    },
+    "zg": {
+      "direct": {
+        "fileReadMs": 89.103,
+        "firstP95": 77.453,
+        "ms": 1605.338,
+        "p50": 16.937,
+        "p95": 84.582,
+        "passMs": [
+          1633.302,
+          1195.431,
+          1677.821,
+          1914.797
+        ],
+        "processMs": 2172.75,
+        "threadMs": 1483.75
+      },
+      "io": {
+        "bytes": 31127161,
+        "features": 362693,
+        "reads": 3221,
+        "tiles": 519,
+        "words": 11949998
+      },
+      "pan": {
+        "fileReadMs": 16.984,
+        "firstP95": 28.421,
+        "ms": 191.971,
+        "p50": 7.066,
+        "p95": 28.421,
+        "passMs": [
+          214.676,
+          136.296,
+          198.176,
+          218.737
+        ],
+        "processMs": 197.75,
+        "threadMs": 153
+      },
+      "resources": {
+        "extraBuffer": 0,
+        "peakRSS": 90554368,
+        "workspace": 2949120
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure pan CPU and the first visible frame when the renderer can retain its tile canvases.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Stress the streaming ZG09 reader under a 27 MiB V8 heap limit",
+  "updates": [
+    "G58",
+    "G61",
+    "G62"
+  ]
+}

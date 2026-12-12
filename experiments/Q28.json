@@ -1,0 +1,200 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/main.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/positions.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/quickcheck.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/order/order.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slides-and-links.patch"
+    }
+  ],
+  "finding": "After the deck was rebuilt, recent history, the bookmark, the citation and a direct link all reopened a blank page 3. A preview mapping each stored part to its new position reached the intended page 1 on all four paths. It also restored the 456-pixel scroll position and preserved the original snapshot on both sources.",
+  "id": "Q28",
+  "limits": "Generated deck and local browser profiles on main and #610. The preview needs a verified copy of the earlier edition and an explicit page. It does not repair installed libraries automatically.",
+  "metrics": {
+    "main": {
+      "before": {
+        "ask": "doc:cards:3",
+        "citation": 3,
+        "firstClick": {
+          "blank": false,
+          "page": 3,
+          "target": true
+        },
+        "saved": 5,
+        "storedY": 456
+      },
+      "originalSnapshotAfterRebuild": {
+        "bookmark": {
+          "blank": true,
+          "page": 3,
+          "target": false
+        },
+        "checkedOtherBookmarksAndNewSearch": false,
+        "citation": {
+          "blank": true,
+          "page": 3,
+          "target": false
+        },
+        "direct": {
+          "blank": true,
+          "page": 3,
+          "target": false
+        },
+        "followUpPage": null,
+        "recent": {
+          "blank": true,
+          "page": 3,
+          "target": false
+        },
+        "restoredY": 0
+      },
+      "previewAfterRebuild": {
+        "bookmark": {
+          "blank": false,
+          "page": 1,
+          "target": true
+        },
+        "checkedOtherBookmarksAndNewSearch": true,
+        "citation": {
+          "blank": false,
+          "page": 1,
+          "target": true
+        },
+        "direct": {
+          "blank": false,
+          "page": 1,
+          "target": true
+        },
+        "followUpPage": 1,
+        "recent": {
+          "blank": false,
+          "page": 1,
+          "target": true
+        },
+        "restoredY": 456
+      }
+    },
+    "staging": {
+      "before": {
+        "ask": "doc:cards:3",
+        "citation": 3,
+        "firstClick": {
+          "blank": false,
+          "page": 3,
+          "target": true
+        },
+        "saved": 5,
+        "storedY": 456
+      },
+      "originalSnapshotAfterRebuild": {
+        "bookmark": {
+          "blank": true,
+          "page": 3,
+          "target": false
+        },
+        "checkedOtherBookmarksAndNewSearch": false,
+        "citation": {
+          "blank": true,
+          "page": 3,
+          "target": false
+        },
+        "direct": {
+          "blank": true,
+          "page": 3,
+          "target": false
+        },
+        "followUpPage": null,
+        "recent": {
+          "blank": true,
+          "page": 3,
+          "target": false
+        },
+        "restoredY": 0
+      },
+      "previewAfterRebuild": {
+        "bookmark": {
+          "blank": false,
+          "page": 1,
+          "target": true
+        },
+        "checkedOtherBookmarksAndNewSearch": true,
+        "citation": {
+          "blank": false,
+          "page": 1,
+          "target": true
+        },
+        "direct": {
+          "blank": false,
+          "page": 1,
+          "target": true
+        },
+        "followUpPage": 1,
+        "recent": {
+          "blank": false,
+          "page": 1,
+          "target": true
+        },
+        "restoredY": 456
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a changed deck where the same slide position now contains different text. Keep a recoverable copy until every reference is reviewed.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Follow old bookmarks and citations through a reordered presentation",
+  "updates": [
+    "Q24",
+    "Q25",
+    "Q26",
+    "Q27"
+  ]
+}

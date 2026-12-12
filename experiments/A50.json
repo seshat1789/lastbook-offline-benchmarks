@@ -1,0 +1,189 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A44",
+    "A45",
+    "A46",
+    "A48",
+    "A49"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/recommended.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/recommended.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector-check.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/augment.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector_find.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector_test.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/origin_binding.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/REPLAY.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/README.md"
+    }
+  ],
+  "finding": "The preferred version spends 155,648 installed bytes on a German lookup table. Germany then occupies 227,287,040 database bytes and 216,242,865 ZIP bytes. With the three US files, this saves 40,124,416 installed and 36,285,551 ZIP bytes over the narrower directories. The table version retained all ordered results.",
+  "id": "A50",
+  "limits": "Use these four-file totals in place of A45’s combined first attempt. The two German ZIPs have the same basename. The recommended one is in the vector subdirectory. Verify both hashes before binding a pair. It is separate from the A37 directory used in the map tests.",
+  "metrics": {
+    "checks": {
+      "controls_used": 512,
+      "fixtures": 552,
+      "ordered": 3069,
+      "public": 2421,
+      "rejected_frames": 12,
+      "shape_requests": 49920
+    },
+    "coverage": {
+      "blocks": 563844,
+      "decoded_packets": 535379,
+      "decoded_rows": 27347651,
+      "identical_packets": 28465,
+      "identical_rows": 475037,
+      "locality": 62955,
+      "number": 129327,
+      "rows": 27822688,
+      "street": 524698
+    },
+    "extra": {
+      "appended_pages": 19,
+      "db_sha256": "fc0614ab22be2716aabc41b7ca53c109b195c5c0de0144bba843077a48068fba",
+      "metadata_pages": {
+        "1": "sqlite_schema",
+        "5": "meta",
+        "6": "sqlite_autoindex_meta_1"
+      },
+      "origins": 60296,
+      "unchanged_pages": 27723,
+      "zip_crc": true
+    },
+    "totals": {
+      "DE": {
+        "sqlite": {
+          "origin": 4456448,
+          "saved": 385024,
+          "saved_pct": 7.953,
+          "width": 4841472
+        },
+        "zip": {
+          "origin": 3722613,
+          "saved": 234256,
+          "saved_pct": 5.92,
+          "width": 3956869
+        }
+      },
+      "DE-ALL": {
+        "sqlite": {
+          "origin": 227287040,
+          "saved": 35725312,
+          "saved_pct": 13.583,
+          "width": 263012352
+        },
+        "zip": {
+          "origin": 216242865,
+          "saved": 32756387,
+          "saved_pct": 13.155,
+          "width": 248999252
+        }
+      },
+      "NY": {
+        "sqlite": {
+          "origin": 38813696,
+          "saved": 3751936,
+          "saved_pct": 8.814,
+          "width": 42565632
+        },
+        "zip": {
+          "origin": 35880846,
+          "saved": 3149651,
+          "saved_pct": 8.07,
+          "width": 39030497
+        }
+      },
+      "RI": {
+        "sqlite": {
+          "origin": 2875392,
+          "saved": 262144,
+          "saved_pct": 8.355,
+          "width": 3137536
+        },
+        "zip": {
+          "origin": 2445195,
+          "saved": 145257,
+          "saved_pct": 5.607,
+          "width": 2590452
+        }
+      },
+      "combined": {
+        "sqlite": {
+          "origin": 273432576,
+          "saved": 40124416,
+          "saved_pct": 12.797,
+          "width": 313556992
+        },
+        "zip": {
+          "origin": 258291519,
+          "saved": 36285551,
+          "saved_pct": 12.318,
+          "width": 294577070
+        }
+      },
+      "us": {
+        "sqlite": {
+          "origin": 46145536,
+          "saved": 4399104,
+          "saved_pct": 8.703,
+          "width": 50544640
+        },
+        "zip": {
+          "origin": 42048654,
+          "saved": 3529164,
+          "saved_pct": 7.743,
+          "width": 45577818
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Use the recommended file and its exact digest in the next complete pair, then measure selection under memory pressure.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Use a compact German lookup table for nearby queries",
+  "updates": [
+    "A37",
+    "A38",
+    "A40",
+    "A41"
+  ]
+}

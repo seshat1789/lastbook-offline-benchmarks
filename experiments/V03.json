@@ -1,0 +1,119 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/measurements.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/query.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/reader.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/source-sha256.txt"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/vectors.patch"
+    }
+  ],
+  "finding": "One hybrid query with eight keyword videos computed one embedding instead of nine. Rows scored fell from 441,972 to 49,108. Every variant returned the same result hash.",
+  "id": "V03",
+  "limits": "Three timings with synthetic embeddings. Result equivalence matters more than elapsed time without ONNX inference.",
+  "metrics": {
+    "combined": {
+      "median_ms": 189.23,
+      "ms": [
+        291.22,
+        189.23,
+        179.88
+      ],
+      "query_embeddings": 1,
+      "result_sha256": "b9234db0f1d78b43ce9d7952361a99434827c6e6490a14d412e042a8fdd9d3b6",
+      "rows_scored": 49108,
+      "timestamps": [
+        45.0,
+        90.0,
+        135.0,
+        180.0,
+        225.0,
+        270.0,
+        315.0,
+        360.0
+      ],
+      "total_rows": 49108
+    },
+    "query": {
+      "median_ms": 119.1,
+      "ms": [
+        119.1,
+        108.81,
+        132.67
+      ],
+      "query_embeddings": 1,
+      "result_sha256": "b9234db0f1d78b43ce9d7952361a99434827c6e6490a14d412e042a8fdd9d3b6",
+      "rows_scored": 49108,
+      "timestamps": [
+        45.0,
+        90.0,
+        135.0,
+        180.0,
+        225.0,
+        270.0,
+        315.0,
+        360.0
+      ],
+      "total_rows": 49108
+    },
+    "stock": {
+      "median_ms": 679.83,
+      "ms": [
+        762.5,
+        679.83,
+        630.42
+      ],
+      "query_embeddings": 9,
+      "result_sha256": "b9234db0f1d78b43ce9d7952361a99434827c6e6490a14d412e042a8fdd9d3b6",
+      "rows_scored": 441972,
+      "timestamps": [
+        45.0,
+        90.0,
+        135.0,
+        180.0,
+        225.0,
+        270.0,
+        315.0,
+        360.0
+      ],
+      "total_rows": 49108
+    }
+  },
+  "needs": "",
+  "next_test": "Check overlapping queries, timestamps and score ties with an actual model.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Reuse query embedding and scores",
+  "updates": []
+}

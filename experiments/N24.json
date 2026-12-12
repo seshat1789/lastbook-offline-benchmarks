@@ -1,0 +1,86 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "N23"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/results.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/transition.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/README.md"
+    }
+  ],
+  "finding": "A missing helper response left the new app running with the older video script. Save failed and the earlier list stayed intact. The same happened after changing both the helper URL and the service worker version. The active cache already contained the newer helper. Reloading the page and retrying worked. A stale application script could instead remove a newer bookmark.",
+  "id": "N24",
+  "limits": "The three replays recorded 41 asset observations. Local connection failures were introduced one script at a time. This establishes mixed-version behavior, without estimating frequency or testing document access when the server is absent.",
+  "metrics": {
+    "action": {
+      "prior_data_unchanged": true,
+      "save_blocked": true,
+      "toast": "VideoMoments.updateSaved is not a function"
+    },
+    "browser": {
+      "healthy_save_and_retry": true,
+      "prior_list_intact": true
+    },
+    "transition": {
+      "activated": {
+        "cache": {
+          "app.js": "candidate",
+          "chat.js": "candidate",
+          "index.html": "bump",
+          "video-moments.js": "candidate"
+        },
+        "shell": "sg-shell-v24"
+      },
+      "cache_equal": false,
+      "interrupted": "/ui/video-moments.js?v=2",
+      "locked": false,
+      "new_button": true,
+      "origin": "bump",
+      "served": {
+        "app.js": "candidate",
+        "chat.js": "candidate",
+        "index.html": "bump",
+        "video-moments.js": "stock"
+      },
+      "worker": true
+    }
+  },
+  "needs": "",
+  "next_test": "Test returning to a coherent set of scripts after any interrupted request and preserving unsaved state before reload.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Interrupt a single script during an offline application update",
+  "updates": [
+    "N17",
+    "N19",
+    "N16",
+    "Q30",
+    "Q31",
+    "Q32"
+  ]
+}

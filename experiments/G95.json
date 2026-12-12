@@ -1,0 +1,322 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/fixtures.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/shared/store.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/packages.json"
+    }
+  ],
+  "finding": "The disposable Windows store matched #610 membership and selection through eight steps. Fifteen process exits and a simulated disk-full failure left recoverable state. Two readers retained all 30 objects after map removal. Releasing one freed 11 and the second process exit made 19 reclaimable. Repeating repair wrote no objects.",
+  "id": "G95",
+  "limits": "Tiny generated SQLite and layer files, actual registry transactions, locks and deletion. A trusted local catalogue supplied the identity. A failed dependency, damaged target or missing registry blocked the affected operation. Process exits cannot establish physical power-loss durability.",
+  "metrics": {
+    "lifecycle": {
+      "active_and_ownership_matched": true,
+      "blocked": "accept or roll back first",
+      "raw_zip_inventories": true,
+      "reference_steps": [
+        {
+          "action": "RI A",
+          "active": "RI",
+          "base_omitted": false,
+          "deleted": 0,
+          "format": "RG04",
+          "installed": 103647,
+          "regions": [
+            "RI"
+          ],
+          "writes": {
+            "bytes": 103647,
+            "files": 17
+          }
+        },
+        {
+          "action": "DE A",
+          "active": "DE",
+          "base_omitted": true,
+          "deleted": 0,
+          "format": "RG04",
+          "installed": 172691,
+          "regions": [
+            "DE",
+            "RI"
+          ],
+          "writes": {
+            "bytes": 69044,
+            "files": 10
+          }
+        },
+        {
+          "action": "RI A",
+          "active": "DE",
+          "base_omitted": false,
+          "deleted": 1,
+          "format": "UG11",
+          "installed": 173354,
+          "regions": [
+            "DE",
+            "RI"
+          ],
+          "writes": {
+            "bytes": 877,
+            "files": 4
+          }
+        },
+        {
+          "action": "DE A",
+          "active": "DE",
+          "base_omitted": true,
+          "deleted": 2,
+          "format": "UG11",
+          "installed": 173308,
+          "regions": [
+            "DE",
+            "RI"
+          ],
+          "writes": {
+            "bytes": 466,
+            "files": 2
+          }
+        },
+        {
+          "action": "RI B",
+          "active": "DE",
+          "base_omitted": false,
+          "deleted": 11,
+          "format": "UG11",
+          "installed": 208022,
+          "regions": [
+            "DE",
+            "RI"
+          ],
+          "writes": {
+            "bytes": 104010,
+            "files": 18
+          }
+        },
+        {
+          "action": "DE B",
+          "active": "DE",
+          "base_omitted": true,
+          "deleted": 18,
+          "format": "UG11",
+          "installed": 173308,
+          "regions": [
+            "DE",
+            "RI"
+          ],
+          "writes": {
+            "bytes": 69296,
+            "files": 11
+          }
+        },
+        {
+          "action": "DE remove",
+          "active": "RI",
+          "base_omitted": false,
+          "deleted": 11,
+          "format": null,
+          "installed": 104012,
+          "regions": [
+            "RI"
+          ],
+          "writes": {
+            "bytes": 0,
+            "files": 0
+          }
+        },
+        {
+          "action": "RI remove",
+          "active": "base",
+          "base_omitted": false,
+          "deleted": 19,
+          "format": null,
+          "installed": 0,
+          "regions": [],
+          "writes": {
+            "bytes": 0,
+            "files": 0
+          }
+        }
+      ],
+      "rollback": true
+    },
+    "recovery": {
+      "interrupted": [
+        [
+          "update",
+          "file_flushed",
+          "original",
+          false
+        ],
+        [
+          "update",
+          "file_published",
+          "original",
+          false
+        ],
+        [
+          "update",
+          "undo_inserted",
+          "original",
+          false
+        ],
+        [
+          "update",
+          "head_written",
+          "original",
+          false
+        ],
+        [
+          "update",
+          "head_committed",
+          "changed",
+          true
+        ],
+        [
+          "remove",
+          "undo_inserted",
+          "original",
+          false
+        ],
+        [
+          "remove",
+          "head_written",
+          "original",
+          false
+        ],
+        [
+          "remove",
+          "head_committed",
+          "changed",
+          true
+        ],
+        [
+          "accept",
+          "decision_written",
+          "changed",
+          true
+        ],
+        [
+          "accept",
+          "decision_committed",
+          "changed",
+          false
+        ],
+        [
+          "rollback",
+          "decision_written",
+          "changed",
+          true
+        ],
+        [
+          "rollback",
+          "decision_committed",
+          "original",
+          false
+        ],
+        [
+          "collect",
+          "object_deleted",
+          "changed",
+          false
+        ]
+      ],
+      "reader": {
+        "after_exit": {
+          "bytes": 104012,
+          "deleted": 19,
+          "readers": 0,
+          "retired": 1
+        },
+        "alive": {
+          "bytes": 69296,
+          "deleted": 11,
+          "readers": 1,
+          "retired": 1
+        },
+        "both": {
+          "bytes": 0,
+          "deleted": 0,
+          "readers": 2,
+          "retired": 0
+        },
+        "read_after_removal": true
+      },
+      "refused_bad_head": "missing or wrong object",
+      "refused_bad_undo": "missing or wrong object",
+      "refused_missing_registry": "registry missing",
+      "repair": {
+        "interrupted_repair_points": 2,
+        "rejected_wrong_revision": "missing or wrong object",
+        "repaired": {
+          "bytes": 8357,
+          "files": 2
+        },
+        "retry_writes": 0
+      },
+      "simulated_disk_full": "old head, no extra objects after collection"
+    },
+    "rejections": {
+      "absent_installed_base": "missing or wrong object",
+      "changed_water": "tile partition",
+      "map_threshold": "RG04 dependency",
+      "missing_overlay": "incomplete UG11 cohort",
+      "same_length_wrong_ug_base": "UG11 dependency",
+      "same_size_damaged_zip": "wrong ZIP",
+      "swapped_overlay": "UG11 source",
+      "wrong_address": "wrong address unit",
+      "wrong_base_revision": "wrong common archive or marker",
+      "wrong_codec": "UG11 source",
+      "wrong_row_count": "UG11 source",
+      "wrong_state": "wrong detail"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with complete regional files, concurrent read requests and measured storage growth.",
+  "replaces": [],
+  "round": "M",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Exercise rollback, repair and reclamation with active readers",
+  "updates": [
+    "G37",
+    "G88"
+  ]
+}

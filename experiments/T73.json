@@ -1,0 +1,646 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/METHOD.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/SCHEDULING.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/capture.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/capture.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/producer.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/result.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/full-build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/full-reads.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/full.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/full_audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/full_reads.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/layout.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/layout.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/new-tile.patch"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/proof.mjs"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/source.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/traces.json"
+    }
+  ],
+  "finding": "The full 20,990-row California build retained the original PNG payloads and metadata while saving 15,998,976 installed bytes. On 335 nearby lookups at a 128 KiB cache setting, a rowid table reduced SQLite file requests from 373,227,520 to 28,577,792 bytes. With default caching they fell from 139,489,280 to 28,069,888. Modeled ordered scan runs rose from 2,631 to 29,771.",
+  "id": "T73",
+  "limits": "The measured file calls include repeated pages and exclude opening. Neither OS caching nor hardware timing follows from them. These table tests preserve PNGs and overlap earlier page-size and payload comparisons.",
+  "metrics": {
+    "original": {
+      "cache_setting": -128,
+      "key_order_sha256": "abd078674b177369d5b2ade6722f4c7d2c0639e5f4e9fa5393dee2567fe5bd46",
+      "logical": {
+        "absent": 3,
+        "payload_bytes": 27406746,
+        "sql_gets": 335
+      },
+      "models": {
+        "fast": {
+          "batch_p95_model_ms": 47.228,
+          "total_model_ms": 2314.723
+        },
+        "slow": {
+          "batch_p95_model_ms": 607.556,
+          "total_model_ms": 30221.78
+        }
+      },
+      "opening": {
+        "aligned_bytes": 4096,
+        "aligned_misses": 1,
+        "runs": 1,
+        "vfs_bytes": 4196,
+        "vfs_calls": 2
+      },
+      "page_size": 4096,
+      "peak_staged_bytes": 0,
+      "plan": "SEARCH tile USING PRIMARY KEY (z=? AND x=? AND y=?)",
+      "reads": {
+        "aligned_bytes": 356544512,
+        "aligned_misses": 87047,
+        "runs": 5320,
+        "vfs_bytes": 373227520,
+        "vfs_calls": 91120
+      }
+    },
+    "reads": {
+      "lookups": {
+        "dispersed": {
+          "original": {
+            "cache_setting": -128,
+            "key_order_sha256": "422d63f62999042fa074c523df5552b56068644e0099d56f837aa966fe2720b7",
+            "logical": {
+              "absent": 3,
+              "payload_bytes": 27406746,
+              "sql_gets": 335
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 5.238,
+                "total_model_ms": 257.315
+              },
+              "slow": {
+                "batch_p95_model_ms": 87.955,
+                "total_model_ms": 4401.518
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 30162944,
+              "aligned_misses": 7364,
+              "runs": 1065,
+              "vfs_bytes": 30306304,
+              "vfs_calls": 7399
+            }
+          },
+          "original_default": {
+            "cache_setting": -2000,
+            "key_order_sha256": "422d63f62999042fa074c523df5552b56068644e0099d56f837aa966fe2720b7",
+            "logical": {
+              "absent": 3,
+              "payload_bytes": 27406746,
+              "sql_gets": 335
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 4.465,
+                "total_model_ms": 214.965
+              },
+              "slow": {
+                "batch_p95_model_ms": 68.695,
+                "total_model_ms": 3290.518
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 28712960,
+              "aligned_misses": 7010,
+              "runs": 714,
+              "vfs_bytes": 28712960,
+              "vfs_calls": 7010
+            }
+          },
+          "original_key": {
+            "cache_setting": -128,
+            "key_order_sha256": "422d63f62999042fa074c523df5552b56068644e0099d56f837aa966fe2720b7",
+            "logical": {
+              "sql_gets": 335
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 0.241,
+                "total_model_ms": 3.373
+              },
+              "slow": {
+                "batch_p95_model_ms": 6.328,
+                "total_model_ms": 88.588
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING COVERING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 114688,
+              "aligned_misses": 28,
+              "runs": 28,
+              "vfs_bytes": 114688,
+              "vfs_calls": 28
+            }
+          }
+        },
+        "nearby": {
+          "original": {
+            "cache_setting": -128,
+            "key_order_sha256": "abd078674b177369d5b2ade6722f4c7d2c0639e5f4e9fa5393dee2567fe5bd46",
+            "logical": {
+              "absent": 3,
+              "payload_bytes": 27406746,
+              "sql_gets": 335
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 4.856,
+                "total_model_ms": 210.379
+              },
+              "slow": {
+                "batch_p95_model_ms": 73.333,
+                "total_model_ms": 3176.835
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 28495872,
+              "aligned_misses": 6957,
+              "runs": 679,
+              "vfs_bytes": 28577792,
+              "vfs_calls": 6977
+            }
+          },
+          "original_default": {
+            "cache_setting": -2000,
+            "key_order_sha256": "abd078674b177369d5b2ade6722f4c7d2c0639e5f4e9fa5393dee2567fe5bd46",
+            "logical": {
+              "absent": 3,
+              "payload_bytes": 27406746,
+              "sql_gets": 335
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 4.52,
+                "total_model_ms": 201.149
+              },
+              "slow": {
+                "batch_p95_model_ms": 63.842,
+                "total_model_ms": 2946.796
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 28069888,
+              "aligned_misses": 6853,
+              "runs": 608,
+              "vfs_bytes": 28069888,
+              "vfs_calls": 6853
+            }
+          },
+          "original_key": {
+            "cache_setting": -128,
+            "key_order_sha256": "abd078674b177369d5b2ade6722f4c7d2c0639e5f4e9fa5393dee2567fe5bd46",
+            "logical": {
+              "sql_gets": 335
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 0.241,
+                "total_model_ms": 3.373
+              },
+              "slow": {
+                "batch_p95_model_ms": 6.328,
+                "total_model_ms": 88.588
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING COVERING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 114688,
+              "aligned_misses": 28,
+              "runs": 28,
+              "vfs_bytes": 114688,
+              "vfs_calls": 28
+            }
+          }
+        },
+        "singles": {
+          "original": {
+            "cache_setting": -128,
+            "key_order_sha256": "1871b0ed3d95c4eec857039023f76a71e6252dd872637d9bb3462d3cefb96b0a",
+            "logical": {
+              "payload_bytes": 15228921,
+              "sql_gets": 240
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 0.953,
+                "total_model_ms": 171.639
+              },
+              "slow": {
+                "batch_p95_model_ms": 16.424,
+                "total_model_ms": 3216.71
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 17567744,
+              "aligned_misses": 4289,
+              "runs": 838,
+              "vfs_bytes": 17637376,
+              "vfs_calls": 4306
+            }
+          },
+          "original_default": {
+            "cache_setting": -2000,
+            "key_order_sha256": "1871b0ed3d95c4eec857039023f76a71e6252dd872637d9bb3462d3cefb96b0a",
+            "logical": {
+              "payload_bytes": 15228921,
+              "sql_gets": 240
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 0.932,
+                "total_model_ms": 150.314
+              },
+              "slow": {
+                "batch_p95_model_ms": 16.26,
+                "total_model_ms": 2656.71
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 16842752,
+              "aligned_misses": 4112,
+              "runs": 661,
+              "vfs_bytes": 16842752,
+              "vfs_calls": 4112
+            }
+          },
+          "original_key": {
+            "cache_setting": -128,
+            "key_order_sha256": "1871b0ed3d95c4eec857039023f76a71e6252dd872637d9bb3462d3cefb96b0a",
+            "logical": {
+              "sql_gets": 240
+            },
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 0.12,
+                "total_model_ms": 10.12
+              },
+              "slow": {
+                "batch_p95_model_ms": 3.164,
+                "total_model_ms": 265.763
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "peak_staged_bytes": 0,
+            "plan": "SEARCH tile USING COVERING INDEX sqlite_autoindex_tile_1 (z=? AND x=? AND y=?)",
+            "reads": {
+              "aligned_bytes": 344064,
+              "aligned_misses": 84,
+              "runs": 84,
+              "vfs_bytes": 675840,
+              "vfs_calls": 165
+            }
+          }
+        }
+      },
+      "scans": {
+        "rowid": {
+          "natural": {
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 9751.814,
+                "total_model_ms": 9751.814
+              },
+              "slow": {
+                "batch_p95_model_ms": 143292.915,
+                "total_model_ms": 143292.915
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "plan": "SCAN tile",
+            "reads": {
+              "aligned_bytes": 1356922880,
+              "aligned_misses": 331280,
+              "runs": 29672,
+              "vfs_bytes": 1356922880,
+              "vfs_calls": 331280
+            },
+            "rows": 20990
+          },
+          "ordered": {
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 9763.517,
+                "total_model_ms": 9763.517
+              },
+              "slow": {
+                "batch_p95_model_ms": 143604.333,
+                "total_model_ms": 143604.333
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "plan": "SCAN tile USING INDEX sqlite_autoindex_tile_1",
+            "reads": {
+              "aligned_bytes": 1357283328,
+              "aligned_misses": 331368,
+              "runs": 29771,
+              "vfs_bytes": 1357283328,
+              "vfs_calls": 331368
+            },
+            "rows": 20990
+          }
+        },
+        "source": {
+          "natural": {
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 7129.512,
+                "total_model_ms": 7129.512
+              },
+              "slow": {
+                "batch_p95_model_ms": 62824.292,
+                "total_model_ms": 62824.292
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "plan": "SCAN tile",
+            "reads": {
+              "aligned_bytes": 1373282304,
+              "aligned_misses": 335274,
+              "runs": 2631,
+              "vfs_bytes": 1373282304,
+              "vfs_calls": 335274
+            },
+            "rows": 20990
+          },
+          "ordered": {
+            "models": {
+              "fast": {
+                "batch_p95_model_ms": 7129.512,
+                "total_model_ms": 7129.512
+              },
+              "slow": {
+                "batch_p95_model_ms": 62824.292,
+                "total_model_ms": 62824.292
+              }
+            },
+            "opening": {
+              "aligned_bytes": 4096,
+              "aligned_misses": 1,
+              "runs": 1,
+              "vfs_bytes": 4196,
+              "vfs_calls": 2
+            },
+            "page_size": 4096,
+            "plan": "SCAN tile",
+            "reads": {
+              "aligned_bytes": 1373282304,
+              "aligned_misses": 335274,
+              "runs": 2631,
+              "vfs_bytes": 1373282304,
+              "vfs_calls": 335274
+            },
+            "rows": 20990
+          }
+        }
+      }
+    },
+    "sizes": {
+      "permuted_rowid": {
+        "bytes": 42979328,
+        "deflate3": 42584196,
+        "page_size": 4096,
+        "wal_frames": 10496
+      },
+      "permuted_without": {
+        "bytes": 43507712,
+        "deflate3": 42605012,
+        "page_size": 4096,
+        "wal_frames": 10624
+      },
+      "sorted_rowid": {
+        "bytes": 42962944,
+        "deflate3": 42581253,
+        "page_size": 4096,
+        "wal_frames": 10492
+      },
+      "sorted_without": {
+        "bytes": 43446272,
+        "deflate3": 42581030,
+        "page_size": 4096,
+        "wal_frames": 10609
+      }
+    },
+    "whole": {
+      "integrity": "ok",
+      "meta_equal": true,
+      "ordered_sha256": "8aa7ffa1bcba9a85576a54edf699cab09024cda96d66f6b642d6b07829657f5d",
+      "payload": 1341444392,
+      "rowid": {
+        "bytes": 1357299712,
+        "sha256": "7c56738d3ed134f44456113de2f1698518cffe76a34001ded16db87edd9bdda1"
+      },
+      "rows": 20990,
+      "source": {
+        "bytes": 1373298688,
+        "sha256": "68e6819a10ff6bd2d01bc0f113297717cb0c38af1fd2301061d549e82b3e88e7"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure latency on slower storage for both point queries and sequential readers before applying the table change broadly.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Measure repeated SQLite reads while keeping the original terrain PNGs",
+  "updates": [
+    "T05",
+    "T40",
+    "G219"
+  ]
+}

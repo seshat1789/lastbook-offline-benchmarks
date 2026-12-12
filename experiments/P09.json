@@ -1,0 +1,159 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "G53"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/layers.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/routes.json"
+    }
+  ],
+  "finding": "The All preset covers 20 of the 44 German point-of-interest classes. It excludes 333,548 of 611,565 rows. Of those, 300,495 have server labels and 33,053 belong to four classes outside the current server list.",
+  "id": "P09",
+  "limits": "Static class comparison on two German builds. All currently means all offered controls. Other views may still expose these records.",
+  "metrics": {
+    "all": {
+      "classes": 44,
+      "named": 393511,
+      "names": [
+        "ambulance_station",
+        "assembly_point",
+        "beach",
+        "bicycle_shop",
+        "camp_site",
+        "car_repair",
+        "clinic",
+        "college",
+        "comms_tower",
+        "community_centre",
+        "convenience",
+        "courthouse",
+        "dentist",
+        "doctors",
+        "doityourself",
+        "drinking_water",
+        "embassy",
+        "fire_station",
+        "fountain",
+        "fuel",
+        "garden_centre",
+        "hardware",
+        "hospital",
+        "kindergarten",
+        "library",
+        "nursing_home",
+        "park",
+        "pharmacy",
+        "police",
+        "post_office",
+        "school",
+        "shelter",
+        "spring",
+        "supermarket",
+        "toilet",
+        "town_hall",
+        "university",
+        "veterinary",
+        "wastewater_plant",
+        "water_point",
+        "water_tank",
+        "water_tower",
+        "water_well",
+        "water_works"
+      ],
+      "rows": 611565
+    },
+    "all_preset": {
+      "classes": 20,
+      "named": 226636,
+      "names": [
+        "camp_site",
+        "clinic",
+        "community_centre",
+        "convenience",
+        "dentist",
+        "doctors",
+        "doityourself",
+        "drinking_water",
+        "fire_station",
+        "fuel",
+        "hardware",
+        "hospital",
+        "library",
+        "pharmacy",
+        "police",
+        "shelter",
+        "spring",
+        "supermarket",
+        "town_hall",
+        "water_well"
+      ],
+      "rows": 278017
+    },
+    "excluded_from_preset": 333548,
+    "excluded_from_preset_percent": 54.54,
+    "poi_detail_counts": {
+      "drinking_water": 3239
+    },
+    "server_only": {
+      "classes": 20,
+      "named": 158335,
+      "names": [
+        "beach",
+        "bicycle_shop",
+        "car_repair",
+        "college",
+        "comms_tower",
+        "courthouse",
+        "embassy",
+        "fountain",
+        "garden_centre",
+        "kindergarten",
+        "nursing_home",
+        "park",
+        "post_office",
+        "school",
+        "toilet",
+        "university",
+        "veterinary",
+        "wastewater_plant",
+        "water_tower",
+        "water_works"
+      ],
+      "rows": 300495
+    },
+    "server_sha256": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+    "unrecognized": {
+      "classes": 4,
+      "named": 8540,
+      "names": [
+        "ambulance_station",
+        "assembly_point",
+        "water_point",
+        "water_tank"
+      ],
+      "rows": 33053
+    },
+    "web_groups": 25,
+    "web_sha256": "87d5b09c65d854ca483cc60896322ad4de786df674045205ce9def7b513a58e8"
+  },
+  "needs": "",
+  "next_test": "Confirm the intended preset scope and check whether users can find each class through other screens.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Count German points of interest outside the All preset",
+  "updates": []
+}

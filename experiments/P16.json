@@ -1,0 +1,163 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/readers.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/probe.cjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/terrain-source.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/reference.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/results.json"
+    }
+  ],
+  "finding": "The separate multi-map rehearsal had six mismatches across 21 changes, including Germany without a terrain layer. Using the source of the active terrain layer removed all six.",
+  "id": "P16",
+  "limits": "Local multi-map preparation and simulated combinations. The patch targets a different base from P15. Data attribution requirements were outside the test.",
+  "metrics": {
+    "multi": {
+      "datasets": [
+        {
+          "label": "OpenStreetMap streets, buildings, named places and help points",
+          "status": "Germany · 2026-11-01"
+        },
+        {
+          "label": "Named lakes and reservoirs (OpenStreetMap)",
+          "status": "Records do not verify water quality or public access"
+        },
+        {
+          "label": "Mapped orchards, vineyards and selected perennial crops (OpenStreetMap)",
+          "status": "Coverage follows what contributors have mapped"
+        },
+        {
+          "label": "3D building heights (OpenStreetMap)",
+          "status": "Where a height or storey count was mapped"
+        },
+        {
+          "label": "Terrain (© GeoBasis-DE / BKG, DGM200, dl-de/by-2-0, modified)",
+          "status": "200 m source grid · gaps where no elevation was supplied"
+        }
+      ],
+      "first_mismatch": {
+        "name": "no_terrain",
+        "observed": {
+          "german_credit": true,
+          "german_panel": true,
+          "terrain_panel": false,
+          "terrain_zoom": 0,
+          "us_credit": false,
+          "us_panel": false,
+          "version": "eu-de-"
+        },
+        "turn": 0
+      },
+      "initial": {
+        "german_credit": true,
+        "german_panel": true,
+        "terrain_panel": true,
+        "terrain_zoom": 10,
+        "us_credit": false,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "mismatches": 6,
+      "recovered_after_initial_error": {
+        "german_credit": true,
+        "german_panel": true,
+        "terrain_panel": true,
+        "terrain_zoom": 10,
+        "us_credit": false,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "switches": 21
+    },
+    "scoped": {
+      "datasets": [
+        {
+          "label": "OpenStreetMap streets, buildings, named places and help points",
+          "status": "Germany · 2026-11-01"
+        },
+        {
+          "label": "Named lakes and reservoirs (OpenStreetMap)",
+          "status": "Records do not verify water quality or public access"
+        },
+        {
+          "label": "Mapped orchards, vineyards and selected perennial crops (OpenStreetMap)",
+          "status": "Coverage follows what contributors have mapped"
+        },
+        {
+          "label": "3D building heights (OpenStreetMap)",
+          "status": "Where a height or storey count was mapped"
+        },
+        {
+          "label": "Terrain (© GeoBasis-DE / BKG, DGM200, dl-de/by-2-0, modified)",
+          "status": "200 m source grid · gaps where no elevation was supplied"
+        }
+      ],
+      "first_mismatch": null,
+      "initial": {
+        "german_credit": true,
+        "german_panel": true,
+        "terrain_panel": true,
+        "terrain_zoom": 10,
+        "us_credit": false,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "mismatches": 0,
+      "recovered_after_initial_error": {
+        "german_credit": true,
+        "german_panel": true,
+        "terrain_panel": true,
+        "terrain_zoom": 10,
+        "us_credit": false,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "switches": 21
+    },
+    "source": {
+      "multi": [
+        "253fd49c289cd0df39815e1ae695aeef704b0f73837fdbc1d75f1aff2dc19cbb",
+        "d20dfbe5922df8d6f383abaf2427c46eba591d17a2ebeda5fc18577b74dcf4c1"
+      ],
+      "single": [
+        "56413aae0ea057a09190f3d1dba55ab6998fa828053c16f8cf124ec05fa9af58",
+        "6c00e0aa0236677b23db86b81068d2bad93b595b0beea30f4254698ec48a56ba"
+      ],
+      "stock": [
+        "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+        "87d5b09c65d854ca483cc60896322ad4de786df674045205ce9def7b513a58e8"
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Verify mixed-region display with and without each terrain layer on the actual integration base.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Tie German terrain credits to the layer that supplies terrain",
+  "updates": [
+    "P08"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/search-excerpts.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/study.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/upstream-tests.txt"
+    }
+  ],
+  "finding": "Broad search medians fell 57–65% across three filters. All 129 full responses matched. Some slow calls got slower.",
+  "id": "Q01",
+  "limits": "Generated 20,099-page FTS5 index with long transcript rows, six rounds and a cleared query cache. Tail timings are noisy.",
+  "metrics": {
+    "comparisons": 129,
+    "grouped_ms": {
+      "all": {
+        "broad": {
+          "excerpts": {
+            "calls": 12,
+            "median_ms": 48.67,
+            "p95_ms": 69.058
+          },
+          "original": {
+            "calls": 12,
+            "median_ms": 123.5,
+            "p95_ms": 172.662
+          }
+        },
+        "partial": {
+          "excerpts": {
+            "calls": 6,
+            "median_ms": 24.592,
+            "p95_ms": 131.497
+          },
+          "original": {
+            "calls": 6,
+            "median_ms": 31.302,
+            "p95_ms": 77.421
+          }
+        },
+        "relax": {
+          "excerpts": {
+            "calls": 6,
+            "median_ms": 44.565,
+            "p95_ms": 55.187
+          },
+          "original": {
+            "calls": 6,
+            "median_ms": 110.045,
+            "p95_ms": 122.267
+          }
+        },
+        "sparse": {
+          "excerpts": {
+            "calls": 12,
+            "median_ms": 22.707,
+            "p95_ms": 48.081
+          },
+          "original": {
+            "calls": 12,
+            "median_ms": 31.215,
+            "p95_ms": 115.258
+          }
+        }
+      },
+      "read": {
+        "broad": {
+          "excerpts": {
+            "calls": 12,
+            "median_ms": 49.834,
+            "p95_ms": 74.692
+          },
+          "original": {
+            "calls": 12,
+            "median_ms": 141.427,
+            "p95_ms": 203.574
+          }
+        },
+        "partial": {
+          "excerpts": {
+            "calls": 6,
+            "median_ms": 31.104,
+            "p95_ms": 35.413
+          },
+          "original": {
+            "calls": 6,
+            "median_ms": 43.331,
+            "p95_ms": 56.654
+          }
+        },
+        "relax": {
+          "excerpts": {
+            "calls": 6,
+            "median_ms": 42.053,
+            "p95_ms": 113.522
+          },
+          "original": {
+            "calls": 6,
+            "median_ms": 137.815,
+            "p95_ms": 162.351
+          }
+        },
+        "sparse": {
+          "excerpts": {
+            "calls": 12,
+            "median_ms": 29.695,
+            "p95_ms": 45.532
+          },
+          "original": {
+            "calls": 12,
+            "median_ms": 32.186,
+            "p95_ms": 44.584
+          }
+        }
+      },
+      "video": {
+        "broad": {
+          "excerpts": {
+            "calls": 12,
+            "median_ms": 147.544,
+            "p95_ms": 214.719
+          },
+          "original": {
+            "calls": 12,
+            "median_ms": 345.463,
+            "p95_ms": 445.331
+          }
+        },
+        "partial": {
+          "excerpts": {
+            "calls": 6,
+            "median_ms": 37.45,
+            "p95_ms": 71.653
+          },
+          "original": {
+            "calls": 6,
+            "median_ms": 51.406,
+            "p95_ms": 69.891
+          }
+        },
+        "relax": {
+          "excerpts": {
+            "calls": 6,
+            "median_ms": 117.153,
+            "p95_ms": 133.455
+          },
+          "original": {
+            "calls": 6,
+            "median_ms": 261.001,
+            "p95_ms": 299.208
+          }
+        },
+        "sparse": {
+          "excerpts": {
+            "calls": 12,
+            "median_ms": 11.311,
+            "p95_ms": 18.887
+          },
+          "original": {
+            "calls": 12,
+            "median_ms": 13.137,
+            "p95_ms": 21.754
+          }
+        }
+      }
+    },
+    "input": {
+      "manuals": 1000,
+      "pages": 20099,
+      "records": 3095,
+      "sqlite_bytes": 39104512,
+      "sqlite_digest": "dddf546eb4781f7293006a07f04e8bc92f928055bfe6935bacc625c7422ecb63",
+      "videos_with_transcripts": 740
+    },
+    "passes": 6
+  },
+  "needs": "",
+  "next_test": "Measure tail latency and writer delays on real editions. Check highlights across SQLite versions.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Generate excerpts for winners"
+}

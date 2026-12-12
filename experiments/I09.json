@@ -1,0 +1,122 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/review/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/review/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/review/control.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/review/guard.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/review/suite.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/review/windows-map-fixtures.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/627-setup.patch"
+    }
+  ],
+  "finding": "The guard retained all 1,291 existing methods and added six. Both runs exited 1 with the same 45 affected methods. Each reported 45 sharing errors, one preexisting-table error and one root-count failure, plus 20 skips and 11 expected failures.",
+  "id": "I09",
+  "limits": "Both Windows runs include the same two-module fixture correction. Error reports can repeat for one test. The root count remained 12 where the test expected 11. This comparison excludes the separate launch fix and the main-branch trio.",
+  "metrics": {
+    "additional": [
+      "test_equal_counts_unequal_pairs (app.tests.test_geometry_pair.GeometryPair.test_equal_counts_unequal_pairs)",
+      "test_find_after_live_update_and_restart (app.tests.test_geometry_pair.GeometryPair.test_find_after_live_update_and_restart)",
+      "test_inflated_limit_and_original_demo_limit (app.tests.test_geometry_pair.GeometryPair.test_inflated_limit_and_original_demo_limit)",
+      "test_pair_is_explicit_and_needs_the_current_reader (app.tests.test_geometry_pair.GeometryPair.test_pair_is_explicit_and_needs_the_current_reader)",
+      "test_rehashed_structural_damage (app.tests.test_geometry_pair.GeometryPair.test_rehashed_structural_damage)",
+      "test_valid_zip_replaces_only_ri (app.tests.test_geometry_pair.GeometryPair.test_valid_zip_replaces_only_ri)"
+    ],
+    "modules": [
+      54,
+      55
+    ],
+    "patches": [
+      {
+        "files": [
+          "app/tests/test_map_sets.py",
+          "app/tests/test_multi_map.py"
+        ],
+        "name": "windows-map-fixtures.patch",
+        "sha256": "10c5ba0753ba4ab976d65d2966cad494780176855e9e83edbfd0124decf6ed05"
+      },
+      {
+        "files": [
+          "engine/setup/geometry_pair.py",
+          "engine/setup/install.py",
+          "packaging/linux/stage_linux.py",
+          "app/tests/geo_fixture.py",
+          "app/tests/test_geometry_pair.py",
+          "CONTRIBUTING.md"
+        ],
+        "name": "Lastbook-627-setup.patch",
+        "sha256": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac"
+      }
+    ],
+    "results": {
+      "control": {
+        "counts": {
+          "errors": 46,
+          "expected_failures": 11,
+          "failures": 1,
+          "skips": 20,
+          "total": 1291,
+          "unexpected_successes": 0
+        },
+        "distinct_problem_tests": 45,
+        "exit_code": 1,
+        "sharing_errors": 45,
+        "table_exists_errors": 1
+      },
+      "guard": {
+        "counts": {
+          "errors": 46,
+          "expected_failures": 11,
+          "failures": 1,
+          "skips": 20,
+          "total": 1297,
+          "unexpected_successes": 0
+        },
+        "distinct_problem_tests": 45,
+        "exit_code": 1,
+        "sharing_errors": 45,
+        "table_exists_errors": 1
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with corrected Windows fixture lifetimes and independent temporary databases, then compare the contributor list on another platform.",
+  "replaces": [],
+  "round": "K",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Compare every listed #610 test before and after the #627 setup guard",
+  "updates": [
+    "I07",
+    "I08",
+    "R16"
+  ]
+}

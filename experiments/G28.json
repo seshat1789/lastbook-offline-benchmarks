@@ -1,0 +1,332 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G27"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/backend.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/base-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/base-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/low-fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/ordered-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/ordered-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/rg04.c"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/wasm.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/sessions.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/worker.mjs"
+    }
+  ],
+  "finding": "With simulated 20 MiB/s storage and 1 ms per miss-bearing read, ordering cut the 504-tile trip from 6.32 to 4.41 s. View p95 fell from 288 to 188 ms. Local elapsed time increased from 0.83 to 1.31 s.",
+  "id": "G28",
+  "limits": "Two passes on a shared Windows host, including noisy local runs. Opening excluded. Timer batching affects p95 and thread counters are coarse. No mobile device or battery measurement.",
+  "metrics": {
+    "crossings": {
+      "local_ordered-wasm_fifo": {
+        "breakEvenMs10_20_120MiBs": [
+          0,
+          0,
+          0
+        ],
+        "fewerMissCalls": 2101,
+        "netLocalDeltaMs": -3.59,
+        "pairedBreakEven20MiBs": [
+          0.137,
+          0
+        ],
+        "transferDeltaBytes": -356352
+      },
+      "local_ordered_fifo": {
+        "breakEvenMs10_20_120MiBs": [
+          0.258,
+          0.243,
+          0.229
+        ],
+        "fewerMissCalls": 1935,
+        "netLocalDeltaMs": 438.771,
+        "pairedBreakEven20MiBs": [
+          0.381,
+          0.104
+        ],
+        "transferDeltaBytes": 638976
+      }
+    },
+    "heap_limit": 79691776,
+    "options": [
+      "--max-old-space-size=64",
+      "--max-semi-space-size=4",
+      "--expose-gc"
+    ],
+    "rounds": 2,
+    "timings": {
+      "local_base_fifo": {
+        "finalLagMs": [
+          15.075,
+          39.405,
+          40.265
+        ],
+        "medians": {
+          "applicationReads": 5546,
+          "backendBytes": 22687744,
+          "backendRuns": 4302,
+          "cpuMs": 841,
+          "missCalls": 4391,
+          "netLocalMs": 762.393,
+          "peakHeapUsed": 19679752,
+          "peakRSS": 87881728,
+          "requested": 18829518,
+          "tripMs": 834.801,
+          "waitMs": 0,
+          "waits": 0
+        },
+        "viewMs": [
+          6.73,
+          44.71,
+          93.541
+        ]
+      },
+      "local_ordered-wasm_fifo": {
+        "finalLagMs": [
+          11.136,
+          64.792,
+          69.001
+        ],
+        "medians": {
+          "applicationReads": 2362,
+          "backendBytes": 22331392,
+          "backendRuns": 2061,
+          "cpuMs": 708,
+          "missCalls": 2290,
+          "netLocalMs": 758.803,
+          "peakHeapUsed": 20333536,
+          "peakRSS": 87396352,
+          "requested": 18159389,
+          "tripMs": 828.722,
+          "waitMs": 0,
+          "waits": 0
+        },
+        "viewMs": [
+          5.325,
+          41.192,
+          117.209
+        ]
+      },
+      "local_ordered_fifo": {
+        "finalLagMs": [
+          20.914,
+          98.313,
+          322.233
+        ],
+        "medians": {
+          "applicationReads": 2587,
+          "backendBytes": 23326720,
+          "backendRuns": 2111,
+          "cpuMs": 1016.5,
+          "missCalls": 2456,
+          "netLocalMs": 1201.164,
+          "peakHeapUsed": 21180416,
+          "peakRSS": 90011648,
+          "requested": 18880617,
+          "tripMs": 1307.57,
+          "waitMs": 0,
+          "waits": 0
+        },
+        "viewMs": [
+          8.894,
+          62.267,
+          236.948
+        ]
+      },
+      "serial_base_fifo": {
+        "finalLagMs": [
+          185.585,
+          726.953,
+          744.372
+        ],
+        "medians": {
+          "applicationReads": 5546,
+          "backendBytes": 22687744,
+          "backendRuns": 4302,
+          "cpuMs": 881,
+          "missCalls": 4391,
+          "netLocalMs": 841.499,
+          "peakHeapUsed": 20445152,
+          "peakRSS": 81899520,
+          "requested": 18829518,
+          "tripMs": 6323.029,
+          "waitMs": 5390.19,
+          "waits": 505
+        },
+        "viewMs": [
+          51.605,
+          288.371,
+          523.582
+        ]
+      },
+      "serial_ordered-wasm_fifo": {
+        "finalLagMs": [
+          109.886,
+          388.521,
+          445.924
+        ],
+        "medians": {
+          "applicationReads": 2362,
+          "backendBytes": 22331392,
+          "backendRuns": 2061,
+          "cpuMs": 788.5,
+          "missCalls": 2290,
+          "netLocalMs": 868.246,
+          "peakHeapUsed": 20546248,
+          "peakRSS": 84637696,
+          "requested": 18159389,
+          "tripMs": 4220.155,
+          "waitMs": 3278.014,
+          "waits": 321
+        },
+        "viewMs": [
+          37.93,
+          201.391,
+          296.916
+        ]
+      },
+      "serial_ordered_fifo": {
+        "finalLagMs": [
+          134.35,
+          374.792,
+          457.136
+        ],
+        "medians": {
+          "applicationReads": 2587,
+          "backendBytes": 23326720,
+          "backendRuns": 2111,
+          "cpuMs": 796.5,
+          "missCalls": 2456,
+          "netLocalMs": 834.854,
+          "peakHeapUsed": 21325156,
+          "peakRSS": 85848064,
+          "requested": 18880617,
+          "tripMs": 4406.386,
+          "waitMs": 3494.28,
+          "waits": 330
+        },
+        "viewMs": [
+          35.957,
+          188.162,
+          282.513
+        ]
+      },
+      "serial_ordered_latest35": {
+        "finalLagMs": [
+          175.785,
+          421.697,
+          471.135
+        ],
+        "medians": {
+          "applicationReads": 2440,
+          "backendBytes": 22431744,
+          "backendRuns": 2055,
+          "cpuMs": 642,
+          "missCalls": 2336,
+          "netLocalMs": 574.583,
+          "peakHeapUsed": 18041516,
+          "peakRSS": 82608128,
+          "requested": 18124145,
+          "tripMs": 3983.882,
+          "waitMs": 3357.796,
+          "waits": 315.5
+        },
+        "viewMs": [
+          45.48,
+          186.558,
+          313.703
+        ]
+      },
+      "serial_ordered_latest85": {
+        "finalLagMs": [
+          142.605,
+          397.619,
+          426.852
+        ],
+        "medians": {
+          "applicationReads": 2579,
+          "backendBytes": 23246848,
+          "backendRuns": 2108,
+          "cpuMs": 853,
+          "missCalls": 2447,
+          "netLocalMs": 849.433,
+          "peakHeapUsed": 20307300,
+          "peakRSS": 85501952,
+          "requested": 18819974,
+          "tripMs": 4410.014,
+          "waitMs": 3480.066,
+          "waits": 341
+        },
+        "viewMs": [
+          36.307,
+          206.401,
+          316.409
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the hardware crossover using the same trace, including physical flash and battery power.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Delay real reads in a memory-limited desktop process",
+  "updates": [
+    "G16"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/client.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/national.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/outlines.c"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/preflight.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/routes.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/build.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/verify.json"
+    }
+  ],
+  "finding": "The 61,123-byte decoder consumed the existing 1,305,185,032-byte OP18 map. All 509,235 index pages and 1,014,899 geometry sections passed. Reconstructed sections covering 65,182,057 rows matched the earlier digest over 2,382,478,293 bytes. The fixed Wasm and geometry-table budget fell by 863,296 bytes to 2,883,584.",
+  "id": "G197",
+  "limits": "An early preflight found a sign error in the upper-bound model. The corrected decoder passed on one trusted German build. The fixed budget excludes runtime, caches, import buffers and code. Earlier G157 separately checked GX03 recompression. This pass does not measure phone memory, speed or battery.",
+  "metrics": {
+    "memory": {
+      "current": 2883584,
+      "oldTables": 1518656,
+      "oldWasm": 2228224,
+      "saved": 863296
+    },
+    "module": {
+      "bytes": 61123,
+      "sha256": "047fd22d36bc3d32a08b6a984ed530e6a9b1243b0ff372e5383062ec15e9fe66"
+    },
+    "verification": {
+      "allPassed": true,
+      "bodyBytes": 1286373452,
+      "bodySHA": "8b1d0a81e9b21c4b71152f9f57ab67a4601709479cdd3ec11598e68034ea3f40",
+      "decoder": "OT18",
+      "geometrySHA": "00d73fc1193d1a5db06bafda436e21851308a93a4bcbd378bbf8372eee3ad73f",
+      "ixSHA": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03",
+      "legacy": 17,
+      "linear": 2883584,
+      "maxPacked": 97832,
+      "maxRows": 128,
+      "maxWords": 83044,
+      "node": "v24.22.1",
+      "pages": 509235,
+      "rows": 65182057,
+      "sectionBytes": 2382478293,
+      "sectionSHA": "bcee30b7b9ed9b85b9bca8cd7f32659e60955999cb2d79395d29d7c221fc6ec2",
+      "sectionsBySide": [
+        505664,
+        505664,
+        3571
+      ],
+      "split": 505664,
+      "streams": 1014899,
+      "stride": 1,
+      "tree": {
+        "blocks": 7957,
+        "bytes": 14103403,
+        "decodedRows": 2036940,
+        "extraRetained": 31832,
+        "hits": 55698,
+        "peakDecoded": 61440,
+        "peakSlots": 10,
+        "seeks": 0
+      },
+      "wide": 4,
+      "wireBytes": 1305185032,
+      "wireSHA": "ef69908ff3e640425a3ee8756256af25b1efb9e596976094c6c86d92619a591b"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with other map producers and measure the same workloads with matched scheduling and caches.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Decode every German OP18 section in WebAssembly on the existing map",
+  "updates": [
+    "G157",
+    "G164",
+    "G176",
+    "G186"
+  ]
+}

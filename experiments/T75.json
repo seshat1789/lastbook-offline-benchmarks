@@ -1,0 +1,299 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T73"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/new-tile.patch"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/full-build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/producer.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/result.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/client/routes.py"
+    }
+  ],
+  "finding": "On both source snapshots, in-memory GET handler tests returned matching results from both California file layouts. Eight responses returned PNGs totaling 421,849 bytes and two returned no content per layout. Each producer check rejected 12 invalid keys. New base files used rowid while existing files retained their schema.",
+  "id": "T75",
+  "limits": "The route checks sample ten requests per layout without starting a browser. The state builder kept existing California and Rhode Island files. Producer checks use fixtures. Rebuilding an existing library requires a separate migration decision. Timing on physical devices remains untested.",
+  "metrics": {
+    "bothLayouts": true,
+    "code": {
+      "610": {
+        "function": "b7c68aed8ac4060f09cdf1338e6161ad073f842d2c41e71e8ab7dc3acf5f07b2",
+        "map_sets": "3b23fa1fffb0008a732a21d086609404f9be04ad43efbb9aef8991349da08b64",
+        "route": "3e7cdd4fe15f4d499e7f4451b28ea9db3039615fb6afd3a7e635ea6e33196b0a",
+        "server": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27"
+      },
+      "main": {
+        "function": "1174ad54fb3668d9ddbae552b56a50034c3d33e0e382097ec50e7c373041c607",
+        "route": "3e7cdd4fe15f4d499e7f4451b28ea9db3039615fb6afd3a7e635ea6e33196b0a",
+        "server": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3"
+      }
+    },
+    "patchSHA": "1d31eda5a165ac3bcc93202c36d7d6a7b7a42f90ad9f8af971ad0abe95cdf9bb",
+    "producer": {
+      "610": {
+        "builders": 2,
+        "freshResumeLegacyCases": 6,
+        "invalidKeysRejected": 12,
+        "keep": [
+          "CA",
+          "RI"
+        ],
+        "packageSHA": "b911bf09fb91dbeaa645d40a7f8c173e246abec7a1f5aef484c91ae5251cf916",
+        "patch": {
+          "tools/build_terrain.py": {
+            "line": 147,
+            "original": "129837642516dfbee6e7e0e537ab42719b780d8e416e34122deda667d8f8c56e",
+            "patched": "c457b82a1b0a0cab5e766ae2a98927011d3fcb1154d05c4ec260175b9f8fa0f4"
+          },
+          "tools/build_terrain_detail.py": {
+            "line": 165,
+            "original": "33538af3854fa5a94a7b2741f1fee0c3a59f2629c167289bc6e4ea8251f2c39b",
+            "patched": "88ec25b807285af4f670edbda1ca2c0f527463e963c0e65085f176781c5e2c40"
+          }
+        },
+        "stateMapSHA": "d91eab1108760a5a167bd405413e441f73c4b852ca9f7c4685e57dd8072ea8db",
+        "tileLayouts": {
+          "legacyBase_legacySource": "without",
+          "legacyBase_newSource": "without",
+          "newBase_legacySource": "rowid",
+          "newBase_newSource": "rowid",
+          "resumeBase_legacySource": "without",
+          "resumeBase_newSource": "without"
+        }
+      },
+      "main": {
+        "builders": 2,
+        "freshResumeLegacyCases": 6,
+        "invalidKeysRejected": 12,
+        "keep": [
+          "CA",
+          "RI"
+        ],
+        "packageSHA": "b911bf09fb91dbeaa645d40a7f8c173e246abec7a1f5aef484c91ae5251cf916",
+        "patch": {
+          "tools/build_terrain.py": {
+            "line": 147,
+            "original": "129837642516dfbee6e7e0e537ab42719b780d8e416e34122deda667d8f8c56e",
+            "patched": "c457b82a1b0a0cab5e766ae2a98927011d3fcb1154d05c4ec260175b9f8fa0f4"
+          },
+          "tools/build_terrain_detail.py": {
+            "line": 165,
+            "original": "33538af3854fa5a94a7b2741f1fee0c3a59f2629c167289bc6e4ea8251f2c39b",
+            "patched": "88ec25b807285af4f670edbda1ca2c0f527463e963c0e65085f176781c5e2c40"
+          }
+        },
+        "stateMapSHA": "d91eab1108760a5a167bd405413e441f73c4b852ca9f7c4685e57dd8072ea8db",
+        "tileLayouts": {
+          "legacyBase_legacySource": "without",
+          "legacyBase_newSource": "without",
+          "newBase_legacySource": "rowid",
+          "newBase_newSource": "rowid",
+          "resumeBase_legacySource": "without",
+          "resumeBase_newSource": "without"
+        }
+      }
+    },
+    "replies": [
+      {
+        "bytes": 33411,
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Content-Length": "33411",
+          "Content-Type": "image/png"
+        },
+        "key": [
+          4,
+          2,
+          6
+        ],
+        "sha256": "5b14ed5a185b84d803b41b8fe147204f4e4672992299768e46082cdc453144e7",
+        "status": 200
+      },
+      {
+        "bytes": 68799,
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Content-Length": "68799",
+          "Content-Type": "image/png"
+        },
+        "key": [
+          7,
+          20,
+          49
+        ],
+        "sha256": "a8e9480dab924feda5619c917fc64e9156bfad779bc8226c84d376c78f010d08",
+        "status": 200
+      },
+      {
+        "bytes": 5610,
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Content-Length": "5610",
+          "Content-Type": "image/png"
+        },
+        "key": [
+          8,
+          39,
+          97
+        ],
+        "sha256": "4ae014c86d6c715c1bcdb6648fc28b6f28ac35faf9c8b6627a96ce72af99b1a9",
+        "status": 200
+      },
+      {
+        "bytes": 115143,
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Content-Length": "115143",
+          "Content-Type": "image/png"
+        },
+        "key": [
+          9,
+          86,
+          203
+        ],
+        "sha256": "99a3e994b91294f807162f2b6966685af4d054cd7ea56aeafb2dec9728d0d1ed",
+        "status": 200
+      },
+      {
+        "bytes": 81073,
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Content-Length": "81073",
+          "Content-Type": "image/png"
+        },
+        "key": [
+          10,
+          162,
+          394
+        ],
+        "sha256": "dc52f8bffa9a74cd714e66b4c386621663da327210470fd7a866b7b4db58c173",
+        "status": 200
+      },
+      {
+        "bytes": 69595,
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Content-Length": "69595",
+          "Content-Type": "image/png"
+        },
+        "key": [
+          11,
+          349,
+          816
+        ],
+        "sha256": "ad6e8d86aaf8eb514ab3427322e7deeab92718b038415aee9076de386294ebd4",
+        "status": 200
+      },
+      {
+        "bytes": 24109,
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Content-Length": "24109",
+          "Content-Type": "image/png"
+        },
+        "key": [
+          12,
+          653,
+          1582
+        ],
+        "sha256": "780c6e04584f594491f2d942c3fe1e9cb1c42ade116ef738d58c88dde403a7b7",
+        "status": 200
+      },
+      {
+        "bytes": 24109,
+        "headers": {
+          "Cache-Control": "max-age=86400",
+          "Content-Length": "24109",
+          "Content-Type": "image/png"
+        },
+        "key": [
+          12,
+          653,
+          1582
+        ],
+        "sha256": "780c6e04584f594491f2d942c3fe1e9cb1c42ade116ef738d58c88dde403a7b7",
+        "status": 200
+      },
+      {
+        "bytes": 0,
+        "headers": {
+          "Cache-Control": "max-age=3600"
+        },
+        "key": [
+          12,
+          0,
+          0
+        ],
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 204
+      },
+      {
+        "bytes": 0,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "key": [
+          13,
+          1306,
+          3164
+        ],
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 204
+      }
+    ],
+    "schema": {
+      "rowid": "CREATE TABLE tile(z INT NOT NULL, x INT NOT NULL, y INT NOT NULL, png BLOB, PRIMARY KEY(z,x,y))",
+      "source": "CREATE TABLE tile(z INT, x INT, y INT, png BLOB, PRIMARY KEY(z,x,y)) WITHOUT ROWID"
+    },
+    "sizes": {
+      "integrity": "ok",
+      "meta_equal": true,
+      "ordered_sha256": "8aa7ffa1bcba9a85576a54edf699cab09024cda96d66f6b642d6b07829657f5d",
+      "payload": 1341444392,
+      "rowid": {
+        "bytes": 1357299712,
+        "sha256": "7c56738d3ed134f44456113de2f1698518cffe76a34001ded16db87edd9bdda1"
+      },
+      "rows": 20990,
+      "source": {
+        "bytes": 1373298688,
+        "sha256": "68e6819a10ff6bd2d01bc0f113297717cb0c38af1fd2301061d549e82b3e88e7"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the producer checks on the full release pipeline, including interrupted rebuilds and mixed old and new region files.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Verify the rowid terrain change through desktop routes and build paths",
+  "updates": [
+    "T05"
+  ]
+}

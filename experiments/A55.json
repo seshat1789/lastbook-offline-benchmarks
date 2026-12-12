@@ -1,0 +1,142 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "A53"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/counts.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/tails.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/verify.json"
+    }
+  ],
+  "finding": "In Rhode Island, Delaware and New York the shortcut ruled out 1,634 packets with no requested number on the stock stress trace. Logical database traffic stayed unchanged. Median stock stress CPU rose from 625 to 641 ms and p95 from 42.7 to 46.9 ms. Centered stress CPU fell from 375 to 359 ms.",
+  "id": "A55",
+  "limits": "Thread CPU advanced in 15.625 ms steps on this host. These small differences do not establish a stable regional benefit. The US path checks a separate token layout from the German locality filter.",
+  "metrics": {
+    "counters": {
+      "centered": {
+        "origin": {
+          "calls": 28,
+          "normalizations": 6,
+          "packet_rows_emitted": 4322
+        },
+        "trial": {
+          "calls": 28,
+          "normalizations": 6,
+          "packet_rows_emitted": 4322,
+          "q_packet_number_absent": 927
+        }
+      },
+      "stock_order": {
+        "origin": {
+          "calls": 56,
+          "normalizations": 12,
+          "packet_rows_emitted": 6482
+        },
+        "trial": {
+          "calls": 56,
+          "normalizations": 12,
+          "packet_rows_emitted": 6482,
+          "q_packet_number_absent": 1634
+        }
+      }
+    },
+    "timing": {
+      "us_centered": {
+        "origin": {
+          "public_median": 6.9704,
+          "public_p95": 27.6368,
+          "r18_cpu": 453.125,
+          "stress_cpu": 375.0,
+          "stress_median": 15.6252,
+          "stress_p95": 56.5398
+        },
+        "trial": {
+          "public_median": 6.8616,
+          "public_p95": 25.0695,
+          "r18_cpu": 429.6875,
+          "stress_cpu": 359.375,
+          "stress_median": 16.3724,
+          "stress_p95": 44.2713
+        },
+        "width": {
+          "public_median": 7.0247,
+          "public_p95": 26.2385,
+          "r18_cpu": 445.3125,
+          "stress_cpu": 304.6875,
+          "stress_median": 14.3972,
+          "stress_p95": 47.538
+        }
+      },
+      "us_stock_order": {
+        "origin": {
+          "public_median": 7.2708,
+          "public_p95": 28.2029,
+          "r18_cpu": 710.9375,
+          "stress_cpu": 625.0,
+          "stress_median": 13.8524,
+          "stress_p95": 42.6685
+        },
+        "trial": {
+          "public_median": 7.5873,
+          "public_p95": 27.8947,
+          "r18_cpu": 625.0,
+          "stress_cpu": 640.625,
+          "stress_median": 13.565,
+          "stress_p95": 46.8509
+        },
+        "width": {
+          "public_median": 7.4111,
+          "public_p95": 32.804,
+          "r18_cpu": 695.3125,
+          "stress_cpu": 593.75,
+          "stress_median": 14.0469,
+          "stress_p95": 44.4636
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure packet selection costs by locality and language before reusing the German approach elsewhere.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Hold the US packet shortcut after mixed CPU results",
+  "updates": [
+    "A48",
+    "A50",
+    "A51",
+    "A52"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/audit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/earlier.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/fresh.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/limits.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/limits.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/tree.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/trial.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/build.json"
+    }
+  ],
+  "finding": "HG11 reduced the full ZG09 geometry file by 64,582,493 bytes to 1,387,886,873. Reopening restored the original index hash across 509,235 pages and 65,182,057 rows. All 962,567,969 existing geometry payload bytes stayed intact.",
+  "id": "G63",
+  "limits": "Geometry only, with 17 original index pages retained as fallbacks. This includes the smaller tree. The earlier Wasm reader and storage grouping trials use a different file format.",
+  "metrics": {
+    "build": {
+      "additional_model_bytes": 106496,
+      "all_bindings_verified": true,
+      "codec": "HG11",
+      "equal_fallback": 0,
+      "fixed": 18645504,
+      "geometry_sha256": "38c4bf46b727bb20c93f7c283bafd796f790d33f09ba5b97f460baf665bbd2ac",
+      "geometry_unchanged": 962567969,
+      "index": 406673400,
+      "larger_fallback": 17,
+      "node": "v24.22.1",
+      "output": {
+        "bytes": 1387886873,
+        "sha256": "f5ea5f345ae6b9a31d0faee3a01b930cec1882b71b0d1f0303867130681e77be"
+      },
+      "pages": 509235,
+      "pct": 4.4464,
+      "prior_index": 456439651,
+      "prior_tree": 30249712,
+      "representation_fallback": 0,
+      "restored_ix03_sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03",
+      "rows": 65182057,
+      "saved": 64582493,
+      "seconds": 119.459,
+      "source": {
+        "bytes": 1452469366,
+        "sha256": "d335e112178856c9e11fb253efa4e31669fcf5490ab41d67db1f5398eb1eefe5"
+      },
+      "train_pages": 1210,
+      "tree": 15326974,
+      "tree_exact": true
+    },
+    "reopen": {
+      "all_bindings_verified": true,
+      "geometry": "38c4bf46b727bb20c93f7c283bafd796f790d33f09ba5b97f460baf665bbd2ac",
+      "hg11": "f5ea5f345ae6b9a31d0faee3a01b930cec1882b71b0d1f0303867130681e77be",
+      "ix03": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03",
+      "node": "v24.22.1",
+      "original_index_pages": 17,
+      "pages": 509235,
+      "rows": 65182057
+    },
+    "trial": {
+      "checked": 2402,
+      "original": 2151668,
+      "rows": 307433,
+      "train": 1210,
+      "variants": {
+        "joint": {
+          "expanded": 0,
+          "largest": 1127,
+          "mismatches": 0,
+          "pct": 11.067,
+          "saved": 238122,
+          "total": 1913546
+        },
+        "simple": {
+          "expanded": 0,
+          "largest": 1139,
+          "mismatches": 0,
+          "pct": 9.535,
+          "saved": 205167,
+          "total": 1946501
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure native decoding and actual startup before integrating a smaller spatial index.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Compress German spatial leaves and the tree without changing geometry",
+  "updates": [
+    "G42",
+    "G52"
+  ]
+}

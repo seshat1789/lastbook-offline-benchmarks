@@ -1,0 +1,81 @@
+{
+  "area": "Map rendering",
+  "confidence": "conditional",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/media/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/media/mobile-map.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/media/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/media/replay.py"
+    }
+  ],
+  "finding": "In a fixed Rhode Island window, modeled array storage fell 24.77 → 8.44 MB across 190 nonempty buckets. The Swift changes await a native run.",
+  "id": "P01",
+  "limits": "A portable model uses real ring counts and assumed Swift element sizes. No allocator overhead, physical app memory, archive reduction or pan time was measured.",
+  "metrics": {
+    "all_records": {
+      "baseline_element_bytes": 101430720,
+      "baseline_nonempty_arrays": 749801,
+      "buckets": 1999,
+      "packed_element_bytes": 34331304,
+      "packed_nonempty_arrays": 3998,
+      "points": 4096014,
+      "reduction_percent": 66.153,
+      "rings": 747802,
+      "wide_rings": 0
+    },
+    "densest_by_ring_count": {
+      "baseline_element_bytes": 42868864,
+      "baseline_nonempty_arrays": 326256,
+      "buckets": 192,
+      "packed_element_bytes": 14629984,
+      "packed_nonempty_arrays": 384,
+      "points": 1701112,
+      "reduction_percent": 65.873,
+      "rings": 326064,
+      "wide_rings": 0
+    },
+    "fixed_window_nonempty": {
+      "baseline_element_bytes": 24766608,
+      "baseline_nonempty_arrays": 187494,
+      "buckets": 190,
+      "packed_element_bytes": 8439300,
+      "packed_nonempty_arrays": 380,
+      "points": 986001,
+      "reduction_percent": 65.925,
+      "rings": 187304,
+      "wide_rings": 0
+    },
+    "projected": {
+      "features": 49784,
+      "layers_sha256": "288b1900e2f69361d84c58aa006f89b705817bd30cfcf86bdd27c2f108f92bf5",
+      "passed_bounds": 49784,
+      "tested_bounds": 675164,
+      "tiles": 71
+    }
+  },
+  "needs": "",
+  "next_test": "Build in Xcode and measure cache memory, draw equivalence and cold pans on a device.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Pool iPad building coordinates",
+  "updates": []
+}

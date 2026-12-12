@@ -1,0 +1,182 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/fixtures/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/fixtures/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/fixtures/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/fixtures/windows-fixtures.patch"
+    }
+  ],
+  "finding": "Pristine #610 reported 23 errors in 19 of 20 selected tests. Closing fixture writers and releasing cached readers let all 20 pass. Closing only the indexed water writer was enough to let the original water ranking test finish.",
+  "id": "I10",
+  "limits": "Focused Windows checks. Three test files only. The new fixture patch incorporates the earlier fixture changes and must be applied to pristine #610. The production launch patch remains independent.",
+  "metrics": {
+    "control": {
+      "errors": [
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_r8_water_cap_uses_score_then_content (indexed=True)",
+          "sharing violation while unlinking indexed water fixture"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_r8_water_cap_uses_score_then_content",
+          "table resource already exists"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_r8_water_cap_uses_score_then_content",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_worker_queries_release_sqlite_handles_before_removal",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_worker_queries_release_sqlite_handles_before_removal",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_connections_are_readonly_cached_per_thread_and_invalidated",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_union_and_raster_fallback",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_server_unions_features_and_pois_before_clustering",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_resources_are_unioned_before_counts",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_buildings_merge_records_not_whole_buckets",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_server_rasters_and_info_include_nonactive_sets",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_addresses_search_every_unit_and_shared_indexes",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_bad_building_record_is_rejected",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_raster_prefers_covering_box_then_falls_back",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_replaced_database_reopens_and_changes_tile_version",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_replaced_database_reopens_and_changes_tile_version",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_independent_low_zoom_bases_survive_colliding_ids",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_poi_content_dedupes_overlap_without_colliding_rowids",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_shared_root_atlas_is_visible_beside_namespaced_maps",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_map_sets.MapSetsTest.test_shared_atlas_survives_namespaced_map_removal",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_address_search.GermanAddressSearchTests.test_app_route_falls_back_to_places_for_route_66",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_address_search.GermanAddressSearchTests.test_notfalltreffpunkt_spelling_variants_find_the_same_places",
+          "sharing violation"
+        ],
+        [
+          "app.tests.test_multi_map.ServerPinsMapSwitchTest.test_pins_dedupe_after_switching_maps",
+          "sharing violation"
+        ]
+      ],
+      "failures": 0,
+      "ran": 20
+    },
+    "patch_sha256": "c0f3b95ebc949f9e52fe2670cd3769c19994d73269cf5314f1956ef2124d32b1",
+    "patched": {
+      "errors": [],
+      "failures": 0,
+      "ran": 20
+    },
+    "patched_files": {
+      "app/tests/test_address_search.py": "cd3cd7fab77781a6a09de5cb1acac4fb122b35c0b891ecdfb121a5bd50888a9b",
+      "app/tests/test_map_sets.py": "4cbaae5c9a2248030519c89be4c49797d9ffc9f0dd0cc18a28eee167e9c3d9ef",
+      "app/tests/test_multi_map.py": "e22349af2ac3bacddca4d7d0a1ea55245ddf3dd538e6fadb0846a23020df4cee"
+    },
+    "python": "3.12.14",
+    "same_checks_and_test_names": true,
+    "selected": [
+      "app.tests.test_map_sets.MapSetsTest.test_r8_water_cap_uses_score_then_content",
+      "app.tests.test_map_sets.MapSetsTest.test_update_releases_only_the_updated_maps_sqlite_files",
+      "app.tests.test_map_sets.MapSetsTest.test_worker_queries_release_sqlite_handles_before_removal",
+      "app.tests.test_map_sets.MapSetsTest.test_connections_are_readonly_cached_per_thread_and_invalidated",
+      "app.tests.test_map_sets.MapSetsTest.test_union_and_raster_fallback",
+      "app.tests.test_map_sets.MapSetsTest.test_server_unions_features_and_pois_before_clustering",
+      "app.tests.test_map_sets.MapSetsTest.test_resources_are_unioned_before_counts",
+      "app.tests.test_map_sets.MapSetsTest.test_buildings_merge_records_not_whole_buckets",
+      "app.tests.test_map_sets.MapSetsTest.test_server_rasters_and_info_include_nonactive_sets",
+      "app.tests.test_map_sets.MapSetsTest.test_addresses_search_every_unit_and_shared_indexes",
+      "app.tests.test_map_sets.MapSetsTest.test_bad_building_record_is_rejected",
+      "app.tests.test_map_sets.MapSetsTest.test_raster_prefers_covering_box_then_falls_back",
+      "app.tests.test_map_sets.MapSetsTest.test_replaced_database_reopens_and_changes_tile_version",
+      "app.tests.test_map_sets.MapSetsTest.test_independent_low_zoom_bases_survive_colliding_ids",
+      "app.tests.test_map_sets.MapSetsTest.test_poi_content_dedupes_overlap_without_colliding_rowids",
+      "app.tests.test_map_sets.MapSetsTest.test_shared_root_atlas_is_visible_beside_namespaced_maps",
+      "app.tests.test_map_sets.MapSetsTest.test_shared_atlas_survives_namespaced_map_removal",
+      "app.tests.test_address_search.GermanAddressSearchTests.test_app_route_falls_back_to_places_for_route_66",
+      "app.tests.test_address_search.GermanAddressSearchTests.test_notfalltreffpunkt_spelling_variants_find_the_same_places",
+      "app.tests.test_multi_map.ServerPinsMapSwitchTest.test_pins_dedupe_after_switching_maps"
+    ],
+    "source_commit": "e245f2a975299e3ef148b315101c286a9f52174c",
+    "sqlite": "3.53.1",
+    "water_writer_only": {
+      "errors": [],
+      "failures": 0,
+      "ran": 1
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the complete contributor command on the same base with this fixture cleanup in place.",
+  "replaces": [],
+  "round": "L",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Close SQLite handles in three Windows test modules",
+  "updates": [
+    "I05",
+    "I09",
+    "R19"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G44"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/projected.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/draw.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/emit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/web.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/tile.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/sources.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/sessions.json.gz"
+    }
+  ],
+  "finding": "Across six complete views, RG04 and ZG09 returned the same 93,238 ordered rows and 11,897,930 projected JSON bytes. All 1,599,905 recorded canvas operations and 4,869 labels matched on 105 tiles.",
+  "id": "P06",
+  "limits": "Isolated server projection and JavaScript drawing with a recording canvas. Overlay data was disabled. Browser pixels and final label collision placement need independent checks.",
+  "metrics": {
+    "draw": {
+      "commands": 1599905,
+      "drawSHA256": "e45a7efb6bd0ff75c2e0078873cf3d9085be7e0a9c8ec2f354f65360be4f07e3",
+      "labels": 4869,
+      "tiles": 105
+    },
+    "jsonBytes": 11897930,
+    "rows": 93238,
+    "serverSHA256": "e105ac5e8dc79391a44e2aa794cb8c2f873fffa0700cf9088ac2d4f1e4e633f7",
+    "tiles": 105,
+    "views": {
+      "1": 8,
+      "34": 20,
+      "37": 25,
+      "4": 8,
+      "67": 20,
+      "70": 24
+    }
+  },
+  "needs": "",
+  "next_test": "Compare visible output and labels in a real browser through zoom and pan with overlays enabled.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Replay projection and drawing through Lastbook code",
+  "updates": []
+}

@@ -1,0 +1,83 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T48"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/zip64.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/README.md"
+    }
+  ],
+  "finding": "Small physical multi-member and forced ZIP64 files each returned 129 expected hits and one miss. A virtual member containing 4 GiB plus 97 bytes allowed a high-offset read. Another virtual archive placed the terrain header beyond 4 GiB. Ten unsupported or inconsistent fixtures were rejected.",
+  "id": "T49",
+  "limits": "The large streams were virtual. The checks exercised selected offsets and CRC controls. They do not prove complete extraction on a device with a large real state archive.",
+  "metrics": {
+    "fixture_bytes": 55590,
+    "physical": {
+      "forced64.zip": {
+        "bytes": 10393,
+        "hits": 129,
+        "member_offset": 69,
+        "misses": 1,
+        "sha256": "a3163223d7e28be7bc837e3acf3d4bfa0bef66d2d57a465e8c1986b951acca82",
+        "zip_crc_passed": true
+      },
+      "multiple.zip": {
+        "bytes": 10488,
+        "hits": 129,
+        "member_offset": 108,
+        "misses": 1,
+        "sha256": "1555edc52affa814111d22124b03d7c96bc559f01caaaf2910c821effccd14ce",
+        "zip_crc_passed": true
+      }
+    },
+    "rejected": [
+      "compressed",
+      "duplicate",
+      "truncated",
+      "local method",
+      "local CRC",
+      "local size",
+      "local name",
+      "LT43 magic",
+      "payload CRC",
+      "wrong ZIP64 length"
+    ],
+    "virtual": {
+      "crc_combination_controls": 5,
+      "full_virtual_stream_read": false,
+      "large_payload": {
+        "high_bytes": 97,
+        "high_read": 4295017604,
+        "largest_read": 1048576,
+        "member_offset": 62,
+        "virtual_archive": 4295017885,
+        "virtual_payload": 4294967393
+      },
+      "late_member": {
+        "high_read": 4294977419,
+        "hits": 129,
+        "largest_read": 768,
+        "member_offset": 4294967415,
+        "virtual_archive": 4294977813
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an actual large archive and the target installation filesystem. Check archive and member integrity before activation.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Test ZIP64 member offsets independently from the raw terrain index",
+  "updates": [
+    "T43"
+  ]
+}

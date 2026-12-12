@@ -1,0 +1,154 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G159"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/features.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/ground.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/exact.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/exact.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/restarts.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/report.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/derive.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/routes.json"
+    }
+  ],
+  "finding": "The rebuilt pair passed 18 database checks and reproduced 4,836,637 geometry rows and 953,729 addresses. All 832 paired searches matched order. Of 568 handler responses, 530 matched directly and 38 terrain responses had equal pixels in different PNG encodings. The earlier stock encoder restored byte equality on all 568.",
+  "id": "G162",
+  "limits": "This uses experimental providers in a desktop route harness. These calls do not exercise a shipped installation or browser. The matching terrain encoder costs CPU. Coverage of water and terrain can include the common layer more than once.",
+  "metrics": {
+    "baseline": {
+      "direct": 1285756,
+      "expanded": 7483986,
+      "missing": 2,
+      "requests": 40,
+      "rgb_level1": 2873330,
+      "rows_171": 38,
+      "stock": 1825853
+    },
+    "coverage": {
+      "address_queries": 128,
+      "address_rows": 953729,
+      "binary64_axes": 1907458,
+      "feature_pages": 37788,
+      "feature_rows": 4836637,
+      "handler_identical": 530,
+      "handler_requests": 568,
+      "importance_sql": 328,
+      "linked_targets": 32,
+      "number_boundary_tests": 43,
+      "ordered_features": 42085,
+      "pair_route_payload_bytes": 26328934,
+      "place_queries": 18,
+      "poi_queries": 896,
+      "poi_rows": 7420,
+      "release_controls": 102,
+      "restart_controls": 12,
+      "restart_requests": 32,
+      "restarts": 7,
+      "sqlite_integrity": 18,
+      "terrain_pixels": 267845632,
+      "terrain_reencoded": 38,
+      "tile_queries": 352,
+      "two_state_searches": 832,
+      "unmodified_engine_matches": 128,
+      "water_features": 313334,
+      "zip_members": 27
+    },
+    "stock_encoder": {
+      "bytes": 20670801,
+      "encoder": {
+        "bytes": 6465,
+        "sha256": "3c309742a2acf69067fe005f1ba3380bd3d20f02ac21e0d56243d5bb9a33712f"
+      },
+      "requests": 568,
+      "states": {
+        "de": {
+          "bytes": 9683008,
+          "ordered_response_sha256": "321c58ddaaaa8bfafa549c519398399ee4629fc8a235700b202bb6df3f09f418",
+          "requests": 284,
+          "terrain": {
+            "experimental_payload_bytes": 831052,
+            "identical_wire_payloads_and_selected_headers": 20,
+            "original_payload_bytes": 831052,
+            "requests": 20,
+            "status_200": 19,
+            "status_204": 1
+          }
+        },
+        "ri": {
+          "bytes": 10987793,
+          "ordered_response_sha256": "3d6265592251376ed960744cd3d9ea4ad64381299b5c2e4bec8095d3acce4c02",
+          "requests": 284,
+          "terrain": {
+            "experimental_payload_bytes": 994801,
+            "identical_wire_payloads_and_selected_headers": 20,
+            "original_payload_bytes": 994801,
+            "requests": 20,
+            "status_200": 19,
+            "status_204": 1
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check an actual renderer with the same camera positions and price exact encoding versus the alternate PNGs.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Replay both states and distinguish terrain pixels from PNG bytes",
+  "updates": [
+    "G87",
+    "G144",
+    "T18",
+    "T19"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "S31"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/active.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/entry-carry.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/entry-ready.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/entry.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/planning.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/snapshot.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/tests.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/defer-maps.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/ready-maps.patch"
+    }
+  ],
+  "finding": "During a two-map refresh on #610, five of six individual read failures let Setup report success with missing maps, empty payloads or the wrong active choice. Persistent truncation also dropped both maps from the new list. With one validated snapshot the fault stopped the switch. Retry after repair restored the expected maps and twelve healthy controls matched.",
+  "id": "S32",
+  "limits": "This affects which maps open after a switch. The prior library remained intact. The proposal requires snapshot.patch plus the entry change matching the Setup base. Use entry-ready.patch with S31. The historical S30 entry is a comparison only.",
+  "metrics": {
+    "candidate": {
+      "io": {
+        "old_preserved": true,
+        "restart_retry": "correct",
+        "stopped_before_switch": true
+      },
+      "json": {
+        "old_preserved": true,
+        "restart_retry": "correct",
+        "stopped_before_switch": true
+      },
+      "persistent": {
+        "old_preserved": true,
+        "restart_retry": "correct",
+        "stopped_before_switch": true
+      },
+      "schema": {
+        "old_preserved": true,
+        "restart_retry": "correct",
+        "stopped_before_switch": true
+      }
+    },
+    "checks": {
+      "after": {
+        "test_map_copy_uses_one_validated_list": "passed",
+        "test_refreshing_a_base_pack_does_not_copy_its_us_map_as_a_separate_one": "passed",
+        "test_upgrade_stops_on_a_damaged_map_list_and_can_retry": "passed"
+      },
+      "before": {
+        "test_map_copy_uses_one_validated_list": "reproduced",
+        "test_refreshing_a_base_pack_does_not_copy_its_us_map_as_a_separate_one": "passed",
+        "test_upgrade_stops_on_a_damaged_map_list_and_can_retry": "reproduced"
+      }
+    },
+    "control": {
+      "io": [
+        "missing DE, missing RI, missing base, active base",
+        "stopped",
+        "missing DE, missing RI, active base",
+        "empty DE",
+        "empty RI",
+        "active base"
+      ],
+      "json": [
+        "missing DE, missing RI, missing base, active base",
+        "stopped",
+        "missing DE, missing RI, active base",
+        "empty DE",
+        "empty RI",
+        "active base"
+      ],
+      "persistent": "missing DE, missing RI, missing base, active base",
+      "schema": [
+        "missing DE, missing RI, missing base, active base",
+        "stopped",
+        "missing DE, missing RI, active base",
+        "empty DE",
+        "empty RI",
+        "active base"
+      ]
+    },
+    "healthy": {
+      "active_base": {
+        "active": "base",
+        "reads_after": 1,
+        "reads_before": 6,
+        "registered": [
+          "DE",
+          "RI",
+          "base"
+        ]
+      },
+      "base_only": {
+        "active": "base",
+        "reads_after": 1,
+        "reads_before": 4,
+        "registered": [
+          "base"
+        ]
+      },
+      "empty": {
+        "active": "base",
+        "reads_after": 1,
+        "reads_before": 1,
+        "registered": []
+      },
+      "empty_registry": {
+        "active": "base",
+        "reads_after": 1,
+        "reads_before": 1,
+        "registered": []
+      },
+      "flat": {
+        "active": "NY",
+        "reads_after": 1,
+        "reads_before": 6,
+        "registered": [
+          "NY",
+          "RI",
+          "base"
+        ]
+      },
+      "legacy": {
+        "active": "NY",
+        "reads_after": 1,
+        "reads_before": 5,
+        "registered": [
+          "NY",
+          "base"
+        ]
+      },
+      "legacy_base": {
+        "active": "base",
+        "reads_after": 1,
+        "reads_before": 1,
+        "registered": []
+      },
+      "no_active": {
+        "active": "base",
+        "reads_after": 1,
+        "reads_before": 6,
+        "registered": [
+          "DE",
+          "RI",
+          "base"
+        ]
+      },
+      "one": {
+        "active": "RI",
+        "reads_after": 1,
+        "reads_before": 5,
+        "registered": [
+          "RI",
+          "base"
+        ]
+      },
+      "root": {
+        "active": "DE",
+        "reads_after": 1,
+        "reads_before": 6,
+        "registered": [
+          "DE",
+          "RI",
+          "base"
+        ]
+      },
+      "same_name": {
+        "active": "DE",
+        "reads_after": 1,
+        "reads_before": 5,
+        "registered": [
+          "DE",
+          "RI"
+        ]
+      },
+      "two": {
+        "active": "DE",
+        "reads_after": 1,
+        "reads_before": 6,
+        "registered": [
+          "DE",
+          "RI",
+          "base"
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a full regional upgrade and interrupt the payload copy after the list is read. Keep validation of staged geometry separate.",
+  "replaces": [],
+  "round": "R",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Stop a library switch when Setup cannot read the installed map list",
+  "updates": [
+    "S25",
+    "S26",
+    "R16"
+  ]
+}

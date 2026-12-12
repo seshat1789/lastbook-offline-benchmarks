@@ -1,0 +1,260 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/refresh/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/refresh/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/refresh/search-refresh.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/refresh/check_refresh.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/search-excerpts.patch"
+    }
+  ],
+  "finding": "An open app kept excluded videos and stale hits after a rebuild. The refresh patch fixed both with or without Q01. Warm median changed 0.422 → 0.535 ms on stock.",
+  "id": "Q03",
+  "limits": "Three invented records through the Windows bridge. Ordinary updates and a live SQLite journal were exercised. Same-metadata in-place changes can evade the check.",
+  "metrics": {
+    "excerpts": {
+      "repeat_bridge_median_ms": 0.447,
+      "repeat_count": 32,
+      "responses": {
+        "added_after_rebuild": [],
+        "after_commit": [],
+        "after_wal": [],
+        "before_commit": [],
+        "before_exclusion": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "before_rebuild": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "before_wal": [],
+        "excluded_now": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "gone_after_rebuild": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "missing_before_rebuild": [],
+        "restored": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "same_timestamp_new_title": [],
+        "warm": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ]
+      },
+      "stock_video_tests_passed": 6
+    },
+    "excerpts_refresh": {
+      "repeat_bridge_median_ms": 0.7273,
+      "repeat_count": 32,
+      "responses": {
+        "added_after_rebuild": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "after_commit": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "after_wal": [
+          [
+            "manual",
+            "Garden tour"
+          ]
+        ],
+        "before_commit": [],
+        "before_exclusion": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "before_rebuild": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "before_wal": [],
+        "excluded_now": [],
+        "gone_after_rebuild": [],
+        "missing_before_rebuild": [],
+        "restored": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "same_timestamp_new_title": [
+          [
+            "manual",
+            "Garden tour"
+          ]
+        ],
+        "warm": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ]
+      },
+      "stock_video_tests_passed": 6
+    },
+    "refresh": {
+      "repeat_bridge_median_ms": 0.535,
+      "repeat_count": 32,
+      "responses": {
+        "added_after_rebuild": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "after_commit": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "after_wal": [
+          [
+            "manual",
+            "Garden tour"
+          ]
+        ],
+        "before_commit": [],
+        "before_exclusion": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "before_rebuild": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "before_wal": [],
+        "excluded_now": [],
+        "gone_after_rebuild": [],
+        "missing_before_rebuild": [],
+        "restored": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "same_timestamp_new_title": [
+          [
+            "manual",
+            "Garden tour"
+          ]
+        ],
+        "warm": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ]
+      },
+      "stock_video_tests_passed": 6
+    },
+    "stock": {
+      "repeat_bridge_median_ms": 0.4216,
+      "repeat_count": 32,
+      "responses": {
+        "added_after_rebuild": [],
+        "after_commit": [],
+        "after_wal": [],
+        "before_commit": [],
+        "before_exclusion": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "before_rebuild": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "before_wal": [],
+        "excluded_now": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "gone_after_rebuild": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ],
+        "missing_before_rebuild": [],
+        "restored": [
+          [
+            "video",
+            "Garden film"
+          ]
+        ],
+        "same_timestamp_new_title": [],
+        "warm": [
+          [
+            "manual",
+            "Garden book"
+          ]
+        ]
+      },
+      "stock_video_tests_passed": 6
+    }
+  },
+  "needs": "Independent stock patch. The four-way replay uses the Q01 patch too.",
+  "next_test": "Test simultaneous library updates and UI caching. Keep Q02 out of this combination.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Refresh cached search responses"
+}

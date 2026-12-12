@@ -1,0 +1,119 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A37",
+    "A38"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/directory.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/width.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/fast.py"
+    }
+  ],
+  "finding": "Ordered address responses matched the earlier reader in 2,421 public cases across Germany and three US states. The checks included 1,032 ordinary and 141 centered German searches, plus 624 US searches under each policy. Another 240 limit cases and 168 stress cases agreed.",
+  "id": "A39",
+  "limits": "The comparison uses the R14 research reader. These are replay counts, including overlapping queries under different policies. Centered German median time rose despite lower bytes. No general speed guarantee.",
+  "metrics": {
+    "counts": {
+      "limits": 240,
+      "public": 2421,
+      "stress": 168
+    },
+    "timings": {
+      "de_centered": {
+        "r14": {
+          "max_ms": 158.614,
+          "median_ms": 3.214,
+          "n": 141,
+          "p95_ms": 26.7201,
+          "total_ms": 1109.29
+        },
+        "width": {
+          "max_ms": 172.748,
+          "median_ms": 3.3429,
+          "n": 141,
+          "p95_ms": 22.6775,
+          "total_ms": 1090.74
+        }
+      },
+      "de_stock_order": {
+        "r14": {
+          "max_ms": 69.122,
+          "median_ms": 2.4497,
+          "n": 1032,
+          "p95_ms": 15.8752,
+          "total_ms": 4637.49
+        },
+        "width": {
+          "max_ms": 84.445,
+          "median_ms": 2.3726,
+          "n": 1032,
+          "p95_ms": 15.3924,
+          "total_ms": 4377.98
+        }
+      },
+      "us_centered": {
+        "r14": {
+          "max_ms": 123.626,
+          "median_ms": 6.0703,
+          "n": 624,
+          "p95_ms": 42.9994,
+          "total_ms": 7134.37
+        },
+        "width": {
+          "max_ms": 80.49,
+          "median_ms": 5.8556,
+          "n": 624,
+          "p95_ms": 31.8075,
+          "total_ms": 6070.1
+        }
+      },
+      "us_stock_order": {
+        "r14": {
+          "max_ms": 154.59,
+          "median_ms": 6.3285,
+          "n": 624,
+          "p95_ms": 43.9608,
+          "total_ms": 7794.14
+        },
+        "width": {
+          "max_ms": 90.996,
+          "median_ms": 5.8891,
+          "n": 624,
+          "p95_ms": 42.2437,
+          "total_ms": 6843.65
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise the three-value direct center case from A36 and repeat on dense streets with ties and missing house numbers.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Check ordering and tie policies after narrowing the directory",
+  "updates": [
+    "A33",
+    "A34",
+    "A35"
+  ]
+}

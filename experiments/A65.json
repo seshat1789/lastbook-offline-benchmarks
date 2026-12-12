@@ -1,0 +1,206 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A64"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/find.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/desktop-main.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/desktop-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/diagnostic.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/README.md"
+    }
+  ],
+  "finding": "All 600 ordered searches per policy matched between source and compact readers on each snapshot. Under each policy, 56 desktop bridge comparisons agreed too. Results were nonempty in 244 cases on stock, 372 with the complete-name rule and 500 with the avenue alias extension. Previously nonempty answers stayed unchanged. All 618 additional diagnostic comparisons agreed.",
+  "id": "A65",
+  "limits": "The unmodified reader alone returned no hits on the compact file. Of 256 newly nonempty queries, the sampled point appeared in 237 on main and 238 on staging. Raising the result limit to 256 recovered every sampled point. An ambiguous spelling or matching label does not prove a destination. These probes are deliberately targeted.",
+  "metrics": {
+    "census": {
+      "avenue": 1049,
+      "both_spellings_same_postal_key": 0,
+      "eligible": 36224,
+      "rows": 41641
+    },
+    "coverage": {
+      "main": {
+        "a56": {
+          "bridge": {
+            "changes_vs_previous": 8,
+            "changes_vs_stock": 8,
+            "from_empty": 8,
+            "matches": 56,
+            "nonempty": 31,
+            "previously_nonempty_changed": 0,
+            "requests": 112
+          },
+          "direct": {
+            "answered": 600,
+            "attempts": 600,
+            "first_changed": 128,
+            "hits": 1218,
+            "layout_first_changed": 0,
+            "layout_mismatches": 0,
+            "net_from_stock": 128,
+            "nonempty": 372,
+            "parser_changed": 128,
+            "previously_nonempty_changed": 0,
+            "recovered": 128,
+            "target_first": 105,
+            "target_present": 117
+          }
+        },
+        "a63": {
+          "bridge": {
+            "changes_vs_previous": 8,
+            "changes_vs_stock": 16,
+            "from_empty": 8,
+            "matches": 56,
+            "nonempty": 39,
+            "previously_nonempty_changed": 0,
+            "requests": 112
+          },
+          "direct": {
+            "answered": 600,
+            "attempts": 600,
+            "first_changed": 128,
+            "hits": 1478,
+            "layout_first_changed": 0,
+            "layout_mismatches": 0,
+            "net_from_stock": 256,
+            "nonempty": 500,
+            "parser_changed": 128,
+            "previously_nonempty_changed": 0,
+            "recovered": 128,
+            "target_first": 209,
+            "target_present": 237
+          }
+        },
+        "stock": {
+          "bridge": {
+            "matches": 56,
+            "nonempty": 23,
+            "plain_reader_on_compact_nonempty": 0,
+            "requests": 168
+          },
+          "direct": {
+            "answered": 600,
+            "attempts": 600,
+            "hits": 942,
+            "layout_first_changed": 0,
+            "layout_mismatches": 0,
+            "nonempty": 244,
+            "target_first": 0,
+            "target_present": 0
+          }
+        }
+      },
+      "staging": {
+        "a56": {
+          "bridge": {
+            "changes_vs_previous": 8,
+            "changes_vs_stock": 8,
+            "from_empty": 8,
+            "matches": 56,
+            "nonempty": 31,
+            "previously_nonempty_changed": 0,
+            "requests": 112
+          },
+          "direct": {
+            "answered": 600,
+            "attempts": 600,
+            "first_changed": 128,
+            "hits": 1218,
+            "layout_first_changed": 0,
+            "layout_mismatches": 0,
+            "net_from_stock": 128,
+            "nonempty": 372,
+            "parser_changed": 128,
+            "previously_nonempty_changed": 0,
+            "recovered": 128,
+            "target_first": 109,
+            "target_present": 120
+          }
+        },
+        "a63": {
+          "bridge": {
+            "changes_vs_previous": 8,
+            "changes_vs_stock": 16,
+            "from_empty": 8,
+            "matches": 56,
+            "nonempty": 39,
+            "previously_nonempty_changed": 0,
+            "requests": 112
+          },
+          "direct": {
+            "answered": 600,
+            "attempts": 600,
+            "first_changed": 128,
+            "hits": 1478,
+            "layout_first_changed": 0,
+            "layout_mismatches": 0,
+            "net_from_stock": 256,
+            "nonempty": 500,
+            "parser_changed": 128,
+            "previously_nonempty_changed": 0,
+            "recovered": 128,
+            "target_first": 221,
+            "target_present": 238
+          }
+        },
+        "stock": {
+          "bridge": {
+            "matches": 56,
+            "nonempty": 23,
+            "plain_reader_on_compact_nonempty": 0,
+            "requests": 168
+          },
+          "direct": {
+            "answered": 600,
+            "attempts": 600,
+            "hits": 942,
+            "layout_first_changed": 0,
+            "layout_mismatches": 0,
+            "nonempty": 244,
+            "target_first": 0,
+            "target_present": 0
+          }
+        }
+      }
+    },
+    "ordinary": 296,
+    "targeted": 304
+  },
+  "needs": "",
+  "next_test": "Exercise complete California maps and mixed state results with stale and missing indexes. Measure device resources separately.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Separate search policy from address compression on California data",
+  "updates": [
+    "A56",
+    "A58",
+    "A61",
+    "A63"
+  ]
+}

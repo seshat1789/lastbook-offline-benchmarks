@@ -1,0 +1,183 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/bench-repeat.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/bench.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/browser-repeat.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/browser.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/common.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/portable.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/summary-repeat.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/summary.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/terrain.c"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/transport.json"
+    }
+  ],
+  "finding": "A 3,267-byte WebAssembly build reproduced all 156,434,432 values across 2,387 keys. Median indexed lookup fell from 3.91 to 2.56 ms and from 3.67 to 2.39 ms in separate runs against JavaScript. LBT2 retained a roughly 2.7-fold median advantage. The decoder uses 640 KiB of linear memory plus a separate integer grid per successful tile.",
+  "id": "T34",
+  "limits": "Storage savings belong to T21. The reader adds code and allocations. The archive carries C source and build instructions. The two desktop Node runs do not establish native or phone performance.",
+  "metrics": {
+    "decoder": {
+      "generated": 48,
+      "reader_controls": 9,
+      "rejected_pairs": 339,
+      "scratch": 655360,
+      "wasm_bytes": 3267,
+      "wasm_sha256": "020b5c148e81bcd27c47e16d6b0f36800be6d658021e7abdd0924dbb59119e7b"
+    },
+    "node": [
+      {
+        "lbt2": {
+          "calls": 1728,
+          "cpu_ms": 1783,
+          "mean_ms": 1.2239,
+          "median_ms": 0.9485,
+          "p95_ms": 3.0909
+        },
+        "t21": {
+          "calls": 1728,
+          "cpu_ms": 5562,
+          "mean_ms": 3.8473,
+          "median_ms": 3.9125,
+          "p95_ms": 7.5188
+        },
+        "wasm": {
+          "calls": 1728,
+          "cpu_ms": 3920,
+          "mean_ms": 2.6015,
+          "median_ms": 2.5576,
+          "p95_ms": 5.4497
+        },
+        "wasm_change_percent": {
+          "lbt2": {
+            "cpu_ms": 119.85,
+            "mean_ms": 112.56,
+            "median_ms": 169.65,
+            "p95_ms": 76.31
+          },
+          "t21": {
+            "cpu_ms": -29.52,
+            "mean_ms": -32.38,
+            "median_ms": -34.63,
+            "p95_ms": -27.52
+          }
+        }
+      },
+      {
+        "lbt2": {
+          "calls": 1728,
+          "cpu_ms": 1545,
+          "mean_ms": 1.0134,
+          "median_ms": 0.8862,
+          "p95_ms": 2.0322
+        },
+        "t21": {
+          "calls": 1728,
+          "cpu_ms": 5357,
+          "mean_ms": 3.5155,
+          "median_ms": 3.6702,
+          "p95_ms": 6.591
+        },
+        "wasm": {
+          "calls": 1728,
+          "cpu_ms": 3534,
+          "mean_ms": 2.2297,
+          "median_ms": 2.3919,
+          "p95_ms": 4.2763
+        },
+        "wasm_change_percent": {
+          "lbt2": {
+            "cpu_ms": 128.74,
+            "mean_ms": 120.02,
+            "median_ms": 169.91,
+            "p95_ms": 110.43
+          },
+          "t21": {
+            "cpu_ms": -34.03,
+            "mean_ms": -36.58,
+            "median_ms": -34.83,
+            "p95_ms": -35.12
+          }
+        }
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Measure mixed-format startup, fallback and sustained decoding on low-end hardware using the exact candidate bytes.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Decode unchanged indexed T21 terrain using WebAssembly",
+  "updates": [
+    "T21"
+  ]
+}

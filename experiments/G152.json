@@ -1,0 +1,351 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G146",
+    "G147",
+    "G148"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/extra.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/extra-summary.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/extra-trials.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/batch.js"
+    }
+  ],
+  "finding": "A second matched trial kept short pans independent. Requesting the rest immediately after the first tile used 347,847 geometry bytes, versus 490,468 individually and 471,942 with chunks of four. Saved-view first paint was 536, 543 and 607 ms respectively. Individual requests still finished first at 883 ms versus 914 and 899.",
+  "id": "G152",
+  "limits": "These are separate three-pass medians. The small first-paint gap is insufficient to claim a reliable latency improvement. No battery or device result.",
+  "metrics": {
+    "busy": [
+      47.1,
+      56.1,
+      59.3,
+      40.7,
+      74,
+      60.9,
+      88.2,
+      95.3,
+      55.9
+    ],
+    "legend": {
+      "group": "Chunks of four",
+      "single": "Immediate",
+      "tile": "Individual"
+    },
+    "modes": {
+      "group": {
+        "byView": {
+          "east": {
+            "bytes": 37100,
+            "complete": 133.2,
+            "completeFromReady": 124.2,
+            "envelope": 408,
+            "first": 98.3,
+            "firstFromReady": 89.3,
+            "reads": 8,
+            "requests": 3,
+            "tiles": 3,
+            "urls": 438
+          },
+          "saved": {
+            "bytes": 379544,
+            "complete": 899.3,
+            "completeFromReady": 508.1,
+            "envelope": 688,
+            "first": 606.8,
+            "firstFromReady": 215.6,
+            "reads": 48,
+            "requests": 4,
+            "tiles": 12,
+            "urls": 704
+          },
+          "west": {
+            "bytes": 20759,
+            "complete": 93.4,
+            "completeFromReady": 87.6,
+            "envelope": 408,
+            "first": 61.2,
+            "firstFromReady": 54.4,
+            "reads": 4,
+            "requests": 3,
+            "tiles": 3,
+            "urls": 438
+          },
+          "zoom": {
+            "bytes": 34539,
+            "complete": 158.8,
+            "completeFromReady": 151.1,
+            "envelope": 688,
+            "first": 64.2,
+            "firstFromReady": 56.3,
+            "reads": 12,
+            "requests": 4,
+            "tiles": 12,
+            "urls": 704
+          }
+        },
+        "extraAppBytes": 4042,
+        "fewerGeometryBytesPct": 3.78,
+        "infoBytes": 15,
+        "openComplete": [
+          926.8,
+          899.3,
+          836.1
+        ],
+        "openFirst": [
+          662.6,
+          606.8,
+          538.6
+        ],
+        "ranges": {
+          "nodePeakKiB": [
+            67388,
+            68104
+          ],
+          "pyPeakKiB": [
+            58680,
+            59352
+          ]
+        },
+        "scriptBytes": 3841,
+        "total": {
+          "allApp": 3076481,
+          "allPaths": 4860,
+          "allRequests": 48,
+          "allResponses": 3071621,
+          "appIncludingScript": 1235049,
+          "framing": 2192,
+          "geometry": 471942,
+          "handlerPipe": 1641750,
+          "nodePeakKiB": 67796,
+          "payload": 1226717,
+          "pyPeakKiB": 59152,
+          "readerPipe": 1173694,
+          "reads": 72,
+          "sqlite": 1419416,
+          "urls": 2284,
+          "vectorApp": 1231193,
+          "vectorRequests": 14
+        }
+      },
+      "single": {
+        "byView": {
+          "east": {
+            "bytes": 38038,
+            "complete": 177.4,
+            "completeFromReady": 166.7,
+            "envelope": 408,
+            "first": 117.6,
+            "firstFromReady": 106.9,
+            "reads": 8,
+            "requests": 3,
+            "tiles": 3,
+            "urls": 438
+          },
+          "saved": {
+            "bytes": 251800,
+            "complete": 914,
+            "completeFromReady": 595.1,
+            "envelope": 452,
+            "first": 536.4,
+            "firstFromReady": 217.5,
+            "reads": 29,
+            "requests": 2,
+            "tiles": 12,
+            "urls": 442
+          },
+          "west": {
+            "bytes": 23470,
+            "complete": 109.9,
+            "completeFromReady": 102.4,
+            "envelope": 408,
+            "first": 76.9,
+            "firstFromReady": 69.4,
+            "reads": 5,
+            "requests": 3,
+            "tiles": 3,
+            "urls": 438
+          },
+          "zoom": {
+            "bytes": 34539,
+            "complete": 198.3,
+            "completeFromReady": 190.4,
+            "envelope": 452,
+            "first": 69,
+            "firstFromReady": 61.1,
+            "reads": 11,
+            "requests": 2,
+            "tiles": 12,
+            "urls": 442
+          }
+        },
+        "extraAppBytes": 3045,
+        "fewerGeometryBytesPct": 29.08,
+        "infoBytes": 15,
+        "openComplete": [
+          871.2,
+          914,
+          1215.8
+        ],
+        "openFirst": [
+          514.2,
+          536.4,
+          698.3
+        ],
+        "ranges": {
+          "nodePeakKiB": [
+            76652,
+            78288
+          ],
+          "pyPeakKiB": [
+            62840,
+            63388
+          ]
+        },
+        "scriptBytes": 3840,
+        "total": {
+          "allApp": 3075484,
+          "allPaths": 4336,
+          "allRequests": 44,
+          "allResponses": 3071148,
+          "appIncludingScript": 1234052,
+          "framing": 1720,
+          "geometry": 347847,
+          "handlerPipe": 1640334,
+          "nodePeakKiB": 76888,
+          "payload": 1226717,
+          "pyPeakKiB": 63020,
+          "readerPipe": 1173678,
+          "reads": 53,
+          "sqlite": 1419416,
+          "urls": 1760,
+          "vectorApp": 1230197,
+          "vectorRequests": 10
+        }
+      },
+      "tile": {
+        "byView": {
+          "east": {
+            "bytes": 47536,
+            "complete": 155.6,
+            "completeFromReady": 145.8,
+            "envelope": 0,
+            "first": 118,
+            "firstFromReady": 105.7,
+            "reads": 14,
+            "requests": 3,
+            "tiles": 3,
+            "urls": 429
+          },
+          "saved": {
+            "bytes": 384712,
+            "complete": 883.3,
+            "completeFromReady": 551.3,
+            "envelope": 0,
+            "first": 542.6,
+            "firstFromReady": 201.3,
+            "reads": 72,
+            "requests": 12,
+            "tiles": 12,
+            "urls": 1716
+          },
+          "west": {
+            "bytes": 20759,
+            "complete": 74.7,
+            "completeFromReady": 68.6,
+            "envelope": 0,
+            "first": 74.7,
+            "firstFromReady": 68.6,
+            "reads": 4,
+            "requests": 3,
+            "tiles": 3,
+            "urls": 429
+          },
+          "zoom": {
+            "bytes": 37461,
+            "complete": 177.5,
+            "completeFromReady": 171.1,
+            "envelope": 0,
+            "first": 72.2,
+            "firstFromReady": 65.8,
+            "reads": 15,
+            "requests": 12,
+            "tiles": 12,
+            "urls": 1716
+          }
+        },
+        "extraAppBytes": 0,
+        "fewerGeometryBytesPct": 0,
+        "infoBytes": 0,
+        "openComplete": [
+          994.7,
+          845.3,
+          883.3
+        ],
+        "openFirst": [
+          614.1,
+          542.6,
+          527.9
+        ],
+        "ranges": {
+          "nodePeakKiB": [
+            66384,
+            67808
+          ],
+          "pyPeakKiB": [
+            57952,
+            59056
+          ]
+        },
+        "scriptBytes": 0,
+        "total": {
+          "allApp": 3072439,
+          "allPaths": 6866,
+          "allRequests": 64,
+          "allResponses": 3065573,
+          "appIncludingScript": 1231007,
+          "framing": 0,
+          "geometry": 490468,
+          "handlerPipe": 1641780,
+          "nodePeakKiB": 66968,
+          "payload": 1226717,
+          "pyPeakKiB": 58540,
+          "readerPipe": 1173758,
+          "reads": 105,
+          "sqlite": 1419416,
+          "urls": 4290,
+          "vectorApp": 1231007,
+          "vectorRequests": 30
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the two leading schedules with a controlled file-read delay and measure completion and cancellation together.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Compare immediate delivery after one tile with chunks of four",
+  "updates": [
+    "G132",
+    "G133"
+  ]
+}

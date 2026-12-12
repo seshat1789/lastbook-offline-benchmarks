@@ -1,0 +1,62 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G92"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/package-receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/verify.py"
+    }
+  ],
+  "finding": "Downloading and verifying support files first, releasing the disposable archives and then streaming one HG11 file projects a fresh-install peak of 1,883,816,912 bytes. The conventional G72 layout with both ZIPs retained totals 3,696,982,637.",
+  "id": "G94",
+  "limits": "The loose file was staged and promoted. The rehearsal retained both alternatives. The lower peak assumes client-owned downloads can be reclaimed and no active previous generation. External files, allocation rounding and installer software require separate accounting.",
+  "metrics": {
+    "loose": {
+      "external_on_device": 495930039,
+      "local_both_plus_stage": 2309926125,
+      "steady_owned": 1883816912,
+      "support_first_peak": 1883816912,
+      "transfer": 1813996918
+    },
+    "r12": {
+      "external_on_device": 1883816080,
+      "local_both_plus_stage": 3696982637,
+      "steady_owned": 1883816080,
+      "transfer": 1813166557
+    },
+    "stored": {
+      "external_on_device": 495930049,
+      "local_both_plus_stage": 2309958919,
+      "steady_owned": 2052483656,
+      "transfer": 1814029712
+    }
+  },
+  "needs": "",
+  "next_test": "Measure peak allocation and interrupted recovery on a real device before using this as an installer space quote.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Plan a support-first installation on a space-constrained drive",
+  "updates": [
+    "G72",
+    "S21",
+    "S22"
+  ]
+}

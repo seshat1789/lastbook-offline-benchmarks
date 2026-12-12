@@ -1,0 +1,262 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/results.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/serialized-saves.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/preserve-saved.patch"
+    }
+  ],
+  "finding": "Simultaneous saves lost one bookmark in all 12 Chromium trials with the Round 17 proposal. Serializing changes with a shared Web Lock retained both in all 12 across starting lists of 2, 130 and 514 entries. Forced overlap also preserved a video rename or removal. With a mixed writer or unavailable lock, the second change still disappeared.",
+  "id": "N17",
+  "limits": "Two tabs in desktop Chromium on main received synchronized clicks. These are deliberately concurrent tests. They cannot establish how often this happens to readers. All writers must participate and native webviews need lock support.",
+  "metrics": {
+    "bursts": {
+      "candidate": {
+        "130": {
+          "both_retained": 4,
+          "one_lost": 0,
+          "trials": 4
+        },
+        "2": {
+          "both_retained": 4,
+          "one_lost": 0,
+          "trials": 4
+        },
+        "514": {
+          "both_retained": 4,
+          "one_lost": 0,
+          "trials": 4
+        }
+      },
+      "prior": {
+        "130": {
+          "both_retained": 0,
+          "one_lost": 4,
+          "trials": 4
+        },
+        "2": {
+          "both_retained": 0,
+          "one_lost": 4,
+          "trials": 4
+        },
+        "514": {
+          "both_retained": 0,
+          "one_lost": 4,
+          "trials": 4
+        }
+      }
+    },
+    "checks": {
+      "new_test_failed_on_stock": true,
+      "patched": {
+        "saved_page_test.mjs": 21,
+        "video_moments_test.mjs": 22
+      },
+      "stock": {
+        "saved_page_test.mjs": 12,
+        "video_moments_test.mjs": 21
+      },
+      "stock_passed_before_new_failure": 12
+    },
+    "interleavings": [
+      {
+        "action": "add",
+        "final": {
+          "count": 3,
+          "hash": "e2320d22d835c193b5e7c9e1abd082204bff764bdc3a7c2a750ce9a65c6a94ea",
+          "manual3": true,
+          "manual4": false,
+          "names": [
+            "Original note"
+          ],
+          "video": true
+        },
+        "first": "prior",
+        "native_waiter": false,
+        "second": "prior",
+        "second_action_survived": false,
+        "unavailable": false
+      },
+      {
+        "action": "rename",
+        "final": {
+          "count": 3,
+          "hash": "4fd643123cb5d2f94e998831ea3a550908d6be4e4c35f5a0b693a2dbfb60d09c",
+          "manual3": true,
+          "manual4": false,
+          "names": [
+            "Original note"
+          ],
+          "video": true
+        },
+        "first": "prior",
+        "native_waiter": false,
+        "second": "prior",
+        "second_action_survived": false,
+        "unavailable": false
+      },
+      {
+        "action": "remove",
+        "final": {
+          "count": 3,
+          "hash": "4f581b8b0028e1ca8cefc76428a40f96fd8b920fb2c4fc685267e5203878f4be",
+          "manual3": true,
+          "manual4": false,
+          "names": [
+            "Original note"
+          ],
+          "video": true
+        },
+        "first": "prior",
+        "native_waiter": false,
+        "second": "prior",
+        "second_action_survived": false,
+        "unavailable": false
+      },
+      {
+        "action": "add",
+        "final": {
+          "count": 4,
+          "hash": "57dbf76e8cdc3b2400c24f537d6cc8b98ab8ae679da01a398a90e737983197aa",
+          "manual3": true,
+          "manual4": true,
+          "names": [
+            "Original note"
+          ],
+          "video": true
+        },
+        "first": "candidate",
+        "native_waiter": true,
+        "second": "candidate",
+        "second_action_survived": true,
+        "unavailable": false
+      },
+      {
+        "action": "rename",
+        "final": {
+          "count": 3,
+          "hash": "430d6052d2087d73283640be6984f390504a6fbe5bbd3d1981a147d9d7c143f3",
+          "manual3": true,
+          "manual4": false,
+          "names": [
+            "Edited note"
+          ],
+          "video": true
+        },
+        "first": "candidate",
+        "native_waiter": true,
+        "second": "candidate",
+        "second_action_survived": true,
+        "unavailable": false
+      },
+      {
+        "action": "remove",
+        "final": {
+          "count": 2,
+          "hash": "29ff28683fed9d5442c764dcf5ae0b7909f487b8f83cb3354326be1a8e630c6c",
+          "manual3": true,
+          "manual4": false,
+          "names": [],
+          "video": true
+        },
+        "first": "candidate",
+        "native_waiter": true,
+        "second": "candidate",
+        "second_action_survived": true,
+        "unavailable": false
+      },
+      {
+        "action": "add",
+        "final": {
+          "count": 3,
+          "hash": "6ae78746d60132f4d7e04c6fdaf84c79dd321a0ffbafe050eb6c0b36fed9cd83",
+          "manual3": true,
+          "manual4": false,
+          "names": [
+            "Original note"
+          ],
+          "video": true
+        },
+        "first": "prior",
+        "native_waiter": false,
+        "second": "candidate",
+        "second_action_survived": false,
+        "unavailable": false
+      },
+      {
+        "action": "add",
+        "final": {
+          "count": 3,
+          "hash": "00b3d786bf8f8d293c81dbec25aed5735b1b78102aa0e62fee1d4e2ed487709e",
+          "manual3": true,
+          "manual4": false,
+          "names": [
+            "Original note"
+          ],
+          "video": true
+        },
+        "first": "candidate",
+        "native_waiter": false,
+        "second": "candidate",
+        "second_action_survived": false,
+        "unavailable": true
+      },
+      {
+        "action": "add",
+        "final": {
+          "count": 4,
+          "hash": "6735ea87b106c06495119ddd2c2e7ab06d5037a442a1ebd9b6452f4b05035ee4",
+          "manual3": true,
+          "manual4": true,
+          "names": [
+            "Original note"
+          ],
+          "video": true
+        },
+        "first": "candidate",
+        "native_waiter": true,
+        "second": "candidate",
+        "second_action_survived": true,
+        "unavailable": false
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Exercise a mixed-version restart and verify lock support in each installed app before claiming concurrent safety.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Save two bookmarks at once in separate browser tabs",
+  "updates": [
+    "N12",
+    "N13"
+  ]
+}

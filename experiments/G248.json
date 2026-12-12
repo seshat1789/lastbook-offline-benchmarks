@@ -1,0 +1,140 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A59",
+    "G240",
+    "G244"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/exceptions.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/exceptions.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/holdout.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/holdout.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/joint.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/joint.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/window-main.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/window-stage.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/window.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/selection.json"
+    }
+  ],
+  "finding": "The three compact address and service pairs matched 1,258 reference calls per ranking policy and 5,352 hits each, including 524 desktop Find requests. Each policy included 576 comparisons across all six state orders and 158 service calls. State order never changed those answers. Moving the search center changed the first hit on 24 of 54 selected queries.",
+  "id": "G248",
+  "limits": "This compares a selected set of providers. Agreement includes existing misses. A Delaware target appeared at rank 17, beyond a small result limit, and a Rhode Island street needed the A56 correction. This is separate from application installation and rendering.",
+  "metrics": {
+    "centered": {
+      "controls": {
+        "wrong_service_detected": 96
+      },
+      "near": {
+        "attempts": 54,
+        "center_changed_first": 24,
+        "compared_no_center": 54,
+        "compared_stable": 54,
+        "first_in_center_state": 32,
+        "hits": 408,
+        "multiple_states": 50,
+        "nonempty": 51,
+        "policy_changed": 0,
+        "policy_changed_first": 0,
+        "returned": 54
+      },
+      "order": {
+        "attempts": 576,
+        "groups": 96,
+        "hits": 2016,
+        "nonempty": 504,
+        "order_sensitive": 0,
+        "returned": 576,
+        "top_sensitive": 0
+      },
+      "totals": {
+        "attempts": 1258,
+        "hits": 5352,
+        "nonempty": 1046,
+        "response_mismatches": 0,
+        "returned": 1258
+      }
+    },
+    "stable": {
+      "controls": {
+        "wrong_service_detected": 96
+      },
+      "near": {
+        "attempts": 54,
+        "center_changed_first": 24,
+        "compared_no_center": 54,
+        "first_in_center_state": 32,
+        "hits": 408,
+        "multiple_states": 50,
+        "nonempty": 51,
+        "returned": 54
+      },
+      "order": {
+        "attempts": 576,
+        "groups": 96,
+        "hits": 2016,
+        "nonempty": 504,
+        "order_sensitive": 0,
+        "returned": 576,
+        "top_sensitive": 0
+      },
+      "totals": {
+        "attempts": 1258,
+        "hits": 5352,
+        "nonempty": 1046,
+        "response_mismatches": 0,
+        "returned": 1258
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the joint queries with local UI state changes, provider switches and real adjacent-state ambiguities.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Check joint address and local service search across the three packaged states",
+  "updates": [
+    "G223"
+  ]
+}

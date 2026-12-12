@@ -1,0 +1,331 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/boundary.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/boundary.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/matrix.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/recover-complete.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/restart.py"
+    }
+  ],
+  "finding": "Setup reported all 2,097,618 bytes after restart but an offline retry truncated the completed ZIP to zero or 524,319 bytes. On main and #610 the candidate verified the current manifest hash first. Each restart recovered the three members in one local read pass with no transfer or payload rewrite. Five of eight focused tests failed on the original code. All eight and three test-list checks passed with the candidate.",
+  "id": "S47",
+  "limits": "A real worker exited at scripted points. A separate process retried against an offline response fixture. The three-connection test used smaller thresholds and the space checks used simulated free bytes. No physical device disconnect or power cut was tested.",
+  "metrics": {
+    "patch_sha256": "5bbd6b796b3227486d33c58446da555b3908a26584fa3f1aba94c2f70342561c",
+    "restarts": {
+      "candidate": {
+        "parallel": {
+          "before": {
+            "bytes": 2097618,
+            "bytesDone": 524319,
+            "etag": "\"fixture-v1\"",
+            "received": 1573299,
+            "requested": [
+              [
+                524319,
+                786463
+              ],
+              [
+                786463,
+                1048607
+              ],
+              [
+                1048607,
+                1310751
+              ],
+              [
+                1310751,
+                1572895
+              ],
+              [
+                1572895,
+                1835039
+              ],
+              [
+                1835039,
+                2097183
+              ],
+              [
+                2097183,
+                2097618
+              ]
+            ],
+            "sha256": "feaa36ff150727278a80b88debd3a5ca2ca3dac73db3addd0b3f0fa70ea778fb"
+          },
+          "blocked": {
+            "localReads": 0,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [],
+            "truncations": []
+          },
+          "blockedFree": 536870911,
+          "branch": "main",
+          "installed": true,
+          "matchedFiles": 3,
+          "mode": "parallel",
+          "partAfter": null,
+          "pending": true,
+          "reportedOnRestart": 2097618,
+          "retry": {
+            "localReads": 2097618,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [],
+            "truncations": []
+          },
+          "retryFree": 538968086,
+          "state": "done"
+        },
+        "serial": {
+          "before": {
+            "bytes": 2097618,
+            "bytesDone": 2097618,
+            "etag": null,
+            "received": 2097618,
+            "requested": [
+              [
+                0,
+                2097618
+              ]
+            ],
+            "sha256": "feaa36ff150727278a80b88debd3a5ca2ca3dac73db3addd0b3f0fa70ea778fb"
+          },
+          "blocked": {
+            "localReads": 0,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [],
+            "truncations": []
+          },
+          "blockedFree": 536870911,
+          "branch": "main",
+          "installed": true,
+          "matchedFiles": 3,
+          "mode": "serial",
+          "partAfter": null,
+          "pending": true,
+          "reportedOnRestart": 2097618,
+          "retry": {
+            "localReads": 2097618,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [],
+            "truncations": []
+          },
+          "retryFree": 538968086,
+          "state": "done"
+        },
+        "units": {
+          "count": 8,
+          "failed": [],
+          "passed": true,
+          "testList": 3
+        }
+      },
+      "stock": {
+        "parallel": {
+          "before": {
+            "bytes": 2097618,
+            "bytesDone": 524319,
+            "etag": "\"fixture-v1\"",
+            "received": 1573299,
+            "requested": [
+              [
+                524319,
+                786463
+              ],
+              [
+                786463,
+                1048607
+              ],
+              [
+                1048607,
+                1310751
+              ],
+              [
+                1310751,
+                1572895
+              ],
+              [
+                1572895,
+                1835039
+              ],
+              [
+                1835039,
+                2097183
+              ],
+              [
+                2097183,
+                2097618
+              ]
+            ],
+            "sha256": "feaa36ff150727278a80b88debd3a5ca2ca3dac73db3addd0b3f0fa70ea778fb"
+          },
+          "blocked": {
+            "localReads": 0,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [
+              [
+                524319,
+                786463
+              ],
+              [
+                786463,
+                1048607
+              ],
+              [
+                1048607,
+                1310751
+              ]
+            ],
+            "truncations": []
+          },
+          "blockedFree": 536870911,
+          "branch": "main",
+          "failure": "unreachable",
+          "installed": false,
+          "mode": "parallel",
+          "partAfter": 524319,
+          "pending": false,
+          "reportedOnRestart": 2097618,
+          "retry": {
+            "localReads": 524319,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [
+              [
+                524319,
+                786463
+              ],
+              [
+                786463,
+                1048607
+              ],
+              [
+                1048607,
+                1310751
+              ]
+            ],
+            "truncations": [
+              524319
+            ]
+          },
+          "retryFree": 538968086,
+          "state": "failed"
+        },
+        "serial": {
+          "before": {
+            "bytes": 2097618,
+            "bytesDone": 2097618,
+            "etag": null,
+            "received": 2097618,
+            "requested": [
+              [
+                0,
+                2097618
+              ]
+            ],
+            "sha256": "feaa36ff150727278a80b88debd3a5ca2ca3dac73db3addd0b3f0fa70ea778fb"
+          },
+          "blocked": {
+            "localReads": 0,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [
+              [
+                0,
+                2097618
+              ]
+            ],
+            "truncations": []
+          },
+          "blockedFree": 536870911,
+          "branch": "main",
+          "failure": "unreachable",
+          "installed": false,
+          "mode": "serial",
+          "partAfter": 0,
+          "pending": false,
+          "reportedOnRestart": 2097618,
+          "retry": {
+            "localReads": 0,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [
+              [
+                0,
+                2097618
+              ]
+            ],
+            "truncations": [
+              0
+            ]
+          },
+          "retryFree": 538968086,
+          "state": "failed"
+        },
+        "units": {
+          "count": 8,
+          "failed": [
+            "test_blocked_rename_can_be_retried",
+            "test_complete_after_last_checkpoint",
+            "test_exact_bytes_without_validator",
+            "test_pause_keeps_all_bytes",
+            "test_read_error_is_not_a_bad_hash"
+          ],
+          "passed": false,
+          "testList": 3
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with production-sized pieces and a real removable drive, including interruption during the verification pass.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Recover a finished download after the worker exits before publication",
+  "updates": [
+    "S04",
+    "S06",
+    "S07",
+    "S08"
+  ]
+}

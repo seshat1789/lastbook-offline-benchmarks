@@ -1,0 +1,73 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "S36"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/after.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/after.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/README.md"
+    }
+  ],
+  "finding": "After confirming an upgrade, launching another library while the old drive was away removed the backup from Setup’s list. Reconnecting did not restore the listing. The older catalogue remained intact. The same result occurred on both snapshots before and after the waiting-record change.",
+  "id": "S37",
+  "limits": "This concerns discovery of an existing completed backup. The tests found no deletion of the backup catalogue and did not verify every media file.",
+  "metrics": {
+    "610": {
+      "candidate": {
+        "backup_entries_after_confirmation_absence_return": [
+          1,
+          0,
+          0
+        ],
+        "catalog_hashes_preserved": 3
+      },
+      "original": {
+        "backup_entries_after_confirmation_absence_return": [
+          1,
+          0,
+          0
+        ],
+        "catalog_hashes_preserved": 3
+      }
+    },
+    "main": {
+      "candidate": {
+        "backup_entries_after_confirmation_absence_return": [
+          1,
+          0,
+          0
+        ],
+        "catalog_hashes_preserved": 3
+      },
+      "original": {
+        "backup_entries_after_confirmation_absence_return": [
+          1,
+          0,
+          0
+        ],
+        "catalog_hashes_preserved": 3
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Define a retention rule for a temporarily absent backup and test how readers can locate it again.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Leave a completed backup offline during the next launch",
+  "updates": [
+    "S27"
+  ]
+}

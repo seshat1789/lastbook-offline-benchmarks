@@ -1,0 +1,226 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G137"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/results.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/routes.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/capture.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/calc.py"
+    }
+  ],
+  "finding": "Reducing the aligned cache from 64 to 16 KiB raised calls from 7,457 to 9,721 across the viewport route and from 19,769 to 32,350 for separate tiles. The 48 KiB variant stayed closer at 7,849 and 20,743 calls. All three kept the PP14 geometry bytes intact.",
+  "id": "G138",
+  "limits": "This cap covers the metadata cache only. It excludes the full decoder workspace, application heap and rendering. With slow seeks, a tighter cap can cost more even if total requested bytes remain below the original.",
+  "metrics": {
+    "tiles": {
+      "1024": {
+        "LRU64": 43983,
+        "bytes": 170549213,
+        "calls": 19769,
+        "capBytes": 65536,
+        "metaBytes": 1602560,
+        "metaCalls": 1565,
+        "touch4": 61391,
+        "view4096": 22607,
+        "views": 115
+      },
+      "2048": {
+        "LRU64": 45899,
+        "bytes": 176960477,
+        "calls": 22117,
+        "capBytes": 65536,
+        "metaBytes": 8013824,
+        "metaCalls": 3913,
+        "touch4": 63739,
+        "view4096": 22901,
+        "views": 115
+      },
+      "4096": {
+        "LRU64": 47272,
+        "bytes": 183891407,
+        "calls": 21853,
+        "capBytes": 65536,
+        "metaBytes": 14944754,
+        "metaCalls": 3649,
+        "touch4": 63475,
+        "view4096": 23020,
+        "views": 115
+      },
+      "old": {
+        "LRU64": 49913,
+        "bytes": 185819076,
+        "calls": 22324,
+        "capBytes": 65536,
+        "metaBytes": 16872423,
+        "metaCalls": 4120,
+        "touch4": 68065,
+        "view4096": 23458,
+        "views": 115
+      },
+      "r16": {
+        "LRU64": 52407,
+        "bytes": 183432157,
+        "calls": 32350,
+        "capBytes": 16384,
+        "metaBytes": 14485504,
+        "metaCalls": 14146,
+        "touch4": 73972,
+        "view4096": 23444,
+        "views": 115
+      },
+      "r48": {
+        "LRU64": 44682,
+        "bytes": 171546589,
+        "calls": 20743,
+        "capBytes": 49152,
+        "metaBytes": 2599936,
+        "metaCalls": 2539,
+        "touch4": 62365,
+        "view4096": 22752,
+        "views": 115
+      },
+      "rows": {
+        "LRU64": 43977,
+        "bytes": 170418141,
+        "calls": 19702,
+        "capBytes": 65536,
+        "metaBytes": 1471488,
+        "metaCalls": 1498,
+        "touch4": 61369,
+        "view4096": 22604,
+        "views": 115
+      },
+      "u1": {
+        "LRU64": 44174,
+        "bytes": 170588100,
+        "calls": 19807,
+        "capBytes": 65536,
+        "metaBytes": 1641447,
+        "metaCalls": 1603,
+        "touch4": 61821,
+        "view4096": 22670,
+        "views": 115
+      }
+    },
+    "viewport": {
+      "1024": {
+        "LRU64": 23253,
+        "bytes": 79693718,
+        "calls": 7457,
+        "capBytes": 65536,
+        "metaBytes": 1473536,
+        "metaCalls": 1439,
+        "touch4": 26629,
+        "view4096": 22746,
+        "views": 115
+      },
+      "2048": {
+        "LRU64": 23736,
+        "bytes": 82410390,
+        "calls": 8064,
+        "capBytes": 65536,
+        "metaBytes": 4190208,
+        "metaCalls": 2046,
+        "touch4": 27236,
+        "view4096": 23059,
+        "views": 115
+      },
+      "4096": {
+        "LRU64": 23917,
+        "bytes": 84043144,
+        "calls": 7440,
+        "capBytes": 65536,
+        "metaBytes": 5822962,
+        "metaCalls": 1422,
+        "touch4": 26612,
+        "view4096": 23188,
+        "views": 115
+      },
+      "old": {
+        "LRU64": 24539,
+        "bytes": 84250493,
+        "calls": 7491,
+        "capBytes": 65536,
+        "metaBytes": 6030311,
+        "metaCalls": 1473,
+        "touch4": 28135,
+        "view4096": 23696,
+        "views": 115
+      },
+      "r16": {
+        "LRU64": 24600,
+        "bytes": 82012054,
+        "calls": 9721,
+        "capBytes": 16384,
+        "metaBytes": 3791872,
+        "metaCalls": 3703,
+        "touch4": 28893,
+        "view4096": 23664,
+        "views": 115
+      },
+      "r48": {
+        "LRU64": 23455,
+        "bytes": 80095126,
+        "calls": 7849,
+        "capBytes": 49152,
+        "metaBytes": 1874944,
+        "metaCalls": 1831,
+        "touch4": 27021,
+        "view4096": 22872,
+        "views": 115
+      },
+      "rows": {
+        "LRU64": 23224,
+        "bytes": 79523734,
+        "calls": 7360,
+        "capBytes": 65536,
+        "metaBytes": 1303552,
+        "metaCalls": 1342,
+        "touch4": 26580,
+        "view4096": 22718,
+        "views": 115
+      },
+      "u1": {
+        "LRU64": 23344,
+        "bytes": 79710077,
+        "calls": 7473,
+        "capBytes": 65536,
+        "metaBytes": 1489895,
+        "metaCalls": 1455,
+        "touch4": 26993,
+        "view4096": 22818,
+        "views": 115
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure tail stalls and peak live allocations together, especially at screen transitions and under memory pressure.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Find the extra call cost of a stricter metadata cache",
+  "updates": [
+    "G115",
+    "G125"
+  ]
+}

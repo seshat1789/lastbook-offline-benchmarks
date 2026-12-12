@@ -1,0 +1,177 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A44",
+    "A45"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-ALL-audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/RI-audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-ALL-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/RI-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/assemble.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/street_codec.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/atoms.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/tables.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/study.py"
+    }
+  ],
+  "finding": "The four archives passed ZIP and SQLite checks across 563,844 blocks and 27,822,688 rows. The comparison decoded both versions of 27,347,651 rows, matching the number tokens, locality and record IDs and both coordinates at binary64 precision. Packets for the remaining 475,037 rows were byte-identical.",
+  "id": "A46",
+  "limits": "This compares the delivered packet data with the earlier width files. It does not re-extract source addresses, promise stable Find order or measure device performance.",
+  "metrics": {
+    "DE": {
+      "counts": {
+        "blocks": 19333,
+        "decoded_packets": 17463,
+        "decoded_rows": 513760,
+        "identical_packets": 1870,
+        "identical_rows": 48528,
+        "locality": 125,
+        "number": 37977,
+        "rows": 562288,
+        "street": 19134
+      },
+      "database_sha256": "6e639e724da2f7a21e9f1003f32b9e2cc7706829fa3691cb2a7f6695c8491536",
+      "exact_number_bytes": true,
+      "integrity": "ok",
+      "maxima": {
+        "max_decoded_frame_bytes": 4741,
+        "max_rows": 938,
+        "max_stored_packet_bytes": 2575
+      },
+      "ordered_verification_sha256": "1b3f7537ff4047c7e0ca872d0b2ede1014d1d4899a3259914240c9e25905189b",
+      "zip_crc": true
+    },
+    "DE-ALL": {
+      "counts": {
+        "blocks": 415848,
+        "decoded_packets": 394973,
+        "decoded_rows": 20344634,
+        "identical_packets": 20875,
+        "identical_rows": 52938,
+        "locality": 60709,
+        "number": 10082,
+        "ordinal": 10082,
+        "rows": 20397572,
+        "street": 387300
+      },
+      "database_sha256": "e03faf43f6dfbdeaf1d8a56a945d559c8109e6f966661e47d14f03c5f47fd7e1",
+      "exact_number_bytes": true,
+      "integrity": "ok",
+      "maxima": {
+        "max_decoded_frame_bytes": 61932,
+        "max_rows": 4998,
+        "max_stored_packet_bytes": 55572
+      },
+      "ordered_verification_sha256": "4d537712ebc6d3d0d4c175c2572a7b25b85b54deeafd1182ad63137553e2a181",
+      "zip_crc": true
+    },
+    "NY": {
+      "counts": {
+        "blocks": 114461,
+        "decoded_packets": 108975,
+        "decoded_rows": 6098898,
+        "identical_packets": 5486,
+        "identical_rows": 372489,
+        "locality": 2001,
+        "number": 70665,
+        "rows": 6471387,
+        "street": 104251
+      },
+      "database_sha256": "cb08c9fff0134df7a5b72a1cdf7bd8f1c822b7b9452531fd7ea5deca65e935d4",
+      "exact_number_bytes": true,
+      "integrity": "ok",
+      "maxima": {
+        "max_decoded_frame_bytes": 7797,
+        "max_rows": 1419,
+        "max_stored_packet_bytes": 4408
+      },
+      "ordered_verification_sha256": "f2b8123bb14765d990696e2cd1611d18fa6fa4371ca14f502b632354218d3b22",
+      "zip_crc": true
+    },
+    "RI": {
+      "counts": {
+        "blocks": 14202,
+        "decoded_packets": 13968,
+        "decoded_rows": 390359,
+        "identical_packets": 234,
+        "identical_rows": 1082,
+        "locality": 120,
+        "number": 10603,
+        "rows": 391441,
+        "street": 14013
+      },
+      "database_sha256": "6acd8697417ba5257161cf15f4e4bfc8d1e01e73159fcda8f98bb0a38f537394",
+      "exact_number_bytes": true,
+      "integrity": "ok",
+      "maxima": {
+        "max_decoded_frame_bytes": 1734,
+        "max_rows": 273,
+        "max_stored_packet_bytes": 1582
+      },
+      "ordered_verification_sha256": "011df2df6650c3ca59546830b640d54e3c9fd928054de9b7945a529af470fffe",
+      "zip_crc": true
+    }
+  },
+  "needs": "",
+  "next_test": "Test a separate reader and bind both the layout and the selected control table before replacing a dependency.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Reopen and compare every changed address packet in the four regions",
+  "updates": [
+    "A37",
+    "A38",
+    "A41"
+  ]
+}

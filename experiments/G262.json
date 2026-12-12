@@ -1,0 +1,176 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/finish.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/guard.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/make.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/marker.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/restore.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/results.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/updates/vary.mjs"
+    }
+  ],
+  "finding": "A 7,081-byte recipe rebuilt the 693,661,696-byte terrain database from the same geography in a different layout. Including receiver sources and Wasm brought the payload to 21,862 bytes. Rebuilding the complete 1,223,533,022-byte map ZIP preserved its hash and all ten member digests. All eight failure controls refused the change and preserved the original.",
+  "id": "G262",
+  "limits": "Local terrain generation used 67.95 seconds of process CPU. Staging both outputs needed 1,917,209,421 additional bytes. No geography changed. The receiver relies on a compatible source, runtime and compressor.",
+  "metrics": {
+    "archive": {
+      "all_crc_sha": true,
+      "archive": {
+        "bytes": 1223533022,
+        "sha256": "2fa12788e8c4b5c5fa91be0a36394ccbafd4294ca0df1a465b4ce6a9c6db5d0a"
+      },
+      "elapsedMs": 47407,
+      "extraBytes": 1917209421,
+      "marker": {
+        "bytes": 3907,
+        "sha256": "0deeb6419ce33f50f1b8b879d0727ad229f31fb3482c0ed7e31f838f41cf5c1a"
+      },
+      "matchingDescriptors": 6,
+      "memberCount": 10,
+      "prefix": 529868752,
+      "selection": {
+        "bytes": 7622,
+        "sha256": "f74eb40299632208963a9dc1b9ef3d8a891aa47c69dd9e79b0d1edb2a63a5b4a"
+      }
+    },
+    "codeIncluded": {
+      "bytes": 21862,
+      "contents": {
+        "delta.txr": {
+          "bytes": 7081,
+          "sha256": "b3b2688ab95cce1b12b3963cc4928ba63b2defa8f4fa4d0e75aaa2d871d5dba8"
+        },
+        "finish.py": {
+          "bytes": 3541,
+          "sha256": "dce19552aa600318739e7a864faebe32ef27977c11216e3af15d965ab88b2dba"
+        },
+        "make.py": {
+          "bytes": 4184,
+          "sha256": "2ff98276f130f18e570c60f94f5a349d2b25cf4d0893dce1e6b0c58b3d18bd6f"
+        },
+        "marker.py": {
+          "bytes": 1293,
+          "sha256": "4d72bcd6acba08ab1458af852e04aad41b68d609a03d19787e530a8f9128c091"
+        },
+        "restore.mjs": {
+          "bytes": 5392,
+          "sha256": "f5be41bd27bd39f060c9a2debb3a79f8ac77f5bd222304567d034fb977bb7ba4"
+        },
+        "round21/terrain/deliver/t21.mjs": {
+          "bytes": 6682,
+          "sha256": "6b3bea0e6e0b0a2ef7e3d723ea3a486d25cc92aef9e7bbec83bfe5b923a0816a"
+        },
+        "round23/wasm/deliver/reader.mjs": {
+          "bytes": 4510,
+          "sha256": "a0229e9c14c3ffb3a4c6d5ebf95c4759a074bac93f477afd55b512fae96ba076"
+        },
+        "round23/wasm/scratch/fast.wasm": {
+          "bytes": 6618,
+          "sha256": "89ccb51c8f6222b0cb51ced8339031386b96e2dc43625c82506201b28918e7e6"
+        }
+      },
+      "sha256": "672dd0266c5697438ef6dccce3abb1078064078189fc08194c7b285a561f1fe3"
+    },
+    "controls": {
+      "leftoverBytes": 0,
+      "noCheckpoints": true,
+      "rejected": {
+        "alteredSelection": true,
+        "changedTerrainHash": true,
+        "differentPrior": true,
+        "incompleteArchiveInput": true,
+        "interruptedAfter256": true,
+        "occupiedStage": true,
+        "sameLengthRecipeDamage": true,
+        "truncatedRecipe": true
+      },
+      "sourceUnchanged": true
+    },
+    "regeneration": {
+      "cacheEntries": 96,
+      "cacheGridBytes": 25165824,
+      "changed": 5636,
+      "elapsedMs": 124809,
+      "encoded": 210555108,
+      "file": {
+        "bytes": 693661696,
+        "sha256": "c2c16b77e41d2d72ada84e90b98ef7da3bc2ba4042d4cb94d6377ec643721907"
+      },
+      "kept": 22573,
+      "libs": [
+        [
+          "round21/terrain/deliver/t21.mjs",
+          "6b3bea0e6e0b0a2ef7e3d723ea3a486d25cc92aef9e7bbec83bfe5b923a0816a"
+        ],
+        [
+          "round23/wasm/deliver/reader.mjs",
+          "a0229e9c14c3ffb3a4c6d5ebf95c4759a074bac93f477afd55b512fae96ba076"
+        ],
+        [
+          "round23/wasm/scratch/fast.wasm",
+          "89ccb51c8f6222b0cb51ced8339031386b96e2dc43625c82506201b28918e7e6"
+        ]
+      ],
+      "node": "v24.22.1",
+      "peakJournal": 1024,
+      "peakKiB": 121948,
+      "peakStaged": 693661696,
+      "processMs": 67953,
+      "recipe": "b3b2688ab95cce1b12b3963cc4928ba63b2defa8f4fa4d0e75aaa2d871d5dba8",
+      "retained": 474179903,
+      "source": {
+        "bytes": 641059840,
+        "sha256": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e"
+      },
+      "sqlite": "3.53.4"
+    }
+  },
+  "needs": "",
+  "next_test": "Measure restart, power and storage costs on slower devices and repeat at the boundary between two real editions.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Regenerate the Texas one-parent layout from an installed terrain chain",
+  "updates": [
+    "G180",
+    "G182",
+    "G250"
+  ]
+}

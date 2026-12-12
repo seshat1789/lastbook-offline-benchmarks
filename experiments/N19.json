@@ -1,0 +1,123 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "N17",
+    "N18"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/results.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/serialized-saves.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/verify.py"
+    }
+  ],
+  "finding": "Canceling a queued rename preserved a replacement draft and left storage alone. Closing the window holding the lock let a waiting save commit once. Three injected failures kept the previous list and allowed retry. The older reader reopened four entries and added a fifth. The candidate reopened the result and followed the video link. Both snapshots passed 43 focused checks apiece.",
+  "id": "N19",
+  "limits": "The two source snapshots received the script checks. Browser recovery ran on main. Successful sequential compatibility does not protect simultaneous edits from older code.",
+  "metrics": {
+    "focused": {
+      "e245f2a": {
+        "new_test_failed_on_stock": true,
+        "patched": {
+          "saved_page_test.mjs": 21,
+          "video_moments_test.mjs": 22
+        },
+        "stock": {
+          "saved_page_test.mjs": 12,
+          "video_moments_test.mjs": 21
+        },
+        "stock_passed_before_new_failure": 12
+      },
+      "fd72652": {
+        "new_test_failed_on_stock": true,
+        "patched": {
+          "saved_page_test.mjs": 21,
+          "video_moments_test.mjs": 22
+        },
+        "stock": {
+          "saved_page_test.mjs": 12,
+          "video_moments_test.mjs": 21
+        },
+        "stock_passed_before_new_failure": 12
+      }
+    },
+    "recovery": {
+      "before_restart": {
+        "count": 4,
+        "hash": "6735ea87b106c06495119ddd2c2e7ab06d5037a442a1ebd9b6452f4b05035ee4",
+        "manual3": true,
+        "manual4": true,
+        "names": [
+          "Original note"
+        ],
+        "video": true
+      },
+      "cancel": {
+        "pending_seen": true,
+        "replacement_draft_visible": true,
+        "storage_untouched": true
+      },
+      "failures": {
+        "read": {
+          "error_visible": true,
+          "retry": true,
+          "unchanged": true
+        },
+        "refused": {
+          "error_visible": true,
+          "retry": true,
+          "unchanged": true
+        },
+        "write": {
+          "error_visible": true,
+          "retry": true,
+          "unchanged": true
+        }
+      },
+      "holder_closed": {
+        "committed_once": true,
+        "original_entries": true,
+        "pending_seen": true
+      },
+      "moment_link": true,
+      "older_write": {
+        "count": 5,
+        "hash": "aeb7f5b371910dcf75117d38e28b638bf041064c78eb0316e046c862405eaab0",
+        "manual3": true,
+        "manual4": true,
+        "names": [
+          "Original note"
+        ],
+        "video": true
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a browser exit immediately after the user acts and before the queued edit receives its lock.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Check queued saves, cancellation and restart with the earlier reader",
+  "updates": [
+    "N12",
+    "N13"
+  ]
+}

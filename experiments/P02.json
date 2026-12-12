@@ -1,0 +1,132 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G32"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/bench_tiles.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/build.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/build_tiles.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/cpu.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/cpu.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/history.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/projection.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/projection.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/roofs.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/sample.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/test_tiles.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/timings.json"
+    }
+  ],
+  "finding": "Repacking the German building layer cut installed bytes from 160,575,488 to 83,746,816 and deflated bytes from 129,395,939 to 81,963,906. All 54,657 tiles reproduced the original ordered integers and compressed blobs.",
+  "id": "P02",
+  "limits": "One measured layer, with level-3 archive compression. Exact recreation of individual legacy blobs used the same zlib version. The pair projection alone does not prove a physical package size.",
+  "metrics": {
+    "checked": {
+      "exact_int32_tiles": 54657,
+      "exact_original_zlib_tiles": 54657,
+      "largest_compressed": 122447,
+      "largest_inflated": 436712,
+      "meta": 2,
+      "plan": [
+        "SEARCH b USING PRIMARY KEY (x=? AND y=?)",
+        "SEARCH s USING INTEGER PRIMARY KEY (rowid=?)"
+      ],
+      "seconds": 65.245
+    },
+    "files": {
+      "coded": {
+        "bytes": 83746816,
+        "deflate3": 81963906,
+        "sha256": "a380efd376c1362fa03839b40631bd9cf3b3fa601b02bac40505ba806221a2b1"
+      },
+      "layout": {
+        "bytes": 128262144,
+        "deflate3": 126515042,
+        "sha256": "333d17178e6a4dce9ce0b3ef82a274eb7064a1d980423ce6dd2ad8e05274e62d"
+      },
+      "original": {
+        "bytes": 160575488,
+        "deflate3": 129395939,
+        "sha256": "57a2c05cbe99fc6c48ef841d3afa14a45e1ad8dff94c06ce9e2a6ee80f75749e"
+      }
+    },
+    "projected_pair": {
+      "below_decimal_2GB_by": 39982254,
+      "extracted_bytes_if_replaced": 2119270851,
+      "marker": {
+        "bytes": 5499,
+        "deflated": 2280,
+        "sha256": "67af44315e36d54c322c99bbbcd081b65eec41560760c5deabe24c028b4eadbf"
+      },
+      "saved_extracted": 76828487,
+      "saved_transfer": 47431951,
+      "zip_bytes_if_replaced": 1960017746
+    }
+  },
+  "needs": "",
+  "next_test": "Package and reopen the complete pair, including dense city lookups through the 3D reader.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Re-encode German 3D building tiles",
+  "updates": []
+}

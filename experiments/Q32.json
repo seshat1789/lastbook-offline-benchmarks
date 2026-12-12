@@ -1,0 +1,141 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cues.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/page.js"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/host.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/replay.py"
+    }
+  ],
+  "finding": "With 900 timed cues and 160 events, repeated dataset lookups fell from 213,132 to zero. All seven highlight traces matched, including filtered text, tied timestamps and irregular cues. An actual media seek reached second 24 and dismissed the pending resume prompt for second 30.",
+  "id": "Q32",
+  "limits": "A generated long transcript and a short silent track exercise different paths. The index adds a number per timed row. Rendering still creates all rows. Irregular input keeps the earlier walk, with 172 lookups in both runs.",
+  "metrics": {
+    "candidate": {
+      "clear": {
+        "count": 900,
+        "dataset_gets": 0,
+        "events": 7,
+        "sha256": "2eb42b6c6bf4dd082bb414d7cc5ea0084642eb19ea98c7957d6f57d6c3d0118a"
+      },
+      "empty": {
+        "count": 0,
+        "dataset_gets": 0,
+        "events": 7,
+        "sha256": "37a06e5154de9ef5fdb08ede626ffb29630db236bda6cc9bd2f7868b61a9c25b"
+      },
+      "green": {
+        "count": 129,
+        "dataset_gets": 0,
+        "events": 7,
+        "sha256": "2624b9fbee088b70f452a3c86747312dc7ae90f2b38f6ee04368e930bf21f5aa"
+      },
+      "irregular": {
+        "count": 7,
+        "dataset_gets": 172,
+        "events": 11,
+        "sha256": "c58c4ef0b76a2c7a5f05601a4fca21504e5085255487c4c5754cfc39aa402ea6"
+      },
+      "long": {
+        "count": 900,
+        "dataset_gets": 0,
+        "events": 160,
+        "sha256": "8390705c0b09b903de1827efbd2b01653c7f0f9a16e4014b058f5c31df565d9f"
+      },
+      "plain": {
+        "count": 500,
+        "dataset_gets": 0,
+        "events": 11,
+        "sha256": "5bf50ca6b5fc9b89a962c420ee0d7fd54447a3bc4e7d268b22dea1d04769c23d"
+      },
+      "special": {
+        "count": 6,
+        "dataset_gets": 0,
+        "events": 11,
+        "sha256": "8a37242b22d60309fb9f5ec23af6647eddad08d9d262e0c8eced089ed28bd3f4"
+      }
+    },
+    "stock": {
+      "clear": {
+        "count": 900,
+        "dataset_gets": 3552,
+        "events": 7,
+        "sha256": "2eb42b6c6bf4dd082bb414d7cc5ea0084642eb19ea98c7957d6f57d6c3d0118a"
+      },
+      "empty": {
+        "count": 0,
+        "dataset_gets": 0,
+        "events": 7,
+        "sha256": "37a06e5154de9ef5fdb08ede626ffb29630db236bda6cc9bd2f7868b61a9c25b"
+      },
+      "green": {
+        "count": 129,
+        "dataset_gets": 534,
+        "events": 7,
+        "sha256": "2624b9fbee088b70f452a3c86747312dc7ae90f2b38f6ee04368e930bf21f5aa"
+      },
+      "irregular": {
+        "count": 7,
+        "dataset_gets": 172,
+        "events": 11,
+        "sha256": "c58c4ef0b76a2c7a5f05601a4fca21504e5085255487c4c5754cfc39aa402ea6"
+      },
+      "long": {
+        "count": 900,
+        "dataset_gets": 213132,
+        "events": 160,
+        "sha256": "8390705c0b09b903de1827efbd2b01653c7f0f9a16e4014b058f5c31df565d9f"
+      },
+      "plain": {
+        "count": 500,
+        "dataset_gets": 11000,
+        "events": 11,
+        "sha256": "5bf50ca6b5fc9b89a962c420ee0d7fd54447a3bc4e7d268b22dea1d04769c23d"
+      },
+      "special": {
+        "count": 6,
+        "dataset_gets": 156,
+        "events": 11,
+        "sha256": "8a37242b22d60309fb9f5ec23af6647eddad08d9d262e0c8eced089ed28bd3f4"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure transcript redraw, filtering and long playback on a constrained webview with a real video decoder.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Index ordered transcript cues once before playback and seeking",
+  "updates": []
+}

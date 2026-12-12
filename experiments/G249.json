@@ -1,0 +1,103 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G242"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/views.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/views.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/lazy.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/lazy.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/README.md"
+    }
+  ],
+  "finding": "A 4,224-byte directory payload budget lowered logical reads from 128 to 76 across 63 adjacent 3D requests for 696 additional bytes. Overlapping pans needed 137 reads instead of 252 and 180 fewer bytes. In shuffled order the reader saved only four calls while fetching 25,392 additional bytes.",
+  "id": "G249",
+  "limits": "Delayed fills reduced the shuffled overhead to 480 bytes but saved no calls. All 349,662 directory entries, 487 handler replies and 18 overlays matched. These are software requests. Directory payload excludes bookkeeping. A smaller call count does not establish lower latency or less energy use.",
+  "metrics": {
+    "adjacent": {
+      "byte_delta": 696,
+      "cached_calls": 76,
+      "direct_calls": 128,
+      "distinct": 63,
+      "lazy_byte_delta": 696,
+      "lazy_calls": 86,
+      "queries": 63
+    },
+    "dense": {
+      "byte_delta": 120,
+      "cached_calls": 4,
+      "direct_calls": 4,
+      "distinct": 1,
+      "lazy_byte_delta": 0,
+      "lazy_calls": 4,
+      "queries": 1
+    },
+    "overlap": {
+      "byte_delta": -180,
+      "cached_calls": 137,
+      "direct_calls": 252,
+      "distinct": 45,
+      "lazy_byte_delta": -192,
+      "lazy_calls": 146,
+      "queries": 125
+    },
+    "repeated": {
+      "byte_delta": 360,
+      "cached_calls": 92,
+      "direct_calls": 162,
+      "distinct": 10,
+      "lazy_byte_delta": -840,
+      "lazy_calls": 92,
+      "queries": 80
+    },
+    "shuffled": {
+      "byte_delta": 25392,
+      "cached_calls": 430,
+      "direct_calls": 434,
+      "distinct": 217,
+      "lazy_byte_delta": 480,
+      "lazy_calls": 434,
+      "queries": 217
+    },
+    "sparse": {
+      "byte_delta": 0,
+      "cached_calls": 2,
+      "direct_calls": 2,
+      "distinct": 1,
+      "lazy_byte_delta": 0,
+      "lazy_calls": 2,
+      "queries": 1
+    }
+  },
+  "needs": "",
+  "next_test": "Compare small window sizes against direct reads under panning and random movement, with cold storage and a strict memory cap.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Cache small windows of the Texas building directory",
+  "updates": [
+    "G218"
+  ]
+}

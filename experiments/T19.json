@@ -1,0 +1,148 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "T18"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/full.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/full.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/stock_png.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/replay.md"
+    }
+  ],
+  "finding": "Lean expansion preserved the full fallback digest and cut the traced allocation peak from 2,178,706 to 825,891 bytes. Mean conversion CPU was almost unchanged at 2.14 versus 2.16 ms per tile. Exact PNG reconstruction used 20.00 ms and level-1 compression used 6.04 ms.",
+  "id": "T19",
+  "limits": "Seventeen allocation probes exclude source blobs and untracked native allocations. CPU uses three resident batches of 256 tiles. Shared Windows host. Storage and bandwidth crossover figures are modeled.",
+  "metrics": {
+    "adaptive": {
+      "bytes": 143333319,
+      "estimated_crossover_vs_fallback_MiB_s": 18.16,
+      "host_sql_adapter_png_p50_ms": 11.355,
+      "host_sql_adapter_png_p95_ms": 18.7678,
+      "larger_than_published": 1814,
+      "mean_adapter_cpu_ms": 8.72803,
+      "pct": 69.5108,
+      "saved_vs_fallback": 326779170,
+      "traced_peak_bytes": 831345
+    },
+    "direct": {
+      "bytes": 100797598,
+      "estimated_crossover_vs_fallback_MiB_s": null,
+      "host_sql_adapter_png_p50_ms": 0.8658,
+      "host_sql_adapter_png_p95_ms": 1.4675,
+      "larger_than_published": 0,
+      "mean_adapter_cpu_ms": 0.04069,
+      "pct": 78.5588,
+      "saved_vs_fallback": 369314891,
+      "traced_peak_bytes": 108336
+    },
+    "fallback": {
+      "bytes": 470112489,
+      "estimated_crossover_vs_fallback_MiB_s": null,
+      "host_sql_adapter_png_p50_ms": 2.7439,
+      "host_sql_adapter_png_p95_ms": 4.3859,
+      "larger_than_published": 2387,
+      "mean_adapter_cpu_ms": 2.15658,
+      "pct": 0.0,
+      "saved_vs_fallback": 0,
+      "traced_peak_bytes": 2178706
+    },
+    "fast": {
+      "bytes": 154485450,
+      "estimated_crossover_vs_fallback_MiB_s": 26.65,
+      "host_sql_adapter_png_p50_ms": 7.8521,
+      "host_sql_adapter_png_p95_ms": 12.5991,
+      "larger_than_published": 2387,
+      "mean_adapter_cpu_ms": 6.04248,
+      "pct": 67.1386,
+      "saved_vs_fallback": 315627039,
+      "traced_peak_bytes": 825827
+    },
+    "huff": {
+      "bytes": 161378780,
+      "estimated_crossover_vs_fallback_MiB_s": 11.11,
+      "host_sql_adapter_png_p50_ms": 13.5706,
+      "host_sql_adapter_png_p95_ms": 19.5713,
+      "larger_than_published": 2261,
+      "mean_adapter_cpu_ms": 11.96289,
+      "pct": 65.6723,
+      "saved_vs_fallback": 308733709,
+      "traced_peak_bytes": 831300
+    },
+    "original": {
+      "bytes": 137216483,
+      "estimated_crossover_vs_fallback_MiB_s": 7.49,
+      "host_sql_adapter_png_p50_ms": 21.7765,
+      "host_sql_adapter_png_p95_ms": 40.719,
+      "larger_than_published": 0,
+      "mean_adapter_cpu_ms": 19.99919,
+      "pct": 70.812,
+      "saved_vs_fallback": 332896006,
+      "traced_peak_bytes": 825827
+    },
+    "small": {
+      "bytes": 153385265,
+      "estimated_crossover_vs_fallback_MiB_s": 19.36,
+      "host_sql_adapter_png_p50_ms": 9.4512,
+      "host_sql_adapter_png_p95_ms": 16.3034,
+      "larger_than_published": 2387,
+      "mean_adapter_cpu_ms": 7.97526,
+      "pct": 67.3726,
+      "saved_vs_fallback": 316727224,
+      "traced_peak_bytes": 740370
+    },
+    "stock": {
+      "bytes": 137216483,
+      "estimated_crossover_vs_fallback_MiB_s": null,
+      "host_sql_adapter_png_p50_ms": 1.8254,
+      "host_sql_adapter_png_p95_ms": 3.3484,
+      "larger_than_published": 0,
+      "mean_adapter_cpu_ms": 0.0,
+      "pct": 70.812,
+      "saved_vs_fallback": 332896006,
+      "traced_peak_bytes": 0
+    },
+    "stored": {
+      "bytes": 470112489,
+      "estimated_crossover_vs_fallback_MiB_s": null,
+      "host_sql_adapter_png_p50_ms": 2.5591,
+      "host_sql_adapter_png_p95_ms": 4.0376,
+      "larger_than_published": 2387,
+      "mean_adapter_cpu_ms": 2.13623,
+      "pct": 0.0,
+      "saved_vs_fallback": 0,
+      "traced_peak_bytes": 825891
+    }
+  },
+  "needs": "",
+  "next_test": "Compare lean fallback and direct transfer on a real low-end client with CPU, memory and energy monitoring.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Cut peak allocations while keeping the ordinary terrain response",
+  "updates": [
+    "T17"
+  ]
+}

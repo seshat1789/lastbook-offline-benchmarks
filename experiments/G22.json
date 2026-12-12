@@ -1,0 +1,109 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G20"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/source.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/measure_find.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/find.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/inputs.json"
+    }
+  ],
+  "finding": "Offline Find still joins two SQL feature tables. Retaining all 26,402 low-zoom place records across three states added 1,724,416 installed bytes and 874,926 deflated bytes to the G20 residuals.",
+  "id": "G22",
+  "limits": "The SQL views support this ranking query only. A map reader still needs RG04. DEFLATE payloads exclude archive overhead.",
+  "metrics": {
+    "installed_with_projection": 1051362417,
+    "payload_with_projection": 1044565822,
+    "regions": {
+      "DE": {
+        "added_bytes": 520192,
+        "added_deflate6": 265422,
+        "base": {
+          "bytes": 954368,
+          "sha256": "137e11e3ca6cf6f2ab5eacc048b7b3c16412414a7ff62e0f09e7f78a05d1d684"
+        },
+        "base_bytes": 954368,
+        "base_deflate6": 487970,
+        "original": {
+          "bytes": 1479925760,
+          "sha256": "c43e0284472106e9a992f567569cb59b153118420e876817c1b54180ab391a04"
+        },
+        "place_count": 7942,
+        "poi_count": 6603,
+        "with_places": {
+          "bytes": 1474560,
+          "sha256": "989de0a62fa0b5bca3c1fa1aa5a5d7a9555b2c548de2b3572b7c452bfaa72314"
+        },
+        "with_places_bytes": 1474560,
+        "with_places_deflate6": 753392
+      },
+      "NY": {
+        "added_bytes": 692224,
+        "added_deflate6": 347632,
+        "base": {
+          "bytes": 10743808,
+          "sha256": "c2f7314b6cf2c623f39f38f8e56bce3e7ab1c3d7c4f5a163894e3c072d1debd5"
+        },
+        "base_bytes": 10743808,
+        "base_deflate6": 5517538,
+        "original": {
+          "bytes": 2417684480,
+          "sha256": "c3d3852c0ca90b16e9774dbef8cf6afcd189892532619c8e4797e701c5bb9587"
+        },
+        "place_count": 10550,
+        "poi_count": 77047,
+        "with_places": {
+          "bytes": 11436032,
+          "sha256": "5f9ca11051e06f05b578a81397dfe9f14f3fc6bc9706d113e36297aadeaa5cc9"
+        },
+        "with_places_bytes": 11436032,
+        "with_places_deflate6": 5865170
+      },
+      "RI": {
+        "added_bytes": 512000,
+        "added_deflate6": 261872,
+        "base": {
+          "bytes": 520192,
+          "sha256": "6eb96081ca9e8e37cb7cde54b6656a3cae250517a910b95c85a202d361e6d8d4"
+        },
+        "base_bytes": 520192,
+        "base_deflate6": 265755,
+        "original": {
+          "bytes": 1444458496,
+          "sha256": "269551c107739d6574e9bf3753542fe2f12107047c7f23a3673d5f6a93f0cdf2"
+        },
+        "place_count": 7910,
+        "poi_count": 3471,
+        "with_places": {
+          "bytes": 1032192,
+          "sha256": "68288a6d4d467673712ada46d5729b8946fb63c56aa4c925b503309ace57716b"
+        },
+        "with_places_bytes": 1032192,
+        "with_places_deflate6": 527627
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check every other caller of the original feature tables before changing the companion schema.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Keep the place ranking rows required by Find",
+  "updates": []
+}

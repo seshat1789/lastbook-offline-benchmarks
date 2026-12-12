@@ -1,0 +1,239 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/build_ca.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/control.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/desktop-main.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/desktop-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/desktop_ca.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/diagnose_ca.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/diagnostic.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/find.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/find_ca.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/input.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/partition.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/summary_ca.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/address/verify_ca.py"
+    }
+  ],
+  "finding": "The optional California address ZIP fell from 526,161,211 to 83,747,705 bytes and its single SQLite member from 1,720,041,472 to 92,700,672 bytes. Reopening the member recovered all 13,604,710 records and 27,209,420 binary64 coordinate values. The synthetic controls detected differences in all nine tested fields.",
+  "id": "A64",
+  "limits": "The original member name is preserved, but the file needs the R18 reader. This excludes the map itself. The 9,575 slabs exceed a separate R21 filter limit for 198,757 first links. No savings from that option are included.",
+  "metrics": {
+    "counts": {
+      "B_rows": 12836,
+      "C_rows": 1275076,
+      "D_rows": 238685,
+      "Q_rows": 3183207,
+      "R_rows": 43502,
+      "T_rows": 8851404,
+      "escapes": 0,
+      "first_exceeds_8192": 0,
+      "first_with_oversize_number": 0,
+      "first_with_oversize_slab": 198757,
+      "literal_aliases": 23587,
+      "localities": 4367,
+      "max_batch": 1331,
+      "max_first_size": 4044,
+      "numbers": 120178,
+      "overflow_packets": 14779,
+      "packets": 358793,
+      "r10_bytes": 85195332,
+      "r18_bytes": 77818142,
+      "r21_rejected_streets": 198757,
+      "r7_bytes": 104892110,
+      "rows": 13604710,
+      "slabs": 9575,
+      "streets": 344014
+    },
+    "origin": {
+      "installed_saved": 1627340800,
+      "layout": "address-origin-us-1",
+      "sqlite_page_bytes": 8192,
+      "storage": {
+        "block": 311296,
+        "locality": 122880,
+        "locality_zip": 65536,
+        "meta": 8192,
+        "number": 1728512,
+        "slab": 78536704,
+        "sqlite_autoindex_meta_1": 8192,
+        "sqlite_schema": 8192,
+        "sqlite_stat1": 8192,
+        "street": 11902976
+      },
+      "transfer_saved": 442413506,
+      "trial": {
+        "archive": "RESEARCH-ONLY-CA-origin-addresses.zip",
+        "bytes": 83747705,
+        "crc32": "2bfdfe69",
+        "level": 6,
+        "members": {
+          "derived/geo/addresses/CA.sqlite": {
+            "bytes": 92700672,
+            "sha256": "334c8d2c65cd8acebc17cb0133dc1f528e35e452271c27e674864c528258e4ef"
+          }
+        },
+        "sha256": "807991d45e6bf0a69e7b9e75ae2465f510606372c75449722134efc345957c2e"
+      }
+    },
+    "original": {
+      "archive": {
+        "bytes": 526161211,
+        "sha256": "95876428f9c4a127f8f236a51ba7e3e0012197efcfd2fc181bb5f757d13cafc9"
+      },
+      "crc32": "1f4bf684",
+      "member": {
+        "bytes": 1720041472,
+        "sha256": "65c29843135f358bdf8621cbb203b620ca3198934954e9feaed72be48391f556"
+      },
+      "rows": 13604710,
+      "source_plan": [
+        [
+          3,
+          0,
+          216,
+          "SCAN addr"
+        ]
+      ],
+      "sqlite": "3.53.1",
+      "state": "CA"
+    },
+    "synthetic": {
+      "counts": {
+        "C_rows": 146,
+        "D_rows": 853,
+        "escapes": 1,
+        "first_exceeds_8192": 0,
+        "first_with_oversize_number": 0,
+        "first_with_oversize_slab": 0,
+        "literal_aliases": 0,
+        "localities": 4,
+        "max_batch": 454,
+        "max_first_size": 568,
+        "numbers": 699,
+        "overflow_packets": 2,
+        "packets": 4,
+        "r10_bytes": 2047,
+        "r18_bytes": 2047,
+        "r7_bytes": 2947,
+        "rows": 999,
+        "slabs": 1,
+        "streets": 2
+      },
+      "exact": true,
+      "invalid_trials": 9,
+      "mismatches_detected": [
+        "num",
+        "street",
+        "norm",
+        "city",
+        "state",
+        "zip",
+        "lat",
+        "lon",
+        "rowid"
+      ],
+      "rows": 999,
+      "sparse_rowids": true,
+      "synthetic": true
+    },
+    "verification": {
+      "all_fields_equal": true,
+      "build_sha256": "cccf64070415fd2d179c6425d3cfec2170654b3a86713cf26ad1af94990aa3fa",
+      "code_id_locality_rowid_axes_sha256": "de5efc2638c9bbd059d71c52a96649d7806abbd1831bf06788391e16216691a5",
+      "counts": {
+        "binary64_axes": 27209420,
+        "no_city": 255019,
+        "no_zip": 1286187,
+        "nonupper": 2546,
+        "original_rows": 13604710,
+        "packets": 358793,
+        "rows": 13604710,
+        "slabs": 9575,
+        "streets": 344014
+      },
+      "decoder_sha256": "a861fcf8f052bac99eb64e875d4fed1b1fea3155a9ef4a24bf899c0684aa5ea6",
+      "from_reopened_member": {
+        "bytes": 92700672,
+        "sha256": "334c8d2c65cd8acebc17cb0133dc1f528e35e452271c27e674864c528258e4ef"
+      },
+      "full_slab_partition": true,
+      "integrity": "ok",
+      "metadata_equal_except_markers": true,
+      "zip_verified": true
+    }
+  },
+  "needs": "",
+  "next_test": "Test discovery and refusal on older clients, then compare the wider compact reader with matched search workloads.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Reopen every California address from the compact origin layout",
+  "updates": [
+    "A59",
+    "A60"
+  ]
+}

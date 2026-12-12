@@ -1,0 +1,219 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/results.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/log.patch"
+    }
+  ],
+  "finding": "A file occupying the log directory blocked setup and library startup. A directory occupying the log file also prevented launch. The candidate reached all three window handoffs and preserved earlier diagnostics after a failed rotation.",
+  "id": "S18",
+  "limits": "Windows startup harness. A simulated write failure suppressed retries for 60 seconds. Messages during an outage can be lost. Other writes can still fail.",
+  "metrics": {
+    "pr610": {
+      "baseline": {
+        "blocked_file": [
+          "PermissionError"
+        ],
+        "blocked_logs": [
+          "FileExistsError"
+        ],
+        "full_write": {
+          "after_saved": true,
+          "attempted_opens": [
+            100
+          ],
+          "results": [
+            "OSError",
+            "returned"
+          ]
+        },
+        "healthy_rotation": {
+          "files": 4,
+          "retained_lines": 8
+        },
+        "locked_log": {
+          "after_saved": true,
+          "before_retained": false
+        },
+        "rotation": {
+          "after_saved": false,
+          "attempted_opens": [
+            100,
+            100,
+            100
+          ],
+          "results": [
+            "OSError",
+            "ValueError"
+          ]
+        },
+        "setup_logs": [
+          "FileExistsError"
+        ]
+      },
+      "candidate": {
+        "blocked_file": [
+          "initialized_active",
+          "confirmed_active",
+          "library_window_active"
+        ],
+        "blocked_logs": [
+          "initialized_active",
+          "confirmed_active",
+          "library_window_active"
+        ],
+        "full_write": {
+          "after_saved": true,
+          "attempted_opens": [
+            100,
+            161
+          ],
+          "results": [
+            "returned",
+            "returned"
+          ]
+        },
+        "healthy_rotation": {
+          "files": 4,
+          "retained_lines": 8
+        },
+        "locked_log": {
+          "after_saved": true,
+          "before_retained": true
+        },
+        "rotation": {
+          "after_saved": true,
+          "attempted_opens": [
+            100,
+            100,
+            161
+          ],
+          "results": [
+            "returned",
+            "returned"
+          ]
+        },
+        "setup_logs": [
+          "setup_window"
+        ]
+      }
+    },
+    "stock": {
+      "baseline": {
+        "blocked_file": [
+          "PermissionError"
+        ],
+        "blocked_logs": [
+          "FileExistsError"
+        ],
+        "full_write": {
+          "after_saved": true,
+          "attempted_opens": [
+            100
+          ],
+          "results": [
+            "OSError",
+            "returned"
+          ]
+        },
+        "healthy_rotation": {
+          "files": 4,
+          "retained_lines": 8
+        },
+        "locked_log": {
+          "after_saved": true,
+          "before_retained": false
+        },
+        "rotation": {
+          "after_saved": false,
+          "attempted_opens": [
+            100,
+            100,
+            100
+          ],
+          "results": [
+            "OSError",
+            "ValueError"
+          ]
+        },
+        "setup_logs": [
+          "FileExistsError"
+        ]
+      },
+      "candidate": {
+        "blocked_file": [
+          "initialized_active",
+          "confirmed_active",
+          "library_window_active"
+        ],
+        "blocked_logs": [
+          "initialized_active",
+          "confirmed_active",
+          "library_window_active"
+        ],
+        "full_write": {
+          "after_saved": true,
+          "attempted_opens": [
+            100,
+            161
+          ],
+          "results": [
+            "returned",
+            "returned"
+          ]
+        },
+        "healthy_rotation": {
+          "files": 4,
+          "retained_lines": 8
+        },
+        "locked_log": {
+          "after_saved": true,
+          "before_retained": true
+        },
+        "rotation": {
+          "after_saved": true,
+          "attempted_opens": [
+            100,
+            100,
+            161
+          ],
+          "results": [
+            "returned",
+            "returned"
+          ]
+        },
+        "setup_logs": [
+          "setup_window"
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a prolonged log outage during setup and verify that the application stays usable through rotation.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Keep optional logging from blocking startup",
+  "updates": []
+}

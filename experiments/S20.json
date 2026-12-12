@@ -1,0 +1,63 @@
+{
+  "area": "Installation",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/results.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/verify-reuse.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/native.py"
+    }
+  ],
+  "finding": "Selecting edition B left edition A in the staging model when both SQLite files were 8,192 bytes. Comparing each staged member with its ZIP CRC selected B and repaired same-length damage. Unchanged files kept their timestamps.",
+  "id": "S20",
+  "limits": "Python model only. Reading each same-size member adds unmeasured I/O and energy cost. Swift build, native cancellation and actual map activation remain unverified.",
+  "metrics": {
+    "candidate": {
+      "a_crc": "0x15d6119d",
+      "after_selecting_B": "B",
+      "b_crc": "0x8cdf4027",
+      "bytes": 8192,
+      "clean": "A",
+      "same_length_damage_repaired": true,
+      "same_mtime": true,
+      "same_zip": "A",
+      "short_file_repaired": "B"
+    },
+    "stock": {
+      "a_crc": "0x15d6119d",
+      "after_selecting_B": "A",
+      "b_crc": "0x8cdf4027",
+      "bytes": 8192,
+      "clean": "A",
+      "same_length_damage_repaired": false,
+      "same_mtime": true,
+      "same_zip": "A",
+      "short_file_repaired": "B"
+    }
+  },
+  "needs": "",
+  "next_test": "Measure long resumes and cancellation on a device with limited storage and multiple staged members.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Recheck a same-size map member on iPad resume",
+  "updates": []
+}

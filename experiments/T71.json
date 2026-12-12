@@ -1,0 +1,254 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/DIAGNOSTIC.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/PLAN.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/capture.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/forecast.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/forecast.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/observed.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/tests.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/update.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/draws.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/result.json"
+    }
+  ],
+  "finding": "The earlier California sample had seven windows. One was empty and all six nonempty windows covered zoom 11 or 12. The mixed policy projected 625,146,119 bytes of record payload plus 349,840 bytes for the directory and metadata. That implies a modeled saving of 747,802,729 bytes against the original terrain database.",
+  "id": "T71",
+  "limits": "This diagnostic used previously observed samples before examining the full state conversion. The sample supplied no direct observations for the lower zooms. The modeled index differs from SQLite storage and ZIP costs. Resampling cannot establish coverage of unobserved terrain.",
+  "metrics": {
+    "calibration": {
+      "DE": {
+        "census": 45638651,
+        "earlier_replicates": 5000,
+        "earlier_simulated_coverage_1p96": 0.7008,
+        "estimate": 41960940,
+        "n": 2,
+        "se": 1550773,
+        "shift": 3677711
+      },
+      "RI": {
+        "census": 43226352,
+        "earlier_replicates": 5000,
+        "earlier_simulated_coverage_1p96": 0.7156,
+        "estimate": 35998032,
+        "n": 2,
+        "se": 10279804,
+        "shift": 7228320
+      },
+      "TX": {
+        "census": 728609088,
+        "earlier_replicates": 5000,
+        "earlier_simulated_coverage_1p96": 0.8396,
+        "estimate": 735265002,
+        "n": 8,
+        "se": 30380094,
+        "shift": -6655914
+      }
+    },
+    "difference": {
+      "delete_range": [
+        28667379,
+        106028868
+      ],
+      "estimate": 87570446,
+      "max_delete_shift": 58903067,
+      "resample_p025_p975": [
+        -8341174,
+        224622987
+      ],
+      "se": 63063778,
+      "stress_2p5": [
+        -70088998,
+        245229890
+      ]
+    },
+    "hybrid": {
+      "california": {
+        "extra": 110473035,
+        "extra_se": 56829858,
+        "index": 349840,
+        "model_saved": 747802729,
+        "model_saved_se": 73681007,
+        "payload_saved": 706295961,
+        "payload_saved_se": 74424493,
+        "png": 1331442080,
+        "png_se": 9298347,
+        "remaining_payload": 625146119,
+        "remaining_payload_se": 73676936,
+        "tiles": 23206,
+        "tiles_se": 4899,
+        "unadjusted_extra": 120407356,
+        "unadjusted_extra_se": 62767219,
+        "unadjusted_payload_saved": 772110840,
+        "unadjusted_payload_saved_se": 203187209
+      },
+      "california_variance_fraction": {
+        "extra": 0.084151,
+        "model_saved": 0.108202,
+        "payload_saved": 0.110525
+      },
+      "coefficient": 0.08,
+      "diagnostics": {
+        "extra": {
+          "delete_range": [
+            73323661,
+            150634421
+          ],
+          "estimate": 110473035,
+          "max_delete_shift": 40161386,
+          "resample_p025_p975": [
+            -2681755,
+            219748667
+          ],
+          "se": 56829858,
+          "stress_2p5": [
+            -31601611,
+            252547680
+          ]
+        },
+        "model_saved": {
+          "delete_range": [
+            716892129,
+            808951800
+          ],
+          "estimate": 747802729,
+          "max_delete_shift": 61149071,
+          "resample_p025_p975": [
+            588700312,
+            872777019
+          ],
+          "se": 73681007,
+          "stress_2p5": [
+            563600211,
+            932005247
+          ]
+        },
+        "payload_saved": {
+          "delete_range": [
+            677608063,
+            770900812
+          ],
+          "estimate": 706295961,
+          "max_delete_shift": 64604851,
+          "resample_p025_p975": [
+            545936351,
+            833309164
+          ],
+          "se": 74424493,
+          "stress_2p5": [
+            520234728,
+            892357194
+          ]
+        }
+      },
+      "levels": [
+        5,
+        6,
+        7,
+        10,
+        12
+      ],
+      "model_se_after_substitution": 211529094,
+      "national": {
+        "extra": 3610896798,
+        "extra_se": 195905126,
+        "index": 10183284,
+        "model_saved": 19412337508,
+        "model_saved_se": 223994305,
+        "payload_saved": 18537385709,
+        "payload_saved_se": 223864507,
+        "png": 33763010837,
+        "png_se": 52840989,
+        "remaining_payload": 15225625128,
+        "remaining_payload_se": 224031038,
+        "tiles": 552948,
+        "tiles_se": 24089,
+        "unadjusted_extra": 3560612002,
+        "unadjusted_extra_se": 217817240,
+        "unadjusted_payload_saved": 18204248938,
+        "unadjusted_payload_saved_se": 673359281
+      }
+    },
+    "source": {
+      "crc": 830030839,
+      "member": 1373298688,
+      "name": "Lastbook-Map-CA.zip",
+      "sha256": "00ce57ce77531e23fa6d9dc6512c3d1678087889062d92f8e31e85be84c9f7dc",
+      "size": 3218756405
+    },
+    "support": {
+      "10": 0,
+      "11": 2,
+      "12": 4,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "empty": 1
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the prediction against complete keyed payload lengths for the same policy, then identify which zoom range contributes each residual.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Freeze a California terrain forecast before the complete conversion",
+  "updates": [
+    "G235",
+    "G236",
+    "T60",
+    "T61"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geographic-pair-with-tests.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geographic-pair.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geo_fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/results.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/test_geometry_pair.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/control.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/control.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/README.md"
+    }
+  ],
+  "finding": "All 21 rejected stages left both maps and their registry byte-identical on #610. A valid ZIP replaced only Rhode Island. All 39 focused tests passed. Broader runs of 86 and 91 tests recorded seven errors across the same six tests and one skip each.",
+  "id": "R10",
+  "limits": "Generated LBIX v1 and LBG2. Requires readable SQLite features. Staging checks structure and correspondence. The older 70,000-point example fits at 4 MiB but exceeded the demo limit of 64 KiB.",
+  "metrics": {
+    "block_limit_bytes": 4194304,
+    "broader_comparison": {
+      "added": [
+        "test_equal_counts_unequal_pairs (app.tests.test_geometry_pair.GeometryPair.test_equal_counts_unequal_pairs)",
+        "test_inflated_limit_and_original_demo_limit (app.tests.test_geometry_pair.GeometryPair.test_inflated_limit_and_original_demo_limit)",
+        "test_pair_is_explicit_and_needs_the_current_reader (app.tests.test_geometry_pair.GeometryPair.test_pair_is_explicit_and_needs_the_current_reader)",
+        "test_rehashed_structural_damage (app.tests.test_geometry_pair.GeometryPair.test_rehashed_structural_damage)",
+        "test_valid_zip_replaces_only_ri (app.tests.test_geometry_pair.GeometryPair.test_valid_zip_replaces_only_ri)"
+      ],
+      "additional_errors": [],
+      "base": {
+        "counts": {
+          "test_build_region_de_be": 14,
+          "test_build_region_pt_30": 18,
+          "test_map_sets": 9,
+          "test_multi_map": 34,
+          "test_spain_maps": 1,
+          "test_stage_linux": 10
+        },
+        "failures": [
+          "test_addresses_search_every_unit_and_shared_indexes (app.tests.test_map_sets.MapSetsTest.test_addresses_search_every_unit_and_shared_indexes)",
+          "test_connections_are_readonly_cached_per_thread_and_invalidated (app.tests.test_map_sets.MapSetsTest.test_connections_are_readonly_cached_per_thread_and_invalidated)",
+          "test_independent_low_zoom_bases_survive_colliding_ids (app.tests.test_map_sets.MapSetsTest.test_independent_low_zoom_bases_survive_colliding_ids)",
+          "test_replaced_database_reopens_and_changes_tile_version (app.tests.test_map_sets.MapSetsTest.test_replaced_database_reopens_and_changes_tile_version)",
+          "test_replaced_database_reopens_and_changes_tile_version (app.tests.test_map_sets.MapSetsTest.test_replaced_database_reopens_and_changes_tile_version)",
+          "test_worker_queries_release_sqlite_handles_before_removal (app.tests.test_map_sets.MapSetsTest.test_worker_queries_release_sqlite_handles_before_removal)",
+          "test_pins_dedupe_after_switching_maps (app.tests.test_multi_map.ServerPinsMapSwitchTest.test_pins_dedupe_after_switching_maps)"
+        ],
+        "fixture_lock": true,
+        "patch": null,
+        "status": "FAILED (errors=7, skipped=1)",
+        "total": 86,
+        "winerror32": 11
+      },
+      "candidate": {
+        "counts": {
+          "test_build_region_de_be": 14,
+          "test_build_region_pt_30": 18,
+          "test_geometry_pair": 5,
+          "test_map_sets": 9,
+          "test_multi_map": 34,
+          "test_spain_maps": 1,
+          "test_stage_linux": 10
+        },
+        "failures": [
+          "test_addresses_search_every_unit_and_shared_indexes (app.tests.test_map_sets.MapSetsTest.test_addresses_search_every_unit_and_shared_indexes)",
+          "test_connections_are_readonly_cached_per_thread_and_invalidated (app.tests.test_map_sets.MapSetsTest.test_connections_are_readonly_cached_per_thread_and_invalidated)",
+          "test_independent_low_zoom_bases_survive_colliding_ids (app.tests.test_map_sets.MapSetsTest.test_independent_low_zoom_bases_survive_colliding_ids)",
+          "test_replaced_database_reopens_and_changes_tile_version (app.tests.test_map_sets.MapSetsTest.test_replaced_database_reopens_and_changes_tile_version)",
+          "test_replaced_database_reopens_and_changes_tile_version (app.tests.test_map_sets.MapSetsTest.test_replaced_database_reopens_and_changes_tile_version)",
+          "test_worker_queries_release_sqlite_handles_before_removal (app.tests.test_map_sets.MapSetsTest.test_worker_queries_release_sqlite_handles_before_removal)",
+          "test_pins_dedupe_after_switching_maps (app.tests.test_multi_map.ServerPinsMapSwitchTest.test_pins_dedupe_after_switching_maps)"
+        ],
+        "fixture_lock": true,
+        "patch": {
+          "files": [
+            "engine/setup/geometry_pair.py",
+            "engine/setup/install.py",
+            "packaging/linux/stage_linux.py",
+            "app/tests/geo_fixture.py",
+            "app/tests/test_geometry_pair.py"
+          ],
+          "name": "geographic-pair-with-tests.patch",
+          "sha256": "aeac472efde013be89ab56620212599175b33b8f03b7c13493bd22a4984d5a3e"
+        },
+        "status": "FAILED (errors=7, skipped=1)",
+        "total": 91,
+        "winerror32": 11
+      }
+    },
+    "code_sha256": "a3b1d34c4a695b3c58aa15053c3d0d796e99eaeda46b3ec8c9a7d97e7a5a4a98",
+    "combined_sha256": "aeac472efde013be89ab56620212599175b33b8f03b7c13493bd22a4984d5a3e",
+    "feature_count": 768,
+    "original_zip_with_4_MiB_limit_and_sqlite_companion": {
+      "another": "valid",
+      "crossed": "Geometry blocks checksum mismatch",
+      "good": "valid",
+      "oversized": "valid",
+      "reversed": "Spatial index checksum mismatch"
+    },
+    "original_zip_with_64_KiB_limit_and_sqlite_companion": {
+      "another": "valid",
+      "crossed": "Geometry blocks checksum mismatch",
+      "good": "valid",
+      "oversized": "Oversized inflated geometry block",
+      "reversed": "Spatial index checksum mismatch"
+    },
+    "rejections": {
+      "default_4_MiB": 20,
+      "lower_64_KiB": 1
+    },
+    "tests": {
+      "GeometryPair": {
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0,
+        "total": 5
+      },
+      "MapSetsTest": {
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0,
+        "total": 1
+      },
+      "MultiMapTest": {
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0,
+        "total": 28
+      },
+      "ProgramFiles": {
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0,
+        "total": 5
+      }
+    }
+  },
+  "needs": "Refreshed #610, SQLite FTS5 and RTree. No reader change.",
+  "next_test": "Confirm bounds with real release packs and the #627 maintainer before proposing the focused patch.",
+  "replaces": [],
+  "round": "F",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Check paired geometry before replacing a live map",
+  "updates": []
+}

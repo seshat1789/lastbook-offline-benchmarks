@@ -1,0 +1,58 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "G57"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/results.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/layers.json"
+    }
+  ],
+  "finding": "The German database stored 3,239 detail objects for drinking-water points. None of the 13 exact member results or 13 nearby results included the stored attributes. The older control omitted them too.",
+  "id": "P11",
+  "limits": "Selected points on two desktop routes. Other interfaces can expose different fields. This check compares payloads only.",
+  "metrics": {
+    "observed": {
+      "capped": 0,
+      "map/members_attribute_payload": 0,
+      "map/members_exact_point": 13,
+      "map/near_attribute_payload": 0,
+      "map/near_exact_point": 13,
+      "nonempty": 39,
+      "requests": 39,
+      "returned": 132,
+      "truncated": 0
+    },
+    "stored": {
+      "access": 1941,
+      "drinking_water": 1339,
+      "drinking_water:legal": 336,
+      "opening_hours": 354,
+      "seasonal": 490,
+      "water_source": 11
+    }
+  },
+  "needs": "",
+  "next_test": "Evaluate which source attributes should travel with a selected point and measure response-size costs.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Check which stored details reach map results",
+  "updates": []
+}

@@ -1,0 +1,130 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "G04",
+    "A01",
+    "T06"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/pair.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/probes.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/geometry-build.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/address-build.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/terrain-build.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/addresses-verified.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/receipt.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/draft-source-sha256.txt"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/encode.mjs"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/indexed.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/desktop-address-pages.patch"
+    }
+  ],
+  "finding": "Both archives totaled 3.112 GB in transit and 3.586 GB extracted. That saves 28.83% and 37.48% versus compact Germany. The model was low by 2,003 and 4,581 bytes respectively.",
+  "id": "G07",
+  "limits": "Fourteen members checked, six linked locations exercised and all 637 terrain tiles decoded. Uses the earlier 440.90 MB address file and experimental readers. No release activation.",
+  "metrics": {
+    "address_unpacked": 440896512,
+    "all_crc32_ok": true,
+    "below_original_14713651785_percent": 75.62879,
+    "delta_from_prior_model_unpacked": 4581,
+    "delta_from_prior_model_zip": 2003,
+    "installed_reduction_percent": 37.47981,
+    "installed_saved": 2149684113,
+    "map_unpacked_including_marker": 3144999136,
+    "measured_unpacked": 3585895648,
+    "measured_zips": 3111791456,
+    "member_count": 14,
+    "members_sha256_and_readback_match": true,
+    "previous_codec_hashes_reproduced": true,
+    "prior_installed": 5735579761,
+    "prior_zips": 4372357396,
+    "probes": {
+      "addresses": {
+        "nonempty": 902,
+        "ordered_comparisons": 1032
+      },
+      "geometry": {
+        "ordered_hits": 99304,
+        "queries": 108
+      },
+      "linked_locations": 6,
+      "terrain": {
+        "compact": 637,
+        "pixels_both_paths": 41746432,
+        "tile_pairs": 637
+      }
+    },
+    "python": "3.12.14",
+    "transfer_reduction_percent": 28.83035,
+    "transfer_saved": 1260565940,
+    "unchanged_map_members": 9,
+    "zlib": "1.3.2"
+  },
+  "needs": "The prior compact Germany files, geometry reader draft, clean source and extracted B and C pilots. See germany/README.md for exact inputs.",
+  "next_test": "Exercise a supported installer, rollback, rendering and reader versions with this exact pair.",
+  "replaces": [
+    "G06"
+  ],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Complete Germany archive pair"
+}

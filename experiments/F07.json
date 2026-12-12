@@ -1,0 +1,71 @@
+{
+  "area": "Building and verification",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "F04"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/directory.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/directory.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/compare.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/pages.py"
+    }
+  ],
+  "finding": "Across four open databases the 8 KiB directory used at most 313,572 traced bytes against at least 3,179,368 for lists. At 16 KiB the comparison was 158,656 against 1,595,156. All 624 SQL probes and block counts matched.",
+  "id": "F07",
+  "limits": "Python allocations before reading data, four trials per layout. Whole-process memory, native allocations and page cache residency require separate tests. The stored bytes are unchanged.",
+  "metrics": {
+    "1-16": {
+      "controls": {
+        "exact_sql_calls": 624,
+        "rows": 3290,
+        "same_read_counters": true
+      },
+      "entries": 12871,
+      "list_low": 1595156,
+      "minimum_observed_saving": 1436500,
+      "packed_high": 158656,
+      "raw_bytes": 154452
+    },
+    "1-8": {
+      "controls": {
+        "exact_sql_calls": 624,
+        "rows": 3290,
+        "same_read_counters": true
+      },
+      "entries": 25740,
+      "list_low": 3179368,
+      "minimum_observed_saving": 2865796,
+      "packed_high": 313572,
+      "raw_bytes": 308880
+    }
+  },
+  "needs": "",
+  "next_test": "Compare opening several regional databases and activating their caches under a process memory limit.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Keep block directories packed in memory",
+  "updates": []
+}

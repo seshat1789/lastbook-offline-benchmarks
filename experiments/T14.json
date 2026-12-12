@@ -1,0 +1,60 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G55"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/check.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/check.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/backend.py"
+    }
+  ],
+  "finding": "At a Berlin street view the client requested terrain at zoom 12. The pack stopped at 10. Trying zoom 10 in memory returned elevation, produced five height samples and removed the missing-elevation hint. Vector responses stayed identical.",
+  "id": "T14",
+  "limits": "One German view and an experimental terrain decoder. A fixed zoom value cannot represent every pack. This probe changes the served test script only.",
+  "metrics": {
+    "after": "Drag to rotate · scroll to zoom · shift-drag to tilt · 106–115 ft · 325 buildings · 325 with mapped heights (OpenStreetMap), the rest satellite estimates",
+    "before": "No elevation data here (ocean or outside the US). · 325 buildings · 325 with mapped heights (OpenStreetMap), the rest satellite estimates",
+    "levels": {
+      "10": 506,
+      "7": 2,
+      "8": 20,
+      "9": 109
+    },
+    "samples": [
+      "⛰ 111 ft (34 m) here",
+      "⛰ 111 ft (34 m) here",
+      "⛰ 112 ft (34 m) here",
+      "⛰ 112 ft (34 m) here",
+      "⛰ 112 ft (34 m) here"
+    ]
+  },
+  "needs": "",
+  "next_test": "Choose the available terrain range from verified pack metadata and check adjacent tiles, mixed packs, no terrain and 3D placement.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Recover Berlin terrain when the pack stops at zoom 10",
+  "updates": [
+    "T06"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G238",
+    "T31",
+    "T32"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/split.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/transport.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-scatter.json"
+    }
+  ],
+  "finding": "Parent prediction reduced the four physical terrain files from 931,755,008 to 707,513,344 bytes across the three states. On 411 scattered Texas requests an eight-grid cache still required 1,708 lookups against 411 for independent tiles. Increasing that cache to 32 entries left 1,675 lookups.",
+  "id": "G239",
+  "limits": "These layer totals include T31 and T32 and overlap the package totals. The scattered probe is a counterexample to the favorable nearby trace. It models neither normal usage frequency nor device battery draw. Exactness concerns the original RGB codes, excluding PNG file recovery.",
+  "metrics": {
+    "independent": 931755008,
+    "layer_bytes": {
+      "base": 54725632,
+      "de": 7067648,
+      "ri": 4660224,
+      "tx": 641059840
+    },
+    "published": 1936830464,
+    "scattered": {
+      "medium": {
+        "capacity": 32,
+        "chain": {
+          "cache_hits": 35,
+          "indexed_gets": 1675,
+          "median_ms": 33.415,
+          "p95_ms": 47.017,
+          "payload_bytes": 64327696,
+          "total_ms": 13269
+        },
+        "levels": {
+          "10": 49,
+          "11": 117,
+          "12": 221,
+          "8": 7,
+          "9": 17
+        },
+        "ordered_sha256": "6168332e8b6c2a9346a08c7e54c968563eb589da72d29ea3353e154ed230e2b3",
+        "requests": 411,
+        "t21": {
+          "cache_hits": 0,
+          "indexed_gets": 411,
+          "median_ms": 6.396,
+          "p95_ms": 10.284,
+          "payload_bytes": 13979028,
+          "total_ms": 2767
+        }
+      },
+      "node": "v24.22.1",
+      "regional": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e",
+      "small": {
+        "capacity": 8,
+        "chain": {
+          "cache_hits": 9,
+          "indexed_gets": 1708,
+          "median_ms": 37.243,
+          "p95_ms": 55.196,
+          "payload_bytes": 66153870,
+          "total_ms": 14774
+        },
+        "levels": {
+          "10": 49,
+          "11": 117,
+          "12": 221,
+          "8": 7,
+          "9": 17
+        },
+        "ordered_sha256": "6168332e8b6c2a9346a08c7e54c968563eb589da72d29ea3353e154ed230e2b3",
+        "requests": 411,
+        "t21": {
+          "cache_hits": 0,
+          "indexed_gets": 411,
+          "median_ms": 6.833,
+          "p95_ms": 11.472,
+          "payload_bytes": 13979028,
+          "total_ms": 2988
+        }
+      }
+    },
+    "with_dependencies": 707513344
+  },
+  "needs": "",
+  "next_test": "Test a bounded-depth reader on long cold and warm routes before choosing the independent or predictive layout.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Weigh the three-state terrain saving against scattered requests",
+  "updates": [
+    "T21"
+  ]
+}

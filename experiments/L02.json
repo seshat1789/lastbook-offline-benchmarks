@@ -1,0 +1,145 @@
+{
+  "area": "Startup and guide loading",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/first-load.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/import-cost.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/loading.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/import_cost.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/topic_bench.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/no-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/topics.patch"
+    }
+  ],
+  "finding": "With no semantic model, deferring NumPy reduced median private commit from 309.13 to 32.32 MB. A standalone import added 8.77 MB to the working set.",
+  "id": "L02",
+  "limits": "Private commit measures backing storage. The working set measures resident memory. Thirty-two fresh interpreters showed large timing variation under load.",
+  "metrics": {
+    "numpy_import_medians": {
+      "inherited": {
+        "elapsed_ms": 973.9214,
+        "private_commit": 275939328,
+        "working_set": 8769536
+      },
+      "one_thread_requested": {
+        "elapsed_ms": 642.0218,
+        "private_commit": 41459712,
+        "working_set": 9658368
+      }
+    },
+    "rounds": 8,
+    "summary": {
+      "arrays": {
+        "guide_ms": {
+          "median_ms": 225.0614,
+          "p95_ms": 338.2452,
+          "samples": 8
+        },
+        "median_private_bytes": 32315392.0,
+        "ready_ms": {
+          "median_ms": 1188.5324,
+          "p95_ms": 2946.8175,
+          "samples": 8
+        },
+        "total_ms": {
+          "median_ms": 1393.6083,
+          "p95_ms": 3285.0627,
+          "samples": 8
+        }
+      },
+      "both": {
+        "guide_ms": {
+          "median_ms": 42.4081,
+          "p95_ms": 102.922,
+          "samples": 8
+        },
+        "median_private_bytes": 32456704.0,
+        "ready_ms": {
+          "median_ms": 1026.3174,
+          "p95_ms": 1478.2183,
+          "samples": 8
+        },
+        "total_ms": {
+          "median_ms": 1068.7255,
+          "p95_ms": 1542.6984,
+          "samples": 8
+        }
+      },
+      "guides": {
+        "guide_ms": {
+          "median_ms": 48.9354,
+          "p95_ms": 101.3025,
+          "samples": 8
+        },
+        "median_private_bytes": 308109312.0,
+        "ready_ms": {
+          "median_ms": 1662.9959,
+          "p95_ms": 2993.8409,
+          "samples": 8
+        },
+        "total_ms": {
+          "median_ms": 1707.6047,
+          "p95_ms": 3095.1434,
+          "samples": 8
+        }
+      },
+      "stock": {
+        "guide_ms": {
+          "median_ms": 237.1216,
+          "p95_ms": 870.7643,
+          "samples": 8
+        },
+        "median_private_bytes": 309129216.0,
+        "ready_ms": {
+          "median_ms": 2471.4463,
+          "p95_ms": 5100.1141,
+          "samples": 8
+        },
+        "total_ms": {
+          "median_ms": 2681.2229,
+          "p95_ms": 5506.1879,
+          "samples": 8
+        }
+      }
+    },
+    "tests": [
+      "----------------------------------------------------------------------",
+      "Ran 48 tests in 15.170s",
+      "",
+      "OK"
+    ]
+  },
+  "needs": "Windows and NumPy. Both guide and deferred-import patches for the four-variant comparison.",
+  "next_test": "Repeat with and without a real model on the signed app and time the first visible frame.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Defer NumPy when no model is present"
+}

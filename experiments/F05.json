@@ -1,0 +1,96 @@
+{
+  "area": "Building and verification",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "F04"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/check_vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/compare.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/directory.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/directory.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/rotation.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/rotation.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/pages.py"
+    }
+  ],
+  "finding": "The 624-call median rose from 59.1 ms on native SQLite to 66.0 ms through the raw Python VFS, 165.4 ms with 8 KiB DEFLATE, 198.5 ms at 16 KiB and 745.1 ms with 16 KiB LZMA.",
+  "id": "F05",
+  "limits": "Shared Windows host. Timed runs include result hashing and exclude opening. Compressed reads transfer fewer bytes but require block inflation. No mobile measurements.",
+  "metrics": {
+    "calls": 624,
+    "medians": {
+      "1-16": {
+        "cpu_ms": 187.5,
+        "open_ms": 3.205,
+        "sql_ms": 198.501
+      },
+      "1-8": {
+        "cpu_ms": 171.875,
+        "open_ms": 4.265,
+        "sql_ms": 165.413
+      },
+      "2-16": {
+        "cpu_ms": 687.5,
+        "open_ms": 5.189,
+        "sql_ms": 745.119
+      },
+      "native": {
+        "cpu_ms": 46.875,
+        "open_ms": 3.403,
+        "sql_ms": 59.105
+      },
+      "raw": {
+        "cpu_ms": 62.5,
+        "open_ms": 1.763,
+        "sql_ms": 65.987
+      }
+    },
+    "rows": 3290
+  },
+  "needs": "",
+  "next_test": "Compare a native reader and smaller blocks under real device storage constraints.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Time SQL on compressed blocks with a raw VFS control",
+  "updates": []
+}

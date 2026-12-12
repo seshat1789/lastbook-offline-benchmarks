@@ -1,0 +1,205 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G66"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/bridge.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/lean.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/outside.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/overview.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/parity.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/trial.json"
+    }
+  ],
+  "finding": "Five unavailable or invalid overview cases fell back to identical rendered data. All 16 malformed or stale inputs were refused. Disabling TG07 page caching raised full-path geometry and overview traffic to 36,791,707 bytes while preserving every tested frame.",
+  "id": "G67",
+  "limits": "The runtime assumes an immutable verified installation. Member lengths alone cannot detect same-length changes. The single-request harness does not exercise concurrent cache replacement or reader shutdown.",
+  "metrics": {
+    "cases": [
+      {
+        "digest": "89d5b4cc13460e27f0e6a977ecd25499ac78fbd29dc453c47fb2d255deaa2bc8",
+        "mode": "missing",
+        "name": "5/17/11",
+        "state": "missing"
+      },
+      {
+        "digest": "89d5b4cc13460e27f0e6a977ecd25499ac78fbd29dc453c47fb2d255deaa2bc8",
+        "mode": "old",
+        "name": "5/17/11",
+        "state": "generation"
+      },
+      {
+        "digest": "89d5b4cc13460e27f0e6a977ecd25499ac78fbd29dc453c47fb2d255deaa2bc8",
+        "mode": "damage",
+        "name": "5/17/11",
+        "state": "digest"
+      },
+      {
+        "digest": "89d5b4cc13460e27f0e6a977ecd25499ac78fbd29dc453c47fb2d255deaa2bc8",
+        "mode": "truncated",
+        "name": "5/17/11",
+        "state": "digest"
+      },
+      {
+        "digest": "89d5b4cc13460e27f0e6a977ecd25499ac78fbd29dc453c47fb2d255deaa2bc8",
+        "mode": "untrusted",
+        "name": "5/17/11",
+        "state": "disabled"
+      }
+    ],
+    "readers": {
+      "build": {
+        "cache": {
+          "hits": 0,
+          "misses": 0,
+          "rawPayload": 0,
+          "readBytes": 0,
+          "residentBytes": 64,
+          "state": "disabled"
+        },
+        "errors": {},
+        "parsePeakBytes": 482,
+        "reader": {
+          "bytes": 96106633,
+          "cacheEnabled": true,
+          "geometryMisses": 27258,
+          "hits": 107403,
+          "indexMisses": 26947,
+          "maxRSSKiB": 370864,
+          "openRSS": 142102528,
+          "peakGeometryBytes": 6759784,
+          "peakMemoBytes": 3121952,
+          "reads": 27701,
+          "tiles": 33
+        },
+        "version": "69d85bed02e0391ddfa6ef457a308e114b2de5b3be57b350c7ed88d46584622a"
+      },
+      "lean": {
+        "cache": {
+          "hits": 12,
+          "misses": 0,
+          "rawPayload": 248915,
+          "readBytes": 47217,
+          "residentBytes": 250711,
+          "state": "validated"
+        },
+        "errors": {},
+        "parsePeakBytes": 753829,
+        "reader": {
+          "bytes": 3282744,
+          "cacheEnabled": false,
+          "geometryMisses": 1323,
+          "hits": 16176,
+          "indexMisses": 1364,
+          "maxRSSKiB": 153388,
+          "openRSS": 143097856,
+          "peakGeometryBytes": 0,
+          "peakMemoBytes": 0,
+          "reads": 1364,
+          "tiles": 21
+        },
+        "version": "69d85bed02e0391ddfa6ef457a308e114b2de5b3be57b350c7ed88d46584622a"
+      },
+      "trial": {
+        "cache": {
+          "hits": 12,
+          "misses": 0,
+          "rawPayload": 248915,
+          "readBytes": 47217,
+          "residentBytes": 250711,
+          "state": "validated"
+        },
+        "errors": {},
+        "parsePeakBytes": 753829,
+        "reader": {
+          "bytes": 1987458,
+          "cacheEnabled": true,
+          "geometryMisses": 1009,
+          "hits": 16176,
+          "indexMisses": 612,
+          "maxRSSKiB": 158756,
+          "openRSS": 142622720,
+          "peakGeometryBytes": 2623104,
+          "peakMemoBytes": 572288,
+          "reads": 1024,
+          "tiles": 21
+        },
+        "version": "69d85bed02e0391ddfa6ef457a308e114b2de5b3be57b350c7ed88d46584622a"
+      }
+    },
+    "refused": [
+      "stale generation",
+      "new pin with old header",
+      "correct size wrong digest",
+      "oversized descriptor",
+      "truncated payload",
+      "extra stream",
+      "trailing row",
+      "duplicate",
+      "empty",
+      "excess count",
+      "length overflow",
+      "wrong zoom",
+      "wrong coordinate",
+      "decoded limit",
+      "same length wrong marker",
+      "wrong member length"
+    ]
+  },
+  "needs": "",
+  "next_test": "Test simultaneous first requests and library changes. Confirm that a cache miss can never hold up higher-priority requests.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Verify overview fallback and compare the no-cache reader",
+  "updates": []
+}

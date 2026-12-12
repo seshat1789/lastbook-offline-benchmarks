@@ -1,0 +1,221 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cards.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/resume.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/page.js"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/browser.cjs"
+    }
+  ],
+  "finding": "With 204 cards and 2,500 watched marks, history reads dropped from 650 to 4. JSON parsing received 135,564 UTF-16 units instead of 18,369,150. Two pages of 48 cards each needed 4 reads versus 280. Markup matched before and after a progress edit.",
+  "id": "Q31",
+  "limits": "Browser counters compare the original with the combined changes. Reusing the watched state during resume filtering contributes to the result. Counts exclude rendering and cannot be translated directly into memory or energy saved.",
+  "metrics": {
+    "all": {
+      "cards": {
+        "0": {
+          "cold": {
+            "cards": 204,
+            "held": {
+              "bulk": 1,
+              "catalog_calls": 1,
+              "full_items": 0,
+              "requests": 1,
+              "response_bytes": 101
+            },
+            "sha256": "214f3f5bef1fc077428bca5f14ae2837d977a0f39c6b804e95d0628fe4c8d251",
+            "storage": {
+              "chars": 7786,
+              "sg.vprog": 2,
+              "sg.vwatched": 2
+            },
+            "watched": 0
+          },
+          "updated": {
+            "cards": 204,
+            "held": {
+              "bulk": 1,
+              "catalog_calls": 1,
+              "full_items": 0,
+              "requests": 1,
+              "response_bytes": 101
+            },
+            "sha256": "e6fd7d6e50d6f437793bf35760f175a9abec5278d823dfd21899e261d347316a",
+            "storage": {
+              "chars": 7828,
+              "sg.vprog": 2,
+              "sg.vwatched": 2
+            },
+            "watched": 0
+          }
+        },
+        "2500": {
+          "cold": {
+            "cards": 204,
+            "held": {
+              "bulk": 1,
+              "catalog_calls": 1,
+              "full_items": 0,
+              "requests": 1,
+              "response_bytes": 101
+            },
+            "sha256": "214f3f5bef1fc077428bca5f14ae2837d977a0f39c6b804e95d0628fe4c8d251",
+            "storage": {
+              "chars": 135564,
+              "sg.vprog": 2,
+              "sg.vwatched": 2
+            },
+            "watched": 0
+          },
+          "updated": {
+            "cards": 204,
+            "held": {
+              "bulk": 1,
+              "catalog_calls": 1,
+              "full_items": 0,
+              "requests": 1,
+              "response_bytes": 101
+            },
+            "sha256": "e6fd7d6e50d6f437793bf35760f175a9abec5278d823dfd21899e261d347316a",
+            "storage": {
+              "chars": 135608,
+              "sg.vprog": 2,
+              "sg.vwatched": 2
+            },
+            "watched": 0
+          }
+        }
+      },
+      "paged": {
+        "sha256": "7bb6b4c930c929559f04ba046dbe89667fc1f98b48e1f8b39168983bda4c2735",
+        "storage": {
+          "chars": 135564,
+          "sg.vprog": 2,
+          "sg.vwatched": 2
+        }
+      }
+    },
+    "stock": {
+      "cards": {
+        "0": {
+          "cold": {
+            "cards": 204,
+            "held": {
+              "bulk": 0,
+              "catalog_calls": 60,
+              "full_items": 20,
+              "requests": 20,
+              "response_bytes": 12215
+            },
+            "sha256": "214f3f5bef1fc077428bca5f14ae2837d977a0f39c6b804e95d0628fe4c8d251",
+            "storage": {
+              "chars": 1502454,
+              "sg.vprog": 386,
+              "sg.vwatched": 264
+            },
+            "watched": 0
+          },
+          "updated": {
+            "cards": 204,
+            "held": {
+              "bulk": 0,
+              "catalog_calls": 3,
+              "full_items": 1,
+              "requests": 1,
+              "response_bytes": 626
+            },
+            "sha256": "e6fd7d6e50d6f437793bf35760f175a9abec5278d823dfd21899e261d347316a",
+            "storage": {
+              "chars": 1509218,
+              "sg.vprog": 386,
+              "sg.vwatched": 264
+            },
+            "watched": 0
+          }
+        },
+        "2500": {
+          "cold": {
+            "cards": 204,
+            "held": {
+              "bulk": 0,
+              "catalog_calls": 60,
+              "full_items": 20,
+              "requests": 20,
+              "response_bytes": 12215
+            },
+            "sha256": "214f3f5bef1fc077428bca5f14ae2837d977a0f39c6b804e95d0628fe4c8d251",
+            "storage": {
+              "chars": 18369150,
+              "sg.vprog": 386,
+              "sg.vwatched": 264
+            },
+            "watched": 0
+          },
+          "updated": {
+            "cards": 204,
+            "held": {
+              "bulk": 0,
+              "catalog_calls": 3,
+              "full_items": 1,
+              "requests": 1,
+              "response_bytes": 626
+            },
+            "sha256": "e6fd7d6e50d6f437793bf35760f175a9abec5278d823dfd21899e261d347316a",
+            "storage": {
+              "chars": 18376178,
+              "sg.vprog": 386,
+              "sg.vwatched": 264
+            },
+            "watched": 0
+          }
+        }
+      },
+      "paged": {
+        "sha256": "7bb6b4c930c929559f04ba046dbe89667fc1f98b48e1f8b39168983bda4c2735",
+        "storage": {
+          "chars": 6849480,
+          "sg.vprog": 184,
+          "sg.vwatched": 96
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure scroll responsiveness in a native webview after switching libraries and updating watch state.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Read watch history once per batch of video cards",
+  "updates": []
+}

@@ -1,0 +1,302 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "hold",
+  "depends_on": [
+    "G101",
+    "G102",
+    "G103"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/results.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/counts.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/adoption.csv"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/selections.csv"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/model.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/check.py"
+    }
+  ],
+  "finding": "Only the three measured states support the national-layer comparison of 4.930 GB installed and 1.617 GB compressed savings. Applying the size model to 46 eligible regions yields 75.4–80.5 GB installed and 24.9–29.9 GB download savings. Training on the two smaller states understated New York private costs by 31–32%.",
+  "id": "G104",
+  "limits": "Scenario totals over a pinned inventory with no adoption data. The 43 other regional components are unobserved, six outliers retain published data and addresses stay fixed. No addition to G24 or other projections. The count model also underestimated Rhode Island.",
+  "metrics": {
+    "adoption": [
+      {
+        "additional_regions": 0,
+        "adopters": 3,
+        "axis": "installed",
+        "common_copy_saving": 503212094,
+        "larger_saving": 4929700111,
+        "smaller_saving": 4929700111
+      },
+      {
+        "additional_regions": 1,
+        "adopters": 4,
+        "axis": "installed",
+        "common_copy_saving": 754818141,
+        "larger_saving": 7203530179,
+        "smaller_saving": 6290566544
+      },
+      {
+        "additional_regions": 5,
+        "adopters": 8,
+        "axis": "installed",
+        "common_copy_saving": 1761242329,
+        "larger_saving": 15672051859,
+        "smaller_saving": 11812892564
+      },
+      {
+        "additional_regions": 10,
+        "adopters": 13,
+        "axis": "installed",
+        "common_copy_saving": 3019272564,
+        "larger_saving": 25362448407,
+        "smaller_saving": 18985651839
+      },
+      {
+        "additional_regions": 20,
+        "adopters": 23,
+        "axis": "installed",
+        "common_copy_saving": 5535333034,
+        "larger_saving": 43844165407,
+        "smaller_saving": 34084662153
+      },
+      {
+        "additional_regions": 30,
+        "adopters": 33,
+        "axis": "installed",
+        "common_copy_saving": 8051393504,
+        "larger_saving": 60684181031,
+        "smaller_saving": 50952333459
+      },
+      {
+        "additional_regions": 43,
+        "adopters": 46,
+        "axis": "installed",
+        "common_copy_saving": 11322272115,
+        "larger_saving": 80530188757,
+        "smaller_saving": 75401341728
+      },
+      {
+        "additional_regions": 0,
+        "adopters": 3,
+        "axis": "download",
+        "common_copy_saving": 502946964,
+        "larger_saving": 1617241220,
+        "smaller_saving": 1617241220
+      },
+      {
+        "additional_regions": 1,
+        "adopters": 4,
+        "axis": "download",
+        "common_copy_saving": 754420446,
+        "larger_saving": 2460128742,
+        "smaller_saving": 2060754768
+      },
+      {
+        "additional_regions": 5,
+        "adopters": 8,
+        "axis": "download",
+        "common_copy_saving": 1760314374,
+        "larger_saving": 5597342523,
+        "smaller_saving": 3856596046
+      },
+      {
+        "additional_regions": 10,
+        "adopters": 13,
+        "axis": "download",
+        "common_copy_saving": 3017681784,
+        "larger_saving": 9193782518,
+        "smaller_saving": 6199993579
+      },
+      {
+        "additional_regions": 20,
+        "adopters": 23,
+        "axis": "download",
+        "common_copy_saving": 5532416604,
+        "larger_saving": 16082100082,
+        "smaller_saving": 11244224257
+      },
+      {
+        "additional_regions": 30,
+        "adopters": 33,
+        "axis": "download",
+        "common_copy_saving": 8047151424,
+        "larger_saving": 22399742258,
+        "smaller_saving": 16815892865
+      },
+      {
+        "additional_regions": 43,
+        "adopters": 46,
+        "axis": "download",
+        "common_copy_saving": 11316306690,
+        "larger_saving": 29904280946,
+        "smaller_saving": 24910409088
+      }
+    ],
+    "axes": {
+      "download": {
+        "confirmed_geometry_redundancy": 502946964,
+        "current_published_inventory": 89684451995,
+        "diagnostic": {
+          "holdouts": {
+            "DE": {
+              "actual_private": 12291946,
+              "linear_error_percent": 12.866,
+              "linear_private": 13873407,
+              "ratio_error_percent": -106.543,
+              "ratio_private": -804308
+            },
+            "NY": {
+              "actual_private": 133949310,
+              "linear_error_percent": -32.397,
+              "linear_private": 90553829,
+              "ratio_error_percent": 28.175,
+              "ratio_private": 171689050
+            },
+            "RI": {
+              "actual_private": 9331979,
+              "linear_error_percent": -17.588,
+              "linear_private": 7690705,
+              "ratio_error_percent": -169.05,
+              "ratio_private": -6443724
+            }
+          },
+          "negative_or_empty_private": {
+            "DC": -1279162,
+            "HI": -8626473,
+            "PR": -14750458,
+            "RI": -2120934
+          },
+          "pooled_standalone_fraction": 0.44953767
+        },
+        "exact_full_base_cap_if_all_compatible": 19912581504,
+        "geometry_per_copy": 251473482,
+        "if_all_share_geometry": 12825147582,
+        "old_address_bytes_preserved": 4860080777,
+        "old_round6_standalone_model_including_addresses": 68697440627,
+        "optional_verified_address_saving": 224906819,
+        "physical_pair": 534821164,
+        "physical_pair_common": 414845448,
+        "physical_pair_if_independent": 949666612
+      },
+      "installed": {
+        "confirmed_geometry_redundancy": 503212094,
+        "current_published_inventory": 172485263824,
+        "diagnostic": {
+          "holdouts": {
+            "DE": {
+              "actual_private": 12974924,
+              "linear_error_percent": 12.037,
+              "linear_private": 14536757,
+              "ratio_error_percent": -116.578,
+              "ratio_private": -2150938
+            },
+            "NY": {
+              "actual_private": 137917311,
+              "linear_error_percent": -31.074,
+              "linear_private": 95060419,
+              "ratio_error_percent": 32.908,
+              "ratio_private": 183302845
+            },
+            "RI": {
+              "actual_private": 9870343,
+              "linear_error_percent": -16.422,
+              "linear_private": 8249439,
+              "ratio_error_percent": -193.151,
+              "ratio_private": -9194288
+            }
+          },
+          "negative_or_empty_private": {
+            "DC": -1399762,
+            "HI": -11590931,
+            "PR": -19586895,
+            "RI": -4039343,
+            "SD": -632459
+          },
+          "pooled_standalone_fraction": 0.17139067
+        },
+        "exact_full_base_cap_if_all_compatible": 21488200656,
+        "geometry_per_copy": 251606047,
+        "if_all_share_geometry": 12831908397,
+        "old_address_bytes_preserved": 16157999104,
+        "old_round6_standalone_model_including_addresses": 81654128702,
+        "optional_verified_address_saving": 841261056,
+        "physical_pair": 603053091,
+        "physical_pair_common": 447670847,
+        "physical_pair_if_independent": 1050723938
+      }
+    },
+    "count_holdouts": {
+      "download": {
+        "DE": {
+          "actual": 12291946,
+          "error_pct": 8.314,
+          "predicted": 13313956
+        },
+        "NY": {
+          "actual": 133949310,
+          "error_pct": -0.159,
+          "predicted": 133736872
+        },
+        "RI": {
+          "actual": 9331979,
+          "error_pct": -10.259,
+          "predicted": 8374574
+        }
+      },
+      "installed": {
+        "DE": {
+          "actual": 12974924,
+          "error_pct": 5.84,
+          "predicted": 13732695
+        },
+        "NY": {
+          "actual": 137917311,
+          "error_pct": 2.446,
+          "predicted": 141290471
+        },
+        "RI": {
+          "actual": 9870343,
+          "error_pct": -12.456,
+          "predicted": 8640914
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure an unseen state with different density before using either model for planning.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Separate measured US components from adoption scenarios",
+  "updates": [
+    "G24"
+  ]
+}

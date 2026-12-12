@@ -1,0 +1,56 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/tests.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/candidates.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/find.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/replay.py"
+    }
+  ],
+  "finding": "With zero, one and three idle connections, requests released their transactions and discarded temporary state. Fixture changes invalidated stale metadata. The pool refused cross-thread access and closed all retained handles on shutdown.",
+  "id": "A29",
+  "limits": "Synthetic files, including unusual path characters. A thread owns its connections. Release during replacement, process crashes and simultaneous multi-file changes still need separate testing.",
+  "metrics": {
+    "explicit_close": true,
+    "fresh_request_state": true,
+    "handles": [
+      0,
+      1,
+      3
+    ],
+    "readonly": true,
+    "rollback": true,
+    "stale_refresh": true,
+    "thread_guard": true,
+    "uri_special_chars": true
+  },
+  "needs": "",
+  "next_test": "Measure retained SQLite memory and compare fresh workers with repeated requests at each limit.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Check read-only address connection reuse across requests",
+  "updates": [
+    "A25",
+    "A27"
+  ]
+}

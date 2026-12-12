@@ -1,0 +1,152 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/CA/build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/CA/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/CA/decoded.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/CA/rings.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/CA/source.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/history.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/measure.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/metrics.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/pages.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/pages.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/remainder.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/results.json"
+    }
+  ],
+  "finding": "California water fell from 284,246,016 to 93,133,295 installed bytes including the base. Compressed member sizes fell from 127,355,477 to 83,602,150 bytes. With an existing base, the increment was 20,959,695 installed bytes. Decoding recovered 288,756 outlines and 203,575,600 geometry bytes. All 67 windows and ten search probes matched.",
+  "id": "G272",
+  "limits": "Both missing and wrong parent cases were rejected. The layer requires a compatible reader and exact shared base. The member comparison leaves out ZIP overhead and the remainder of the map.",
+  "metrics": {
+    "CA": {
+      "detailFeatures": 151244,
+      "outlines": [
+        11424207,
+        9961743
+      ],
+      "points": [
+        9535488,
+        2303810
+      ],
+      "predicted": [
+        19775587,
+        12039725
+      ],
+      "published": [
+        284246016,
+        127355477
+      ],
+      "regional": [
+        20959695,
+        12265553
+      ],
+      "resources": 25961,
+      "rice": 6036664,
+      "tree": 3509267
+    },
+    "base": [
+      72173600,
+      71336597
+    ],
+    "originalGeometryBytes": 203575600,
+    "queries": {
+      "boxes": 67,
+      "detail": 460,
+      "geometryBytes": 3317980,
+      "nonempty": 59,
+      "rows": 1420
+    },
+    "six": {
+      "published": [
+        2192658432,
+        926060030
+      ],
+      "shared": [
+        353990380,
+        232583332
+      ],
+      "sharedSavings": [
+        1838668052,
+        693476698
+      ],
+      "standalone": [
+        714858380,
+        589266317
+      ],
+      "standaloneSavings": [
+        1477800052,
+        336793713
+      ],
+      "states": [
+        "RI",
+        "DE",
+        "TX",
+        "FL",
+        "NC",
+        "CA"
+      ]
+    },
+    "withBase": [
+      93133295,
+      83602150
+    ]
+  },
+  "needs": "",
+  "next_test": "Check loading, removing and repairing multiple maps on the same base with water and place queries active.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Check the California water layer with the existing common base",
+  "updates": [
+    "G243",
+    "G259"
+  ]
+}

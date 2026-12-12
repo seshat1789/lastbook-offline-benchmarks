@@ -1,0 +1,60 @@
+{
+  "area": "Installation",
+  "confidence": "conditional",
+  "decision": "hold",
+  "depends_on": [
+    "S06"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/byte_locator.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/test_retry.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/masks.json"
+    }
+  ],
+  "finding": "Two hypothetical changes in a 54.22 GB member produced over 3,200 candidate offsets each. In one case the 101-probe budget missed the right one.",
+  "id": "S08",
+  "limits": "Candidate counts use the ZIP checksum polynomial on hypothetical positions. No file of that size was recovered.",
+  "metrics": {
+    "analytical_only": [
+      {
+        "candidates": 3220,
+        "in_probe_set": true,
+        "length": 54218235904,
+        "mask": 1,
+        "offset": 27109117952,
+        "probes_at_most": 101
+      },
+      {
+        "candidates": 3215,
+        "in_probe_set": false,
+        "length": 54218235904,
+        "mask": 197,
+        "offset": 27109117952,
+        "probes_at_most": 101
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Measure the failure path on real large members before choosing probe limits.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Large-member retry limit"
+}

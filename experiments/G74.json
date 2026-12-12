@@ -1,0 +1,289 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G72"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/bridge.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/cost.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/desktop.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/early-resize.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/guard-phone360.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/guard-tablet.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/overview.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/phone360.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/phone390.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/resize.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/resize.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/runtime.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/saved-direct.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/saved-trial.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/smallDesktop.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/tablet.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/trip.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/z5.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/z6.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/build.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/sizes.json"
+    }
+  ],
+  "finding": "Two overviews added 165,850 bytes plus a 354-byte descriptor. Five browser layouts matched all tile bodies and canvas pixels at opening without starting the geometry reader. In the two independently cold handlers, measured input fell from 96,526,978 to 363,765 bytes and from 116,657,947 to 435,181.",
+  "id": "G74",
+  "limits": "Includes renderer and marker verification. Zoom 6 needs the larger file. Other direct handlers were already warm. Counts exclude app startup, metadata and rendering. Emulated phone and tablet sizes give no physical storage or time result. Fourteen invalid inputs were refused. Equal-length edits to a verified database still require a trusted update mechanism.",
+  "metrics": {
+    "HG11OpeningBytes": 18645504,
+    "addedBytes": {
+      "descriptor": 354,
+      "experimentalPair": 1883816080,
+      "overviewFiles": 165850,
+      "pairPlusOverviewAndDescriptor": 1883982284,
+      "scriptBytes": 31674,
+      "scripts": {
+        "bridge.py": 5028,
+        "cost.py": 6708,
+        "geometry.mjs": 1009,
+        "overview.py": 5120,
+        "resize.cjs": 3133,
+        "trip.cjs": 10676
+      }
+    },
+    "levels": {
+      "5": {
+        "bytes": 47217,
+        "generation": "49ef791223c06ecd80f642e7506f8795f759ab4aedb7decd436c71927d249f00",
+        "sha256": "82f7f06db87f179245d5311ffb1755b71f27af1581760c685841d69f5f2ade5c"
+      },
+      "6": {
+        "bytes": 118633,
+        "generation": "49ef791223c06ecd80f642e7506f8795f759ab4aedb7decd436c71927d249f00",
+        "sha256": "2cc7e0455313d247fc753222248a563f70015efbeef386eed55e5014210622a0"
+      }
+    },
+    "matchedPreviousLevel5Tiles": 12,
+    "measured": [
+      {
+        "canvas": {
+          "canvas": "c24598d0c756dd95e63cd47e0af7ff1504faccc9972f06ee4849af1cf2747cad",
+          "dpr": 1,
+          "height": 575,
+          "lat": 51.32636,
+          "lon": 10.45752,
+          "width": 626,
+          "z": 5.9
+        },
+        "directBoundBytes": 96526978,
+        "directHGReads": 45241,
+        "matchedFrames": 3,
+        "matchedPixels": [
+          true,
+          true,
+          true
+        ],
+        "openingTiles": 4,
+        "overviewBoundBytes": 363765,
+        "overviewBytes": 47217,
+        "profile": "smallDesktop",
+        "tileBytes": 248763
+      },
+      {
+        "canvas": {
+          "canvas": "b22db8a06e1f65c3b7fa8e8387f2329a709dbcfa3f49045b77222eb2d17f5396",
+          "dpr": 3,
+          "height": 562,
+          "lat": 51.32636,
+          "lon": 10.45752,
+          "width": 326,
+          "z": 5.52
+        },
+        "directBoundBytes": null,
+        "directHGReads": null,
+        "matchedFrames": 1,
+        "matchedPixels": [
+          true
+        ],
+        "openingTiles": 6,
+        "overviewBoundBytes": 363765,
+        "overviewBytes": 47217,
+        "profile": "phone360",
+        "tileBytes": 248801
+      },
+      {
+        "canvas": {
+          "canvas": "03aa99f0da3603f6ae50a833b52c0a37f0f1c0348b046009826f4e1973bb5534",
+          "dpr": 3,
+          "height": 666,
+          "lat": 51.32636,
+          "lon": 10.45752,
+          "width": 356,
+          "z": 5.65
+        },
+        "directBoundBytes": null,
+        "directHGReads": null,
+        "matchedFrames": 1,
+        "matchedPixels": [
+          true
+        ],
+        "openingTiles": 6,
+        "overviewBoundBytes": 363765,
+        "overviewBytes": 47217,
+        "profile": "phone390",
+        "tileBytes": 248801
+      },
+      {
+        "canvas": {
+          "canvas": "881f4055b9636a1dce649f1bed0967ec3ac6ed91be9f258c36af919f409852e5",
+          "dpr": 2,
+          "height": 667,
+          "lat": 51.32636,
+          "lon": 10.45752,
+          "width": 686,
+          "z": 6.12
+        },
+        "directBoundBytes": 116657947,
+        "directHGReads": 57736,
+        "matchedFrames": 1,
+        "matchedPixels": [
+          true
+        ],
+        "openingTiles": 12,
+        "overviewBoundBytes": 435181,
+        "overviewBytes": 118633,
+        "profile": "tablet",
+        "tileBytes": 491143
+      },
+      {
+        "canvas": {
+          "canvas": "23ac207e220e21d49226c1f8fc4e9cdbd058d51c68020edb0554316ee81a5a27",
+          "dpr": 1,
+          "height": 756,
+          "lat": 51.32636,
+          "lon": 10.45752,
+          "width": 580,
+          "z": 6.3
+        },
+        "directBoundBytes": null,
+        "directHGReads": null,
+        "matchedFrames": 1,
+        "matchedPixels": [
+          true
+        ],
+        "openingTiles": 9,
+        "overviewBoundBytes": 435181,
+        "overviewBytes": 118633,
+        "profile": "desktop",
+        "tileBytes": 491086
+      }
+    ],
+    "refused": [
+      "5 generation",
+      "5 digest",
+      "5 disabled",
+      "5 missing",
+      "5 crossed",
+      "5 damaged",
+      "5 truncated",
+      "6 generation",
+      "6 digest",
+      "6 disabled",
+      "6 missing",
+      "6 crossed",
+      "6 damaged",
+      "6 truncated"
+    ],
+    "verification": {
+      "codeHashInputBytes": 307829,
+      "combined": 316548,
+      "files": 18,
+      "marker": 5930,
+      "receipt": 2435,
+      "trustedDescriptor": 354
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the first visible frame and peak memory on slower hardware, including fallback after moving beyond the covered tiles.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Open Germany with a separate overview at the zoom each viewport chooses",
+  "updates": [
+    "G66",
+    "G67"
+  ]
+}

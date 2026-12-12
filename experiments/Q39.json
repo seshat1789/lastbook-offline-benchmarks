@@ -1,0 +1,281 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/build.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/capture.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/checks-main.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/checks-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collection-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collection-staging.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collection.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collections-main.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collections-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/links-main.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/links-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/links.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/shelf-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/shelf-staging.patch"
+    }
+  ],
+  "finding": "Across 25 synthetic requests per snapshot, calls to the catalog helper fell from 9,068 to 25 and public card conversions from 9,465 to 2,355. Static responses retained their ordered digest. Removing transcripts while building four cards produced mixed flags on both originals. The candidate kept one consistent view and reflected the change on the next request. The new test failed on both originals and the revised code passed all seven focused cases on each.",
+  "id": "Q39",
+  "limits": "These count calls in local fixtures. The catalog helper can use cached data, so its call count does not measure storage access. Results apply to the exercised shelf, collection and exclusion paths.",
+  "metrics": {
+    "main": {
+      "ordered": "6d09567ea7b7451966af607960702ab19e11fafd196f036bdf6d64931d7d29f1",
+      "patch": "312d8f3945eafc1c14b6af236747a0bd902af02688de6f1d26006c2cc0dd8c61",
+      "refresh": [
+        {
+          "collection": {
+            "first": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "later": [
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "shelf": {
+            "first": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "later": [
+              false,
+              false,
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "collection": {
+            "first": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "later": [
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "shelf": {
+            "first": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "later": [
+              false,
+              false,
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "totals": {
+        "catalog": [
+          9068,
+          25
+        ],
+        "public": [
+          9465,
+          2355
+        ],
+        "thumbnail_checks": [
+          40,
+          30
+        ],
+        "trust": [
+          24625,
+          16330
+        ]
+      },
+      "units": [
+        {
+          "count": 7,
+          "failed": [
+            "test_shelf_only_builds_visible_cards_and_checks_the_catalog_once"
+          ]
+        },
+        {
+          "count": 7,
+          "failed": []
+        }
+      ]
+    },
+    "staging": {
+      "ordered": "6d09567ea7b7451966af607960702ab19e11fafd196f036bdf6d64931d7d29f1",
+      "patch": "c55850f32f604dc02e219ff4640ce8711e7459231ae39e91d775f37203534385",
+      "refresh": [
+        {
+          "collection": {
+            "first": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "later": [
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "shelf": {
+            "first": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "later": [
+              false,
+              false,
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "collection": {
+            "first": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "later": [
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "shelf": {
+            "first": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "later": [
+              false,
+              false,
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "totals": {
+        "catalog": [
+          9068,
+          25
+        ],
+        "public": [
+          9465,
+          2355
+        ],
+        "thumbnail_checks": [
+          40,
+          30
+        ],
+        "trust": [
+          24625,
+          16330
+        ]
+      },
+      "units": [
+        {
+          "count": 7,
+          "failed": [
+            "test_shelf_only_builds_visible_cards_and_checks_the_catalog_once"
+          ]
+        },
+        {
+          "count": 7,
+          "failed": []
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with a large real library, concurrent catalog changes and timed user navigation through the desktop bridge.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Build the visible shelf page without repeated catalog checks",
+  "updates": []
+}

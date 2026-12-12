@@ -1,0 +1,170 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/build.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/container.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/experiments.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/fresh.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/holdout.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/replay.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/sets.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/source.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/speed.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/speed.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/trial.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/verify.json"
+    }
+  ],
+  "finding": "The PG13 geometry file measured 1,327,166,744 bytes, saving 60,720,129 against HG11. All 1,014,899 geometry sections were checked during the build across 509,235 pages and 65,182,057 rows. A separate readback reconstructed both original index and geometry hashes.",
+  "id": "G99",
+  "limits": "Geometry file only. This experiment starts from HG11 and excludes LP12’s smaller tree blocks, full pair packaging and application use.",
+  "metrics": {
+    "build": {
+      "after": 901847840,
+      "all_sections_verified": true,
+      "before": 962567969,
+      "codec": "PG13",
+      "grew": 0,
+      "maxGrowth": 0,
+      "mode": "eqprtwnl",
+      "model": "13580b73c4f07e77358a76dca9c838630eac768f0a2ba4725dca919e5c2fe157",
+      "node": "v24.22.1",
+      "output": {
+        "bytes": 1327166744,
+        "sha256": "0659f1288180c842f972987374c9d3c89d3094182722fcb3a1cfdb8576d5adf3"
+      },
+      "pages": 509235,
+      "rows": 65182057,
+      "saved": 60720129,
+      "seconds": 721,
+      "sections_sha256": "bcee30b7b9ed9b85b9bca8cd7f32659e60955999cb2d79395d29d7c221fc6ec2",
+      "source": {
+        "bytes": 1387886873,
+        "sha256": "f5ea5f345ae6b9a31d0faee3a01b930cec1882b71b0d1f0303867130681e77be"
+      },
+      "streams": 1014899
+    },
+    "reopen": {
+      "all_page_bindings_passed": true,
+      "geometry": {
+        "bytes": 901847840,
+        "header": 9159104,
+        "max_high": 5283,
+        "max_low": 97641,
+        "max_page": 98375,
+        "max_uncompressed_page": 147367,
+        "max_unsplit": 66313,
+        "sha256": "cbb295c99f01783f7d2c2b0f8abf7687f6a4d2041b1d1dd75821f86dfcb015d0",
+        "split_high": 369856911,
+        "split_low": 512411471,
+        "split_pages": 505664,
+        "unsplit": 10420354,
+        "wide_headers": 4
+      },
+      "node": "v24.22.1",
+      "pages": 509235,
+      "pg13_sha256": "0659f1288180c842f972987374c9d3c89d3094182722fcb3a1cfdb8576d5adf3",
+      "restored_gx03": {
+        "bytes": 1753143808,
+        "sha256": "c53fb4586b791a4b9fe91958155932e8064e9308fc2be0af23b96a439708a060"
+      },
+      "restored_ix03": {
+        "bytes": 988643674,
+        "sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03"
+      },
+      "rows": 65182057,
+      "seconds": 382.011,
+      "zlib": "1.3.2.1-motley-285e94b"
+    }
+  },
+  "needs": "",
+  "next_test": "Combine the revised path encoding with small independent tree blocks and verify the full output through a second reader.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Compress the German geometry stream beyond HG11",
+  "updates": [
+    "G63",
+    "G72",
+    "G83"
+  ]
+}

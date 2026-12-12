@@ -1,0 +1,164 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G229"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/compact-tables.patch"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/active.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/paired.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/run.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/check.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/build.json"
+    }
+  ],
+  "finding": "Across four physical layers the revised UV21 decoder retained 6,455,648 lookup-array bytes instead of 9,326,912, preserving 27,394,048 slots, 856,064 context and symbol pairs and 73 sessions. Over 24 views, median thread CPU fell from 1,488.5 to 1,128.5 ms with fresh opens and 664.5 to 543 ms with retained readers. New York pan and zoom improved in 6/6 paired passes. Median process peak rose from 115,718 to 130,490 KiB.",
+  "id": "G230",
+  "limits": "The retained zoom improved from 8.87 to 2.35 ms, still behind UX21 at 1.87 ms. The model check used the UX21 tables and the session comparison used UV21. The route normally keeps two layers at once. Total array bytes describe all four. Measurements used a shared host with uneven competing load. The patch targets the generated research reader and leaves packages unchanged.",
+  "metrics": {
+    "checks": {
+      "crossing": {
+        "copies": 30579,
+        "ids": 29667,
+        "queries": 30,
+        "sha": "55f381fa7019901919b2e42f3ebede9af560b273766ea5f87bad71a1c6d86f4a",
+        "total": 64471
+      },
+      "original_trace": {
+        "copies": 97,
+        "ids": 97,
+        "queries": 276,
+        "sha": "fce351c0c436fc47f784cddbf62efc5dd581747080ec877627a2f9fb37f0e5d1",
+        "total": 268838
+      }
+    },
+    "runs": {
+      "core": 6,
+      "excluded": [],
+      "flags": [
+        "--single-threaded",
+        "--single-threaded-gc",
+        "--v8-pool-size=1",
+        "--max-old-space-size=80",
+        "--max-semi-space-size=4",
+        "--expose-gc"
+      ],
+      "node": "v24.22.1",
+      "tags": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ]
+    },
+    "sessions": 73,
+    "tables": {
+      "candidate": 6455648,
+      "original": 9326912,
+      "slots": 27394048,
+      "symbols": 856064
+    },
+    "timing": {
+      "cold_joined": {
+        "fullP95": 128.01678,
+        "nyPan": 91.10708,
+        "nyZoom": 85.13132,
+        "peakKiB": 115718.0,
+        "threadMs": 1488.5,
+        "viewMedian": 64.77265
+      },
+      "cold_stock": {
+        "fullP95": 142.76145,
+        "nyPan": 110.48205,
+        "nyZoom": 80.1851,
+        "peakKiB": 139206.0,
+        "threadMs": 1867.5,
+        "viewMedian": 75.85513
+      },
+      "cold_thin": {
+        "fullP95": 106.575,
+        "nyPan": 60.7583,
+        "nyZoom": 36.98858,
+        "peakKiB": 130490.0,
+        "threadMs": 1128.5,
+        "viewMedian": 42.11042
+      },
+      "session_joined": {
+        "fullP95": 144.34407,
+        "nyPan": 20.39263,
+        "nyZoom": 8.86788,
+        "peakKiB": 115718.0,
+        "threadMs": 664.5,
+        "viewMedian": 11.29699
+      },
+      "session_stock": {
+        "fullP95": 139.28185,
+        "nyPan": 16.89325,
+        "nyZoom": 1.86805,
+        "peakKiB": 139206.0,
+        "threadMs": 621.0,
+        "viewMedian": 7.89001
+      },
+      "session_thin": {
+        "fullP95": 88.39387,
+        "nyPan": 10.66105,
+        "nyZoom": 2.34993,
+        "peakKiB": 130490.0,
+        "threadMs": 543.0,
+        "viewMedian": 7.49099
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure long sessions under memory pressure. Check whether the delayed collection costs more than the saved setup work.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Reuse identical decoding tables and measure the process peak",
+  "updates": [
+    "G226",
+    "G228"
+  ]
+}

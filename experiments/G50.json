@@ -1,0 +1,147 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G42"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/read-ahead.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/earlier.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/fresh.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.json"
+    }
+  ],
+  "finding": "On the newer route, 1,024 bytes of low-zoom read-ahead gave 16,138 requests for 34,280,553 bytes. Disabling it projects 21,893 requests for 30,552,096 bytes. The ordinary 8 KiB policy projects 14,535 requests for 37,614,131 bytes.",
+  "id": "G50",
+  "limits": "The model replayed each route once. The 1,024-byte option reproduced measured call and byte totals. Distinct 4 KiB blocks per view are a proxy for physical reads.",
+  "metrics": {
+    "earlier": [
+      {
+        "bytes": 16431946,
+        "four_KiB_blocks_once_per_view": 5830,
+        "low_zoom_prefetch": 0,
+        "reads": 10425
+      },
+      {
+        "bytes": 16540222,
+        "four_KiB_blocks_once_per_view": 5835,
+        "low_zoom_prefetch": 256,
+        "reads": 9636
+      },
+      {
+        "bytes": 16888384,
+        "four_KiB_blocks_once_per_view": 5838,
+        "low_zoom_prefetch": 512,
+        "reads": 8775
+      },
+      {
+        "bytes": 17985137,
+        "four_KiB_blocks_once_per_view": 5860,
+        "low_zoom_prefetch": 1024,
+        "reads": 8110
+      },
+      {
+        "bytes": 18909230,
+        "four_KiB_blocks_once_per_view": 5880,
+        "low_zoom_prefetch": 1536,
+        "reads": 7906
+      },
+      {
+        "bytes": 19311959,
+        "four_KiB_blocks_once_per_view": 5887,
+        "low_zoom_prefetch": 2048,
+        "reads": 7771
+      },
+      {
+        "bytes": 19531457,
+        "four_KiB_blocks_once_per_view": 5910,
+        "low_zoom_prefetch": 3072,
+        "reads": 7564
+      },
+      {
+        "bytes": 19651070,
+        "four_KiB_blocks_once_per_view": 5933,
+        "low_zoom_prefetch": null,
+        "reads": 7401
+      }
+    ],
+    "fresh": [
+      {
+        "bytes": 30552096,
+        "four_KiB_blocks_once_per_view": 10615,
+        "low_zoom_prefetch": 0,
+        "reads": 21893
+      },
+      {
+        "bytes": 30807594,
+        "four_KiB_blocks_once_per_view": 10620,
+        "low_zoom_prefetch": 256,
+        "reads": 19830
+      },
+      {
+        "bytes": 31673158,
+        "four_KiB_blocks_once_per_view": 10624,
+        "low_zoom_prefetch": 512,
+        "reads": 17745
+      },
+      {
+        "bytes": 34280553,
+        "four_KiB_blocks_once_per_view": 10662,
+        "low_zoom_prefetch": 1024,
+        "reads": 16138
+      },
+      {
+        "bytes": 36078176,
+        "four_KiB_blocks_once_per_view": 10693,
+        "low_zoom_prefetch": 1536,
+        "reads": 15639
+      },
+      {
+        "bytes": 36700313,
+        "four_KiB_blocks_once_per_view": 10704,
+        "low_zoom_prefetch": 2048,
+        "reads": 15367
+      },
+      {
+        "bytes": 37128313,
+        "four_KiB_blocks_once_per_view": 10726,
+        "low_zoom_prefetch": 3072,
+        "reads": 14971
+      },
+      {
+        "bytes": 37614131,
+        "four_KiB_blocks_once_per_view": 10779,
+        "low_zoom_prefetch": null,
+        "reads": 14535
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Time the alternate policies on a slower device, including CPU and p95 for viewport changes.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Estimate how much geometry to read ahead",
+  "updates": []
+}

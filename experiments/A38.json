@@ -1,0 +1,536 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A37"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/size.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/build.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/directory.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/width.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/summary.json"
+    }
+  ],
+  "finding": "Across Rhode Island, Delaware and New York the databases fell from 58,286,080 to 50,544,640 bytes. The three ZIPs fell from 49,178,191 to 45,577,818 bytes. Installed savings were 770,048, 1,392,640 and 5,578,752 bytes respectively. Each retained its US2 address packets.",
+  "id": "A38",
+  "limits": "Three separate address archives. No US catalog projection or map savings. The new reader must restore each stored street label exactly, including labels that require literal storage.",
+  "metrics": {
+    "states": {
+      "DE": {
+        "archive": {
+          "crc32": "ae27cf2b",
+          "level": 6,
+          "new_sqlite_sha256": "06276c62f768e4b2cfd17ccae6da1085d500aba4749ac4971ef477743385261b",
+          "new_zip_bytes": 3956869,
+          "new_zip_sha256": "ab7fa2de0f9c08bf64e5e25355bc9b65b64ec84bbc3abe3180db24658a2a2f4a",
+          "prior_zip_bytes": 4605474,
+          "zip_saved": 648605
+        },
+        "build": {
+          "label_modes": {
+            "0": 25,
+            "1": 3,
+            "2": 122,
+            "3": 9,
+            "4": 16984,
+            "5": 1595,
+            "6": 1,
+            "literal": 395
+          },
+          "label_payload_saved": 247682,
+          "literal_utf8_bytes": 273556,
+          "overflow_blocks": 199,
+          "single_block_streets": 18978,
+          "streets": 19134
+        },
+        "checked": {
+          "blocks": 19333,
+          "integrity": "ok",
+          "locality": 125,
+          "metadata": true,
+          "number": 37977,
+          "slab_bytes": 3609035,
+          "slab_payload_sha256": "f4a0919f1403030ec3024f646d9693bb0650fb0b6cf096ff26f30ca8f6cab9dc",
+          "slabs": 445,
+          "streets": 19134
+        },
+        "inherited_rows": 562288,
+        "installed_saved": 1392640,
+        "new_bytes": 4841472,
+        "new_storage": {
+          "block": {
+            "bytes": 8192,
+            "payload": 1852,
+            "unused": 4384
+          },
+          "locality": {
+            "bytes": 8192,
+            "payload": 2508,
+            "unused": 5176
+          },
+          "locality_zip": {
+            "bytes": 8192,
+            "payload": 1109,
+            "unused": 6700
+          },
+          "meta": {
+            "bytes": 8192,
+            "payload": 218,
+            "unused": 7942
+          },
+          "number": {
+            "bytes": 499712,
+            "payload": 374701,
+            "unused": 10352
+          },
+          "slab": {
+            "bytes": 3653632,
+            "payload": 3610815,
+            "unused": 33277
+          },
+          "sqlite_autoindex_meta_1": {
+            "bytes": 8192,
+            "payload": 85,
+            "unused": 8081
+          },
+          "sqlite_schema": {
+            "bytes": 8192,
+            "payload": 869,
+            "unused": 7178
+          },
+          "sqlite_stat1": {
+            "bytes": 8192,
+            "payload": 134,
+            "unused": 8026
+          },
+          "street": {
+            "bytes": 630784,
+            "payload": 557897,
+            "unused": 14565
+          }
+        },
+        "prior_bytes": 6234112,
+        "prior_storage": {
+          "block": {
+            "bytes": 385024,
+            "payload": 181397,
+            "unused": 10406
+          },
+          "locality": {
+            "bytes": 8192,
+            "payload": 2508,
+            "unused": 5176
+          },
+          "locality_zip": {
+            "bytes": 8192,
+            "payload": 1109,
+            "unused": 6700
+          },
+          "meta": {
+            "bytes": 8192,
+            "payload": 217,
+            "unused": 7943
+          },
+          "number": {
+            "bytes": 516096,
+            "payload": 293665,
+            "unused": 10047
+          },
+          "slab": {
+            "bytes": 3653632,
+            "payload": 3610815,
+            "unused": 33277
+          },
+          "sqlite_autoindex_meta_1": {
+            "bytes": 8192,
+            "payload": 85,
+            "unused": 8081
+          },
+          "sqlite_autoindex_number_1": {
+            "bytes": 565248,
+            "payload": 374701,
+            "unused": 75792
+          },
+          "sqlite_schema": {
+            "bytes": 8192,
+            "payload": 861,
+            "unused": 7179
+          },
+          "sqlite_stat1": {
+            "bytes": 8192,
+            "payload": 158,
+            "unused": 8002
+          },
+          "street": {
+            "bytes": 679936,
+            "payload": 569276,
+            "unused": 11038
+          },
+          "street_norm": {
+            "bytes": 385024,
+            "payload": 314726,
+            "unused": 12336
+          }
+        },
+        "proof_sha256": "94645c8285c2aab963fc4f979dce4ebf7e6ee910ff0aa135e6b13fc337f46034",
+        "source_sha256": "cf28ced34c9c080b64609eecc812134f877f25b19b34c0a568d40d533844935d",
+        "state": "DE"
+      },
+      "NY": {
+        "archive": {
+          "crc32": "9fbf171b",
+          "level": 6,
+          "new_sqlite_sha256": "9d5c5cd9ed91ebeb43c67a24592043ffa3deabf92b7938885973ca3f9e50d56f",
+          "new_zip_bytes": 39030497,
+          "new_zip_sha256": "cd0d2e4f0938a4f29562acabc0f801398dae5cdaea6d60203efab5293ee55dbd",
+          "prior_zip_bytes": 41602035,
+          "zip_saved": 2571538
+        },
+        "build": {
+          "label_modes": {
+            "0": 93883,
+            "1": 62,
+            "2": 8143,
+            "3": 21,
+            "4": 84,
+            "5": 1,
+            "6": 418,
+            "literal": 1639
+          },
+          "label_payload_saved": 1430195,
+          "literal_utf8_bytes": 1464854,
+          "overflow_blocks": 10210,
+          "single_block_streets": 99840,
+          "streets": 104251
+        },
+        "checked": {
+          "blocks": 114461,
+          "integrity": "ok",
+          "locality": 2001,
+          "metadata": true,
+          "number": 70665,
+          "slab_bytes": 37440763,
+          "slab_payload_sha256": "6c9a24800d5a75d390578ddd5f27a07fd2a89af2855f027d2ef363ea036a638c",
+          "slabs": 4607,
+          "streets": 104251
+        },
+        "inherited_rows": 6471387,
+        "installed_saved": 5578752,
+        "new_bytes": 42565632,
+        "new_storage": {
+          "block": {
+            "bytes": 212992,
+            "payload": 101117,
+            "unused": 9307
+          },
+          "locality": {
+            "bytes": 65536,
+            "payload": 40768,
+            "unused": 14774
+          },
+          "locality_zip": {
+            "bytes": 40960,
+            "payload": 19872,
+            "unused": 15029
+          },
+          "meta": {
+            "bytes": 8192,
+            "payload": 219,
+            "unused": 7941
+          },
+          "number": {
+            "bytes": 983040,
+            "payload": 754942,
+            "unused": 14667
+          },
+          "slab": {
+            "bytes": 37789696,
+            "payload": 37459191,
+            "unused": 229341
+          },
+          "sqlite_autoindex_meta_1": {
+            "bytes": 8192,
+            "payload": 85,
+            "unused": 8081
+          },
+          "sqlite_schema": {
+            "bytes": 8192,
+            "payload": 869,
+            "unused": 7178
+          },
+          "sqlite_stat1": {
+            "bytes": 8192,
+            "payload": 139,
+            "unused": 8021
+          },
+          "street": {
+            "bytes": 3440640,
+            "payload": 3103706,
+            "unused": 19145
+          }
+        },
+        "prior_bytes": 48144384,
+        "prior_storage": {
+          "block": {
+            "bytes": 2244608,
+            "payload": 1087684,
+            "unused": 7670
+          },
+          "locality": {
+            "bytes": 65536,
+            "payload": 40768,
+            "unused": 14774
+          },
+          "locality_zip": {
+            "bytes": 40960,
+            "payload": 19872,
+            "unused": 15029
+          },
+          "meta": {
+            "bytes": 8192,
+            "payload": 218,
+            "unused": 7942
+          },
+          "number": {
+            "bytes": 999424,
+            "payload": 575842,
+            "unused": 14068
+          },
+          "slab": {
+            "bytes": 37789696,
+            "payload": 37459191,
+            "unused": 229341
+          },
+          "sqlite_autoindex_meta_1": {
+            "bytes": 8192,
+            "payload": 85,
+            "unused": 8081
+          },
+          "sqlite_autoindex_number_1": {
+            "bytes": 1114112,
+            "payload": 754942,
+            "unused": 145547
+          },
+          "sqlite_schema": {
+            "bytes": 8192,
+            "payload": 864,
+            "unused": 7176
+          },
+          "sqlite_stat1": {
+            "bytes": 8192,
+            "payload": 162,
+            "unused": 7998
+          },
+          "street": {
+            "bytes": 3727360,
+            "payload": 3090972,
+            "unused": 19734
+          },
+          "street_norm": {
+            "bytes": 2129920,
+            "payload": 1801725,
+            "unused": 12326
+          }
+        },
+        "proof_sha256": "94645c8285c2aab963fc4f979dce4ebf7e6ee910ff0aa135e6b13fc337f46034",
+        "source_sha256": "c3fb716a0b7ff83e5e650bf2940b0b09b8b38dee39439493c8f4683387ada515",
+        "state": "NY"
+      },
+      "RI": {
+        "archive": {
+          "crc32": "8435aa6b",
+          "level": 6,
+          "new_sqlite_sha256": "723d5eb00657bbbd24a7d1a3fc76a67fd847985418ad1221ab90b33e7489c99d",
+          "new_zip_bytes": 2590452,
+          "new_zip_sha256": "3767425cf7e7be15cc1c262bf18d27f3ebfaa27c4e6e4398a9aada882b1dff01",
+          "prior_zip_bytes": 2970682,
+          "zip_saved": 380230
+        },
+        "build": {
+          "label_modes": {
+            "0": 5,
+            "1": 1,
+            "2": 76,
+            "3": 42,
+            "4": 13240,
+            "5": 320,
+            "literal": 329
+          },
+          "label_payload_saved": 176272,
+          "literal_utf8_bytes": 195179,
+          "overflow_blocks": 189,
+          "single_block_streets": 13876,
+          "streets": 14013
+        },
+        "checked": {
+          "blocks": 14202,
+          "integrity": "ok",
+          "locality": 120,
+          "metadata": true,
+          "number": 10603,
+          "slab_bytes": 2462033,
+          "slab_payload_sha256": "884817a2f7cae7568b50ea9d67d85a56b709694447e7620a6c4a77d34a6281a6",
+          "slabs": 303,
+          "streets": 14013
+        },
+        "inherited_rows": 391441,
+        "installed_saved": 770048,
+        "new_bytes": 3137536,
+        "new_storage": {
+          "block": {
+            "bytes": 8192,
+            "payload": 1747,
+            "unused": 4622
+          },
+          "locality": {
+            "bytes": 8192,
+            "payload": 2047,
+            "unused": 5657
+          },
+          "locality_zip": {
+            "bytes": 8192,
+            "payload": 1074,
+            "unused": 6750
+          },
+          "meta": {
+            "bytes": 8192,
+            "payload": 218,
+            "unused": 7942
+          },
+          "number": {
+            "bytes": 147456,
+            "payload": 104908,
+            "unused": 10527
+          },
+          "slab": {
+            "bytes": 2490368,
+            "payload": 2463245,
+            "unused": 20707
+          },
+          "sqlite_autoindex_meta_1": {
+            "bytes": 8192,
+            "payload": 85,
+            "unused": 8081
+          },
+          "sqlite_schema": {
+            "bytes": 8192,
+            "payload": 868,
+            "unused": 7179
+          },
+          "sqlite_stat1": {
+            "bytes": 8192,
+            "payload": 134,
+            "unused": 8026
+          },
+          "street": {
+            "bytes": 442368,
+            "payload": 388349,
+            "unused": 11336
+          }
+        },
+        "prior_bytes": 3907584,
+        "prior_storage": {
+          "block": {
+            "bytes": 286720,
+            "payload": 131590,
+            "unused": 13504
+          },
+          "locality": {
+            "bytes": 8192,
+            "payload": 2047,
+            "unused": 5657
+          },
+          "locality_zip": {
+            "bytes": 8192,
+            "payload": 1074,
+            "unused": 6750
+          },
+          "meta": {
+            "bytes": 8192,
+            "payload": 217,
+            "unused": 7943
+          },
+          "number": {
+            "bytes": 147456,
+            "payload": 83830,
+            "unused": 10462
+          },
+          "slab": {
+            "bytes": 2490368,
+            "payload": 2463245,
+            "unused": 20707
+          },
+          "sqlite_autoindex_meta_1": {
+            "bytes": 8192,
+            "payload": 85,
+            "unused": 8081
+          },
+          "sqlite_autoindex_number_1": {
+            "bytes": 163840,
+            "payload": 104908,
+            "unused": 26887
+          },
+          "sqlite_schema": {
+            "bytes": 8192,
+            "payload": 859,
+            "unused": 7181
+          },
+          "sqlite_stat1": {
+            "bytes": 8192,
+            "payload": 158,
+            "unused": 8002
+          },
+          "street": {
+            "bytes": 491520,
+            "payload": 405758,
+            "unused": 14876
+          },
+          "street_norm": {
+            "bytes": 278528,
+            "payload": 224464,
+            "unused": 11621
+          }
+        },
+        "proof_sha256": "94645c8285c2aab963fc4f979dce4ebf7e6ee910ff0aa135e6b13fc337f46034",
+        "source_sha256": "3aa7f45064019e411e45c289a248f7d4a168e30e98aab540bbe914a1c8071d69",
+        "state": "RI"
+      }
+    },
+    "totals": {
+      "inherited_rows": 7425116,
+      "installed_saved": 7741440,
+      "new_bytes": 50544640,
+      "new_zip_bytes": 45577818,
+      "prior_bytes": 58286080,
+      "prior_zip_bytes": 49178191,
+      "zip_saved": 3600373
+    }
+  },
+  "needs": "",
+  "next_test": "Replay exact and centered queries with a constrained cache and measure costs on states whose street spelling patterns differ.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Apply the narrower address directory across three US states",
+  "updates": [
+    "A26",
+    "A27"
+  ]
+}

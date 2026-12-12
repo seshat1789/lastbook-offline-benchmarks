@@ -1,0 +1,137 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G163",
+    "G167",
+    "G170"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/next.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/op18.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/next.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/zipmeter.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/audit.json"
+    }
+  ],
+  "finding": "The read-only check on detached PP14 verified ten inherited files and streamed six replacements. It read 1,553,727,178 distinct archive bytes and wrote zero payload bytes. Including 2,941 control bytes, the estimated extra space is 1,568,373,820 logical bytes, saving 216,794,320 against a full extraction.",
+  "id": "G174",
+  "limits": "Unlike G167, OP18 changes the address database too. This preflight verified streams and hashes only. Extraction, allocation, switching and reading the new map through the shared directory were not tested in this experiment.",
+  "metrics": {
+    "allZipBytes": 1722357708,
+    "archives": {
+      "RESEARCH-ONLY-DE-ALL-width-addresses.zip": {
+        "calls": 277,
+        "intervals": [
+          [
+            0,
+            248999252
+          ]
+        ],
+        "requested": 249064763,
+        "selected": [
+          "derived/geo/addresses/DE-ALL.sqlite"
+        ],
+        "unique": 248999252
+      },
+      "RESEARCH-ONLY-germany-op18-complete-map.zip": {
+        "calls": 2501,
+        "intervals": [
+          [
+            168630530,
+            1473358456
+          ]
+        ],
+        "requested": 1304793437,
+        "selected": [
+          "EXPERIMENTAL-map.json",
+          "derived/geo/contents.json",
+          "derived/geo/national.op18",
+          "derived/geo/z5.ov12",
+          "derived/geo/z6.ov12"
+        ],
+        "unique": 1304727926
+      }
+    },
+    "estimate": {
+      "currentInventory": {
+        "bytes": 2891,
+        "sha256": "c2ce3d1a59188c9ff20ba901c694ff5fe82e3df6cfaaa83b181e6e7b16f87d73"
+      },
+      "manifestPlusPointer": 2941,
+      "netSavingVsFullExtraction": 216794320,
+      "newKeys": [
+        "EXPERIMENTAL-map.json",
+        "derived/geo/addresses/DE-ALL.sqlite",
+        "derived/geo/contents.json",
+        "derived/geo/national.op18",
+        "derived/geo/z5.ov12",
+        "derived/geo/z6.ov12"
+      ],
+      "newPayload": 1568370879,
+      "oldExclusive": 1606615486,
+      "prior": 1823412747,
+      "priorInventorySHA": "3b530c2bb65c9cc49a81069e33fef416ee1ba2cf82433edb9ad8849a4b869f0a",
+      "reused": 216797261,
+      "sharedKeys": [
+        "derived/geo/buildings.sqlite",
+        "derived/geo/crops.sqlite",
+        "derived/geo/map.sqlite",
+        "derived/geo/national-status.json",
+        "derived/geo/national.sqlite",
+        "derived/geo/places.sqlite",
+        "derived/geo/socal-cells.json",
+        "derived/geo/terrain.sqlite",
+        "derived/geo/water.sqlite",
+        "library-data/geography/resources/atlas.sqlite"
+      ],
+      "target": 1785168140,
+      "wouldAdd": 1568373820,
+      "wouldTotal": 3391786567
+    },
+    "marker": {
+      "address": "address-width-de-1",
+      "generation": "13c5cfd5e248adc53bba3adfca919547c8902769ae85c817ae3af5b0a2791153",
+      "layout": "OP18",
+      "schema": "experimental-de-pair-18"
+    },
+    "payloadWritten": 0,
+    "source": "detached",
+    "zipRequested": 1553858200,
+    "zipUnique": 1553727178
+  },
+  "needs": "",
+  "next_test": "Stage these exact six files, verify their owners, cut power safely in a simulator and check recovery with an active address query.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Measure archive reads and estimate the next OP18 upgrade",
+  "updates": [
+    "G126",
+    "G149"
+  ]
+}

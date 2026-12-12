@@ -1,0 +1,122 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/build.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/check.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/lbt2.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/levels.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/probe.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/review.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/terrain_carrier.py"
+    }
+  ],
+  "finding": "Selecting zoom 10 for the Berlin street view returned a 196,947-byte terrain PNG where zoom 12 returned HTTP 204. All five hover heights rounded to 34 m and the 3D grid ranged from 106 to 115 ft.",
+  "id": "T15",
+  "limits": "Real terrain database and desktop handler. Node ran grid calculations before WebGL. The German research pack also needs the separate LBT2 decoder. Zoom selection alone cannot read those stored tiles.",
+  "metrics": {
+    "berlin": {
+      "new": {
+        "bytes": 196947,
+        "hover": [
+          33.837,
+          33.945,
+          34.035,
+          34.071,
+          34.105
+        ],
+        "mesh": {
+          "feet": [
+            106,
+            115
+          ],
+          "high": 35.00719308410608,
+          "keys": [
+            "10/550/335"
+          ],
+          "low": 32.159111108571594,
+          "zoom": 10
+        },
+        "requests": [
+          "10/550/335"
+        ],
+        "status": 200
+      },
+      "old": {
+        "bytes": 0,
+        "hover": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "mesh": {
+          "feet": [
+            0,
+            0
+          ],
+          "high": 0,
+          "keys": [
+            "12/2200/1343"
+          ],
+          "low": 0,
+          "zoom": 12
+        },
+        "requests": [
+          "12/2200/1343"
+        ],
+        "status": 204
+      }
+    },
+    "patches": {
+      "lbt2.patch": "d6acc05e497ce71c09f507094ffacbb6b9d8a85a0ee11c5ea6aad3bac621691c",
+      "levels.patch": "bbfbeded571a2bf391a02ffe25a08f05137bf6b0158513157cbebbd3051e9d83"
+    },
+    "sources": {
+      "server.py": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+      "web/map.js": "87d5b09c65d854ca483cc60896322ad4de786df674045205ce9def7b513a58e8",
+      "web/terrain3d.js": "c1e86c56444fa9322d6c3918c3c270599195e9cc890583ffb4db17aac0a6de19"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the full Chromium route with pack-aware levels and test mixed regions and layer switching.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Select terrain from available levels in the active pack",
+  "updates": [
+    "T14"
+  ]
+}

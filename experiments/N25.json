@@ -1,0 +1,183 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/locks.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/check_waits.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/results.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/serialized-saves.patch"
+    }
+  ],
+  "finding": "A negative control showed the earlier browser wait could resolve to false before the expected lock state. Polling for an explicit true value confirmed six queued states and one release. The repeat still lost one bookmark in all twelve synchronized trials on the earlier reader and retained both in all twelve with serialized saves.",
+  "id": "N25",
+  "limits": "This corrects the observation method on a disposable Chromium profile. The result still requires working locks and cooperative writers. It cannot address the older page in N23.",
+  "metrics": {
+    "async_probe": {
+      "resolved": false
+    },
+    "browser": "151.0.7922.34",
+    "bursts": {
+      "candidate": {
+        "130": {
+          "both_retained": 4,
+          "one_lost": 0,
+          "trials": 4
+        },
+        "2": {
+          "both_retained": 4,
+          "one_lost": 0,
+          "trials": 4
+        },
+        "514": {
+          "both_retained": 4,
+          "one_lost": 0,
+          "trials": 4
+        }
+      },
+      "prior": {
+        "130": {
+          "both_retained": 0,
+          "one_lost": 4,
+          "trials": 4
+        },
+        "2": {
+          "both_retained": 0,
+          "one_lost": 4,
+          "trials": 4
+        },
+        "514": {
+          "both_retained": 0,
+          "one_lost": 4,
+          "trials": 4
+        }
+      }
+    },
+    "cancel": {
+      "pending_seen": true,
+      "replacement_draft_visible": true,
+      "storage_untouched": true
+    },
+    "checked_harness": "cc106d804160a8fd2cfbb82f84e166e1c9ca51d9b7719f4d42816127fc9e3b4a",
+    "confirmed": {
+      "queued": 6,
+      "released": 1
+    },
+    "controlled": [
+      {
+        "action": "add",
+        "first": "prior",
+        "native_waiter": false,
+        "second": "prior",
+        "second_action_survived": false,
+        "unavailable": false
+      },
+      {
+        "action": "rename",
+        "first": "prior",
+        "native_waiter": false,
+        "second": "prior",
+        "second_action_survived": false,
+        "unavailable": false
+      },
+      {
+        "action": "remove",
+        "first": "prior",
+        "native_waiter": false,
+        "second": "prior",
+        "second_action_survived": false,
+        "unavailable": false
+      },
+      {
+        "action": "add",
+        "first": "candidate",
+        "native_waiter": true,
+        "second": "candidate",
+        "second_action_survived": true,
+        "unavailable": false
+      },
+      {
+        "action": "rename",
+        "first": "candidate",
+        "native_waiter": true,
+        "second": "candidate",
+        "second_action_survived": true,
+        "unavailable": false
+      },
+      {
+        "action": "remove",
+        "first": "candidate",
+        "native_waiter": true,
+        "second": "candidate",
+        "second_action_survived": true,
+        "unavailable": false
+      },
+      {
+        "action": "add",
+        "first": "prior",
+        "native_waiter": false,
+        "second": "candidate",
+        "second_action_survived": false,
+        "unavailable": false
+      },
+      {
+        "action": "add",
+        "first": "candidate",
+        "native_waiter": false,
+        "second": "candidate",
+        "second_action_survived": false,
+        "unavailable": true
+      },
+      {
+        "action": "add",
+        "first": "candidate",
+        "native_waiter": true,
+        "second": "candidate",
+        "second_action_survived": true,
+        "unavailable": false
+      }
+    ],
+    "externalRequests": 0,
+    "holder_closed": {
+      "committed_once": true,
+      "original_entries": true,
+      "pending_seen": true
+    },
+    "original_harness": "dc7fbe019239bf11d54205fb879b3feb532a6188e7443d09bf60e67985bb08cc",
+    "patch": "ae943c2e8237f48ed73cddd4d5926b0b05310ecde7eb7f57c8b1cf242ab8686d",
+    "r18_receipt_checks_passed": true,
+    "scriptErrors": []
+  },
+  "needs": "",
+  "next_test": "Use the explicit-state negative control whenever testing asynchronous waits on this browser runtime.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Recheck Web Lock observations with explicit polling",
+  "updates": [
+    "N17",
+    "N18",
+    "N19"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "T37"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/tiles/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/tiles/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/tiles/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/tiles/check.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/tiles/lookup.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/tiles/lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/tiles/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/tiles/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/ri-trial.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/de-trial.json"
+    }
+  ],
+  "finding": "Two standalone state databases shrank by 10,932,224 bytes, including 7,411,209 fewer PNG bytes. Unchanged main and #610 desktop handlers served all 4,087 indexed replies with their original pixel values. The 1 KiB pages raised query and Pillow CPU per tile from 1.74 to 4.12 ms in Rhode Island and 1.92 to 4.09 ms in Delaware. Retaining 4 KiB pages used 245,899,264 bytes and took 2.41 and 2.69 ms.",
+  "id": "T40",
+  "limits": "Both states keep the shared low zoom. Re-encoding changes PNG byte streams even though decoded pixels and the schema matched. Timings were two runs on 256 sampled tiles per state. These savings overlap every shared terrain format.",
+  "metrics": {
+    "controls": {
+      "de": {
+        "packed": {
+          "bytes": 123450368,
+          "cpu_us_per_tile": 4089.36,
+          "page_size": 1024
+        },
+        "png_4k": {
+          "bytes": 125423616,
+          "cpu_us_per_tile": 2685.55,
+          "page_size": 4096
+        },
+        "raw_1k": {
+          "bytes": 127345664,
+          "cpu_us_per_tile": 3479.0,
+          "page_size": 1024
+        },
+        "stock": {
+          "bytes": 129232896,
+          "cpu_us_per_tile": 1922.61,
+          "page_size": 4096
+        }
+      },
+      "ri": {
+        "packed": {
+          "bytes": 118709248,
+          "cpu_us_per_tile": 4119.87,
+          "page_size": 1024
+        },
+        "png_4k": {
+          "bytes": 120475648,
+          "cpu_us_per_tile": 2410.89,
+          "page_size": 4096
+        },
+        "raw_1k": {
+          "bytes": 122152960,
+          "cpu_us_per_tile": 3326.42,
+          "page_size": 1024
+        },
+        "stock": {
+          "bytes": 123858944,
+          "cpu_us_per_tile": 1739.5,
+          "page_size": 4096
+        }
+      }
+    },
+    "encodes_reused": 1900,
+    "pair": {
+      "candidate": 242159616,
+      "common_keys": 1700,
+      "distinct_keys": 2387,
+      "distinct_pixels": 156434432,
+      "original": 253091840,
+      "rows": 4087
+    },
+    "png_saving": 7411209,
+    "sqlite_saving": 3521015
+  },
+  "needs": "",
+  "next_test": "Measure end-to-end rendering and battery cost before choosing between the reader-compatible alternatives.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Keep the desktop PNG reader and isolate SQLite page size",
+  "updates": [
+    "T21"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/personal/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/personal/compact_crops.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/personal/route_crops.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/personal/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/personal/sizes.json"
+    }
+  ],
+  "finding": "The German crop database fell from 76,283,904 to 33,144,832 bytes, saving 3,197,083 deflated bytes. All 165,039 resources, 21,467 PNG tiles and 221 route checks matched through unchanged readers.",
+  "id": "T13",
+  "limits": "A single measured region. Only one PNG was duplicated. The compact views target reads. Writable pipelines and packaged clients need separate tests.",
+  "metrics": {
+    "original": {
+      "bytes": 76283904,
+      "deflate3": 21719741
+    },
+    "routes": {
+      "candidate": {
+        "bytes": 33144832,
+        "sha256": "2dd848fa3881cf7c125bc14a499d089c07d4fba74312f94ceaaed82bda87ee85"
+      },
+      "e245f2a": {
+        "counts": {
+          "capped": 1,
+          "info": 1,
+          "members": 22,
+          "missing": 7,
+          "near": 11,
+          "pins": 22,
+          "png": 21
+        },
+        "matched": 85,
+        "requests": 85,
+        "response_transcript_sha256": "3db48ed878cbfb4a454826588a5dcde9cebb9cd812c4df5cb40696d19edb6f0e",
+        "server_sha256": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27"
+      },
+      "e245f2a-overlap": {
+        "counts": {
+          "info": 1,
+          "members": 11,
+          "missing": 7,
+          "pins": 11,
+          "png": 21
+        },
+        "matched": 51,
+        "requests": 51,
+        "response_transcript_sha256": "6a7368cd7df2ad7ed6da0ad232c3b72d50ebfdb19aa6fe6e7f6efdf6208581f8",
+        "server_sha256": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27"
+      },
+      "fd72652": {
+        "counts": {
+          "capped": 1,
+          "info": 1,
+          "members": 22,
+          "missing": 7,
+          "near": 11,
+          "pins": 22,
+          "png": 21
+        },
+        "matched": 85,
+        "requests": 85,
+        "response_transcript_sha256": "06fc2d3800a7078e792f4af7ae330a664321da1a1de06dfb72c2219d9a4a7ef0",
+        "server_sha256": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3"
+      },
+      "input": {
+        "bytes": 76283904,
+        "sha256": "326512cd0f484a84c64ada51025381203a2d41d33eb8cdf241d25faa01f3d141"
+      }
+    },
+    "trial": {
+      "bytes": 33144832,
+      "deflate3": 18522658
+    },
+    "verified": {
+      "identities": 165039,
+      "integrity": "ok",
+      "metadata": 1,
+      "nodes": 5083,
+      "parents": 5082,
+      "resources": 165039,
+      "rtreecheck": "ok",
+      "spatial_in_scan_order": 165039,
+      "tiles": 21467
+    }
+  },
+  "needs": "",
+  "next_test": "Check the layer in a complete map with multiple regions and time repeated overlay reads.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Keep crop overlays readable with a smaller SQLite layout",
+  "updates": []
+}

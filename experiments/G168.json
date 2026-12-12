@@ -1,0 +1,81 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G167"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/apply.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/catalog.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/zipmeter.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/wholezip.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/review.py"
+    }
+  ],
+  "finding": "Opening five entries read a single contiguous region of 1,326,866,476 distinct bytes across the two ZIPs. This skipped 426,105,793 bytes, including the complete address archive. A subsequent audit still reread all 1,823,412,747 logical target bytes. A stale marker and equal-length damage in inherited data were rejected.",
+  "id": "G168",
+  "limits": "This measured local archive reads under a trusted member list. Download savings would depend on the protocol, layout and validation requirements. A different ZIP ordering can split the needed range.",
+  "metrics": {
+    "archive": {
+      "distinct": 1326866476,
+      "distinctSkipped": 426105793,
+      "pairDistinct": 1752972269,
+      "pairRequested": 1753103291,
+      "requested": 1326931987
+    },
+    "negative": [
+      "same-length inherited damage",
+      "stale marker"
+    ],
+    "selected": {
+      "addressOpened": false,
+      "bytes": 1495497006,
+      "calls": 2543,
+      "compressed": 1326865049,
+      "directory": 1495495838,
+      "intervals": [
+        [
+          168630530,
+          1495497006
+        ]
+      ],
+      "opened": 5,
+      "requested": 1326931987,
+      "unique": 1326866476
+    }
+  },
+  "needs": "",
+  "next_test": "Measure separate archive delivery with a changed entry order and with full-archive verification enabled.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Read only the five changed entries in the German ZIP pair",
+  "updates": [
+    "G126",
+    "G149"
+  ]
+}

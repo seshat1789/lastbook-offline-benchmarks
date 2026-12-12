@@ -1,0 +1,103 @@
+{
+  "area": "Startup and guide loading",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/topics.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/topics.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/topic_bench.py"
+    }
+  ],
+  "finding": "With all 822 references available, one catalog lookup replaced 1,769. Median guide resolution fell 138.69 → 20.46 ms.",
+  "id": "L01",
+  "limits": "A generated catalog exercised 14 guides and three availability cases. Resolution time covers only part of startup.",
+  "metrics": {
+    "cases": {
+      "absent": {
+        "matched_citations": 0,
+        "response_bytes": 44482,
+        "sha256": "6f4f43870e5851f9bdfa3c8feda025d4c44d843bc3e54a6bae7b117b49a94378",
+        "stock": {
+          "catalog_calls": 822,
+          "median_ms": 59.9283,
+          "metadata_checks": 1644,
+          "p95_ms": 76.2236,
+          "samples": 32
+        },
+        "trial": {
+          "catalog_calls": 1,
+          "median_ms": 5.8292,
+          "metadata_checks": 2,
+          "p95_ms": 8.5721,
+          "samples": 32
+        }
+      },
+      "half": {
+        "matched_citations": 408,
+        "response_bytes": 250121,
+        "sha256": "ea3ee500bf6b481870ec7261495ed7fa77e1e471644e94806a328d95f9bde7b9",
+        "stock": {
+          "catalog_calls": 1282,
+          "median_ms": 100.0481,
+          "metadata_checks": 2564,
+          "p95_ms": 130.2803,
+          "samples": 32
+        },
+        "trial": {
+          "catalog_calls": 1,
+          "median_ms": 13.5057,
+          "metadata_checks": 2,
+          "p95_ms": 16.0418,
+          "samples": 32
+        }
+      },
+      "present": {
+        "matched_citations": 822,
+        "response_bytes": 450990,
+        "sha256": "03ec1bf10c432a0dee4d45eb8968e2a043daaa4d09104a5fec5b9dc56b2434fe",
+        "stock": {
+          "catalog_calls": 1769,
+          "median_ms": 138.6896,
+          "metadata_checks": 3538,
+          "p95_ms": 187.6672,
+          "samples": 32
+        },
+        "trial": {
+          "catalog_calls": 1,
+          "median_ms": 20.4554,
+          "metadata_checks": 2,
+          "p95_ms": 29.9216,
+          "samples": 32
+        }
+      }
+    },
+    "distinct_ids": 225,
+    "doc_references": 822,
+    "exclusion_refresh": true,
+    "next_catalog_seen": true,
+    "os": "Windows",
+    "parse_failure_keeps_previous": true,
+    "python": "3.12.14",
+    "topics": 14
+  },
+  "needs": "",
+  "next_test": "Confirm the end-to-end first useful screen and catalog refresh after a live switch.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "One catalog per guide request"
+}

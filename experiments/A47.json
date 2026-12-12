@@ -1,0 +1,110 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A44",
+    "A45"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/tests.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/street_find.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/street_codec.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/atoms.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/tables.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/checks.py"
+    }
+  ],
+  "finding": "The German and US variants exercised every entry in their 256-entry tables across 49,920 width combinations. The reader rejected 12 malformed frames and four mismatched table references. A further 552 generated Find comparisons checked ordering, including duplicate and result-limit cases.",
+  "id": "A47",
+  "limits": "This extends the earlier synthetic cases to the new packets. The guard checks the expected control table on these files. Changing that table would require explicit version handling.",
+  "metrics": {
+    "de": {
+      "bounds": {
+        "distinct_controls": 256,
+        "exact_rows": 3,
+        "maximum_id": 5,
+        "rejected_frames": 6,
+        "shape_requests": 48256
+      },
+      "fixtures": {
+        "conversion": {
+          "D_rows": 502,
+          "Q_rows": 14,
+          "T_rows": 12,
+          "blocks": 9,
+          "origins": 3,
+          "packet_bytes": 254,
+          "prior_packet_bytes": 299,
+          "rejected_table_mismatch": 1,
+          "rows": 528,
+          "slabs": 1
+        },
+        "results": {
+          "nonempty": 192,
+          "ordered": 192
+        }
+      }
+    },
+    "us": {
+      "bounds": {
+        "distinct_controls": 256,
+        "exact_rows": 128,
+        "maximum_id": 4294967295,
+        "rejected_frames": 6,
+        "shape_requests": 1664
+      },
+      "fixtures": {
+        "conversion": {
+          "B_rows": 30,
+          "D_rows": 300,
+          "T_rows": 75,
+          "blocks": 42,
+          "origins": 0,
+          "packet_bytes": 990,
+          "prior_packet_bytes": 993,
+          "rejected_table_mismatch": 3,
+          "rows": 405,
+          "slabs": 3
+        },
+        "results": {
+          "nonempty": 303,
+          "ordered": 360
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with different table versions in adjacent folders and during an interrupted update.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Check address control tables and malformed packets",
+  "updates": [
+    "A39",
+    "A41",
+    "A42"
+  ]
+}

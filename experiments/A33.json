@@ -1,0 +1,318 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/check.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/de.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/fast.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/measure.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/us.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/de-time.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/candidates.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/find.py"
+    }
+  ],
+  "finding": "Against request-scoped R12 reads, German p95 fell from 10.28 to 8.87 ms and centered p95 from 30.13 to 12.78 ms. All 1,032 standard and 141 centered searches matched the earlier ordered digests. Both readers closed their handles after each call.",
+  "id": "A33",
+  "limits": "Private adapter running the public Python entry point on a shared Windows host. Timings are paired here. Earlier host medians cannot be compared directly. Existing result ceilings remain.",
+  "metrics": {
+    "results": {
+      "centered": {
+        "counts": {
+          "nonempty": 136,
+          "ordered": 141
+        },
+        "cpu": {
+          "calls_per_batch": 56,
+          "thread_cpu_ms": {
+            "new": [
+              718.75,
+              734.375
+            ],
+            "scoped": [
+              1328.125,
+              1281.25
+            ]
+          }
+        },
+        "extra": {
+          "new": {
+            "by_group": {
+              "broad": {
+                "BD_bytes": 176799,
+                "BD_frames": 124,
+                "BD_hits_yielded": 9554,
+                "calls": 10,
+                "locality_ids": 181,
+                "opens": 10,
+                "selects": 242
+              },
+              "common": {
+                "BD_bytes": 391352,
+                "BD_frames": 25,
+                "BD_hits_yielded": 26928,
+                "calls": 8,
+                "locality_ids": 58,
+                "opens": 8,
+                "selects": 62
+              },
+              "filtered": {
+                "BD_bytes": 312314,
+                "BD_frames": 84,
+                "BD_hits_yielded": 20128,
+                "calls": 6,
+                "full_place_calls": 2910,
+                "locality_ids": 13912,
+                "opens": 6,
+                "selects": 169
+              },
+              "miss": {
+                "calls": 4,
+                "opens": 4,
+                "selects": 20
+              }
+            },
+            "ordered_sha256": "4f01316a5069d15ec5c88743a5fa87303ae3992c0270505f30deeff63d44bf38"
+          },
+          "scoped": {
+            "by_group": {
+              "broad": {
+                "BD_bytes": 176799,
+                "BD_frames": 124,
+                "BD_hits_yielded": 9554,
+                "calls": 10,
+                "locality_ids": 8756,
+                "opens": 10,
+                "selects": 257
+              },
+              "common": {
+                "BD_bytes": 391352,
+                "BD_frames": 25,
+                "BD_hits_yielded": 26928,
+                "calls": 8,
+                "locality_ids": 24853,
+                "opens": 8,
+                "selects": 107
+              },
+              "filtered": {
+                "BD_bytes": 312314,
+                "BD_frames": 84,
+                "BD_hits_yielded": 20128,
+                "calls": 6,
+                "full_place_calls": 15255,
+                "locality_ids": 13912,
+                "opens": 6,
+                "selects": 169
+              },
+              "miss": {
+                "calls": 4,
+                "opens": 4,
+                "selects": 20
+              }
+            },
+            "ordered_sha256": "4f01316a5069d15ec5c88743a5fa87303ae3992c0270505f30deeff63d44bf38"
+          }
+        },
+        "measured": {
+          "new": {
+            "max_ms": 52.885,
+            "median_ms": 2.2999,
+            "n": 141,
+            "p95_ms": 12.78,
+            "total_ms": 552.22
+          },
+          "scoped": {
+            "max_ms": 98.756,
+            "median_ms": 2.4239,
+            "n": 141,
+            "p95_ms": 30.1328,
+            "total_ms": 881.17
+          }
+        }
+      },
+      "stock_order": {
+        "counts": {
+          "nonempty": 902,
+          "ordered": 1032
+        },
+        "cpu": {
+          "calls_per_batch": 152,
+          "thread_cpu_ms": {
+            "new": [
+              875.0,
+              953.125
+            ],
+            "scoped": [
+              1250.0,
+              1140.625
+            ]
+          }
+        },
+        "extra": {
+          "new": {
+            "by_group": {
+              "broad": {
+                "BD_bytes": 326598,
+                "BD_frames": 232,
+                "BD_hits_yielded": 2616,
+                "calls": 20,
+                "locality_ids": 1299,
+                "opens": 20,
+                "selects": 457
+              },
+              "common": {
+                "BD_bytes": 778298,
+                "BD_frames": 16,
+                "BD_hits_yielded": 8000,
+                "calls": 16,
+                "locality_ids": 3680,
+                "opens": 16,
+                "selects": 80
+              },
+              "filtered": {
+                "BD_bytes": 624628,
+                "BD_frames": 168,
+                "BD_hits_yielded": 40256,
+                "calls": 12,
+                "full_place_calls": 5820,
+                "locality_ids": 27824,
+                "opens": 12,
+                "selects": 338
+              },
+              "miss": {
+                "calls": 8,
+                "opens": 8,
+                "selects": 40
+              }
+            },
+            "ordered_sha256": "eb246b77ad7549b4bfd5e79fc9756844304e38cbd28f0015155cfb5ef50f67c6"
+          },
+          "scoped": {
+            "by_group": {
+              "broad": {
+                "BD_bytes": 326598,
+                "BD_frames": 232,
+                "BD_hits_yielded": 2616,
+                "calls": 20,
+                "locality_ids": 2274,
+                "opens": 20,
+                "selects": 457
+              },
+              "common": {
+                "BD_bytes": 778298,
+                "BD_frames": 16,
+                "BD_hits_yielded": 8000,
+                "calls": 16,
+                "locality_ids": 7242,
+                "opens": 16,
+                "selects": 80
+              },
+              "filtered": {
+                "BD_bytes": 624628,
+                "BD_frames": 168,
+                "BD_hits_yielded": 40256,
+                "calls": 12,
+                "full_place_calls": 30510,
+                "locality_ids": 27824,
+                "opens": 12,
+                "selects": 338
+              },
+              "miss": {
+                "calls": 8,
+                "opens": 8,
+                "selects": 40
+              }
+            },
+            "ordered_sha256": "eb246b77ad7549b4bfd5e79fc9756844304e38cbd28f0015155cfb5ef50f67c6"
+          }
+        },
+        "measured": {
+          "new": {
+            "max_ms": 64.463,
+            "median_ms": 2.1582,
+            "n": 1032,
+            "p95_ms": 8.8664,
+            "total_ms": 3401.18
+          },
+          "scoped": {
+            "max_ms": 127.647,
+            "median_ms": 2.2189,
+            "n": 1032,
+            "p95_ms": 10.2848,
+            "total_ms": 3977.31
+          }
+        }
+      }
+    },
+    "verification": {
+      "germany": {
+        "also_merged": 360,
+        "explicit_cap_winners": 2,
+        "ordered": 360
+      },
+      "place": 5733,
+      "tokens": {
+        "packet": {
+          "comparisons": 180,
+          "rows": 10170
+        },
+        "region_packet": {
+          "comparisons": 180,
+          "rows": 10170
+        }
+      },
+      "us": {
+        "cap_winners": true,
+        "nonempty": 280,
+        "ordered": 300,
+        "shorter_later_form": true,
+        "states": 3
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Independently verify broad prefixes, place filters and ties at the candidate ceiling before changing the reader.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Limit German address candidates without retaining handles",
+  "updates": [
+    "A28",
+    "A30",
+    "A32"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "A24"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/recheck.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/recheck.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/search.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/reader_v3.py"
+    }
+  ],
+  "finding": "A second pass reversed the apparent p95 advantage. With default SQLite settings v2 took 10.60 ms at p95 and v3 took 13.02 ms. Repeating each of 96 searches immediately hit all 162 cached lookups per reader and brought their medians within 0.011 ms.",
+  "id": "A25",
+  "limits": "The immediate repeats used a bounded SQLite cache with memory mapping disabled. The prior 96-query loop had just 22 repeat hits per reader. Hardware, OS cache and concurrent load remain uncontrolled.",
+  "metrics": {
+    "bounded": [
+      {
+        "max_ms": 449.2626,
+        "median_ms": 2.7825,
+        "n": 1032,
+        "p95_ms": 12.0004
+      },
+      {
+        "max_ms": 490.6381,
+        "median_ms": 2.9543,
+        "n": 1032,
+        "p95_ms": 11.8355
+      }
+    ],
+    "cache": {
+      "fresh_v2_hits": 0,
+      "fresh_v2_misses": 162,
+      "fresh_v3_hits": 0,
+      "fresh_v3_misses": 162,
+      "repeat_v2_hits": 162,
+      "repeat_v2_misses": 0,
+      "repeat_v3_hits": 162,
+      "repeat_v3_misses": 0
+    },
+    "default": [
+      {
+        "max_ms": 432.9447,
+        "median_ms": 2.8066,
+        "n": 1032,
+        "p95_ms": 10.6001
+      },
+      {
+        "max_ms": 383.1079,
+        "median_ms": 3.0107,
+        "n": 1032,
+        "p95_ms": 13.0194
+      }
+    ],
+    "immediate": {
+      "fresh_v2": {
+        "max_ms": 36.0048,
+        "median_ms": 3.0532,
+        "n": 96,
+        "p95_ms": 11.9053
+      },
+      "fresh_v3": {
+        "max_ms": 38.2002,
+        "median_ms": 3.2539,
+        "n": 96,
+        "p95_ms": 12.5293
+      },
+      "repeat_v2": {
+        "max_ms": 33.1076,
+        "median_ms": 2.6005,
+        "n": 96,
+        "p95_ms": 8.5454
+      },
+      "repeat_v3": {
+        "max_ms": 41.0126,
+        "median_ms": 2.5903,
+        "n": 96,
+        "p95_ms": 8.9556
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure a user typing and correcting a prefix with the real input cadence, including broad queries.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Separate immediate address repeats from long replays",
+  "updates": []
+}

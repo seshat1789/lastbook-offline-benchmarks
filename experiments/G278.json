@@ -1,0 +1,377 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G277"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/reads.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/sim.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/gate.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/gate.patch"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/wins.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/README.md"
+    }
+  ],
+  "finding": "Lowering the memo allowance to 256 KiB reduced its route charge from 2,055,104 to 262,144 bytes while retaining 271 reads. A smaller 16-page geometry cache raised requests to 1,758. Delaying detail opening saved 116,903 bytes per fresh low-zoom opening. A separate six-root check put the California detail threshold at zoom 10 and avoided 935,224 bytes across eight zoom-9 requests. On the mixed edge trace, deferred opening raised median CPU from 1,633.5 to 1,774 ms against the capped control.",
+  "id": "G278",
+  "limits": "Cache accounting excludes object and runtime overhead. The storage simulation uses observed ranges with assumed cache, throughput and seek prices. Deferred opening can shift work to a later zoom. Median low-zoom wall time rose from 492 to 513 ms on a busy host. The extra zoom-9 check applies only to the tested California file.",
+  "metrics": {
+    "routes": {
+      "capped_edge": {
+        "appBytes": 8960244,
+        "detailBytes": 7662844,
+        "memo": 262144,
+        "reads": 2215
+      },
+      "capped_fresh": {
+        "appBytes": 8584736,
+        "detailBytes": 5445978,
+        "memo": 262144,
+        "reads": 742
+      },
+      "capped_low": {
+        "appBytes": 5214364,
+        "detailBytes": 1870448,
+        "memo": 262128,
+        "reads": 226
+      },
+      "capped_overview": {
+        "appBytes": 1186638,
+        "detailBytes": 116903,
+        "memo": 262144,
+        "reads": 136
+      },
+      "capped_reset": {
+        "appBytes": 1390739,
+        "detailBytes": 1199642,
+        "memo": 262144,
+        "reads": 267
+      },
+      "capped_return": {
+        "appBytes": 848641,
+        "detailBytes": 750020,
+        "memo": 262144,
+        "reads": 563
+      },
+      "capped_route": {
+        "appBytes": 1616257,
+        "detailBytes": 1316545,
+        "memo": 262144,
+        "reads": 271
+      },
+      "coarse_edge": {
+        "appBytes": 8960244,
+        "detailBytes": 7662844,
+        "memo": 2203440,
+        "reads": 2215
+      },
+      "coarse_fresh": {
+        "appBytes": 8584736,
+        "detailBytes": 5445978,
+        "memo": 826352,
+        "reads": 742
+      },
+      "coarse_low": {
+        "appBytes": 5214364,
+        "detailBytes": 1870448,
+        "memo": 687184,
+        "reads": 226
+      },
+      "coarse_overview": {
+        "appBytes": 1186638,
+        "detailBytes": 116903,
+        "memo": 2048832,
+        "reads": 136
+      },
+      "coarse_reset": {
+        "appBytes": 1390739,
+        "detailBytes": 1199642,
+        "memo": 2055104,
+        "reads": 267
+      },
+      "coarse_return": {
+        "appBytes": 848641,
+        "detailBytes": 750020,
+        "memo": 2055104,
+        "reads": 563
+      },
+      "coarse_route": {
+        "appBytes": 1616257,
+        "detailBytes": 1316545,
+        "memo": 2055104,
+        "reads": 271
+      },
+      "deferred_edge": {
+        "appBytes": 8960244,
+        "detailBytes": 7662844,
+        "memo": 262144,
+        "reads": 2215
+      },
+      "deferred_fresh": {
+        "appBytes": 8584736,
+        "detailBytes": 5445978,
+        "memo": 262144,
+        "reads": 742
+      },
+      "deferred_low": {
+        "appBytes": 3343916,
+        "detailBytes": 0,
+        "memo": 262128,
+        "reads": 194
+      },
+      "deferred_overview": {
+        "appBytes": 1069735,
+        "detailBytes": 0,
+        "memo": 262144,
+        "reads": 134
+      },
+      "deferred_reset": {
+        "appBytes": 1390739,
+        "detailBytes": 1199642,
+        "memo": 262144,
+        "reads": 267
+      },
+      "deferred_return": {
+        "appBytes": 848641,
+        "detailBytes": 750020,
+        "memo": 262144,
+        "reads": 563
+      },
+      "deferred_route": {
+        "appBytes": 1616257,
+        "detailBytes": 1316545,
+        "memo": 262144,
+        "reads": 271
+      },
+      "lean_edge": {
+        "appBytes": 11890417,
+        "detailBytes": 9952964,
+        "memo": 262144,
+        "reads": 1133
+      },
+      "lean_fresh": {
+        "appBytes": 8646697,
+        "detailBytes": 5497542,
+        "memo": 262144,
+        "reads": 809
+      },
+      "lean_low": {
+        "appBytes": 5214364,
+        "detailBytes": 1870448,
+        "memo": 262144,
+        "reads": 226
+      },
+      "lean_overview": {
+        "appBytes": 1327451,
+        "detailBytes": 116903,
+        "memo": 262144,
+        "reads": 256
+      },
+      "lean_reset": {
+        "appBytes": 1697515,
+        "detailBytes": 1489660,
+        "memo": 262144,
+        "reads": 564
+      },
+      "lean_return": {
+        "appBytes": 1630737,
+        "detailBytes": 1464348,
+        "memo": 262144,
+        "reads": 532
+      },
+      "lean_route": {
+        "appBytes": 1923033,
+        "detailBytes": 1606563,
+        "memo": 262144,
+        "reads": 568
+      },
+      "prior_edge": {
+        "appBytes": 8960244,
+        "detailBytes": 7662844,
+        "memo": 2203440,
+        "reads": 2215
+      },
+      "prior_fresh": {
+        "appBytes": 8584736,
+        "detailBytes": 5445978,
+        "memo": 826352,
+        "reads": 742
+      },
+      "prior_low": {
+        "appBytes": 5214364,
+        "detailBytes": 1870448,
+        "memo": 687184,
+        "reads": 226
+      },
+      "prior_overview": {
+        "appBytes": 1186638,
+        "detailBytes": 116903,
+        "memo": 2048832,
+        "reads": 136
+      },
+      "prior_reset": {
+        "appBytes": 1390739,
+        "detailBytes": 1199642,
+        "memo": 2055104,
+        "reads": 267
+      },
+      "prior_return": {
+        "appBytes": 848641,
+        "detailBytes": 750020,
+        "memo": 2055104,
+        "reads": 563
+      },
+      "prior_route": {
+        "appBytes": 1616257,
+        "detailBytes": 1316545,
+        "memo": 2055104,
+        "reads": 271
+      },
+      "reuse_edge": {
+        "appBytes": 8960244,
+        "detailBytes": 7662844,
+        "memo": 2203440,
+        "reads": 2215
+      },
+      "reuse_fresh": {
+        "appBytes": 8584736,
+        "detailBytes": 5445978,
+        "memo": 826352,
+        "reads": 742
+      },
+      "reuse_low": {
+        "appBytes": 5214364,
+        "detailBytes": 1870448,
+        "memo": 687184,
+        "reads": 226
+      },
+      "reuse_overview": {
+        "appBytes": 1186638,
+        "detailBytes": 116903,
+        "memo": 2048832,
+        "reads": 136
+      },
+      "reuse_reset": {
+        "appBytes": 1390739,
+        "detailBytes": 1199642,
+        "memo": 2055104,
+        "reads": 267
+      },
+      "reuse_return": {
+        "appBytes": 848641,
+        "detailBytes": 750020,
+        "memo": 2055104,
+        "reads": 563
+      },
+      "reuse_route": {
+        "appBytes": 1616257,
+        "detailBytes": 1316545,
+        "memo": 2055104,
+        "reads": 271
+      },
+      "tiny_edge": {
+        "appBytes": 13354550,
+        "detailBytes": 10415112,
+        "memo": 65536,
+        "reads": 923
+      },
+      "tiny_fresh": {
+        "appBytes": 10410293,
+        "detailBytes": 6793676,
+        "memo": 65536,
+        "reads": 1879
+      },
+      "tiny_low": {
+        "appBytes": 5214364,
+        "detailBytes": 1870448,
+        "memo": 65536,
+        "reads": 226
+      },
+      "tiny_overview": {
+        "appBytes": 1643046,
+        "detailBytes": 116903,
+        "memo": 65536,
+        "reads": 183
+      },
+      "tiny_reset": {
+        "appBytes": 4339177,
+        "detailBytes": 3543815,
+        "memo": 65536,
+        "reads": 1754
+      },
+      "tiny_return": {
+        "appBytes": 4272399,
+        "detailBytes": 3518503,
+        "memo": 65536,
+        "reads": 1722
+      },
+      "tiny_route": {
+        "appBytes": 4564695,
+        "detailBytes": 3660718,
+        "memo": 65536,
+        "reads": 1758
+      }
+    },
+    "zoom_nine": {
+      "control": {
+        "bytes": 2618990,
+        "rangeDigest": "585454308984b30794790bd379aef009f952f7dc51bb9ffda7f85b058cde6e44",
+        "reads": 117
+      },
+      "exact": {
+        "boxes": 8,
+        "detailRows": 0,
+        "low": 0,
+        "rows": 22054,
+        "sha256": "e9925b4fe9f0d67a0e5c4035fe2b33adde7082848a4640b52f75e18e9359872d",
+        "words": 332872
+      },
+      "guard": {
+        "bytes": 1683766,
+        "rangeDigest": "da2ed459fbb42732be85270b33b40f90ee06aeda39f130d9d0f3a7531185d1bb",
+        "reads": 101
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the first transition to detail and a pan back to recent tiles on slow physical storage.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Bound retained geometry and delay high-zoom opening",
+  "updates": [
+    "G265"
+  ]
+}

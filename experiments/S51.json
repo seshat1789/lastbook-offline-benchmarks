@@ -1,0 +1,182 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "S50"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons-610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/deferred-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/deferred-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-610.patch"
+    }
+  ],
+  "finding": "The branch-specific changes retained the original 65,536-byte model and 21,504-byte address file by digest. Busy staging and pending-record handles blocked the choice until a successful retry. All three new checks failed on each original, passed with the candidate and passed alongside the earlier active-backup check. Opening the intended upgrade still succeeded.",
+  "id": "S51",
+  "limits": "Use Lastbook-deferred-main.patch or Lastbook-deferred-610.patch on its matching snapshot. A same-volume rename avoids a second payload copy, but copied downloads may also be retained. No recovery notice is shown. A crash or second rollback failure can leave the entire unpack under the kept folder.",
+  "metrics": {
+    "610": {
+      "active": {
+        "failed": [],
+        "passed": 4
+      },
+      "candidate": {
+        "fixtures": {
+          "address": {
+            "kept_bytes": 21504,
+            "matching_files": 1,
+            "staging_before": 30031
+          },
+          "background": {
+            "choice": "done",
+            "explicit_removal": true,
+            "finish_ok": true,
+            "selected_gone_at_finish": true
+          },
+          "busy": {
+            "choice": "blocked",
+            "copies": 1,
+            "retried": true
+          },
+          "change": {
+            "kept_bytes": 65536,
+            "matching_files": 1,
+            "staging_before": 74063
+          },
+          "no_model": "staging cleared",
+          "pending_busy": {
+            "choice": "blocked",
+            "copies": 1,
+            "retried": true
+          },
+          "retry": "activated",
+          "same": "activated",
+          "staging": {
+            "accepted": false,
+            "selected_catalog_survived": true
+          },
+          "success": "activated"
+        },
+        "patches": {
+          "deferred-610.patch": "3060f7cd662726361973e4ffc34536d0c91cdf0fd397c92a8d9e908db08cc9e4"
+        },
+        "tests": {
+          "failed": [],
+          "passed": 3
+        }
+      }
+    },
+    "main": {
+      "active": {
+        "failed": [],
+        "passed": 4
+      },
+      "candidate": {
+        "fixtures": {
+          "address": {
+            "kept_bytes": 21504,
+            "matching_files": 1,
+            "staging_before": 30031
+          },
+          "background": {
+            "choice": "done",
+            "explicit_removal": true,
+            "finish_ok": true,
+            "selected_gone_at_finish": true
+          },
+          "busy": {
+            "choice": "blocked",
+            "copies": 1,
+            "retried": true
+          },
+          "change": {
+            "kept_bytes": 65536,
+            "matching_files": 1,
+            "staging_before": 74063
+          },
+          "no_model": "staging cleared",
+          "pending_busy": {
+            "choice": "blocked",
+            "copies": 1,
+            "retried": true
+          },
+          "retry": "activated",
+          "same": "activated",
+          "staging": {
+            "accepted": false,
+            "selected_catalog_survived": true
+          },
+          "success": "activated"
+        },
+        "patches": {
+          "deferred-main.patch": "0836ca12d9f7d1bc1e304a4fccbccf9f220f8dff1d135104b4f2733a54b5e4f2"
+        },
+        "tests": {
+          "failed": [],
+          "passed": 3
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test interruption between rename and cleanup, recovery of retained files and a second failure during rollback.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Retain staged models and addresses before opening another library",
+  "updates": [
+    "S23",
+    "S24",
+    "S36",
+    "S42"
+  ]
+}

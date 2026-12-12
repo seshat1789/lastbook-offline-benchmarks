@@ -1,0 +1,89 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G68"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/RI.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/DE.json"
+    }
+  ],
+  "finding": "Replacing the three G33 geometry members and both address ZIPs projects 603,053,075 installed bytes and 534,821,152 download bytes for Rhode Island and Delaware together. The original shared pair measured 643,101,970 and 573,430,538 respectively.",
+  "id": "G70",
+  "limits": "Original members matched by hash. Counts use one common base, whole measured address archives and compressed geometry member differences. New dependency markers, ZIP header changes and runtime code are excluded. No combined build here.",
+  "metrics": {
+    "addresses": {
+      "bytes": 7576156,
+      "installed": 10141696
+    },
+    "before": {
+      "bytes": {
+        "additional_vs_g23": 587787437,
+        "addresses": 9585315,
+        "base": 448649216,
+        "extensions": 115196007,
+        "g23": 1161217975,
+        "pct_saved": 66.53652,
+        "pct_saved_vs_g23": 50.61818,
+        "published": 1713600830,
+        "saved": 1140170292,
+        "trial": 573430538
+      },
+      "installed": {
+        "additional_vs_g23": 833520040,
+        "addresses": 12214272,
+        "base": 482785737,
+        "extensions": 148101961,
+        "g23": 1476622010,
+        "pct_saved": 83.52683,
+        "pct_saved_vs_g23": 56.44776,
+        "published": 3903935580,
+        "saved": 3260833610,
+        "trial": 643101970
+      }
+    },
+    "geometry": {
+      "actual_member": 272046867,
+      "installed": 272395122,
+      "installed_saved": 37976319,
+      "original": 310371441,
+      "original_member": 308647094,
+      "zip_bytes": 272048457,
+      "zip_member_saved": 36600227
+    },
+    "projection": {
+      "bytes": 534821152,
+      "installed": 603053075
+    }
+  },
+  "needs": "",
+  "next_test": "Build the five archives, verify dependencies and repeat Find and map queries after reopening both regions.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Estimate a two-state package with UG11 and smaller address files",
+  "updates": [
+    "G33",
+    "A26"
+  ]
+}

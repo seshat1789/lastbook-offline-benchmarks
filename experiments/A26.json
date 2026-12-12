@@ -1,0 +1,231 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/DE.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/NY.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/RI.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/build.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/pilot.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/region_packet.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/region_reader.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/search.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/search.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/summarize.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/test_regions.py"
+    }
+  ],
+  "finding": "Across three actual address indexes, extracted bytes fell from 77,012,992 to 58,286,080 and ZIP bytes from 67,466,094 to 49,178,191. All 7,425,116 records matched, including 14,850,232 coordinate bit patterns.",
+  "id": "A26",
+  "limits": "US-specific encoding and reader. Three separate ZIPs with warnings. The 341,664 rows kept in the old encoding include many Delaware addresses. Integrated map markers require separate revision.",
+  "metrics": {
+    "states": {
+      "DE": {
+        "address_descriptor": {
+          "archive": "RESEARCH-ONLY-DE-us2-addresses.zip",
+          "bytes": 4605474,
+          "layout": "address-page-us-2",
+          "members": {
+            "derived/geo/addresses/DE.sqlite": {
+              "bytes": 6234112,
+              "sha256": "cf28ced34c9c080b64609eecc812134f877f25b19b34c0a568d40d533844935d"
+            }
+          },
+          "rows": 562288,
+          "sha256": "e6d30bd7ee4d25343f0310d67e2fcc64fc59e36b475195c8c12bc7536fe832ad",
+          "sqlite_page_bytes": 8192,
+          "state": "DE"
+        },
+        "axes": 1124576,
+        "blocks": 19333,
+        "database": {
+          "pct_saved": 12.42808,
+          "prior": 7118848,
+          "saved": 884736,
+          "trial": 6234112
+        },
+        "payload": {
+          "pct_saved": 19.65862,
+          "prior": 4492125,
+          "saved": 883090,
+          "trial": 3609035
+        },
+        "retained_prior_rows": 48041,
+        "rows": 562288,
+        "v3_packet_rows": 514247,
+        "zip": {
+          "pct_saved": 15.38216,
+          "prior": 5442675,
+          "saved": 837201,
+          "trial": 4605474
+        }
+      },
+      "NY": {
+        "address_descriptor": {
+          "archive": "RESEARCH-ONLY-NY-us2-addresses.zip",
+          "bytes": 41602035,
+          "layout": "address-page-us-2",
+          "members": {
+            "derived/geo/addresses/NY.sqlite": {
+              "bytes": 48144384,
+              "sha256": "c3fb716a0b7ff83e5e650bf2940b0b09b8b38dee39439493c8f4683387ada515"
+            }
+          },
+          "rows": 6471387,
+          "sha256": "e60a6155cad8d0e43b96ffec391d3eb9171cb3cc02871d2e13c8979621f5e325",
+          "sqlite_page_bytes": 8192,
+          "state": "NY"
+        },
+        "axes": 12942774,
+        "blocks": 114461,
+        "database": {
+          "pct_saved": 25.70164,
+          "prior": 64798720,
+          "saved": 16654336,
+          "trial": 48144384
+        },
+        "payload": {
+          "pct_saved": 30.57152,
+          "prior": 53927093,
+          "saved": 16486330,
+          "trial": 37440763
+        },
+        "retained_prior_rows": 292807,
+        "rows": 6471387,
+        "v3_packet_rows": 6178580,
+        "zip": {
+          "pct_saved": 28.12478,
+          "prior": 57880911,
+          "saved": 16278876,
+          "trial": 41602035
+        }
+      },
+      "RI": {
+        "address_descriptor": {
+          "archive": "RESEARCH-ONLY-RI-us2-addresses.zip",
+          "bytes": 2970682,
+          "layout": "address-page-us-2",
+          "members": {
+            "derived/geo/addresses/RI.sqlite": {
+              "bytes": 3907584,
+              "sha256": "3aa7f45064019e411e45c289a248f7d4a168e30e98aab540bbe914a1c8071d69"
+            }
+          },
+          "rows": 391441,
+          "sha256": "764d26230046359745541a9486a7fb954eb8c790e0b3d4026f701aa5c16d013f",
+          "sqlite_page_bytes": 8192,
+          "state": "RI"
+        },
+        "axes": 782882,
+        "blocks": 14202,
+        "database": {
+          "pct_saved": 23.3119,
+          "prior": 5095424,
+          "saved": 1187840,
+          "trial": 3907584
+        },
+        "payload": {
+          "pct_saved": 32.23241,
+          "prior": 3633054,
+          "saved": 1171021,
+          "trial": 2462033
+        },
+        "retained_prior_rows": 816,
+        "rows": 391441,
+        "v3_packet_rows": 390625,
+        "zip": {
+          "pct_saved": 28.28784,
+          "prior": 4142508,
+          "saved": 1171826,
+          "trial": 2970682
+        }
+      }
+    },
+    "totals": {
+      "axes": 14850232,
+      "blocks": 147996,
+      "database": {
+        "pct_saved": 24.31656,
+        "prior": 77012992,
+        "saved": 18726912,
+        "trial": 58286080
+      },
+      "find": {
+        "centered": 624,
+        "order_640": 624
+      },
+      "payload": {
+        "pct_saved": 29.87875,
+        "prior": 62052272,
+        "saved": 18540441,
+        "trial": 43511831
+      },
+      "retained_prior_rows": 341664,
+      "rows": 7425116,
+      "v3_packet_rows": 7083452,
+      "zip": {
+        "pct_saved": 27.10681,
+        "prior": 67466094,
+        "saved": 18287903,
+        "trial": 49178191
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with shared map layers and refreshed dependencies. Measure the cost of reading retained blocks on a lower-end client.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Apply German address packet coding in Rhode Island, Delaware and New York",
+  "updates": [
+    "A16",
+    "A23"
+  ]
+}

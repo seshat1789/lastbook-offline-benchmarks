@@ -1,0 +1,149 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "A01",
+    "A02"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/address_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/check_all.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/bench.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/compare_search.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/exact_index.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/read_v2.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/search_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/size.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/test_v2.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/transfer.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/verify_all.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/sample.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/sample.py"
+    }
+  ],
+  "finding": "All 20,397,572 German rows survived. The address file fell 440.90 → 348.75 MB. All 3,096 comparisons matched, but p95 rose from 19.78 to 23.36 ms versus A01.",
+  "id": "A05",
+  "limits": "Generated from A01. Full readback and original ranking checks are separate from the new proximity work. G07 still uses A01.",
+  "metrics": {
+    "search": {
+      "comparison_count": 3096,
+      "mismatched_index_and_kind": [],
+      "nonempty": 902,
+      "overall": {
+        "pages": {
+          "max_ms": 576.191,
+          "median_ms": 3.311,
+          "p95_ms": 19.784
+        },
+        "slabs": {
+          "max_ms": 432.722,
+          "median_ms": 3.393,
+          "p95_ms": 23.363
+        },
+        "stock": {
+          "max_ms": 5384.185,
+          "median_ms": 4.832,
+          "p95_ms": 59.96
+        }
+      },
+      "queries": 1032,
+      "rounds": 3
+    },
+    "size": {
+      "db_bytes": 348754944,
+      "lat_exact_lower_higher_escape": [
+        16288839,
+        2055760,
+        2052934,
+        39
+      ],
+      "lon_exact_lower_higher_escape": [
+        5458121,
+        502935,
+        502294,
+        13934222
+      ],
+      "new_digest": "022ef22afbb638ef2f7cfec0fcffe1ed4544c87509550e31cbe31beb62bb9d0b",
+      "original_bytes": 440896512,
+      "original_digest": "0e9fcb046cac179154b06c84472e99933c877c5a4bc271c71685b1ef027da19d",
+      "pages": 415848,
+      "payload_bytes": 309935252,
+      "rows": 20397572,
+      "seconds": 114.94,
+      "slabs": 13447,
+      "uncompressed_blocks": 77860
+    },
+    "transfer": {
+      "level": 3,
+      "seconds_including_zip_test": 41.09,
+      "zip_bytes": 326736543
+    },
+    "verify": {
+      "binary64_compared": true,
+      "elapsed_seconds": 185.44,
+      "maximum_rows_per_page": 4998,
+      "pages": 415848,
+      "rows": 20397572,
+      "sqlite_integrity": true,
+      "street_and_locality_tables": true
+    }
+  },
+  "needs": "",
+  "next_test": "Time cold and broad queries on another region with the ranking correction enabled.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Pack exact address pages into larger blocks"
+}

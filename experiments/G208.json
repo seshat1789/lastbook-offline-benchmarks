@@ -1,0 +1,381 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/account.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/bytes.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/inventory.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/io.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/models.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/queries.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/refs.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/reopened.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/reopened.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/study.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/test.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/trial.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/ux21.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/buildcost/sizes.json"
+    }
+  ],
+  "finding": "UX21 reduced the common base and three details from 391,465,799 to 378,954,610 bytes. The spatial index saved 7,210,061 bytes, paths 5,075,813 and model compression 225,315. All 71,564 pages and 9,159,945 feature rows recovered their earlier index and geometry hashes. Reopening the integrated archives matched 306 queries in all six state orders.",
+  "id": "G208",
+  "limits": "The measured level-3 stream savings of 12,095,762 bytes exclude ZIP headers. All 24 empty-cache views requested fewer payload bytes, but one touched more modeled 4 KiB blocks. The New York detail covers geometry only. This experiment excludes any advantage from later startup changes.",
+  "metrics": {
+    "checks": {
+      "crossing": {
+        "boundary_queries": 0,
+        "combined": 64471,
+        "common_base": 4549,
+        "distinct_repeated_ids": 29667,
+        "low_zoom_queries": 0,
+        "order_count": 6,
+        "overlap_queries": 30,
+        "queries": 30,
+        "raw": 104148,
+        "repeated_detail": 30579,
+        "union_sha256": "55f381fa7019901919b2e42f3ebede9af560b273766ea5f87bad71a1c6d86f4a"
+      },
+      "original_trace": {
+        "boundary_queries": 12,
+        "combined": 268838,
+        "common_base": 75427,
+        "distinct_repeated_ids": 97,
+        "low_zoom_queries": 16,
+        "order_count": 6,
+        "overlap_queries": 12,
+        "queries": 276,
+        "raw": 419789,
+        "repeated_detail": 97,
+        "union_sha256": "fce351c0c436fc47f784cddbf62efc5dd581747080ec877627a2f9fb37f0e5d1"
+      }
+    },
+    "summary": {
+      "counts": {
+        "current": 378954610,
+        "larger": 6,
+        "largerBytes": 213,
+        "oldIndexPages": 13,
+        "pages": 71564,
+        "pathLarger": 145,
+        "pathLargerBytes": 3427,
+        "prior": 391465799,
+        "rows": 9159945,
+        "saved": 12511189
+      },
+      "deflate3": {
+        "bytes": 378940588,
+        "prior": 391036350,
+        "saved": 12095762
+      },
+      "emptyViews": {
+        "view_bytes": {
+          "equal": 0,
+          "fewer": 24,
+          "more": 0
+        },
+        "view_distinct_blocks": {
+          "equal": 6,
+          "fewer": 17,
+          "more": 1
+        }
+      },
+      "input": {
+        "directory": 429400,
+        "geometry": 318036536,
+        "header": 3441273,
+        "index": 69558590
+      },
+      "readerTables": {
+        "base": 2827392,
+        "de": 2701952,
+        "ny": 2325632,
+        "ri": 2323904
+      },
+      "requests": {
+        "US17": {
+          "disabled": {
+            "bytes": 9072020,
+            "geometry_pages": 2675,
+            "index_pages": 3065,
+            "requests": 3096,
+            "sum_distinct_4k_blocks_per_view": 930,
+            "views": 24
+          },
+          "empty": {
+            "bytes": 2868653,
+            "geometry_pages": 1066,
+            "index_pages": 1108,
+            "requests": 1158,
+            "sum_distinct_4k_blocks_per_view": 930,
+            "views": 24
+          },
+          "immediate_repeat": {
+            "bytes": 0,
+            "geometry_pages": 0,
+            "index_pages": 0,
+            "requests": 0,
+            "sum_distinct_4k_blocks_per_view": 0,
+            "views": 24
+          }
+        },
+        "UX21": {
+          "disabled": {
+            "bytes": 8635822,
+            "geometry_pages": 2675,
+            "index_pages": 3065,
+            "requests": 3093,
+            "sum_distinct_4k_blocks_per_view": 890,
+            "views": 24
+          },
+          "empty": {
+            "bytes": 2712045,
+            "geometry_pages": 1066,
+            "index_pages": 1108,
+            "requests": 1157,
+            "sum_distinct_4k_blocks_per_view": 890,
+            "views": 24
+          },
+          "immediate_repeat": {
+            "bytes": 0,
+            "geometry_pages": 0,
+            "index_pages": 0,
+            "requests": 0,
+            "sum_distinct_4k_blocks_per_view": 0,
+            "views": 24
+          }
+        }
+      },
+      "savings": {
+        "indexSaved": 7210061,
+        "modelSaved": 225315,
+        "pathsSaved": 5075813
+      }
+    },
+    "verification": {
+      "base": {
+        "all_page_bindings_passed": true,
+        "inflated_gx03_payload_bytes": 371203253,
+        "key": "base",
+        "node": "v24.22.1",
+        "pages": 32326,
+        "restored": {
+          "gx03": {
+            "sha256": "94c30bd1a2cc90411e6d0685822de05b1cabfcc52bff6a98173e6420deedca9a",
+            "size": 286822209
+          },
+          "ix03": {
+            "sha256": "8bc49e78d766b2e0c46a294754f551cef2d7f31ec85fa6965c00a55eaae9fddc",
+            "size": 64726034
+          }
+        },
+        "rows": 4137601,
+        "ux21": {
+          "sha256": "7318f2ac62a2410f5ca3f5ddd20ec18e661f28f6b2a4f3e720f80970de182195",
+          "size": 238824060
+        },
+        "zlib": "1.3.2.1-motley-285e94b"
+      },
+      "de": {
+        "all_page_bindings_passed": true,
+        "inflated_gx03_payload_bytes": 17755044,
+        "key": "de",
+        "node": "v24.22.1",
+        "pages": 3336,
+        "restored": {
+          "gx03": {
+            "sha256": "e9d492a29b88874e6960e36fc93dbedca79842d5843a467a222f15567dc4c9cc",
+            "size": 13242644
+          },
+          "ix03": {
+            "sha256": "dd59dd3de42674518ac2c30a23befd8cdb50254d0b26960d72d9f3a011ee85fa",
+            "size": 6470346
+          }
+        },
+        "rows": 427007,
+        "ux21": {
+          "sha256": "d542f5738847808469c8779f1c21528686d9f40d10462f0ad46a0a3fcc3929ba",
+          "size": 10880612
+        },
+        "zlib": "1.3.2.1-motley-285e94b"
+      },
+      "ny": {
+        "all_page_bindings_passed": true,
+        "inflated_gx03_payload_bytes": 195321874,
+        "key": "ny",
+        "node": "v24.22.1",
+        "pages": 33776,
+        "restored": {
+          "gx03": {
+            "sha256": "19a8cbbf893546582f3eb5581c61820a59b87e70f7200aa3f9bdc264ac7d745a",
+            "size": 147100899
+          },
+          "ix03": {
+            "sha256": "15626c44ad154cd3c2aec07cf7a6362c1859676e58eb1fe2cd5a71a8993357b9",
+            "size": 65445924
+          }
+        },
+        "rows": 4323308,
+        "ux21": {
+          "sha256": "d1a51c7d1b353c46e7c1ae748f47c77f2939ef5a70a1bc71040aa78ace7d334f",
+          "size": 120904542
+        },
+        "zlib": "1.3.2.1-motley-285e94b"
+      },
+      "ri": {
+        "all_page_bindings_passed": true,
+        "inflated_gx03_payload_bytes": 13202286,
+        "key": "ri",
+        "node": "v24.22.1",
+        "pages": 2126,
+        "restored": {
+          "gx03": {
+            "sha256": "d4f37eed7482afc95c590cf4afe6b2bbec5aaae0e51a31de4041c6953ba1d960",
+            "size": 10129792
+          },
+          "ix03": {
+            "sha256": "897f9283557a9767bcbb83b273cc98730099a4c4058f19c6fc072c6f09ec5c03",
+            "size": 4113870
+          }
+        },
+        "rows": 272029,
+        "ux21": {
+          "sha256": "9665ed1e696ade00454f257ce2c09138f0c405f79cd48967ea2fcca45f882f73",
+          "size": 8345396
+        },
+        "zlib": "1.3.2.1-motley-285e94b"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure opening metadata and first-tile latency on the integrated files with limited memory and slower storage.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Pack signed spatial indexes and feature paths across four US geometry layers",
+  "updates": [
+    "G143",
+    "G144",
+    "G145"
+  ]
+}

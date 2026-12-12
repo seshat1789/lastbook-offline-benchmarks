@@ -1,0 +1,128 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G84"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/runs.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/follow.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/analyze.mjs"
+    }
+  ],
+  "finding": "Immediate repeats issued zero reads. Revisiting 12 locations under contention took 313 calls with 42 LP12 slots and 239 with ordered HG11. Using all 127 LP12 slots restored the 239 calls within the same Wasm allocation.",
+  "id": "G85",
+  "limits": "The wider cache ran in the second pair of passes only. No clear wall-time win. Slow-storage replay estimates 498 ms for 42 slots, 419 for 127 and 413 for ordered HG11.",
+  "metrics": {
+    "packed": {
+      "passes": 4,
+      "pressure": {
+        "bytes": 1835176,
+        "calls": 313,
+        "medium_ms": 114.806,
+        "misses": 301,
+        "slow_cpu3_ms": 622.208,
+        "slow_ms": 497.522,
+        "transfer": 2813952,
+        "wall_ms": 65.14,
+        "work_ms": 62.343
+      },
+      "scratch": 4194304,
+      "tree_peak_slots": 42,
+      "warm": {
+        "bytes": 0,
+        "calls": 0,
+        "medium_ms": 9.317,
+        "misses": 0,
+        "slow_cpu3_ms": 27.951,
+        "slow_ms": 9.317,
+        "transfer": 0,
+        "wall_ms": 9.317,
+        "work_ms": 9.317
+      }
+    },
+    "sorted": {
+      "passes": 4,
+      "pressure": {
+        "bytes": 1706980,
+        "calls": 239,
+        "medium_ms": 110.173,
+        "misses": 239,
+        "slow_cpu3_ms": 550.261,
+        "slow_ms": 412.675,
+        "transfer": 2199552,
+        "wall_ms": 71.401,
+        "work_ms": 68.793
+      },
+      "scratch": 4194304,
+      "tree_peak_slots": 384,
+      "warm": {
+        "bytes": 0,
+        "calls": 0,
+        "medium_ms": 18.189,
+        "misses": 0,
+        "slow_cpu3_ms": 54.567,
+        "slow_ms": 18.189,
+        "transfer": 0,
+        "wall_ms": 18.189,
+        "work_ms": 18.189
+      }
+    },
+    "wide": {
+      "passes": 2,
+      "pressure": {
+        "bytes": 1706980,
+        "calls": 239,
+        "medium_ms": 106.968,
+        "misses": 239,
+        "slow_cpu3_ms": 546.603,
+        "slow_ms": 419.399,
+        "transfer": 2449408,
+        "wall_ms": 66.026,
+        "work_ms": 63.602
+      },
+      "scratch": 4194304,
+      "tree_peak_slots": 112,
+      "warm": {
+        "bytes": 0,
+        "calls": 0,
+        "medium_ms": 10.525,
+        "misses": 0,
+        "slow_cpu3_ms": 31.575,
+        "slow_ms": 10.525,
+        "transfer": 0,
+        "wall_ms": 10.525,
+        "work_ms": 10.525
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the wider cache under sustained pressure on retained tiles and mobile memory.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Check repeated visits to competing map locations",
+  "updates": []
+}

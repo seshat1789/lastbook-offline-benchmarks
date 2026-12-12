@@ -1,0 +1,241 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G110"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/seal.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/summary.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/seek.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/terrain.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/bench.py"
+    }
+  ],
+  "finding": "Combining the summary with selective SQL reduced Germany to 94,808 bytes in 29 calls, with all 50 layers and the same bounds and contours. The summary contained 44 classes in 610 bytes. Adding it and six triggers grew the database by 4,096 bytes.",
+  "id": "G111",
+  "limits": "The original metadata bounds differed from the POI extrema. Direct reads refreshed after an equal-size edit that preserved the timestamp, while both process caches stayed stale. Verify the reader separately from the summary producer.",
+  "metrics": {
+    "build": {
+      "classes": 44,
+      "growth_bytes": 4096,
+      "metadata_bounds_are_poi_bounds": false,
+      "payload_bytes": 610,
+      "quick_check": "ok",
+      "triggers": 6
+    },
+    "controls": {
+      "passed": [
+        "update",
+        "insert",
+        "delete",
+        "replace",
+        "removed_trigger",
+        "schema_change",
+        "damaged_payload",
+        "damaged_digest",
+        "rollback",
+        "vacuum",
+        "empty",
+        "null",
+        "sparse",
+        "high_cardinality",
+        "no_index",
+        "unknown_view_refused",
+        "empty_category_omitted",
+        "dictionary_update",
+        "point_update",
+        "new_category",
+        "mixed_layouts",
+        "fallback_after_committed_edit",
+        "no_points"
+      ],
+      "same_size_and_time": {
+        "base": {
+          "direct_read_fresh": true,
+          "in_place_process_cache_stale": true,
+          "replacement_after_handle_release_fresh": true
+        },
+        "both": {
+          "direct_read_fresh": true,
+          "in_place_process_cache_stale": true,
+          "replacement_after_handle_release_fresh": true
+        }
+      },
+      "terrain_bytes": {
+        "edge": {
+          "base": 57444,
+          "terrain": 24676
+        },
+        "empty": {
+          "base": 8292,
+          "terrain": 8292
+        },
+        "holes": {
+          "base": 94308,
+          "terrain": 28772
+        },
+        "large_final_blob": {
+          "base": 94308,
+          "terrain": 274532
+        },
+        "low": {
+          "base": 94308,
+          "terrain": 28772
+        },
+        "separate_index": {
+          "base": 8292,
+          "terrain": 8292
+        }
+      },
+      "tiny_extra_bytes": {
+        "fallback_after_committed_edit": 4096,
+        "mixed_layouts": 0,
+        "no_points": 4096
+      },
+      "tiny_sealed_table": {
+        "base": {
+          "bytes": 8292,
+          "calls": 3,
+          "files": {
+            "map": {
+              "bytes": 8292,
+              "calls": 3
+            }
+          },
+          "layers": 2,
+          "opens": 1,
+          "sha256": "291ac18001b5d483b3e987e4de69df5c71491b027665d7aba4edd46d6ddfa6cc",
+          "warm_extra_calls": 0
+        },
+        "both": {
+          "bytes": 8292,
+          "calls": 3,
+          "files": {
+            "map": {
+              "bytes": 8292,
+              "calls": 3
+            }
+          },
+          "layers": 2,
+          "opens": 1,
+          "sha256": "291ac18001b5d483b3e987e4de69df5c71491b027665d7aba4edd46d6ddfa6cc",
+          "warm_extra_calls": 0
+        },
+        "seek": {
+          "bytes": 8292,
+          "calls": 3,
+          "files": {
+            "map": {
+              "bytes": 8292,
+              "calls": 3
+            }
+          },
+          "layers": 2,
+          "opens": 1,
+          "sha256": "291ac18001b5d483b3e987e4de69df5c71491b027665d7aba4edd46d6ddfa6cc",
+          "warm_extra_calls": 0
+        }
+      }
+    },
+    "results": {
+      "base": {
+        "bytes": 47391320,
+        "calls": 11576,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "both": {
+        "bytes": 94808,
+        "calls": 29,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "live": {
+        "bytes": 23179864,
+        "calls": 5665,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "no_summary": {
+        "bytes": 23179864,
+        "calls": 5665,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "old_reader": {
+        "bytes": 47391320,
+        "calls": 11576,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "prepared644": {
+        "bytes": 47407904,
+        "calls": 11582,
+        "layers": 50,
+        "opens": 8,
+        "warm_extra_calls": 0
+      },
+      "seek": {
+        "bytes": 23179864,
+        "calls": 5665,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "summary": {
+        "bytes": 1770072,
+        "calls": 438,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "terrain": {
+        "bytes": 47391320,
+        "calls": 11576,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Recheck invalidation across simultaneous connections, replacement, failed refresh and an old reader.",
+  "replaces": [],
+  "round": "N",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Embed a verified national summary with invalidation triggers",
+  "updates": [
+    "G97"
+  ]
+}

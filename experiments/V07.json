@@ -1,0 +1,79 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "moderate",
+  "decision": "investigate",
+  "depends_on": [
+    "V06"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/replaced_caption.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/replaced_caption.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/active-passages.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/video.py"
+    }
+  ],
+  "finding": "After a same-length caption edit, the current cue moved to 135 seconds. A fresh Chat session still cited 75 seconds with or without the activity check. The indexer processed no update.",
+  "id": "V07",
+  "limits": "One generated video with changed modification time and unchanged indexing signature. Distinct from pruning.",
+  "metrics": {
+    "variants": [
+      {
+        "caption_file_bytes": 147,
+        "chat_on_fresh_start": {
+          "excerpt": "The harvest is ready when the apples come away from the tree with a gentle turn and the fruit is bright.",
+          "t": 75.0
+        },
+        "current_cue": {
+          "t": 135,
+          "text": "The orchard is ready when the apples come away from the tree with a gentle turn and the fruit is bright."
+        },
+        "distinct_writer": true,
+        "mtime_changed": true,
+        "reader_processed": 0,
+        "signature_before_and_after": "vtt:payload-3:apples.vtt",
+        "variant": "stock",
+        "writer_processed": 0
+      },
+      {
+        "caption_file_bytes": 147,
+        "chat_on_fresh_start": {
+          "excerpt": "The harvest is ready when the apples come away from the tree with a gentle turn and the fruit is bright.",
+          "t": 75.0
+        },
+        "current_cue": {
+          "t": 135,
+          "text": "The orchard is ready when the apples come away from the tree with a gentle turn and the fruit is bright."
+        },
+        "distinct_writer": true,
+        "mtime_changed": true,
+        "reader_processed": 0,
+        "signature_before_and_after": "vtt:payload-3:apples.vtt",
+        "variant": "active",
+        "writer_processed": 0
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Test a content-based signature across replacement, timestamp preservation and unchanged reopens.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Detect a changed caption at the same path",
+  "updates": []
+}

@@ -1,0 +1,96 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/continue-watching.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/portable-history.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/recent-keys.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/results.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/summarize.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/serialized-saves.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cards.patch"
+    }
+  ],
+  "finding": "Two books had different IDs but displayed the same title, publisher and page number. Opening the second erased the recent link to the first in shared storage. Keeping entries by key preserved both links. The original reader could then show the right entry in each library. Both editions together still displayed one row.",
+  "id": "N20",
+  "limits": "Separate profiles already passed this control. The desktop folder route used generated libraries and the page logic ran in Node. Windows uses a separate WebView storage folder per library. Source paths and simulated storage do not establish native behavior. Two records now consume two of 40 available slots.",
+  "metrics": {
+    "both": {
+      "after_B_stored": [
+        "d:97d31ceb97a53741",
+        "d:5071f1b57661f0d9"
+      ],
+      "back_in_A": [
+        "#/read/5071f1b57661f0d9?p=4"
+      ],
+      "both_available": [
+        "#/read/97d31ceb97a53741?p=4"
+      ],
+      "clear_recent_only": true,
+      "retention_limit": 40,
+      "separate_profile_A": [
+        "#/read/5071f1b57661f0d9?p=4"
+      ],
+      "stock_reader_in_A": [
+        "#/read/5071f1b57661f0d9?p=4"
+      ]
+    },
+    "stock": {
+      "after_B_stored": [
+        "d:97d31ceb97a53741"
+      ],
+      "back_in_A": [],
+      "both_available": [
+        "#/read/97d31ceb97a53741?p=4"
+      ],
+      "clear_recent_only": true,
+      "retention_limit": 40,
+      "separate_profile_A": [
+        "#/read/5071f1b57661f0d9?p=4"
+      ],
+      "stock_reader_in_A": []
+    }
+  },
+  "needs": "",
+  "next_test": "Check a replacement with an unchanged book ID and a library upgrade that keeps the same storage path.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Return to a recently opened book after switching libraries",
+  "updates": []
+}

@@ -1,0 +1,239 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "A26"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/region_reader.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/region_packet.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/search.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/search.py"
+    }
+  ],
+  "finding": "Both ordering modes matched across 624 queries apiece. With #640-compatible ranking, median time rose from 4.859 to 5.294 ms and p95 from 21.330 to 24.764 ms. Centered p95 fell from 22.109 to 20.358 ms.",
+  "id": "A27",
+  "limits": "Desktop timing sample. Prior and new page layouts both had longer tails than flat SQL in these runs. This preserves existing selection rules and their limits.",
+  "metrics": {
+    "centered": {
+      "by_kind": {
+        "center": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "common": {
+          "nonempty": 46,
+          "queries": 48
+        },
+        "full": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "miss": {
+          "nonempty": 0,
+          "queries": 72
+        },
+        "near_full": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "prefix": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "qualified": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "state": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "zip": {
+          "nonempty": 72,
+          "queries": 72
+        }
+      },
+      "by_origin_state": {
+        "DE": {
+          "hits": 548,
+          "nonempty": 184,
+          "queries": 208
+        },
+        "NY": {
+          "hits": 544,
+          "nonempty": 182,
+          "queries": 208
+        },
+        "RI": {
+          "hits": 617,
+          "nonempty": 184,
+          "queries": 208
+        }
+      },
+      "comparisons": 624,
+      "timing": {
+        "flat": {
+          "median_ms": 4.438,
+          "p95_ms": 10.284
+        },
+        "prior": {
+          "median_ms": 4.823,
+          "p95_ms": 22.109
+        },
+        "trial": {
+          "median_ms": 5.012,
+          "p95_ms": 20.358
+        }
+      }
+    },
+    "edges": {
+      "DE": {
+        "case": {},
+        "edges": {
+          "nonempty": 8,
+          "queries": 8,
+          "rows": 21
+        },
+        "high": {
+          "nonempty": 10,
+          "queries": 10,
+          "rows": 10
+        },
+        "leading": {}
+      },
+      "NY": {
+        "case": {},
+        "edges": {
+          "nonempty": 8,
+          "queries": 8,
+          "rows": 8
+        },
+        "high": {
+          "nonempty": 10,
+          "queries": 10,
+          "rows": 10
+        },
+        "leading": {}
+      },
+      "RI": {
+        "case": {
+          "nonempty": 1,
+          "queries": 10,
+          "rows": 1
+        },
+        "edges": {
+          "nonempty": 5,
+          "queries": 5,
+          "rows": 5
+        },
+        "high": {
+          "nonempty": 10,
+          "queries": 10,
+          "rows": 11
+        },
+        "leading": {}
+      }
+    },
+    "order_640": {
+      "by_kind": {
+        "center": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "common": {
+          "nonempty": 46,
+          "queries": 48
+        },
+        "full": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "miss": {
+          "nonempty": 0,
+          "queries": 72
+        },
+        "near_full": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "prefix": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "qualified": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "state": {
+          "nonempty": 72,
+          "queries": 72
+        },
+        "zip": {
+          "nonempty": 72,
+          "queries": 72
+        }
+      },
+      "by_origin_state": {
+        "DE": {
+          "hits": 548,
+          "nonempty": 184,
+          "queries": 208
+        },
+        "NY": {
+          "hits": 544,
+          "nonempty": 182,
+          "queries": 208
+        },
+        "RI": {
+          "hits": 617,
+          "nonempty": 184,
+          "queries": 208
+        }
+      },
+      "comparisons": 624,
+      "timing": {
+        "flat": {
+          "median_ms": 4.663,
+          "p95_ms": 10.418
+        },
+        "prior": {
+          "median_ms": 4.859,
+          "p95_ms": 21.33
+        },
+        "trial": {
+          "median_ms": 5.294,
+          "p95_ms": 24.764
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Profile decoding and ranking on broad prefixes before using these pages for normal Find.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Measure US address search costs on the new packets",
+  "updates": [
+    "A21",
+    "A22",
+    "A24"
+  ]
+}

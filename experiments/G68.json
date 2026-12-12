@@ -1,0 +1,216 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/base-build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/de-build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/de-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/package.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/query.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/ri-build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/ri-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/trim.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/ug11.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/verify.mjs"
+    }
+  ],
+  "finding": "The common base plus Rhode Island and Delaware geometry fell from 310,371,441 to 272,395,122 bytes. All 4,836,637 rows on 37,788 pages round-tripped. Three geometry-only ZIPs total 272,048,457 bytes. Their compressed members save 36,600,227 bytes against G33.",
+  "id": "G68",
+  "limits": "Base counted once. UG11 keeps the US index coding and stores negative tree bounds with a different layout. Includes no other map layers or addresses. Each state needs its exact base.",
+  "metrics": {
+    "packages": {
+      "layers": {
+        "base": {
+          "actual_member": 251473482,
+          "installed": 251606047,
+          "installed_saved": 35114890,
+          "original": 286720937,
+          "original_member": 285277251,
+          "zip_bytes": 251473982,
+          "zip_member_saved": 33803769,
+          "zip_sha256": "04e38c076a6e28fa6fa5924fe12318cade0029b2a00c167e4967eb563fca3ca0"
+        },
+        "de": {
+          "actual_member": 11687181,
+          "installed": 11795276,
+          "installed_saved": 1743925,
+          "original": 13539201,
+          "original_member": 13369530,
+          "zip_bytes": 11687726,
+          "zip_member_saved": 1682349,
+          "zip_sha256": "5ac66d2cc2a38cc1a477ffe38d0ba572b43a43db17b639861cd7a46dadbead0b"
+        },
+        "ri": {
+          "actual_member": 8886204,
+          "installed": 8993799,
+          "installed_saved": 1117504,
+          "original": 10111303,
+          "original_member": 10000313,
+          "zip_bytes": 8886749,
+          "zip_member_saved": 1114109,
+          "zip_sha256": "179c2dd6103786eaec5ee7f293a1f2d9c15b6806f3ff97b7fc2d8968b19b3619"
+        }
+      },
+      "method": "DEFLATE-3",
+      "totals": {
+        "actual_member": 272046867,
+        "installed": 272395122,
+        "installed_saved": 37976319,
+        "original": 310371441,
+        "original_member": 308647094,
+        "zip_bytes": 272048457,
+        "zip_member_saved": 36600227
+      },
+      "zlib": "1.3.2"
+    },
+    "reopened": {
+      "base": {
+        "all_page_bindings_passed": true,
+        "elapsed_s": 43.566,
+        "inflated_gx03_payload_bytes": 371203253,
+        "key": "base",
+        "node": "v24.22.1",
+        "pages": 32326,
+        "restored": {
+          "gx03": {
+            "sha256": "94c30bd1a2cc90411e6d0685822de05b1cabfcc52bff6a98173e6420deedca9a",
+            "size": 286822209
+          },
+          "ix03": {
+            "sha256": "8bc49e78d766b2e0c46a294754f551cef2d7f31ec85fa6965c00a55eaae9fddc",
+            "size": 64726034
+          }
+        },
+        "rows": 4137601,
+        "ug11": {
+          "sha256": "f28f5ad5813126a190965b9d95a1de0516b5824109f579e554534b6bf8bc000b",
+          "size": 251606047
+        },
+        "zlib": "1.3.2.1-motley-285e94b"
+      },
+      "de": {
+        "all_page_bindings_passed": true,
+        "elapsed_s": 3.971,
+        "inflated_gx03_payload_bytes": 17755044,
+        "key": "de",
+        "node": "v24.22.1",
+        "pages": 3336,
+        "restored": {
+          "gx03": {
+            "sha256": "e9d492a29b88874e6960e36fc93dbedca79842d5843a467a222f15567dc4c9cc",
+            "size": 13242644
+          },
+          "ix03": {
+            "sha256": "dd59dd3de42674518ac2c30a23befd8cdb50254d0b26960d72d9f3a011ee85fa",
+            "size": 6470346
+          }
+        },
+        "rows": 427007,
+        "ug11": {
+          "sha256": "58980d47fc72ca5d0878d769b9f2fed5d4b39419b4c03ac17e08aee77bcd1fc1",
+          "size": 11795276
+        },
+        "zlib": "1.3.2.1-motley-285e94b"
+      },
+      "ri": {
+        "all_page_bindings_passed": true,
+        "elapsed_s": 2.671,
+        "inflated_gx03_payload_bytes": 13202286,
+        "key": "ri",
+        "node": "v24.22.1",
+        "pages": 2126,
+        "restored": {
+          "gx03": {
+            "sha256": "d4f37eed7482afc95c590cf4afe6b2bbec5aaae0e51a31de4041c6953ba1d960",
+            "size": 10129792
+          },
+          "ix03": {
+            "sha256": "897f9283557a9767bcbb83b273cc98730099a4c4058f19c6fc072c6f09ec5c03",
+            "size": 4113870
+          }
+        },
+        "rows": 272029,
+        "ug11": {
+          "sha256": "b487173ba11afafb9c95dd6fdb4f2e66d074769bd78e36068ba849b2f49a6a7e",
+          "size": 8993799
+        },
+        "zlib": "1.3.2.1-motley-285e94b"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Integrate the verified base and both state layers with A26. Check simultaneous install, removal and update.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Adapt German page coding to the shared US geometry layers",
+  "updates": [
+    "G25",
+    "G31",
+    "G33"
+  ]
+}

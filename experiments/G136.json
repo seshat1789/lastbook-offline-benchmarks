@@ -1,0 +1,175 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G127",
+    "G134"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/trip.cjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/trip.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/browser.json"
+    }
+  ],
+  "finding": "Across seven browser frames the first three avoided opening geometry. Find returned three results. Selecting Unter den Linden 77 opened PP14. A fresh saved street used zero overlay file bytes, 108,255 geometry opening bytes and 384,712 more bytes in 72 reads. Two 3D responses accompanied the 270-building view.",
+  "id": "G136",
+  "limits": "One scripted desktop trip using the optional side file. The saved street fell back to live data. The check covers 3D response data and labels, without a 3D pixel comparison.",
+  "metrics": {
+    "find": {
+      "count": 3,
+      "digest": "aa3bea6e230c6f62b5b831361a02dd02c847de3df7b47c534bbdde1d961587c3",
+      "first": "Unter den Linden 77"
+    },
+    "mesh": "Drag to rotate · scroll to zoom · shift-drag to tilt · 106–117 ft · 270 buildings · 270 with mapped heights (OpenStreetMap), the rest satellite estimates",
+    "trip": [
+      {
+        "label": "open",
+        "overlay": {
+          "bytes": 9052,
+          "hits": 2,
+          "misses": 0,
+          "state": "verified"
+        },
+        "pp14": null,
+        "tiles": 4
+      },
+      {
+        "label": "zoom out",
+        "overlay": {
+          "bytes": 9052,
+          "hits": 2,
+          "misses": 2,
+          "state": "verified"
+        },
+        "pp14": null,
+        "tiles": 8
+      },
+      {
+        "label": "east",
+        "overlay": {
+          "bytes": 9052,
+          "hits": 2,
+          "misses": 3,
+          "state": "verified"
+        },
+        "pp14": null,
+        "tiles": 0
+      },
+      {
+        "label": "address",
+        "overlay": {
+          "bytes": 9052,
+          "hits": 2,
+          "misses": 5,
+          "state": "verified"
+        },
+        "pp14": {
+          "demand": {
+            "bytes": 1288581,
+            "calls": 131
+          },
+          "opening": {
+            "bytes": 108255,
+            "calls": 2
+          },
+          "rows": 24777
+        },
+        "tiles": 16
+      },
+      {
+        "label": "zoom",
+        "overlay": {
+          "bytes": 9052,
+          "hits": 2,
+          "misses": 7,
+          "state": "verified"
+        },
+        "pp14": {
+          "demand": {
+            "bytes": 1582946,
+            "calls": 177
+          },
+          "opening": {
+            "bytes": 108255,
+            "calls": 2
+          },
+          "rows": 30406
+        },
+        "tiles": 9
+      },
+      {
+        "label": "pan streets",
+        "overlay": {
+          "bytes": 9052,
+          "hits": 2,
+          "misses": 9,
+          "state": "verified"
+        },
+        "pp14": {
+          "demand": {
+            "bytes": 1677094,
+            "calls": 197
+          },
+          "opening": {
+            "bytes": 108255,
+            "calls": 2
+          },
+          "rows": 33001
+        },
+        "tiles": 6
+      },
+      {
+        "label": "saved",
+        "overlay": {
+          "bytes": 0,
+          "hits": 0,
+          "misses": 3,
+          "state": "cold"
+        },
+        "pp14": {
+          "demand": {
+            "bytes": 384712,
+            "calls": 72
+          },
+          "opening": {
+            "bytes": 108255,
+            "calls": 2
+          },
+          "rows": 7533
+        },
+        "tiles": 12
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat with stale cache data and a pack change between saving and restoring the view.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Leave the cached overview, find a Berlin street and reopen the saved view",
+  "updates": [
+    "G123"
+  ]
+}

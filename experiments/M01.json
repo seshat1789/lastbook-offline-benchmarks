@@ -1,0 +1,50 @@
+{
+  "area": "PDF reading",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/cache.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/both.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/check_patch.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/bench_pdf.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/test_pdf.py"
+    }
+  ],
+  "finding": "After a PDF changed, the cached page still showed its predecessor. The proposed cache key returned the new page.",
+  "id": "M01",
+  "limits": "The cache key uses file metadata. This test covers a specific replacement, with no universal guarantee for identical metadata.",
+  "metrics": {
+    "stock_stale": true,
+    "trial_matches_fresh": true
+  },
+  "needs": "",
+  "next_test": "Exercise replacements with preserved file times and multiple readers.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "PDF cache identity"
+}

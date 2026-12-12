@@ -1,0 +1,95 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [
+    "Q04"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/canonical-titles.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/check.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/check.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/combined.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/combining-marks.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/unicode-search.patch"
+    }
+  ],
+  "finding": "The word-boundary fix restored the same video sets but left five of eight title orders different. Normalizing titles resolved all eight comparisons.",
+  "id": "Q05",
+  "limits": "Generated title queries. This change targets video shelf ordering.",
+  "metrics": {
+    "patch_sha256": {
+      "canonical-titles.patch": "9e5ba4df8154935a91d63db3c20d2b6bf43b5ac03724481cdab623ce830c1141",
+      "combining-marks.patch": "993e32505431623e0601a7c3edad12c6d7d963f0fab9b8ca46a27b96315f5fdf"
+    },
+    "tests": {
+      "fixed": {
+        "failed": [],
+        "tests": 8
+      },
+      "marks": {
+        "failed": [
+          "test_videos_shelf_matches_canonically_equivalent_titles"
+        ],
+        "tests": 8
+      },
+      "stock": {
+        "failed": [
+          "test_combining_accents_stay_inside_search_words",
+          "test_videos_shelf_matches_canonically_equivalent_titles"
+        ],
+        "tests": 8
+      }
+    },
+    "title_order": {
+      "fixed": {
+        "compared": 8,
+        "different_order_or_set": 0,
+        "different_set": 0
+      },
+      "marks": {
+        "compared": 8,
+        "different_order_or_set": 5,
+        "different_set": 0
+      },
+      "stock": {
+        "compared": 8,
+        "different_order_or_set": 8,
+        "different_set": 8
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Replay exact and prefix matches on a multilingual video shelf.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Normalize video titles when deciding search order",
+  "updates": []
+}

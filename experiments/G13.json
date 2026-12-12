@@ -1,0 +1,364 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G12"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/paired.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/profile.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    }
+  ],
+  "finding": "Grouping nine tiles reduced the median for an empty RG04 cache from 19.899 to 12.770 ms and p95 from 79.274 to 56.559 ms. IX03/GX03 still reached 11.685 and 45.787 ms. All 368,454 returned features agreed.",
+  "id": "G13",
+  "limits": "Desktop Node, 72 views, software cache reset, 96 index and 24 geometry pages. The separate 12-view control favored single-tile Fast for empty caches. Reusing the last view raised CPU in the low-cache trial.",
+  "metrics": {
+    "larger_cache_subset": {
+      "empty": {
+        "fast": {
+          "cpu_us": 1407000,
+          "geometry": 4104,
+          "index": 4132,
+          "reused": 0,
+          "timing": {
+            "median_ms": 22.967,
+            "n": 48,
+            "p95_ms": 58.619,
+            "peak_ms": 75.513,
+            "total_ms": 1293.975
+          }
+        },
+        "frame": {
+          "cpu_us": 1108000,
+          "geometry": 4104,
+          "index": 4132,
+          "reused": 0,
+          "timing": {
+            "median_ms": 30.021,
+            "n": 48,
+            "p95_ms": 82.027,
+            "peak_ms": 90.278,
+            "total_ms": 1555.244
+          }
+        },
+        "ix": {
+          "cpu_us": 1422000,
+          "geometry": 4200,
+          "index": 4132,
+          "reused": 0,
+          "timing": {
+            "median_ms": 21.699,
+            "n": 48,
+            "p95_ms": 63.077,
+            "peak_ms": 82.935,
+            "total_ms": 1261.832
+          }
+        },
+        "previous": {
+          "cpu_us": 1860000,
+          "geometry": 4200,
+          "index": 4132,
+          "reused": 0,
+          "timing": {
+            "median_ms": 40.007,
+            "n": 48,
+            "p95_ms": 89.512,
+            "peak_ms": 118.059,
+            "total_ms": 2046.847
+          }
+        }
+      },
+      "repeat": {
+        "fast": {
+          "cpu_us": 328000,
+          "geometry": 0,
+          "index": 0,
+          "reused": 0,
+          "timing": {
+            "median_ms": 4.249,
+            "n": 48,
+            "p95_ms": 8.368,
+            "peak_ms": 36.803,
+            "total_ms": 230.961
+          }
+        },
+        "frame": {
+          "cpu_us": 250000,
+          "geometry": 0,
+          "index": 0,
+          "reused": 0,
+          "timing": {
+            "median_ms": 3.358,
+            "n": 48,
+            "p95_ms": 9.19,
+            "peak_ms": 11.876,
+            "total_ms": 191.208
+          }
+        },
+        "ix": {
+          "cpu_us": 483000,
+          "geometry": 108,
+          "index": 0,
+          "reused": 0,
+          "timing": {
+            "median_ms": 7.03,
+            "n": 48,
+            "p95_ms": 29.726,
+            "peak_ms": 38.933,
+            "total_ms": 551.567
+          }
+        },
+        "previous": {
+          "cpu_us": 513000,
+          "geometry": 108,
+          "index": 0,
+          "reused": 0,
+          "timing": {
+            "median_ms": 7.127,
+            "n": 48,
+            "p95_ms": 41.855,
+            "peak_ms": 45.686,
+            "total_ms": 646.867
+          }
+        }
+      },
+      "views": 12
+    },
+    "small_caches": {
+      "continuous": {
+        "fast": {
+          "cpu_us": 4095000,
+          "geometry": 18222,
+          "index": 10790,
+          "reused": 0,
+          "timing": {
+            "median_ms": 18.628,
+            "n": 144,
+            "p95_ms": 94.433,
+            "peak_ms": 152.387,
+            "total_ms": 4455.797
+          }
+        },
+        "frame": {
+          "cpu_us": 2610000,
+          "geometry": 12294,
+          "index": 10074,
+          "reused": 0,
+          "timing": {
+            "median_ms": 14.423,
+            "n": 144,
+            "p95_ms": 70.495,
+            "peak_ms": 133.126,
+            "total_ms": 3218.634
+          }
+        },
+        "ix": {
+          "cpu_us": 3109000,
+          "geometry": 18236,
+          "index": 10790,
+          "reused": 0,
+          "timing": {
+            "median_ms": 13.46,
+            "n": 144,
+            "p95_ms": 57.677,
+            "peak_ms": 94.821,
+            "total_ms": 2942.499
+          }
+        },
+        "previous": {
+          "cpu_us": 4874000,
+          "geometry": 18236,
+          "index": 10790,
+          "reused": 0,
+          "timing": {
+            "median_ms": 24.837,
+            "n": 144,
+            "p95_ms": 94.024,
+            "peak_ms": 180.036,
+            "total_ms": 5094.431
+          }
+        },
+        "reuse": {
+          "cpu_us": 2936000,
+          "geometry": 12012,
+          "index": 10074,
+          "reused": 116,
+          "timing": {
+            "median_ms": 12.958,
+            "n": 144,
+            "p95_ms": 68.866,
+            "peak_ms": 130.035,
+            "total_ms": 3003.744
+          }
+        }
+      },
+      "empty": {
+        "fast": {
+          "cpu_us": 4296000,
+          "geometry": 18816,
+          "index": 13710,
+          "reused": 0,
+          "timing": {
+            "median_ms": 20.517,
+            "n": 144,
+            "p95_ms": 93.064,
+            "peak_ms": 147.852,
+            "total_ms": 4492.696
+          }
+        },
+        "frame": {
+          "cpu_us": 2625000,
+          "geometry": 12672,
+          "index": 12846,
+          "reused": 0,
+          "timing": {
+            "median_ms": 12.77,
+            "n": 144,
+            "p95_ms": 56.559,
+            "peak_ms": 106.789,
+            "total_ms": 2839.234
+          }
+        },
+        "ix": {
+          "cpu_us": 2671000,
+          "geometry": 18828,
+          "index": 13710,
+          "reused": 0,
+          "timing": {
+            "median_ms": 11.685,
+            "n": 144,
+            "p95_ms": 45.787,
+            "peak_ms": 54.901,
+            "total_ms": 2368.363
+          }
+        },
+        "previous": {
+          "cpu_us": 4251000,
+          "geometry": 18828,
+          "index": 13710,
+          "reused": 0,
+          "timing": {
+            "median_ms": 19.899,
+            "n": 144,
+            "p95_ms": 79.274,
+            "peak_ms": 122.716,
+            "total_ms": 4067.157
+          }
+        }
+      },
+      "frame_peak_memo_charge": 691872,
+      "frame_peak_vector_bytes": 1047872,
+      "low": true,
+      "node": "v24.22.1",
+      "repeat": {
+        "fast": {
+          "cpu_us": 3734000,
+          "geometry": 18002,
+          "index": 9234,
+          "reused": 0,
+          "timing": {
+            "median_ms": 17.252,
+            "n": 144,
+            "p95_ms": 101.582,
+            "peak_ms": 165.068,
+            "total_ms": 4101.414
+          }
+        },
+        "frame": {
+          "cpu_us": 2448000,
+          "geometry": 12118,
+          "index": 8992,
+          "reused": 0,
+          "timing": {
+            "median_ms": 11.105,
+            "n": 144,
+            "p95_ms": 63.619,
+            "peak_ms": 115.681,
+            "total_ms": 2964.6
+          }
+        },
+        "ix": {
+          "cpu_us": 2914000,
+          "geometry": 18018,
+          "index": 9234,
+          "reused": 0,
+          "timing": {
+            "median_ms": 12.703,
+            "n": 144,
+            "p95_ms": 48.174,
+            "peak_ms": 83.31,
+            "total_ms": 2628.854
+          }
+        },
+        "previous": {
+          "cpu_us": 4577000,
+          "geometry": 18018,
+          "index": 9234,
+          "reused": 0,
+          "timing": {
+            "median_ms": 19.688,
+            "n": 144,
+            "p95_ms": 101.207,
+            "peak_ms": 138,
+            "total_ms": 4456.512
+          }
+        }
+      },
+      "reuse_budget_peak": 1048452,
+      "rounds": 2,
+      "rows": 368454,
+      "tiles": 648,
+      "trace": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8",
+      "views": 72,
+      "words": 16288876
+    }
+  },
+  "needs": "",
+  "next_test": "Measure grouping in a renderer that knows all nine boxes and treats shared rows as immutable.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Decode overlapping tiles as one view",
+  "updates": [
+    "G11"
+  ]
+}

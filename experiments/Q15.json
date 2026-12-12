@@ -1,0 +1,148 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/610.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/catalog-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/catalog.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/standalone.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/independent.py"
+    }
+  ],
+  "finding": "Reusing a shallow copy of the lookup tables reduced calls to catalog() from 631 to one on Everything and from 632 to two on Videos. All 24 ordered responses and seven tests passed per source. A separate reference-only experiment matched 54 stock responses and rankings.",
+  "id": "Q15",
+  "limits": "Generated captions on main and #610. Function call counts measure repeated work. They say little about full reparses or elapsed time. The crowded To read query still returns zero without Q10.",
+  "metrics": {
+    "checked": {
+      "610": {
+        "after": {
+          "catalog_calls": {
+            "all": 1,
+            "read": 1,
+            "video": 2
+          },
+          "ordered_digest": "1ea9fce186013db294b339af5e6d0b8c352eb7672e6930068bd664851bd5fa01",
+          "responses": 24
+        },
+        "before": {
+          "catalog_calls": {
+            "all": 631,
+            "read": 601,
+            "video": 632
+          },
+          "ordered_digest": "1ea9fce186013db294b339af5e6d0b8c352eb7672e6930068bd664851bd5fa01",
+          "responses": 24
+        },
+        "patch_sha256": "a4284ee6c1911c31a3db074bc62107d44bc9101aeb96135cc6dee0690e6948b8",
+        "tests": {
+          "expected_red": {
+            "failures": 1,
+            "tests": 7
+          },
+          "proposed": {
+            "failures": 0,
+            "tests": 7
+          },
+          "stock": {
+            "failures": 0,
+            "tests": 6
+          },
+          "with_refresh": {
+            "failures": 0,
+            "tests": 7
+          }
+        }
+      },
+      "stock": {
+        "after": {
+          "catalog_calls": {
+            "all": 1,
+            "read": 1,
+            "video": 2
+          },
+          "ordered_digest": "1ea9fce186013db294b339af5e6d0b8c352eb7672e6930068bd664851bd5fa01",
+          "responses": 24
+        },
+        "before": {
+          "catalog_calls": {
+            "all": 631,
+            "read": 601,
+            "video": 632
+          },
+          "ordered_digest": "1ea9fce186013db294b339af5e6d0b8c352eb7672e6930068bd664851bd5fa01",
+          "responses": 24
+        },
+        "patch_sha256": "3f41762296dac626e1f1895055daaeb2a8635b8865daf2367880a5f6124b6d52",
+        "tests": {
+          "expected_red": {
+            "failures": 1,
+            "tests": 7
+          },
+          "proposed": {
+            "failures": 0,
+            "tests": 7
+          },
+          "stock": {
+            "failures": 0,
+            "tests": 6
+          },
+          "with_refresh": {
+            "failures": 0,
+            "tests": 7
+          }
+        }
+      }
+    },
+    "reference_only": {
+      "cases": 54,
+      "reference_rank_sha256": "d79512d5398779e3e5d35d2ff0f6b065e474978ac02788d5f8f902bbfaeff4bc",
+      "reference_responses_sha256": "67cacd99997cfcd7603dc4823f3eebe8962b80a1aa545d42b7d71d28c38d89d7",
+      "report": {
+        "snapshot": {
+          "different": [],
+          "rank_mismatches": [],
+          "same": 54
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure catalogue checks and end-to-end search time on a slow drive under real library edits.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Reuse the catalogue while grouping Find hits",
+  "updates": [
+    "Q01",
+    "Q10"
+  ]
+}

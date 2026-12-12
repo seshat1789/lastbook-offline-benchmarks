@@ -1,0 +1,246 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/REPLAY.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/ca-alternatives.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/ca-build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/ca-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/compare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/smoke.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/verify.mjs"
+    }
+  ],
+  "finding": "The California terrain database fell from 1,373,298,688 to 589,494,272 installed bytes, including 54,725,632 bytes in the common layer. The encoder processed 20,990 grids containing 1,375,600,640 RGB samples. Reopening checked keys, lengths, checksums and dependency paths. The 19,290 regional rows needed at most one parent. The common layer retained chains of up to three.",
+  "id": "T67",
+  "limits": "These are SQLite file lengths for the terrain layer. The stored RGB digest comes from encoding. A separate check addresses independent pixel readback. The adaptive reader and dependencies require integration.",
+  "metrics": {
+    "actual": {
+      "combined": 589494272,
+      "common": 54725632,
+      "regional": 534768640,
+      "saved_if_common_installed": 838530048,
+      "saved_standalone": 783804416,
+      "source": 1373298688,
+      "sqlite_overhead": 6558386
+    },
+    "counts": {
+      "common": {
+        "bytes": 54725632,
+        "payload": 54159690
+      },
+      "regional": {
+        "bytes": 534768640,
+        "payload": 528776196
+      },
+      "source": {
+        "bytes": 1373298688
+      }
+    },
+    "proof": {
+      "build_rgb_sha256": "d77853c03264ebc342806b1526e873c17ab286df14a0f93f0ebaefbad8c77a98",
+      "ca_sha256": "bb8ac2ea511cbf34bdc96f0ebfc7b3696163babfb98d99f1338c9d8313572386",
+      "check": "Reopened bytes, keys, markers, regional metadata, dependency paths, CRC32 and ordered regional payload. RGB digest from encoder comparison.",
+      "files": {
+        "common": {
+          "bytes": 54725632,
+          "constants": 112,
+          "depth": {
+            "0": 187,
+            "1": 110,
+            "2": 315,
+            "3": 1088
+          },
+          "format": {
+            "scheme": "experimental-t22p-chain",
+            "source_sha256": "fc37808b4ee0ec0da074d9f2b2145c8307c4b2be9907cfb14047500ce999a797"
+          },
+          "integrity": "ok",
+          "maxParents": 3,
+          "ordered_payload_sha256": "70ab8c5b20d300e7eddf80913caa67e3a4eba1ef4ac2e325611342353e4229db",
+          "payload": 54159690,
+          "rows": 1700,
+          "split": {
+            "common_rows_sha256": "a1c7815e7a3a355d5ff849a1198770a19e5904af1ddcc98fa0eb6f5f64948e91",
+            "role": "base",
+            "scheme": "png-or-lbt2"
+          },
+          "t21": 187,
+          "t22": 1513
+        },
+        "regional": {
+          "bytes": 534768640,
+          "constants": 2052,
+          "depth": {
+            "0": 5913,
+            "1": 13377
+          },
+          "format": {
+            "scheme": "experimental-t22p-one",
+            "source_sha256": "68e6819a10ff6bd2d01bc0f113297717cb0c38af1fd2301061d549e82b3e88e7"
+          },
+          "integrity": "ok",
+          "maxParents": 1,
+          "ordered_payload_sha256": "093d1f0db752c19d38f5735ca2cb4a3c3d50f9125a68d51b37fb375fea50f8dd",
+          "payload": 528776196,
+          "rows": 19290,
+          "split": {
+            "common_rows_sha256": "a1c7815e7a3a355d5ff849a1198770a19e5904af1ddcc98fa0eb6f5f64948e91",
+            "role": "ca",
+            "scheme": "png-or-lbt2"
+          },
+          "t21": 5913,
+          "t22": 13377
+        }
+      },
+      "levels": {
+        "10": {
+          "children": 861,
+          "depth": {
+            "0": 85,
+            "1": 861
+          },
+          "payload": 34074606,
+          "png": 74289570,
+          "rows": 946
+        },
+        "11": {
+          "children": 0,
+          "depth": {
+            "0": 3652
+          },
+          "payload": 149158790,
+          "png": 258404115,
+          "rows": 3652
+        },
+        "12": {
+          "children": 12516,
+          "depth": {
+            "0": 1848,
+            "1": 12516
+          },
+          "payload": 327746033,
+          "png": 871387435,
+          "rows": 14364
+        },
+        "4": {
+          "children": 0,
+          "depth": {
+            "0": 41
+          },
+          "payload": 1067457,
+          "png": 1592892,
+          "rows": 41
+        },
+        "5": {
+          "children": 99,
+          "depth": {
+            "0": 13,
+            "1": 99
+          },
+          "payload": 2994069,
+          "png": 5860942,
+          "rows": 112
+        },
+        "6": {
+          "children": 314,
+          "depth": {
+            "0": 30,
+            "1": 4,
+            "2": 310
+          },
+          "payload": 10911074,
+          "png": 21758169,
+          "rows": 344
+        },
+        "7": {
+          "children": 1100,
+          "depth": {
+            "0": 103,
+            "1": 7,
+            "2": 5,
+            "3": 1088
+          },
+          "payload": 39187090,
+          "png": 80422512,
+          "rows": 1203
+        },
+        "8": {
+          "children": 0,
+          "depth": {
+            "0": 73
+          },
+          "payload": 4078981,
+          "png": 6261685,
+          "rows": 73
+        },
+        "9": {
+          "children": 0,
+          "depth": {
+            "0": 255
+          },
+          "payload": 13717786,
+          "png": 21467072,
+          "rows": 255
+        }
+      },
+      "pins": {
+        "common": "2da115d3a77e638b84c070329b48bd635e4040a65db0538ea9c0c52a40963b04",
+        "source": "68e6819a10ff6bd2d01bc0f113297717cb0c38af1fd2301061d549e82b3e88e7"
+      },
+      "regional_meta_rows": 2,
+      "rows": 20990,
+      "samples": 1375600640
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise a mixed California route with concurrent pan and zoom requests and limited caches.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Build a California terrain layer with one parent per regional tile",
+  "updates": [
+    "T32",
+    "T44",
+    "G250"
+  ]
+}

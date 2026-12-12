@@ -1,0 +1,87 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A37",
+    "A38"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/bridge_check.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/mixed.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/width.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/directory.py"
+    }
+  ],
+  "finding": "The optional per-file reader matched 1,486 ordered comparisons across the old and new German layouts and all six mixed combinations of US2 and narrower Rhode Island, Delaware and New York directories.",
+  "id": "A42",
+  "limits": "This tests reader selection using the earlier folder adapter. It does not update a released client or install a mixed edition.",
+  "metrics": {
+    "de": {
+      "centered": {
+        "installations": 2,
+        "oracle_sha256": "3f211c0203e84ee3bc3f4586876f59eea1161ff9b100d60635a36e9c2d996b30",
+        "totals": {
+          "nonempty": 58,
+          "ordered": 70
+        }
+      },
+      "stock": {
+        "installations": 2,
+        "oracle_sha256": "2f17763dec3858f72375e9ff889f3d93e6e022ee9693c54ecbb9bfe3e8d11f1f",
+        "totals": {
+          "nonempty": 198,
+          "ordered": 240
+        }
+      }
+    },
+    "us": {
+      "centered": {
+        "installations": 6,
+        "oracle_sha256": "3ff32c75380061ba5b1a917793d6effbf108b422ac27d47cc364c3ce59107cbd",
+        "totals": {
+          "nonempty": 372,
+          "ordered": 456
+        }
+      },
+      "stock": {
+        "installations": 6,
+        "oracle_sha256": "cdeb2acefa939900038eb3536e8a6ed5ec9b1f2910fab355a316d56a061072e3",
+        "totals": {
+          "nonempty": 600,
+          "ordered": 720
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a restart during a library upgrade with one new address file and an older map still active.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Reopen old and new address files during a phased transition",
+  "updates": [
+    "A26",
+    "A31"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "A10"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/measure.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/measure.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/prefix.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct-after-prefix.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/census.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/census.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/reviewed-proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/tests.json"
+    }
+  ],
+  "finding": "Five hundred identical rows could leave just one of eight requested hits. The order-only change missed 104 of 192 uncapped references. The duplicate fallback matched all 192.",
+  "id": "A11",
+  "limits": "Generated stress cases. The new fallback still caps distinct hits at 500 per file. A retry can cost a larger sort. The real German database rarely duplicates a key.",
+  "metrics": {
+    "raw_stock_keys": 20397505,
+    "synthetic": {
+      "centered_checks": {
+        "de": 192,
+        "de_distinct": 192,
+        "prefix": 192,
+        "prefix_distinct": 192,
+        "stock": 192
+      },
+      "centered_limit_501_returns_500_cases": 24,
+      "counts_for_limit_8": {
+        "1": {
+          "de": 8,
+          "de_distinct": 8,
+          "prefix": 8,
+          "prefix_distinct": 8,
+          "stock": 8
+        },
+        "1010": {
+          "de": 1,
+          "de_distinct": 8,
+          "prefix": 1,
+          "prefix_distinct": 8,
+          "stock": 8
+        },
+        "23": {
+          "de": 8,
+          "de_distinct": 8,
+          "prefix": 8,
+          "prefix_distinct": 8,
+          "stock": 8
+        },
+        "493": {
+          "de": 8,
+          "de_distinct": 8,
+          "prefix": 8,
+          "prefix_distinct": 8,
+          "stock": 8
+        },
+        "494": {
+          "de": 7,
+          "de_distinct": 8,
+          "prefix": 7,
+          "prefix_distinct": 8,
+          "stock": 8
+        },
+        "500": {
+          "de": 1,
+          "de_distinct": 8,
+          "prefix": 1,
+          "prefix_distinct": 8,
+          "stock": 8
+        }
+      },
+      "differs_from_uncapped": {
+        "de": 104,
+        "de_distinct": 0,
+        "prefix": 104,
+        "prefix_distinct": 0,
+        "stock": 148
+      },
+      "identical_no_center_cases": 48
+    },
+    "tests": {
+      "de_distinct": {
+        "expected_failures": 11,
+        "failed_assertions": 0,
+        "failed_tests": [],
+        "tests": 59
+      },
+      "de_raw": {
+        "expected_failures": 11,
+        "failed_assertions": 2,
+        "failed_tests": [
+          "test_duplicates_at_the_search_center_do_not_exhaust_the_candidate_limit"
+        ],
+        "tests": 59
+      },
+      "prefix_distinct": {
+        "expected_failures": 11,
+        "failed_assertions": 0,
+        "failed_tests": [],
+        "tests": 60
+      },
+      "prefix_raw": {
+        "expected_failures": 11,
+        "failed_assertions": 2,
+        "failed_tests": [
+          "test_duplicates_at_the_search_center_do_not_exhaust_the_candidate_limit"
+        ],
+        "tests": 60
+      }
+    }
+  },
+  "needs": "Use Lastbook-german-proximity.patch alone against stock. It combines distance ordering with the distinct-hit fallback.",
+  "next_test": "Try mixed German indexes and slow devices. Keep the optional prefix and US changes separate.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Retry if duplicates fill the shortlist",
+  "updates": []
+}

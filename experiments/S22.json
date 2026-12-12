@@ -1,0 +1,219 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "S21"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/catalog-sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/pack-peak.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/page_checks.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/results.json"
+    }
+  ],
+  "finding": "The revised quote matched observed payload peaks in all 11 fixtures. The clean case needed 164,320 payload bytes and 222 more for receipts. Disk-full, deletion failure and reduced free-space cases all preserved the previous library and succeeded on retry.",
+  "id": "S22",
+  "limits": "Generated libraries, injected failures and a simulated free-space threshold. The existing reserve covers observed receipt overhead. Filesystem allocation and unrelated concurrent writes can vary.",
+  "metrics": {
+    "fixtures": {
+      "cached_model": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 164320,
+        "model": 120000,
+        "preserved_previous": null,
+        "quote_above_reserve": 164320,
+        "retried": [],
+        "sampled_work_peak": 164542
+      },
+      "cached_zip": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 81938,
+        "model": 46000,
+        "preserved_previous": null,
+        "quote_above_reserve": 81938,
+        "retried": [],
+        "sampled_work_peak": 82160
+      },
+      "clean": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 164320,
+        "model": 46000,
+        "preserved_previous": null,
+        "quote_above_reserve": 164320,
+        "retried": [],
+        "sampled_work_peak": 164542
+      },
+      "disk_full": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 164320,
+        "model": 46000,
+        "preserved_previous": true,
+        "quote_above_reserve": 164320,
+        "retried": [
+          "ENOSPC"
+        ],
+        "sampled_work_peak": 164542
+      },
+      "local_zip": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 201938,
+        "model": 120000,
+        "preserved_previous": null,
+        "quote_above_reserve": 201938,
+        "retried": [],
+        "sampled_work_peak": 202160
+      },
+      "lost_headroom": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 164320,
+        "model": 46000,
+        "preserved_previous": true,
+        "quote_above_reserve": 164320,
+        "retried": [
+          "space_recheck"
+        ],
+        "sampled_work_peak": 164542
+      },
+      "model_larger": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 201938,
+        "model": 120000,
+        "preserved_previous": null,
+        "quote_above_reserve": 201938,
+        "retried": [],
+        "sampled_work_peak": 202160
+      },
+      "partial": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 164320,
+        "model": 120000,
+        "preserved_previous": null,
+        "quote_above_reserve": 164320,
+        "retried": [],
+        "sampled_work_peak": 164542
+      },
+      "replace": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 164320,
+        "model": 46000,
+        "preserved_previous": true,
+        "quote_above_reserve": 164320,
+        "retried": [],
+        "sampled_work_peak": 164542
+      },
+      "split": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 164320,
+        "model": 46000,
+        "preserved_previous": null,
+        "quote_above_reserve": 164320,
+        "retried": [],
+        "sampled_work_peak": 164558
+      },
+      "unlink_failure": {
+        "activated": true,
+        "archive": 82382,
+        "installed": 81938,
+        "measured_payload_peak": 164320,
+        "model": 46000,
+        "preserved_previous": true,
+        "quote_above_reserve": 164320,
+        "retried": [
+          "unlink"
+        ],
+        "sampled_work_peak": 164542
+      }
+    },
+    "js": {
+      "catalog": {
+        "all": {
+          "below": {
+            "disabled": true,
+            "dl": 404826113347,
+            "need": 777740279672
+          },
+          "exact": {
+            "disabled": false,
+            "dl": 404826113347,
+            "need": 777740279672
+          }
+        },
+        "medium": {
+          "below": {
+            "disabled": true,
+            "dl": 84439575766,
+            "need": 136968593584
+          },
+          "exact": {
+            "disabled": false,
+            "dl": 84439575766,
+            "need": 136968593584
+          }
+        },
+        "small": {
+          "below": {
+            "disabled": true,
+            "dl": 24639070580,
+            "need": 26638851704
+          },
+          "exact": {
+            "disabled": false,
+            "dl": 24639070580,
+            "need": 26638851704
+          }
+        }
+      },
+      "failed": [],
+      "passed": 23
+    },
+    "new_python_tests": 1
+  },
+  "needs": "",
+  "next_test": "Test cancellation between phases and retry on an almost-full removable drive.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Compare setup quotes with peaks and retry after failures",
+  "updates": []
+}

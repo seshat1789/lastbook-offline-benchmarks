@@ -1,0 +1,108 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "T56"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-after-p41.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-after-p41.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-retry.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-retry.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-stock.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/candidates.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/candidates.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-after-p41.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-after-p41.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-retry.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-retry.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-stock.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/pngs.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/pngs.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/register.json"
+    }
+  ],
+  "finding": "A temporary failure made the map treat a detailed Texas tile as absent. After recovery the stock redraw still had blank relief and no elevation at a simulated 61 seconds. The candidate kept genuine absence handling, delayed another request for ten seconds and restored 4,804 ft on demand. A detail card could trigger recovery without a pan.",
+  "id": "T57",
+  "limits": "The proposed cooldown was tested with a simulated clock and intentionally failed responses. The main and #610 patches have separate variants for an existing P41 queue change. Loader and service-worker versions still need coordination.",
+  "metrics": {
+    "expected": "4,804 ft (1,464 m)",
+    "explicit_absence_kept": true,
+    "interrupted_cases": [
+      "missing parent returned as 503",
+      "interrupted original",
+      "broken PNG"
+    ],
+    "lidar_cooldown_preserved": true,
+    "missing_parent": "11/436/849",
+    "retry_after_ms": 10000,
+    "tile": "12/873/1699"
+  },
+  "needs": "",
+  "next_test": "Test a long offline interval, intermittent connectivity, revisiting an older map and rapid library replacement. Check request counts independently of successful recovery.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Recover terrain and elevation after a temporary tile failure",
+  "updates": [
+    "P41"
+  ]
+}

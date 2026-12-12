@@ -1,0 +1,512 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "I16"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/capacity_check.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/capacity-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/capacity-pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/pr610.json"
+    }
+  ],
+  "finding": "One existing test expected the small library recommendation and two expected map space estimates. All three failed on stock and on the combined changes on both snapshots with about 11 GB free. Simulating 11 GB reproduced one assertion failure and two errors per tree. Simulating 32 GB cleared all three. Setup recommended Small only at 22,008,389,356 free bytes or more, including a 20 GB safety margin.",
+  "id": "I19",
+  "limits": "These controls rerun the three affected methods. The low-space observations differ from the earlier historical runs. The tests do not explain the separate root-count mismatch or imply that the full suite would pass on an empty drive.",
+  "metrics": {
+    "main": {
+      "combined": {
+        "ample": {
+          "errors": [],
+          "failures": [],
+          "observations": [
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            }
+          ]
+        },
+        "host": {
+          "errors": [
+            [
+              "app.tests.test_setup.Maps.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ],
+            [
+              "app.tests.test_setup.AddressIndexes.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ]
+          ],
+          "failures": [
+            [
+              "app.tests.test_setup.Jobs.test_first_run_end_to_end",
+              "AssertionError: None != 'small'"
+            ]
+          ],
+          "observations": [
+            {
+              "free": 10969653248,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 10967580672,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 10966466560,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            }
+          ]
+        },
+        "tight": {
+          "errors": [
+            [
+              "app.tests.test_setup.Maps.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ],
+            [
+              "app.tests.test_setup.AddressIndexes.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ]
+          ],
+          "failures": [
+            [
+              "app.tests.test_setup.Jobs.test_first_run_end_to_end",
+              "AssertionError: None != 'small'"
+            ]
+          ],
+          "observations": [
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            }
+          ]
+        }
+      },
+      "focus": "f9c51e07b9aa9ff80209882643b8312713c8c037c02a4db70d06915be663cacf",
+      "stock": {
+        "ample": {
+          "errors": [],
+          "failures": [],
+          "observations": [
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            }
+          ]
+        },
+        "host": {
+          "errors": [
+            [
+              "app.tests.test_setup.Maps.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ],
+            [
+              "app.tests.test_setup.AddressIndexes.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ]
+          ],
+          "failures": [
+            [
+              "app.tests.test_setup.Jobs.test_first_run_end_to_end",
+              "AssertionError: None != 'small'"
+            ]
+          ],
+          "observations": [
+            {
+              "free": 10969145344,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 10958467072,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 10956935168,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            }
+          ]
+        },
+        "tight": {
+          "errors": [
+            [
+              "app.tests.test_setup.Maps.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ],
+            [
+              "app.tests.test_setup.AddressIndexes.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ]
+          ],
+          "failures": [
+            [
+              "app.tests.test_setup.Jobs.test_first_run_end_to_end",
+              "AssertionError: None != 'small'"
+            ]
+          ],
+          "observations": [
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            }
+          ]
+        }
+      }
+    },
+    "pr610": {
+      "combined": {
+        "ample": {
+          "errors": [],
+          "failures": [],
+          "observations": [
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            }
+          ]
+        },
+        "host": {
+          "errors": [
+            [
+              "app.tests.test_setup.Maps.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ],
+            [
+              "app.tests.test_setup.AddressIndexes.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ]
+          ],
+          "failures": [
+            [
+              "app.tests.test_setup.Jobs.test_first_run_end_to_end",
+              "AssertionError: None != 'small'"
+            ]
+          ],
+          "observations": [
+            {
+              "free": 10957107200,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 10956197888,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 10951487488,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            }
+          ]
+        },
+        "tight": {
+          "errors": [
+            [
+              "app.tests.test_setup.Maps.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ],
+            [
+              "app.tests.test_setup.AddressIndexes.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ]
+          ],
+          "failures": [
+            [
+              "app.tests.test_setup.Jobs.test_first_run_end_to_end",
+              "AssertionError: None != 'small'"
+            ]
+          ],
+          "observations": [
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            }
+          ]
+        }
+      },
+      "focus": "3a505c8d3fc3895b0fec2e13d56d208fa2f0efd3eb19cf1f98c8d89578187c4f",
+      "stock": {
+        "ample": {
+          "errors": [],
+          "failures": [],
+          "observations": [
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            },
+            {
+              "free": 32000000000,
+              "hasMapSizes": true,
+              "recommended": "small",
+              "threshold": 22008389356
+            }
+          ]
+        },
+        "host": {
+          "errors": [
+            [
+              "app.tests.test_setup.Maps.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ],
+            [
+              "app.tests.test_setup.AddressIndexes.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ]
+          ],
+          "failures": [
+            [
+              "app.tests.test_setup.Jobs.test_first_run_end_to_end",
+              "AssertionError: None != 'small'"
+            ]
+          ],
+          "observations": [
+            {
+              "free": 10959388672,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 10958479360,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 10958422016,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            }
+          ]
+        },
+        "tight": {
+          "errors": [
+            [
+              "app.tests.test_setup.Maps.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ],
+            [
+              "app.tests.test_setup.AddressIndexes.test_space_counts_the_map",
+              "KeyError: 'map_need_bytes'"
+            ]
+          ],
+          "failures": [
+            [
+              "app.tests.test_setup.Jobs.test_first_run_end_to_end",
+              "AssertionError: None != 'small'"
+            ]
+          ],
+          "observations": [
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            },
+            {
+              "free": 11000000000,
+              "hasMapSizes": false,
+              "recommended": null,
+              "threshold": 22008389356
+            }
+          ]
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Set deterministic free-space values in the affected tests and keep explicit coverage for unavailable recommendations.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Recheck the three Setup test failures under equal disk-space conditions",
+  "updates": [
+    "I14",
+    "I15"
+  ]
+}

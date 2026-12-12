@@ -1,0 +1,277 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G44"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/canvas.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/canvas.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/route.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/sessions.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/README.md"
+    }
+  ],
+  "finding": "On the modeled phone route, a 48 MiB tile budget reduced peak canvas capacity from 197 to 48 MiB for eight extra requests. On the tablet route, a 96 MiB cap replaced 260 MiB with no extra requests. A 64 MiB cap required 47 more.",
+  "id": "P07",
+  "limits": "Nominal RGBA capacity and simulated LRU eviction. Actual browser allocation, redraws and graphics memory differ. Session geography varies with screen size. Losing cached ancestors can leave gaps while fetching tiles.",
+  "metrics": {
+    "laptop": {
+      "observedRoute": [
+        {
+          "MiB": null,
+          "noCachedFallback": 89,
+          "peakMiB": 65,
+          "policy": "upstream",
+          "requests": 381,
+          "rows": 227249,
+          "words": 12737258
+        },
+        {
+          "MiB": 48,
+          "noCachedFallback": 89,
+          "peakMiB": 48,
+          "policy": "lru",
+          "requests": 381,
+          "rows": 227249,
+          "words": 12737258
+        },
+        {
+          "MiB": 64,
+          "noCachedFallback": 89,
+          "peakMiB": 64,
+          "policy": "lru",
+          "requests": 381,
+          "rows": 227249,
+          "words": 12737258
+        },
+        {
+          "MiB": 96,
+          "noCachedFallback": 69,
+          "peakMiB": 90.25,
+          "policy": "lru",
+          "requests": 361,
+          "rows": 218409,
+          "words": 12416035
+        }
+      ],
+      "returnToStreet": [
+        {
+          "MiB": null,
+          "noCachedFallback": 89,
+          "peakMiB": 65,
+          "policy": "upstream",
+          "requests": 381,
+          "rows": 227249,
+          "words": 12737258
+        },
+        {
+          "MiB": 48,
+          "noCachedFallback": 89,
+          "peakMiB": 48,
+          "policy": "lru",
+          "requests": 381,
+          "rows": 227249,
+          "words": 12737258
+        },
+        {
+          "MiB": 64,
+          "noCachedFallback": 89,
+          "peakMiB": 64,
+          "policy": "lru",
+          "requests": 381,
+          "rows": 227249,
+          "words": 12737258
+        },
+        {
+          "MiB": 96,
+          "noCachedFallback": 69,
+          "peakMiB": 90.25,
+          "policy": "lru",
+          "requests": 361,
+          "rows": 218409,
+          "words": 12416035
+        }
+      ]
+    },
+    "phone": {
+      "observedRoute": [
+        {
+          "MiB": null,
+          "noCachedFallback": 43,
+          "peakMiB": 197,
+          "policy": "upstream",
+          "requests": 197,
+          "rows": 102354,
+          "words": 5572119
+        },
+        {
+          "MiB": 48,
+          "noCachedFallback": 51,
+          "peakMiB": 48,
+          "policy": "lru",
+          "requests": 205,
+          "rows": 108968,
+          "words": 5968547
+        },
+        {
+          "MiB": 64,
+          "noCachedFallback": 51,
+          "peakMiB": 64,
+          "policy": "lru",
+          "requests": 205,
+          "rows": 108968,
+          "words": 5968547
+        },
+        {
+          "MiB": 96,
+          "noCachedFallback": 51,
+          "peakMiB": 96,
+          "policy": "lru",
+          "requests": 205,
+          "rows": 108968,
+          "words": 5968547
+        }
+      ],
+      "returnToStreet": [
+        {
+          "MiB": null,
+          "noCachedFallback": 43,
+          "peakMiB": 197,
+          "policy": "upstream",
+          "requests": 197,
+          "rows": 102354,
+          "words": 5572119
+        },
+        {
+          "MiB": 48,
+          "noCachedFallback": 51,
+          "peakMiB": 48,
+          "policy": "lru",
+          "requests": 205,
+          "rows": 108968,
+          "words": 5968547
+        },
+        {
+          "MiB": 64,
+          "noCachedFallback": 51,
+          "peakMiB": 64,
+          "policy": "lru",
+          "requests": 205,
+          "rows": 108968,
+          "words": 5968547
+        },
+        {
+          "MiB": 96,
+          "noCachedFallback": 51,
+          "peakMiB": 96,
+          "policy": "lru",
+          "requests": 205,
+          "rows": 108968,
+          "words": 5968547
+        }
+      ]
+    },
+    "tablet": {
+      "observedRoute": [
+        {
+          "MiB": null,
+          "noCachedFallback": 112,
+          "peakMiB": 260,
+          "policy": "upstream",
+          "requests": 417,
+          "rows": 268190,
+          "words": 13500571
+        },
+        {
+          "MiB": 48,
+          "noCachedFallback": 192,
+          "peakMiB": 48,
+          "policy": "lru",
+          "requests": 497,
+          "rows": 320603,
+          "words": 16076734
+        },
+        {
+          "MiB": 64,
+          "noCachedFallback": 159,
+          "peakMiB": 64,
+          "policy": "lru",
+          "requests": 464,
+          "rows": 294969,
+          "words": 14909302
+        },
+        {
+          "MiB": 96,
+          "noCachedFallback": 112,
+          "peakMiB": 96,
+          "policy": "lru",
+          "requests": 417,
+          "rows": 268190,
+          "words": 13500571
+        }
+      ],
+      "returnToStreet": [
+        {
+          "MiB": null,
+          "noCachedFallback": 112,
+          "peakMiB": 260,
+          "policy": "upstream",
+          "requests": 417,
+          "rows": 268190,
+          "words": 13500571
+        },
+        {
+          "MiB": 48,
+          "noCachedFallback": 112,
+          "peakMiB": 48,
+          "policy": "lru",
+          "requests": 417,
+          "rows": 268190,
+          "words": 13500571
+        },
+        {
+          "MiB": 64,
+          "noCachedFallback": 112,
+          "peakMiB": 64,
+          "policy": "lru",
+          "requests": 417,
+          "rows": 268190,
+          "words": 13500571
+        },
+        {
+          "MiB": 96,
+          "noCachedFallback": 112,
+          "peakMiB": 96,
+          "policy": "lru",
+          "requests": 417,
+          "rows": 268190,
+          "words": 13500571
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Try a byte budget on a physical device. Observe redraws, cache misses and blank frames during backtracking.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Estimate the memory cost of keeping map canvases",
+  "updates": []
+}

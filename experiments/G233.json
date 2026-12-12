@@ -1,0 +1,293 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/certificate.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/certify.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/compact.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/edge.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/edge.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/kept.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/mixed.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/route.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/time.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/timed.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/build.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/report.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/results.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/build.json"
+    }
+  ],
+  "finding": "Reusing previous answers alone would have lost 532 newly visible stairway rows. Reusing verified page lists instead covered 120 of 216 tile requests and preserved all 98,601 results. The list cost 4,576 charged bytes. Median New York zoom fell from 9.26 to 1.80 ms. Also retaining ordered answers brought the pan from 16.68 to 8.40 ms and zoom to 1.77 ms, using 4,193,340 charged bytes.",
+  "id": "G233",
+  "limits": "All UV21 variants requested the same 1,933,726 bytes in 337 reads. These are charged cache bytes, excluding process overhead. The mixed reader reduced route CPU in 6/8 passes. The verified tree threshold was zoom 15 for these state layers and 8 for this base. New editions require fresh checks.",
+  "metrics": {
+    "coverage": {
+      "compact": {
+        "bytes": 1933726,
+        "exact": 0,
+        "fresh": 532,
+        "hitRows": 47583,
+        "inside": 120,
+        "ordinary": 96,
+        "peak": 4576,
+        "peakRefs": 0,
+        "reads": 337,
+        "rows": 98601,
+        "scanned": 271616,
+        "tile": 216,
+        "uncached": 0
+      },
+      "exact": {
+        "bytes": 1933726,
+        "exact": 48,
+        "fresh": 0,
+        "hitRows": 30734,
+        "inside": 0,
+        "ordinary": 168,
+        "peak": 4192488,
+        "peakRefs": 13109,
+        "reads": 337,
+        "rows": 98601,
+        "scanned": 0,
+        "tile": 216,
+        "uncached": 0
+      },
+      "joined": {
+        "bytes": 1933726,
+        "reads": 337
+      },
+      "mixed": {
+        "bytes": 1933726,
+        "exact": 48,
+        "fresh": 532,
+        "hitRows": 47583,
+        "inside": 72,
+        "ordinary": 96,
+        "peak": 4193340,
+        "peakRefs": 13109,
+        "reads": 337,
+        "rows": 98601,
+        "scanned": 166912,
+        "tile": 216,
+        "uncached": 0
+      },
+      "small": {
+        "bytes": 1933726,
+        "exact": 18,
+        "fresh": 26,
+        "hitRows": 5083,
+        "inside": 32,
+        "ordinary": 166,
+        "peak": 1047990,
+        "peakRefs": 3253,
+        "reads": 337,
+        "rows": 98601,
+        "scanned": 47232,
+        "tile": 216,
+        "uncached": 0
+      },
+      "stock": {
+        "bytes": 8209940,
+        "reads": 592
+      }
+    },
+    "introduced_at_zoom_16": 532,
+    "medians": {
+      "compact": {
+        "nyPan": 12.7052,
+        "nyZoom": 1.7971,
+        "p95": 69.0945,
+        "peakKiB": 121270.0,
+        "routeCPU": 402.5,
+        "routeWall": 413.4828
+      },
+      "joined": {
+        "nyPan": 16.6817,
+        "nyZoom": 9.2568,
+        "p95": 83.1501,
+        "peakKiB": 119310.0,
+        "routeCPU": 437.5,
+        "routeWall": 464.9026
+      },
+      "mixed": {
+        "nyPan": 8.3976,
+        "nyZoom": 1.771,
+        "p95": 69.2622,
+        "peakKiB": 122716.0,
+        "routeCPU": 371.0,
+        "routeWall": 386.6987
+      },
+      "stock": {
+        "nyPan": 10.4354,
+        "nyZoom": 1.7057,
+        "p95": 88.0943,
+        "peakKiB": 164264.0,
+        "routeCPU": 429.75,
+        "routeWall": 442.7424
+      }
+    },
+    "proof": {
+      "base": {
+        "branches": 133473,
+        "floor": 8,
+        "minZoomCounts": {
+          "5": 43817,
+          "6": 23972,
+          "7": 28924,
+          "8": 36760
+        },
+        "records": 4137601,
+        "styleMax": 8
+      },
+      "de": {
+        "branches": 13775,
+        "floor": 15,
+        "minZoomCounts": {
+          "10": 5974,
+          "11": 4151,
+          "12": 1,
+          "13": 3335,
+          "14": 69,
+          "15": 245
+        },
+        "records": 427007,
+        "styleMax": 16
+      },
+      "ny": {
+        "branches": 139463,
+        "floor": 15,
+        "minZoomCounts": {
+          "10": 54901,
+          "11": 40179,
+          "12": 35,
+          "13": 41013,
+          "14": 962,
+          "15": 2373
+        },
+        "records": 4323308,
+        "styleMax": 16
+      },
+      "ri": {
+        "branches": 8776,
+        "floor": 15,
+        "minZoomCounts": {
+          "10": 3541,
+          "11": 3357,
+          "12": 3,
+          "13": 1681,
+          "14": 57,
+          "15": 137
+        },
+        "records": 272029,
+        "styleMax": 16
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test cache invalidation when changing active layers. Compare the page-only option alone and with the smaller decoding tables on long, constrained sessions.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Reuse visited index pages without losing newly visible features",
+  "updates": [
+    "G226",
+    "G228"
+  ]
+}

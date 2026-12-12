@@ -1,0 +1,412 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/localize.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/measure.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/package.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/base-build.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/de-build.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/de-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/generated.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/io.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/ny-build.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/ny-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/ri-build.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/ri-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/base-build.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/de-build.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/de-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/generated.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/io.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/ny-build.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/ny-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/ri-build.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/ri-verify.json"
+    }
+  ],
+  "finding": "The shared base plus Rhode Island, Delaware and New York fell from 402,210,545 to 391,465,799 installed bytes. The four physical geometry ZIPs fell from 401,756,602 to 391,038,479. The German codec saved 9,031,131 installed bytes. Replacing the name suffix table saved another 1,713,615, including 1,106,805 in New York.",
+  "id": "G143",
+  "limits": "Research geometry only. Count the national base once. The new reader and 1,671-byte serialized suffix table are excluded from package size. Twenty-one pages still grew. No stock client or catalog-wide result.",
+  "metrics": {
+    "layers": {
+      "base": {
+        "saved": {
+          "installed": 5660843,
+          "member": 5650572,
+          "zip_bytes": 5650576
+        },
+        "structure": {
+          "bytes_saved_per_page": {
+            "additional_bytes_on_larger_pages": 278,
+            "equal": 1,
+            "larger": 20,
+            "max": 8016,
+            "min": -47,
+            "p50": 130,
+            "p95": 405,
+            "p99": 719,
+            "smaller": 32305
+          },
+          "common_index_bytes": 34329466,
+          "common_index_sha256": "9b0e3ad2be2e10b9b3e3eddab5c1706e53175e660017ae932592c9fcbaad026d",
+          "matching_index_and_bindings": 32326,
+          "new_geometry_bytes": 209909092,
+          "old_geometry_bytes": 215569935,
+          "pages": 32326,
+          "simulated_isolated_whole_page_4KiB_blocks": {
+            "equal": 21120,
+            "fewer": 6291,
+            "more": 4915,
+            "new": 91945,
+            "old": 93333
+          }
+        },
+        "ug11": {
+          "crc32": "8389ce20",
+          "installed": 251606047,
+          "member": 251473482,
+          "zip_bytes": 251473982,
+          "zip_sha256": "04e38c076a6e28fa6fa5924fe12318cade0029b2a00c167e4967eb563fca3ca0"
+        },
+        "us17": {
+          "crc32": "a29369b8",
+          "installed": 245945204,
+          "member": 245822910,
+          "zip_bytes": 245823406,
+          "zip_sha256": "4e80bc4d149e3584b5ce453bd55073f26b6d2361031779ba08b7387b785fcbaa"
+        }
+      },
+      "de": {
+        "saved": {
+          "installed": 407826,
+          "member": 402255,
+          "zip_bytes": 402257
+        },
+        "structure": {
+          "bytes_saved_per_page": {
+            "additional_bytes_on_larger_pages": 0,
+            "equal": 0,
+            "larger": 0,
+            "max": 660,
+            "min": 28,
+            "p50": 112,
+            "p95": 221,
+            "p99": 309,
+            "smaller": 3336
+          },
+          "common_index_bytes": 3002985,
+          "common_index_sha256": "5444fa2790a126da719546dd8ddd3126329c7f321315b411c4670c0bc6027941",
+          "matching_index_and_bindings": 3336,
+          "new_geometry_bytes": 8106233,
+          "old_geometry_bytes": 8514059,
+          "pages": 3336,
+          "simulated_isolated_whole_page_4KiB_blocks": {
+            "equal": 2176,
+            "fewer": 630,
+            "more": 530,
+            "new": 6047,
+            "old": 6147
+          }
+        },
+        "ug11": {
+          "crc32": "a93c4ca1",
+          "installed": 11795276,
+          "member": 11687181,
+          "zip_bytes": 11687726,
+          "zip_sha256": "5ac66d2cc2a38cc1a477ffe38d0ba572b43a43db17b639861cd7a46dadbead0b"
+        },
+        "us17": {
+          "crc32": "972f7e4b",
+          "installed": 11387450,
+          "member": 11284926,
+          "zip_bytes": 11285469,
+          "zip_sha256": "74e2a143fc7c706ccc8d6cfacf34c93bb7831d21756bfaa62500ff761267a0bb"
+        }
+      },
+      "ny": {
+        "saved": {
+          "installed": 4377573,
+          "member": 4373022,
+          "zip_bytes": 4373023
+        },
+        "structure": {
+          "bytes_saved_per_page": {
+            "additional_bytes_on_larger_pages": 3,
+            "equal": 0,
+            "larger": 1,
+            "max": 1025,
+            "min": -3,
+            "p50": 116,
+            "p95": 256,
+            "p99": 358,
+            "smaller": 33775
+          },
+          "common_index_bytes": 30284935,
+          "common_index_sha256": "b1769282317660ef54427a4061dd51c3759573b7c2397e2598f30a2834cefccc",
+          "matching_index_and_bindings": 33776,
+          "new_geometry_bytes": 93488769,
+          "old_geometry_bytes": 97866342,
+          "pages": 33776,
+          "simulated_isolated_whole_page_4KiB_blocks": {
+            "equal": 21495,
+            "fewer": 6674,
+            "more": 5607,
+            "new": 63986,
+            "old": 65053
+          }
+        },
+        "ug11": {
+          "crc32": "c13f205a",
+          "installed": 129815423,
+          "member": 129707598,
+          "zip_bytes": 129708145,
+          "zip_sha256": "2fb4c1e0ce88c2b37cb3a968b76a4846a4394816d44ef9b6230abb67491fb008"
+        },
+        "us17": {
+          "crc32": "b8423229",
+          "installed": 125437850,
+          "member": 125334576,
+          "zip_bytes": 125335122,
+          "zip_sha256": "c5675d86a0ed96d9076d31f008ef19febc7f2015ae94656f11d0ed9a86a45329"
+        }
+      },
+      "ri": {
+        "saved": {
+          "installed": 298504,
+          "member": 292266,
+          "zip_bytes": 292267
+        },
+        "structure": {
+          "bytes_saved_per_page": {
+            "additional_bytes_on_larger_pages": 0,
+            "equal": 0,
+            "larger": 0,
+            "max": 638,
+            "min": 39,
+            "p50": 135,
+            "p95": 231,
+            "p99": 307,
+            "smaller": 2126
+          },
+          "common_index_bytes": 1941204,
+          "common_index_sha256": "466797c30a71fecce990cc9ab932aa3976baac13d13c4509c2734f27fc369ac9",
+          "matching_index_and_bindings": 2126,
+          "new_geometry_bytes": 6532442,
+          "old_geometry_bytes": 6830946,
+          "pages": 2126,
+          "simulated_isolated_whole_page_4KiB_blocks": {
+            "equal": 1358,
+            "fewer": 421,
+            "more": 347,
+            "new": 4194,
+            "old": 4268
+          }
+        },
+        "ug11": {
+          "crc32": "93eb18a6",
+          "installed": 8993799,
+          "member": 8886204,
+          "zip_bytes": 8886749,
+          "zip_sha256": "179c2dd6103786eaec5ee7f293a1f2d9c15b6806f3ff97b7fc2d8968b19b3619"
+        },
+        "us17": {
+          "crc32": "e7b379b1",
+          "installed": 8695295,
+          "member": 8593938,
+          "zip_bytes": 8594482,
+          "zip_sha256": "47bd2aa8f5f1ad473780834c9bbfbde190ad203b72bc2460d35317d5f7ff58e4"
+        }
+      }
+    },
+    "localized": {
+      "saved": {
+        "installed": 10744746,
+        "member": 10718115,
+        "zip_bytes": 10718123
+      },
+      "ug11": {
+        "installed": 402210545,
+        "member": 401754465,
+        "zip_bytes": 401756602
+      },
+      "us17": {
+        "installed": 391465799,
+        "member": 391036350,
+        "zip_bytes": 391038479
+      }
+    },
+    "suffixes": {
+      "base": {
+        "installed": 410225,
+        "member": 410646,
+        "zip_bytes": 410646
+      },
+      "de": {
+        "installed": 117282,
+        "member": 117226,
+        "zip_bytes": 117228
+      },
+      "ny": {
+        "installed": 1106805,
+        "member": 1106593,
+        "zip_bytes": 1106594
+      },
+      "ri": {
+        "installed": 79303,
+        "member": 79325,
+        "zip_bytes": 79326
+      },
+      "total": {
+        "installed": 1713615,
+        "member": 1713790,
+        "zip_bytes": 1713794
+      }
+    },
+    "transfer": {
+      "saved": {
+        "installed": 9031131,
+        "member": 9004325,
+        "zip_bytes": 9004329
+      },
+      "ug11": {
+        "installed": 402210545,
+        "member": 401754465,
+        "zip_bytes": 401756602
+      },
+      "up17": {
+        "installed": 393179414,
+        "member": 392750140,
+        "zip_bytes": 392752273
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Bind these layers to complete regional packages and measure update space when the older base must remain available.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Retune the German path codec for the shared US geometry",
+  "updates": [
+    "G89",
+    "G90",
+    "G99"
+  ]
+}

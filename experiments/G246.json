@@ -1,0 +1,92 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G245"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/README.md"
+    }
+  ],
+  "finding": "The standalone verifier checked all seven ZIPs and 40 extracted entries against their inventory. It rejected seven controls covering a missing base, missing Texas address archive, wrong region assignments, changed size declarations and a different geometry digest.",
+  "id": "G246",
+  "limits": "The local verifier and inventory describe a single research generation. Independent verification of file identities does not prove complete service behavior or reliable upgrades.",
+  "metrics": {
+    "controls": [
+      {
+        "at": "inventory",
+        "case": "missing base",
+        "rejected": true
+      },
+      {
+        "at": "inventory",
+        "case": "missing Texas address",
+        "rejected": true
+      },
+      {
+        "at": "RESEARCH-ONLY-base-22-map.zip",
+        "case": "changed base length",
+        "rejected": true
+      },
+      {
+        "at": "rg/national.uv21",
+        "case": "different geometry digest",
+        "rejected": true
+      },
+      {
+        "at": "de",
+        "case": "wrong region for map",
+        "rejected": true
+      },
+      {
+        "at": "tx",
+        "case": "wrong region for address",
+        "rejected": true
+      },
+      {
+        "at": "terrain-t22p.sqlite",
+        "case": "changed Texas terrain length",
+        "rejected": true
+      }
+    ],
+    "correct": {
+      "archives": 7,
+      "download": 1701675746,
+      "entries": 40,
+      "installed": 1823953463
+    }
+  },
+  "needs": "",
+  "next_test": "Check exact membership before activating a selection and verify rollback on staging failure or interrupted updates.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Verify every archive member and reject inconsistent state selections",
+  "updates": [
+    "G227"
+  ]
+}

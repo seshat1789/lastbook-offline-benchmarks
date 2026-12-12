@@ -1,0 +1,168 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G155",
+    "G157",
+    "A37"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/assemble.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/catalog.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/check.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/contents.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/generation.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/queries.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/tree.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/tree.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/size.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/build.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/bindings.json"
+    }
+  ],
+  "finding": "The complete German research pair now totals 1,722,357,708 ZIP bytes and 1,785,168,140 logical installed bytes. Against the G126 pair that saves 30,614,561 and 38,244,607 bytes respectively. The physical OP18 geometry is 6,332 bytes larger than standalone OG18. Retaining both ZIPs and extracted data requires 3,507,525,848 bytes before overhead.",
+  "id": "G163",
+  "limits": "This combines G155 and A37, so their individual savings overlap. A50 is a separate address experiment. The ZIPs require research readers. Physical storage allocation, install peaks and runtime code are excluded.",
+  "metrics": {
+    "catalogue": {
+      "bytes": 1241,
+      "sha256": "853928a8adbbb40edb872a85fd3983d72d3f076b0afbf892425868e23dc95fb2"
+    },
+    "computed": {
+      "bytes": 1305185032,
+      "sha256": "ef69908ff3e640425a3ee8756256af25b1efb9e596976094c6c86d92619a591b"
+    },
+    "totals": {
+      "current": {
+        "extracted_bytes": 1785168140,
+        "zip_bytes": 1722357708
+      },
+      "previous": {
+        "extracted_bytes": 1823412747,
+        "zip_bytes": 1752972269
+      },
+      "saved": {
+        "extracted_bytes": 38244607,
+        "zip_bytes": 30614561
+      },
+      "zipSavedByArchive": {
+        "addresses": 8476011,
+        "map": 22138550
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure an interrupted switch from a previous map with stable bindings and an active reader.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Bind OP18 and the smaller directory in two physical German archives",
+  "updates": [
+    "G124",
+    "G126",
+    "G141",
+    "A37"
+  ]
+}

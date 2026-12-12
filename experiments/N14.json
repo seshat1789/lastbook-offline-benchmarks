@@ -1,0 +1,298 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/disjoint-after-lock.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/pairs.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/pairs.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/queue.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/queue.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-lock-after-r13.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-lock.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-merge.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/races.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/results.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/chat-recovery.patch"
+    }
+  ],
+  "finding": "Both original snapshots and the earlier quota-recovery change silently kept only one answer when writes overlapped. A lock with a fresh comparison preserved one answer and warned the conflicting writer. Without lock support, forced overlap still lost an answer silently, even with either proposed change.",
+  "id": "N14",
+  "limits": "Deterministic JavaScript interleavings on copied code. The lock only coordinates participating writers. Old tabs and clients without working locks remain a data-loss risk.",
+  "metrics": {
+    "guard": {
+      "boundaries": {
+        "cap": "preserved with warning",
+        "cleared": "preserved with warning",
+        "corrupt": "preserved with warning",
+        "duplicate": "preserved with warning",
+        "lock_denied": "warned without writing"
+      },
+      "distinct": {
+        "set_attempts": 1,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          true
+        ]
+      },
+      "load_during_generation": {
+        "pendingSurvived": false,
+        "stored": [
+          "",
+          "B"
+        ],
+        "warning": true
+      },
+      "no_locks_forced_overlap": {
+        "set_attempts": 2,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          false
+        ]
+      },
+      "quota_delete_distinct": {
+        "ids": [
+          "b"
+        ],
+        "stored": [],
+        "warning": true
+      },
+      "quota_delete_same": {
+        "ids": [
+          "b"
+        ],
+        "stored": [],
+        "warning": true
+      },
+      "same": {
+        "set_attempts": 1,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          true
+        ]
+      }
+    },
+    "merge": {
+      "boundaries": {
+        "cap": "preserved with warning",
+        "cleared": "preserved with warning",
+        "corrupt": "preserved with warning",
+        "duplicate": "preserved with warning",
+        "lock_denied": "warned without writing"
+      },
+      "distinct": {
+        "set_attempts": 2,
+        "stored": [
+          "A",
+          "B"
+        ],
+        "warnings": [
+          false,
+          false
+        ]
+      },
+      "load_during_generation": {
+        "pendingSurvived": true,
+        "stored": [
+          "final",
+          "B"
+        ],
+        "warning": false
+      },
+      "no_locks_forced_overlap": {
+        "set_attempts": 2,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          false
+        ]
+      },
+      "quota_delete_distinct": {
+        "ids": [
+          "b"
+        ],
+        "stored": [
+          "reply"
+        ],
+        "warning": false
+      },
+      "quota_delete_same": {
+        "ids": [
+          "b"
+        ],
+        "stored": [],
+        "warning": true
+      },
+      "same": {
+        "set_attempts": 1,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          true
+        ]
+      }
+    },
+    "r13": {
+      "distinct": {
+        "set_attempts": 2,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          false
+        ]
+      },
+      "load_during_generation": {
+        "pendingSurvived": false,
+        "stored": [
+          "",
+          "B"
+        ],
+        "warning": true
+      },
+      "quota_delete_distinct": {
+        "ids": [
+          "b"
+        ],
+        "stored": [],
+        "warning": true
+      },
+      "quota_delete_same": {
+        "ids": [
+          "b"
+        ],
+        "stored": [],
+        "warning": true
+      },
+      "same": {
+        "set_attempts": 2,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          false
+        ]
+      }
+    },
+    "stock": {
+      "distinct": {
+        "set_attempts": 2,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          false
+        ]
+      },
+      "load_during_generation": {
+        "pendingSurvived": true,
+        "stored": [
+          "final"
+        ],
+        "warning": false
+      },
+      "quota_delete_distinct": {
+        "ids": [
+          "a",
+          "b"
+        ],
+        "stored": [
+          "reply"
+        ],
+        "warning": false
+      },
+      "quota_delete_same": {
+        "ids": [
+          "a",
+          "b"
+        ],
+        "stored": [
+          "reply"
+        ],
+        "warning": false
+      },
+      "same": {
+        "set_attempts": 2,
+        "stored": [
+          "A"
+        ],
+        "warnings": [
+          false,
+          false
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test native webview support, a stalled writer and mixed app versions before promising concurrent safety.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Force chat history writes to overlap in two tabs",
+  "updates": [
+    "N07",
+    "N08"
+  ]
+}

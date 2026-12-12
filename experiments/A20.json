@@ -1,0 +1,76 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/nullable-city.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/edges.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/edges.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/check.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/centered-us.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/identical-us.patch"
+    }
+  ],
+  "finding": "A generated missing city caused sorting to fail. The one-line change fixed it. The combined run of 49 targeted tests had 11 existing expected failures and no unexpected failures.",
+  "id": "A20",
+  "limits": "The public data sample did not trigger the missing-city exception. The synthetic check covers the reader.",
+  "metrics": {
+    "all": {
+      "errors": [],
+      "expected_failures": 11,
+      "failures": [],
+      "tests": 49,
+      "unexpected_successes": 0
+    },
+    "missing_city_red": {
+      "errors": [
+        "test_tied_us_houses_sort_even_with_a_missing_city"
+      ],
+      "expected_failures": 11,
+      "failures": [],
+      "tests": 45,
+      "unexpected_successes": 0
+    },
+    "stock_safe": {
+      "errors": [],
+      "expected_failures": 11,
+      "failures": [],
+      "tests": 45,
+      "unexpected_successes": 0
+    }
+  },
+  "needs": "",
+  "next_test": "Determine whether supported imports can produce this missing field and check the API response.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Permit an absent city in address ranking",
+  "updates": []
+}

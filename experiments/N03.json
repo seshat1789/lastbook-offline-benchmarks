@@ -1,0 +1,366 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/notes-safe-edits.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/result.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/serialize-notes.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/traffic.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/traffic.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/preserve-notes.patch"
+    }
+  ],
+  "finding": "A concurrent save brought back all 499 cleared notes on stock and N02. A second overlap produced unreadable JSON. Locking across processes prevented both outcomes and retained all 50 new saves in a separate burst.",
+  "id": "N03",
+  "limits": "Generated notes on Windows. The forced overlap proves a possible outcome. The separate ungated burst cannot estimate failure rates. Both writers must use the lock.",
+  "metrics": {
+    "retry": {
+      "add": {
+        "acknowledged_adds_missing": 1,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 1,
+        "restart_count": 2,
+        "restored_after_delete": 0,
+        "retry_verified": false,
+        "saw_contention": false,
+        "server": {
+          "reply": "server",
+          "status": 200
+        }
+      },
+      "clear": {
+        "acknowledged_adds_missing": 0,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 499,
+        "restart_count": 500,
+        "restored_after_delete": 499,
+        "retry_verified": false,
+        "saw_contention": false,
+        "server": {
+          "reply": 499,
+          "status": 200
+        }
+      },
+      "crash": {
+        "committed_bytes_intact": true,
+        "interrupted_before_replace": true,
+        "restart_add_ok": true,
+        "uncommitted_tmp_until_next_save": true
+      },
+      "delete": {
+        "acknowledged_adds_missing": 0,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 1,
+        "restart_count": 2,
+        "restored_after_delete": 1,
+        "retry_verified": false,
+        "saw_contention": false,
+        "server": {
+          "reply": 1,
+          "status": 200
+        }
+      },
+      "tests": 14,
+      "unittest_status": "OK"
+    },
+    "serialized": {
+      "add": {
+        "acknowledged_adds_missing": 0,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 1,
+        "restart_count": 3,
+        "restored_after_delete": 0,
+        "retry_verified": false,
+        "saw_contention": true,
+        "server": {
+          "reply": "server",
+          "status": 200
+        }
+      },
+      "clear": {
+        "acknowledged_adds_missing": 0,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 499,
+        "restart_count": 0,
+        "restored_after_delete": 0,
+        "retry_verified": false,
+        "saw_contention": true,
+        "server": {
+          "reply": 500,
+          "status": 200
+        }
+      },
+      "crash": {
+        "committed_bytes_intact": true,
+        "interrupted_before_replace": true,
+        "restart_add_ok": true,
+        "uncommitted_tmp_until_next_save": true
+      },
+      "delete": {
+        "acknowledged_adds_missing": 0,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 1,
+        "restart_count": 1,
+        "restored_after_delete": 0,
+        "retry_verified": false,
+        "saw_contention": true,
+        "server": {
+          "reply": 1,
+          "status": 200
+        }
+      },
+      "tests": 16,
+      "unittest_status": "OK"
+    },
+    "stock": {
+      "add": {
+        "acknowledged_adds_missing": 1,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 1,
+        "restart_count": 2,
+        "restored_after_delete": 0,
+        "retry_verified": false,
+        "saw_contention": false,
+        "server": {
+          "reply": "server",
+          "status": 200
+        }
+      },
+      "clear": {
+        "acknowledged_adds_missing": 0,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 499,
+        "restart_count": 500,
+        "restored_after_delete": 499,
+        "retry_verified": false,
+        "saw_contention": false,
+        "server": {
+          "reply": 499,
+          "status": 200
+        }
+      },
+      "crash": {
+        "committed_bytes_intact": true,
+        "interrupted_before_replace": true,
+        "restart_add_ok": true,
+        "uncommitted_tmp_until_next_save": true
+      },
+      "delete": {
+        "acknowledged_adds_missing": 0,
+        "desktop": {
+          "reply": "desktop",
+          "status": 200
+        },
+        "initial_count": 1,
+        "restart_count": 2,
+        "restored_after_delete": 1,
+        "retry_verified": false,
+        "saw_contention": false,
+        "server": {
+          "reply": 1,
+          "status": 200
+        }
+      },
+      "tests": 8,
+      "unittest_status": "OK"
+    },
+    "traffic": {
+      "each": 25,
+      "patch_sha256": "394eaf7b90ae3c650482257833d0cfa5bda6968b351c181d4e302fa74f12b364",
+      "platform": "win32",
+      "prior_sha256": "6ce7d26b0531f4e87a4aa4db095231c3eb45aff973c9d05ab2cca8f803bf0a92",
+      "python": "3.12.14",
+      "retry": {
+        "attempts": 50,
+        "outcomes": {
+          "200": 12,
+          "503": 38
+        },
+        "readable": false
+      },
+      "serialized": {
+        "acknowledged_adds_missing": 0,
+        "attempts": 50,
+        "duplicate_rows": 0,
+        "outcomes": {
+          "200": 50
+        },
+        "readable": true,
+        "restart_count": 51,
+        "seed_present": true,
+        "unacknowledged_adds_present": 0
+      },
+      "stock": {
+        "acknowledged_adds_missing": 4,
+        "attempts": 50,
+        "duplicate_rows": 0,
+        "outcomes": {
+          "200": 22,
+          "PermissionError": 28
+        },
+        "readable": true,
+        "restart_count": 19,
+        "seed_present": true,
+        "unacknowledged_adds_present": 0
+      },
+      "writers": 2
+    },
+    "verification": {
+      "both_outputs": {
+        "app/tests/notes_test.mjs": "e5539be25d65e5c9abc20bd95acf02722516679cc6ad9e60809fae5f12b2aeb0",
+        "app/tests/test_notes.py": "ae60d23d0e4a140b8f13b21d8842a55373f7dba3714fd6b1be7976516750b8eb",
+        "engine/notes.py": "b26631de331927846b270fd1e435285819d4d269083a84d9f6eee289471e945c",
+        "web/app.js": "43e45619716a1f54b3b6b087e17d90119d445c46615acd52ea1a2adc7989495d"
+      },
+      "collision": {
+        "retry": {
+          "bytes": 543,
+          "error": "Extra data",
+          "replies": [
+            200,
+            503
+          ],
+          "trailing_bytes": 509,
+          "valid_json": false,
+          "waited_for_lock": false
+        },
+        "serialized": {
+          "bytes": 34,
+          "replies": [
+            200,
+            200
+          ],
+          "trailing_bytes": 0,
+          "valid_json": true,
+          "waited_for_lock": true
+        },
+        "stock": {
+          "bytes": 543,
+          "error": "Extra data",
+          "replies": [
+            200,
+            "FileNotFoundError"
+          ],
+          "trailing_bytes": 509,
+          "valid_json": false,
+          "waited_for_lock": false
+        }
+      },
+      "failures": {
+        "original_bytes_preserved": true,
+        "retry_count": 2,
+        "simulated_read_error": [
+          503,
+          503,
+          503,
+          503
+        ],
+        "tmp_removed": true,
+        "windows_byte_lock": [
+          503,
+          503,
+          503,
+          503
+        ],
+        "windows_read_only": [
+          503,
+          503,
+          503
+        ]
+      },
+      "first": {
+        "both_accepted": true,
+        "empty_marker": true,
+        "entries": 2,
+        "no_draft": true
+      },
+      "layered_sha256": "394eaf7b90ae3c650482257833d0cfa5bda6968b351c181d4e302fa74f12b364",
+      "original": {
+        "app/tests/test_notes.py": "b7d07bee1847780d016f399521d85a66d49e398739ccd4f7b4fc4479653b187e",
+        "engine/notes.py": "356faeaffe3fe668354e73b43a531cd95d54456ab6a6d792f1d8c131ef1244a9",
+        "web/app.js": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef"
+      },
+      "platform": "win32",
+      "prior_sha256": "6ce7d26b0531f4e87a4aa4db095231c3eb45aff973c9d05ab2cca8f803bf0a92",
+      "python": "3.12.14",
+      "recovery": {
+        "both_accepted": true,
+        "empty_marker": true,
+        "entries": 3,
+        "no_draft": true
+      },
+      "standalone_sha256": "c25193ba97bab910f07b69e079825be42f87f69e1b77d4bf550b5f1cbb458884",
+      "status": "OK",
+      "tests": 16
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise a mixed-version upgrade, slow removable media and contention during visible retry.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Serialize edits to the same notes file across processes",
+  "updates": [
+    "N02"
+  ]
+}

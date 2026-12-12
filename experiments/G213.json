@@ -1,0 +1,255 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/cases.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/client.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/cpu.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ordered.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/pairs.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/passes.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/report.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/series.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timed.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/localize.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/packages.json"
+    }
+  ],
+  "finding": "Grouping adjacent requests alone reduced calls from 1,542 to 964 for the same 24 opens. Total bytes rose by 6,020. Median thread CPU was 1,288.75 versus 1,289.25 ms. All five reader variants preserved 98,601 ordered records over 216 tiles. The combined checks covered 29,667 duplicated IDs along the New York and Rhode Island overlap.",
+  "id": "G213",
+  "limits": "This reader keeps the original US17 bytes. Five individual views requested more bytes. The scheduling effect overlaps the joined UT21 comparison. Lower call counts alone did not establish a CPU or battery benefit.",
+  "metrics": {
+    "checks": {
+      "crossing": {
+        "copies": 30579,
+        "ids": 29667,
+        "queries": 30,
+        "sha": "55f381fa7019901919b2e42f3ebede9af560b273766ea5f87bad71a1c6d86f4a",
+        "total": 64471
+      },
+      "original_trace": {
+        "copies": 97,
+        "ids": 97,
+        "queries": 276,
+        "sha": "fce351c0c436fc47f784cddbf62efc5dd581747080ec877627a2f9fb37f0e5d1",
+        "total": 268838
+      }
+    },
+    "cold": {
+      "ordered": {
+        "bytes": 66803215,
+        "calls": 964,
+        "firstBytes": 64881540,
+        "firstCalls": 540,
+        "firstModelMs4": 3327.056,
+        "firstModelMs64": 3788.428,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 16632,
+        "miss64": 1338,
+        "modelMs4": 4338.987,
+        "modelMs64": 4362.487,
+        "openBytes": 63928542,
+        "openCalls": 384,
+        "p95Bytes": 3562618,
+        "p95Calls": 54,
+        "p95Ms4": 250.49,
+        "p95Ms64": 256.987,
+        "rows": 98601,
+        "seek4": 538,
+        "seek64": 285,
+        "table": 0,
+        "tiles": 216,
+        "tree": 0,
+        "units": 24
+      },
+      "stock": {
+        "bytes": 66797195,
+        "calls": 1542,
+        "firstBytes": 64881540,
+        "firstCalls": 711,
+        "firstModelMs4": 3648.056,
+        "firstModelMs64": 3860.428,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 16632,
+        "miss64": 1338,
+        "modelMs4": 5037.987,
+        "modelMs64": 4479.487,
+        "openBytes": 63928542,
+        "openCalls": 384,
+        "p95Bytes": 3558330,
+        "p95Calls": 121,
+        "p95Ms4": 319.49,
+        "p95Ms64": 256.987,
+        "rows": 98601,
+        "seek4": 771,
+        "seek64": 324,
+        "table": 0,
+        "tiles": 216,
+        "tree": 0,
+        "units": 24
+      }
+    },
+    "ordered": {
+      "coldRanges": "740d7ab79992c43872525b6cbd768ccc47ffb7d3b756ef32c4295ae6928968bd",
+      "derived": {
+        "fast.mjs": "ca2c4e01269df921260b844d33d34bccaaca0174af73a1a57a422ad9d464b690",
+        "query.mjs": "d1b9b48c1b63d67d2bc2a6d91b4c775a0cd5c7bda35a7908c349b68a534568f2",
+        "reader-base.mjs": "48529667954158d8e9f76adcc61244f8ac4762a5d86abf85029e5d08bcf22883"
+      },
+      "fullRanges": "89bc0c586ab06999c8d9c18a22bfa15635ce83439bff29cd218631355068bf85",
+      "ordered": "5d604a6f326579deb6a3650d13a0d2c3795081921536993ccb381b40d1a1ba1a",
+      "sessions": 73
+    },
+    "persistent": {
+      "ordered": {
+        "bytes": 8620068,
+        "calls": 315,
+        "firstBytes": 7640607,
+        "firstCalls": 106,
+        "firstModelMs4": 498.72,
+        "firstModelMs64": 594.509,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 2212,
+        "miss64": 234,
+        "modelMs4": 995.414,
+        "modelMs64": 871.417,
+        "openBytes": 7283965,
+        "openCalls": 48,
+        "p95Bytes": 2122435,
+        "p95Calls": 52,
+        "p95Ms4": 195.491,
+        "p95Ms64": 147.586,
+        "rows": 98601,
+        "seek4": 211,
+        "seek64": 86,
+        "table": 0,
+        "tiles": 216,
+        "tree": 0,
+        "units": 24
+      },
+      "stock": {
+        "bytes": 8620455,
+        "calls": 593,
+        "firstBytes": 7640607,
+        "firstCalls": 171,
+        "firstModelMs4": 621.72,
+        "firstModelMs64": 612.888,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 2212,
+        "miss64": 233,
+        "modelMs4": 1331.414,
+        "modelMs64": 916.796,
+        "openBytes": 7283965,
+        "openCalls": 48,
+        "p95Bytes": 2122435,
+        "p95Calls": 99,
+        "p95Ms4": 246.491,
+        "p95Ms64": 162.586,
+        "rows": 98601,
+        "seek4": 323,
+        "seek64": 102,
+        "table": 0,
+        "tiles": 216,
+        "tree": 0,
+        "units": 24
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the grouped policy on media where small requests have measurable fixed costs.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Group US17 geometry requests independently of the file layout",
+  "updates": [
+    "G145",
+    "G201"
+  ]
+}

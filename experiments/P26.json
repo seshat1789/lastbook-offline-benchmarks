@@ -1,0 +1,187 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/analyze.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/build.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/idle.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/measurements.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/page.js"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/pixels.patch"
+    }
+  ],
+  "finding": "Chromium confirmed 234 offscreen canvases retained after the tablet route. Waiting one idle second before trimming kept 96 with the same 417 requests and all 33 final images. The 36,175,872 fewer pixels correspond to 138 MiB of RGBA. Active peak stayed at 260 canvases.",
+  "id": "P26",
+  "limits": "Real map code with synthetic vector responses. These counts describe the backing dimensions of cached canvases. They exclude the display, GPU copies, other layers and memory reclamation. No actual RAM saving was measured.",
+  "metrics": {
+    "browser": "151.0.7922.34",
+    "patches": {
+      "idle": "197f5233872f98fc4503ee4fbdd35c5da62610922bd6465afdd683e70a4345d5",
+      "immediate": "b1b53a581c05a1c25e60f012fb806c6905f130bd2bd8371b8741c997937d21b1"
+    },
+    "phone": {
+      "candidate": {
+        "allParentDraws": 212,
+        "distinct": 197,
+        "dpr": 2,
+        "idleCount": 96,
+        "idleMiB": 96,
+        "idlePixels": 25165824,
+        "initialExact": 90,
+        "initialParents": 154,
+        "initialUncovered": 43,
+        "lostCoverage": 0,
+        "paints": 85,
+        "peakMiB": 197,
+        "peakPixels": 51642368,
+        "pendingPeak": 8,
+        "requests": 197
+      },
+      "changedRequests": [],
+      "control": {
+        "allParentDraws": 212,
+        "distinct": 197,
+        "dpr": 2,
+        "idleCount": 197,
+        "idleMiB": 197,
+        "idlePixels": 51642368,
+        "initialExact": 90,
+        "initialParents": 154,
+        "initialUncovered": 43,
+        "lostCoverage": 0,
+        "paints": 85,
+        "peakMiB": 197,
+        "peakPixels": 51642368,
+        "pendingPeak": 8,
+        "requests": 197
+      },
+      "firstComparisons": 7,
+      "firstMatches": 7,
+      "settledMatches": 33,
+      "views": 33
+    },
+    "reverse": {
+      "candidate": {
+        "allParentDraws": 663,
+        "distinct": 397,
+        "dpr": 2,
+        "idleCount": 96,
+        "idleMiB": 96,
+        "idlePixels": 25165824,
+        "initialExact": 193,
+        "initialParents": 305,
+        "initialUncovered": 112,
+        "lostCoverage": 0,
+        "paints": 122,
+        "peakMiB": 260,
+        "peakPixels": 68157440,
+        "pendingPeak": 8,
+        "requests": 417
+      },
+      "changedRequests": [],
+      "control": {
+        "allParentDraws": 663,
+        "distinct": 397,
+        "dpr": 2,
+        "idleCount": 234,
+        "idleMiB": 234,
+        "idlePixels": 61341696,
+        "initialExact": 193,
+        "initialParents": 305,
+        "initialUncovered": 112,
+        "lostCoverage": 0,
+        "paints": 122,
+        "peakMiB": 260,
+        "peakPixels": 68157440,
+        "pendingPeak": 8,
+        "requests": 417
+      },
+      "firstComparisons": 7,
+      "firstMatches": 7,
+      "settledMatches": 33,
+      "views": 33
+    },
+    "tablet": {
+      "candidate": {
+        "allParentDraws": 663,
+        "distinct": 397,
+        "dpr": 2,
+        "idleCount": 96,
+        "idleMiB": 96,
+        "idlePixels": 25165824,
+        "initialExact": 193,
+        "initialParents": 305,
+        "initialUncovered": 112,
+        "lostCoverage": 0,
+        "paints": 122,
+        "peakMiB": 260,
+        "peakPixels": 68157440,
+        "pendingPeak": 8,
+        "requests": 417
+      },
+      "changedRequests": [],
+      "control": {
+        "allParentDraws": 663,
+        "distinct": 397,
+        "dpr": 2,
+        "idleCount": 234,
+        "idleMiB": 234,
+        "idlePixels": 61341696,
+        "initialExact": 193,
+        "initialParents": 305,
+        "initialUncovered": 112,
+        "lostCoverage": 0,
+        "paints": 122,
+        "peakMiB": 260,
+        "peakPixels": 68157440,
+        "pendingPeak": 8,
+        "requests": 417
+      },
+      "firstComparisons": 7,
+      "firstMatches": 7,
+      "settledMatches": 33,
+      "views": 33
+    }
+  },
+  "needs": "",
+  "next_test": "Measure browser memory and paint cost on a tablet and check common reversals after inactivity.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Trim the offscreen map canvases after the viewport settles",
+  "updates": [
+    "P07"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G232",
+    "G240"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/draft.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/queries.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/overlap.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/account.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/bounds.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/bounds.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    }
+  ],
+  "finding": "The national database and status measured 2,728,190,012 installed bytes and 1,019,455,272 compressed member bytes. UX21 with the existing base and search records used 411,842,880 and 408,212,036 bytes. With the base already present Texas required 173,018,820 and 169,363,585. All 44,644 geometry pages reopened exactly and 256 boxes matched 620,325 ordered SQLite hits.",
+  "id": "G241",
+  "limits": "The totals exclude package framing and dependency markers. They include G240 and omit unrelated layers. No Texas detail identifiers recurred in Rhode Island, Delaware or New York. A tile outside Texas contained 30 vertices of a Texas waterway. State-border filters risk excluding real source records.",
+  "metrics": {
+    "detail": {
+      "all_page_bindings_passed": true,
+      "inflated_gx03_payload_bytes": 261516593,
+      "key": "tx",
+      "node": "v24.22.1",
+      "pages": 44644,
+      "restored": {
+        "gx03": {
+          "sha256": "4bc7344fbc80ecfe31f142c3d66295fa14317654ef649066446d8987606ffeaa",
+          "size": 194653547
+        },
+        "ix03": {
+          "sha256": "9c5aedb4bda9ce3382c2e278aaef9cc75cccbe4be96460337095bb77b03d13f8",
+          "size": 87324278
+        }
+      },
+      "rows": 5714423,
+      "ux21": {
+        "sha256": "071690a42659671ba1f43d6ee40049b530c014cf20c3c679c49e54268b5b7916",
+        "size": 165293704
+      },
+      "zlib": "1.3.2.1-motley-285e94b"
+    },
+    "national": {
+      "control_zip": {
+        "bytes": 169363995,
+        "overhead": 410,
+        "sha256": "d4a0dcb7fa8ac4fbaaaba6f6d472878e4704e2cdc259daa32528c5c66fa1419e"
+      },
+      "first": {
+        "bytes": 411842880,
+        "download": 408212036
+      },
+      "marginal": {
+        "bytes": 173018820,
+        "download": 169363585
+      },
+      "original": {
+        "bytes": 2728190012,
+        "download": 1019455272
+      },
+      "r21_base": {
+        "bytes": 238824060,
+        "download": 238848451
+      },
+      "saved_first": {
+        "bytes": 2316347132,
+        "download": 611243236
+      },
+      "saved_marginal": {
+        "bytes": 2555171192,
+        "download": 850091687
+      },
+      "source_replay_sha256": "e7755d2836d569c6b7b02529227d53dddaf31cf5d457fc108a7cf86a21ea517f",
+      "tx": {
+        "derived/geo/national-find.sqlite": {
+          "bytes": 7725056,
+          "download": 4083080,
+          "sha256": "405eb4c4a944987c860225075796124debe03594151838912301ab68de23ba40"
+        },
+        "derived/geo/national-status.json": {
+          "bytes": 60,
+          "download": 52,
+          "sha256": "b06f8debd84a99b83aaf98120e7c8911953a21f21ba61fc2a9ba40514a49cfea"
+        },
+        "rg/national.ux21": {
+          "bytes": 165293704,
+          "download": 165280453,
+          "sha256": "071690a42659671ba1f43d6ee40049b530c014cf20c3c679c49e54268b5b7916"
+        }
+      }
+    },
+    "out_of_state_example": {
+      "base": 0,
+      "center": [
+        32.783,
+        -106.56
+      ],
+      "detail": [
+        {
+          "layer": "road",
+          "minz": 13,
+          "vertices_inside_unpadded_tile": 0
+        },
+        {
+          "layer": "waterway",
+          "minz": 13,
+          "vertices_inside_unpadded_tile": 30
+        }
+      ]
+    },
+    "queries": {
+      "base": 510253,
+      "detail": 110072,
+      "geometryBytes": 100834640,
+      "nonempty": 245,
+      "queries": 256
+    },
+    "shared_high_detail_ids": {
+      "de": 0,
+      "ny": 0,
+      "ri": 0
+    }
+  },
+  "needs": "",
+  "next_test": "Measure end-to-end startup and panning on the selected complete state package. Check overlaps with an adjacent region.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Combine Texas UX21 geometry with the existing base and search records",
+  "updates": [
+    "G208",
+    "G220"
+  ]
+}

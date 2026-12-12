@@ -1,0 +1,397 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/610.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/independent.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/standalone.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/variants.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/after-read-filter.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/chat-extra.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/read-filter.patch"
+    }
+  ],
+  "finding": "With Q10 and Q12 in place the longer-book median fell from 57.17 to 26.14 ms. On short repeated pages it still took 19.52 ms for 30 results against 11.52 ms for one stock result. Responses and ranks matched the corrected reference in 67 original and 52 additional cases per snapshot.",
+  "id": "Q17",
+  "limits": "Experimental variants loaded in memory. Desktop Find only. Five timings per synthetic query on main. The second pass may still visit every remaining match. Catalogue reuse here keeps a reference and has the update limitation in Q16.",
+  "metrics": {
+    "comparisons": {
+      "610": {
+        "base": {
+          "cases": 67,
+          "reference_rank_sha256": "ba37d33dfac48a57cefb9994202dfeae2cd024482114d7efdedc61394e9237dd",
+          "reference_responses_sha256": "87768d2f56901d320afa6b5ab2ce203bd41b9b475cf559b5da5f8e835158d026",
+          "report": {
+            "cursor": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 67
+            },
+            "late": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 67
+            },
+            "snapshot": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 67
+            }
+          }
+        },
+        "holdout": {
+          "cases": 52,
+          "reference_rank_sha256": "deb3b82a325b2c8e132979a26c962bcd664e2ca28b03a1041e1e2f6943a8ede7",
+          "reference_responses_sha256": "a23af7b3cbdff15f9f911e7a6b8dc32ba58e9d72797897e0b35426b856178e69",
+          "report": {
+            "cursor": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 52
+            },
+            "late": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 52
+            },
+            "snapshot": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 52
+            }
+          }
+        },
+        "unit": {
+          "cursor": 9,
+          "late": 9,
+          "reference": 9,
+          "snapshot": 9,
+          "stock": 6
+        }
+      },
+      "stock": {
+        "base": {
+          "cases": 67,
+          "reference_rank_sha256": "ba37d33dfac48a57cefb9994202dfeae2cd024482114d7efdedc61394e9237dd",
+          "reference_responses_sha256": "87768d2f56901d320afa6b5ab2ce203bd41b9b475cf559b5da5f8e835158d026",
+          "report": {
+            "cursor": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 67
+            },
+            "late": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 67
+            },
+            "snapshot": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 67
+            }
+          }
+        },
+        "holdout": {
+          "cases": 52,
+          "reference_rank_sha256": "deb3b82a325b2c8e132979a26c962bcd664e2ca28b03a1041e1e2f6943a8ede7",
+          "reference_responses_sha256": "a23af7b3cbdff15f9f911e7a6b8dc32ba58e9d72797897e0b35426b856178e69",
+          "report": {
+            "cursor": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 52
+            },
+            "late": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 52
+            },
+            "snapshot": {
+              "different": [],
+              "rank_mismatches": [],
+              "same": 52
+            }
+          }
+        },
+        "unit": {
+          "cursor": 9,
+          "late": 9,
+          "reference": 9,
+          "snapshot": 9,
+          "stock": 6
+        }
+      }
+    },
+    "timing": {
+      "all/copperplate": {
+        "cursor": {
+          "median_ms": 18.2422,
+          "python_peak_bytes": 624499,
+          "results": 30
+        },
+        "late": {
+          "median_ms": 18.2878,
+          "python_peak_bytes": 582149,
+          "results": 30
+        },
+        "reference": {
+          "median_ms": 73.6357,
+          "python_peak_bytes": 780502,
+          "results": 30
+        },
+        "snapshot": {
+          "median_ms": 26.9572,
+          "python_peak_bytes": 780398,
+          "results": 30
+        },
+        "stock": {
+          "median_ms": 62.9705,
+          "python_peak_bytes": 746401,
+          "results": 30
+        }
+      },
+      "read/amber": {
+        "cursor": {
+          "median_ms": 26.0877,
+          "python_peak_bytes": 273062,
+          "results": 30
+        },
+        "late": {
+          "median_ms": 26.1414,
+          "python_peak_bytes": 234732,
+          "results": 30
+        },
+        "reference": {
+          "median_ms": 57.1719,
+          "python_peak_bytes": 437045,
+          "results": 30
+        },
+        "snapshot": {
+          "median_ms": 56.7794,
+          "python_peak_bytes": 437045,
+          "results": 30
+        },
+        "stock": {
+          "median_ms": 41.7699,
+          "python_peak_bytes": 369159,
+          "results": 1
+        }
+      },
+      "read/copperplate": {
+        "cursor": {
+          "median_ms": 8.3126,
+          "python_peak_bytes": 139769,
+          "results": 30
+        },
+        "late": {
+          "median_ms": 10.6506,
+          "python_peak_bytes": 183635,
+          "results": 30
+        },
+        "reference": {
+          "median_ms": 18.3887,
+          "python_peak_bytes": 407792,
+          "results": 30
+        },
+        "snapshot": {
+          "median_ms": 17.094,
+          "python_peak_bytes": 407792,
+          "results": 30
+        },
+        "stock": {
+          "median_ms": 50.803,
+          "python_peak_bytes": 361658,
+          "results": 0
+        }
+      },
+      "read/lavender": {
+        "cursor": {
+          "median_ms": 24.3382,
+          "python_peak_bytes": 241170,
+          "results": 30
+        },
+        "late": {
+          "median_ms": 19.5235,
+          "python_peak_bytes": 202784,
+          "results": 30
+        },
+        "reference": {
+          "median_ms": 21.3089,
+          "python_peak_bytes": 221548,
+          "results": 30
+        },
+        "snapshot": {
+          "median_ms": 22.3322,
+          "python_peak_bytes": 221548,
+          "results": 30
+        },
+        "stock": {
+          "median_ms": 11.5185,
+          "python_peak_bytes": 174301,
+          "results": 1
+        }
+      },
+      "read/marigold calendar": {
+        "cursor": {
+          "median_ms": 2.036,
+          "python_peak_bytes": 12713,
+          "results": 1
+        },
+        "late": {
+          "median_ms": 2.1938,
+          "python_peak_bytes": 13595,
+          "results": 1
+        },
+        "reference": {
+          "median_ms": 2.2367,
+          "python_peak_bytes": 12336,
+          "results": 1
+        },
+        "snapshot": {
+          "median_ms": 2.1987,
+          "python_peak_bytes": 12336,
+          "results": 1
+        },
+        "stock": {
+          "median_ms": 2.1334,
+          "python_peak_bytes": 10006,
+          "results": 0
+        }
+      },
+      "read/singular": {
+        "cursor": {
+          "median_ms": 17.8429,
+          "python_peak_bytes": 198933,
+          "results": 1
+        },
+        "late": {
+          "median_ms": 13.4042,
+          "python_peak_bytes": 155652,
+          "results": 1
+        },
+        "reference": {
+          "median_ms": 13.45,
+          "python_peak_bytes": 172849,
+          "results": 1
+        },
+        "snapshot": {
+          "median_ms": 11.5482,
+          "python_peak_bytes": 172849,
+          "results": 1
+        },
+        "stock": {
+          "median_ms": 8.6289,
+          "python_peak_bytes": 169389,
+          "results": 1
+        }
+      },
+      "read/violet": {
+        "cursor": {
+          "median_ms": 17.6728,
+          "python_peak_bytes": 600085,
+          "results": 30
+        },
+        "late": {
+          "median_ms": 18.5407,
+          "python_peak_bytes": 557735,
+          "results": 30
+        },
+        "reference": {
+          "median_ms": 17.8636,
+          "python_peak_bytes": 534752,
+          "results": 30
+        },
+        "snapshot": {
+          "median_ms": 18.1169,
+          "python_peak_bytes": 534752,
+          "results": 30
+        },
+        "stock": {
+          "median_ms": 18.2476,
+          "python_peak_bytes": 500480,
+          "results": 30
+        }
+      },
+      "read/éclair": {
+        "cursor": {
+          "median_ms": 1.8016,
+          "python_peak_bytes": 9490,
+          "results": 1
+        },
+        "late": {
+          "median_ms": 1.9969,
+          "python_peak_bytes": 10052,
+          "results": 1
+        },
+        "reference": {
+          "median_ms": 2.2317,
+          "python_peak_bytes": 7851,
+          "results": 1
+        },
+        "snapshot": {
+          "median_ms": 1.8422,
+          "python_peak_bytes": 7851,
+          "results": 1
+        },
+        "stock": {
+          "median_ms": 1.6355,
+          "python_peak_bytes": 7367,
+          "results": 1
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Retest with Q15, a changing library and constrained storage. Measure the effect of keeping the read transaction open.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Generate highlighted excerpts only after choosing the winning documents",
+  "updates": [
+    "Q01",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q14"
+  ]
+}

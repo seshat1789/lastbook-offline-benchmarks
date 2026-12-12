@@ -1,0 +1,135 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "Q06",
+    "Q07"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/wide.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/wide.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/compare.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/build.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/check.py"
+    }
+  ],
+  "finding": "A prefix matching 580,505 rows kept the same top 200. Omitting token counts took 941–991 ms against 684–712 ms for the packed index with counts and 657–671 ms for the original.",
+  "id": "Q08",
+  "limits": "Two timings per layout for a deliberately broad prefix on a shared Windows host. Normal workloads may have a different mix.",
+  "metrics": {
+    "batches": {
+      "broader": {
+        "packed": {
+          "median_batch_ms": 126.5976,
+          "summed_cpu_ms": 718.75
+        },
+        "slim": {
+          "median_batch_ms": 118.1936,
+          "summed_cpu_ms": 687.5
+        },
+        "source": {
+          "median_batch_ms": 150.4814,
+          "summed_cpu_ms": 828.125
+        }
+      },
+      "cities": {
+        "packed": {
+          "median_batch_ms": 22.3715,
+          "summed_cpu_ms": 109.375
+        },
+        "slim": {
+          "median_batch_ms": 15.9917,
+          "summed_cpu_ms": 93.75
+        },
+        "source": {
+          "median_batch_ms": 23.2553,
+          "summed_cpu_ms": 156.25
+        }
+      },
+      "common": {
+        "packed": {
+          "median_batch_ms": 52.7777,
+          "summed_cpu_ms": 328.125
+        },
+        "slim": {
+          "median_batch_ms": 44.1844,
+          "summed_cpu_ms": 250.0
+        },
+        "source": {
+          "median_batch_ms": 62.5654,
+          "summed_cpu_ms": 359.375
+        }
+      }
+    },
+    "wide": {
+      "equal_top_rows": 200,
+      "packed": {
+        "cpu_ms": [
+          625.0,
+          656.25
+        ],
+        "matches": 580505,
+        "wall_ms": [
+          711.6522,
+          684.421
+        ]
+      },
+      "sha256": {
+        "packed": "c4464a61ddc877259d5fc62da0a9745d88ea59b4de31332eb55048bd3e7695c8",
+        "slim": "506a5f8c2347a9cb874fb2e0b2be65222d0ab178edd673d0c76b951bd2415351",
+        "source": "1c0598e170b9e304bfc93eb8af84ce0305e5ade3e47b92e009b409b34a52c8a5"
+      },
+      "slim": {
+        "cpu_ms": [
+          843.75,
+          859.375
+        ],
+        "matches": 580505,
+        "wall_ms": [
+          941.4392,
+          991.4554
+        ]
+      },
+      "source": {
+        "cpu_ms": [
+          625.0,
+          578.125
+        ],
+        "matches": 580505,
+        "wall_ms": [
+          656.6649,
+          671.1554
+        ]
+      },
+      "sqlite": "3.53.1",
+      "term": "De"
+    }
+  },
+  "needs": "",
+  "next_test": "Test page caching and input throttling on a lower-end client before removing stored token counts.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Stress broad German place searches",
+  "updates": []
+}

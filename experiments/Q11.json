@@ -1,0 +1,63 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "Q10"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/610.json"
+    }
+  ],
+  "finding": "A single book with many matching pages still filled the 600-page window. The original, the filter candidate and the reference each returned one book despite a second matching document.",
+  "id": "Q11",
+  "limits": "Separate limitation in page-level ranking. The conditional transcript fix can add a catalog pass and another query. Its effect on latency is unmeasured.",
+  "metrics": {
+    "610": {
+      "patched": {
+        "count": 1,
+        "id_filters": 0,
+        "mode": "all words"
+      },
+      "stock": {
+        "count": 1,
+        "id_filters": 0,
+        "mode": "all words"
+      }
+    },
+    "stock": {
+      "patched": {
+        "count": 1,
+        "id_filters": 0,
+        "mode": "all words"
+      },
+      "stock": {
+        "count": 1,
+        "id_filters": 0,
+        "mode": "all words"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Try a document-aware candidate limit and compare relevance and response time with broad reading searches.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Check whether one long book fills the candidate list",
+  "updates": []
+}

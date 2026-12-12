@@ -1,0 +1,95 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/apporigin/map.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/apporigin/topics.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/build.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/pixels.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/pixels.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/summary.json"
+    }
+  ],
+  "finding": "Caching bounds per outline let the map skip distant features while preserving whole polygons and drawing order. All 58 paired Chromium draws matched across 66,304,548 pixels and retained the final fill color. At zoom 16 the Los Angeles fixture projected 754 of 41,623 vertices and Berlin projected 683. Tests included holes, enclosing shapes, the dateline and strokes just outside the canvas.",
+  "id": "P37",
+  "limits": "These are work counts. The first draw still scans all source coordinates. Four doubles per feature cost 20,480 bytes before object overhead. The optimization assumes immutable features and the current projection, stroke widths and guard margin.",
+  "metrics": {
+    "checked": 58,
+    "features": [
+      177,
+      463
+    ],
+    "patches": {
+      "610": "63745287a5bbfbbf04244e120c0b536293cbb8712b481e789b82568fe3f7512d",
+      "main": "c917d57a684a0d176d6c5ff2a0a364b503fd50092177c84925971c50b947693f"
+    },
+    "pixels": 66304548,
+    "projections": [
+      1623387,
+      180249
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat the pixel comparison if wrapping, strokes, effects or outline data mutation change. Check startup timing separately.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Skip offscreen map outlines before projecting every vertex",
+  "updates": [
+    "P20",
+    "P26",
+    "P27"
+  ]
+}

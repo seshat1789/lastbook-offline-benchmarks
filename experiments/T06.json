@@ -1,0 +1,68 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/final-sizes.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/final-results.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/matched-results.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/desktop-carrier.patch"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/bench.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/README.md"
+    }
+  ],
+  "finding": "Germany reached 31.72 MB with 41,746,432 exact heights. Mean response fell from 196,947 bytes with LBT1 to 48,989. Stock and LBT2 had similar speed on the same rowid layout.",
+  "id": "T06",
+  "limits": "German input only. Sharp modeled the browser decoder. The stock and carrier median including conversion was 2.391 vs 2.327 ms on matched layouts.",
+  "metrics": {
+    "bytes": [
+      49225728,
+      31715328
+    ],
+    "first_by_reader": {
+      "lbt1": {
+        "mean_bytes": 196947,
+        "median_ms": 3.9931,
+        "p95_ms": 4.7726
+      },
+      "lbt2": {
+        "mean_bytes": 48988.5,
+        "median_ms": 2.3272,
+        "p95_ms": 3.0587
+      },
+      "stock": {
+        "mean_bytes": 75551.2,
+        "median_ms": 2.3914,
+        "p95_ms": 3.1193
+      }
+    },
+    "heights": 41746432
+  },
+  "needs": "Version-aware reader and server. This trial includes the rowid layout.",
+  "next_test": "Check device rendering, mixed legacy tiles and browser color handling.",
+  "replaces": [
+    "T03"
+  ],
+  "round": "C",
+  "superseded_by": [],
+  "title": "LBT2 terrain"
+}

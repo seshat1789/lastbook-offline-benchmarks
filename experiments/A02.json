@@ -1,0 +1,68 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [
+    "A01"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/desktop-address-pages.patch"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/patch-search.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/patch-tests.txt"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/compare_search.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/check_patch.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/test_pages.py"
+    }
+  ],
+  "finding": "All 2,064 comparisons matched. Median lookup fell 1.720 → 1.357 ms and p95 fell 17.548 → 5.806 ms. Plain and prefix lookups slowed.",
+  "id": "A02",
+  "limits": "The patched reader was exercised twice on 1,032 cases. Ties at the 500-row cap can depend on SQLite query plans.",
+  "metrics": {
+    "expected_failures": 11,
+    "median_ms": [
+      1.72,
+      1.357
+    ],
+    "mismatches": 0,
+    "new_tests": 5,
+    "ordered_comparisons": 2064,
+    "p95_ms": [
+      17.548,
+      5.806
+    ],
+    "plain_median_ms": [
+      1.247,
+      1.444
+    ],
+    "prefix_median_ms": [
+      1.47,
+      1.766
+    ],
+    "queries": 1032,
+    "upstream_tests": 56
+  },
+  "needs": "",
+  "next_test": "Check broad prefixes, place qualifiers and tie order across multiple indexes.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Address search parity"
+}

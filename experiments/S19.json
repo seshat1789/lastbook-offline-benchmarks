@@ -1,0 +1,127 @@
+{
+  "area": "Installation",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/results.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/defer-carry.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/native.py"
+    }
+  ],
+  "finding": "A Python filesystem model lost five of six personal markers after the first rename failed and the user retried. Interruption during carry lost one marker. The proposed order kept all six in every modeled case.",
+  "id": "S19",
+  "limits": "Source review and generated files only. The Swift changes have no native build or device run. The proposal does not restore items stranded by older builds.",
+  "metrics": {
+    "proposed": {
+      "arrived": {
+        "active": "new",
+        "in_active": 6,
+        "in_stage": 0,
+        "missing_after_retry": []
+      },
+      "beforeOut": {
+        "active": "old",
+        "in_active": 6,
+        "in_stage": 0,
+        "missing_after_retry": []
+      },
+      "between": {
+        "active": "old",
+        "in_active": 6,
+        "in_stage": 0,
+        "missing_after_retry": []
+      },
+      "failIn": {
+        "active": "old",
+        "in_active": 6,
+        "in_stage": 0,
+        "missing_after_retry": []
+      },
+      "midCarry": {
+        "active": "new",
+        "in_active": 6,
+        "in_stage": 0,
+        "missing_after_retry": []
+      },
+      "success": {
+        "active": "new",
+        "in_active": 6,
+        "in_stage": 0,
+        "missing_after_retry": []
+      }
+    },
+    "stock": {
+      "arrived": {
+        "active": "new",
+        "in_active": 6,
+        "in_stage": 0,
+        "missing_after_retry": []
+      },
+      "beforeOut": {
+        "active": "old",
+        "in_active": 1,
+        "in_stage": 6,
+        "missing_after_retry": [
+          "models/sample.gguf",
+          "derived/geo/addresses/RI.sqlite",
+          "derived/geo/addresses/RI.json",
+          "derived/video-compat/h264-v1/manifest.json",
+          "derived/video-compat/h264-v1/clip.mp4"
+        ]
+      },
+      "between": {
+        "active": "old",
+        "in_active": 6,
+        "in_stage": 1,
+        "missing_after_retry": []
+      },
+      "failIn": {
+        "active": "old",
+        "in_active": 6,
+        "in_stage": 1,
+        "missing_after_retry": []
+      },
+      "midCarry": {
+        "active": "old",
+        "in_active": 5,
+        "in_stage": 1,
+        "missing_after_retry": [
+          "models/sample.gguf"
+        ]
+      },
+      "success": {
+        "active": "new",
+        "in_active": 6,
+        "in_stage": 0,
+        "missing_after_retry": []
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Run the supplied native failure cases on macOS, then exercise suspension and rollback on iPad.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Delay carrying personal downloads during an iPad library switch",
+  "updates": [
+    "S15"
+  ]
+}

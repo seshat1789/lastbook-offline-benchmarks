@@ -1,0 +1,156 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/checks.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/merge.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/ny-build.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/ny-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/package.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/ug11.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/dependencies.json"
+    }
+  ],
+  "finding": "New York detail shrank from 148,504,790 to 129,815,423 bytes. An independent reader reconstructed the original index and geometry hashes across 33,776 pages and 4,323,308 rows. The Rhode Island, Delaware and national layers were unchanged.",
+  "id": "G89",
+  "limits": "Geometry and its spatial index only. Low-zoom features through level 8 share the base. Training used 512 pages of this layer. No New York address, water or other layer costs are included.",
+  "metrics": {
+    "build": {
+      "all_pages_match_before_write": true,
+      "elapsed_s": 35.634,
+      "fixed_bytes": 1664146,
+      "format": "UG11",
+      "geometry": 97866342,
+      "index_bytes": 30284935,
+      "key": "ny",
+      "larger_bytes": 0,
+      "larger_pages": 0,
+      "max_geometry": 19346,
+      "max_index": 2231,
+      "maxz": 16,
+      "minz": 10,
+      "model_bytes": 106496,
+      "model_sha256": "abc293316a20fbce665aaab9d2b5aa60f45ea8aa528df9e4b06566266ec34e40",
+      "node": "v24.22.1",
+      "output": {
+        "sha256": "bed1f454f0d6a6040b34af0f85b14e1bbfb9fe9bc5794630b2844c102b357a7c",
+        "size": 129815423
+      },
+      "pages": 33776,
+      "prior_geometry": 114452330,
+      "rows": 4323308,
+      "saved_bytes": 18689367,
+      "source": {
+        "sha256": "eaad7eebf5488ac49c7deddd2d6c2af0f99a1e741f18ceb6abaaa2659a391882",
+        "size": 148504790
+      },
+      "training_pages": 512,
+      "tree": {
+        "compressed": 1339897,
+        "negative_west": 139463,
+        "original": 3347112,
+        "positive_east": 0,
+        "rows": 139463
+      }
+    },
+    "extension": {
+      "base": {
+        "sha256": "f28f5ad5813126a190965b9d95a1de0516b5824109f579e554534b6bf8bc000b",
+        "size": 251606047
+      },
+      "cutoff": 8,
+      "file": {
+        "sha256": "bed1f454f0d6a6040b34af0f85b14e1bbfb9fe9bc5794630b2844c102b357a7c",
+        "size": 129815423
+      },
+      "format": "UG11",
+      "rows": 4323308,
+      "source": {
+        "sha256": "eaad7eebf5488ac49c7deddd2d6c2af0f99a1e741f18ceb6abaaa2659a391882",
+        "size": 148504790
+      }
+    },
+    "readback": {
+      "all_page_bindings_passed": true,
+      "elapsed_s": 19.972,
+      "inflated_gx03_payload_bytes": 195321874,
+      "key": "ny",
+      "node": "v24.22.1",
+      "pages": 33776,
+      "restored": {
+        "gx03": {
+          "sha256": "19a8cbbf893546582f3eb5581c61820a59b87e70f7200aa3f9bdc264ac7d745a",
+          "size": 147100899
+        },
+        "ix03": {
+          "sha256": "15626c44ad154cd3c2aec07cf7a6362c1859676e58eb1fe2cd5a71a8993357b9",
+          "size": 65445924
+        }
+      },
+      "rows": 4323308,
+      "ug11": {
+        "sha256": "bed1f454f0d6a6040b34af0f85b14e1bbfb9fe9bc5794630b2844c102b357a7c",
+        "size": 129815423
+      },
+      "zlib": "1.3.2.1-motley-285e94b"
+    }
+  },
+  "needs": "",
+  "next_test": "Build the full New York extension with independently checked water, terrain and address dependencies.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Reuse the UG11 base for New York and restore every detail page",
+  "updates": [
+    "G36",
+    "G68",
+    "G86"
+  ]
+}

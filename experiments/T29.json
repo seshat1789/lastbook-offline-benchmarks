@@ -1,0 +1,215 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T27",
+    "T31"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/build.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/cycle.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/cycle.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/lbt2-build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/lbt2-reads.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/reads.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/report.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/results.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/t21-build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/t21-reads.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/t22p-build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/t22p-reads.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/t27-build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/t27-reads.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/tilepack.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/transport.json"
+    }
+  ],
+  "finding": "Keeping all 2,387 T21 payloads intact, the compact tile directory reduced installed storage from 87,333,888 to 86,536,431 bytes. Matched DEFLATE ZIPs fell by 455,170 bytes. Storing the new members uncompressed saved a further 15,526 ZIP bytes. With LBT2 the directory saved 1,714,806 installed bytes, but DEFLATE still gave the smaller transfer.",
+  "id": "T29",
+  "limits": "All three layers used the same shared base and existing heights. The four codec options overlap. The original LBT2 payload totaled 100,671,087 bytes. The earlier README overstated it by 126,511 bytes. Its installed and ZIP totals stand. ZIP figures include the three container headers and archive directories. The compact directory requires a dedicated reader and a compatible package manifest.",
+  "metrics": {
+    "lbt2": {
+      "payload": 100671087,
+      "rows": 2387,
+      "sizes": {
+        "control": {
+          "deflate": 100747810,
+          "installed": 102416384,
+          "overhead": 1745297,
+          "stored": 102416792
+        },
+        "saved": {
+          "deflate": 221143,
+          "installed": 1714806,
+          "overhead": 1714806,
+          "stored": 1714818
+        },
+        "trial": {
+          "deflate": 100526667,
+          "installed": 100701578,
+          "overhead": 30491,
+          "stored": 100701974
+        }
+      }
+    },
+    "t21": {
+      "payload": 86505436,
+      "rows": 2387,
+      "sizes": {
+        "control": {
+          "deflate": 87007517,
+          "installed": 87333888,
+          "overhead": 828452,
+          "stored": 87334290
+        },
+        "saved": {
+          "deflate": 455170,
+          "installed": 797457,
+          "overhead": 797457,
+          "stored": 797469
+        },
+        "trial": {
+          "deflate": 86552347,
+          "installed": 86536431,
+          "overhead": 30995,
+          "stored": 86536821
+        }
+      }
+    },
+    "t22p": {
+      "payload": 70193494,
+      "rows": 2387,
+      "sizes": {
+        "control": {
+          "deflate": 70621490,
+          "installed": 70962176,
+          "overhead": 768682,
+          "stored": 70962584
+        },
+        "saved": {
+          "deflate": 387997,
+          "installed": 737699,
+          "overhead": 737699,
+          "stored": 737711
+        },
+        "trial": {
+          "deflate": 70233493,
+          "installed": 70224477,
+          "overhead": 30983,
+          "stored": 70224873
+        }
+      }
+    },
+    "t27": {
+      "payload": 84872433,
+      "rows": 2387,
+      "sizes": {
+        "control": {
+          "deflate": 85368381,
+          "installed": 85705728,
+          "overhead": 833295,
+          "stored": 85706130
+        },
+        "saved": {
+          "deflate": 449284,
+          "installed": 802300,
+          "overhead": 802300,
+          "stored": 802312
+        },
+        "trial": {
+          "deflate": 84919097,
+          "installed": 84903428,
+          "overhead": 30995,
+          "stored": 84903818
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the directory check with larger regions and verify single-tile reads, whole-layer checks and handling of missing keys.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Separate terrain container overhead from the cost of the height codec",
+  "updates": [
+    "T21",
+    "G220"
+  ]
+}

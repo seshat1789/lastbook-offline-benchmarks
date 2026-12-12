@@ -1,0 +1,72 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/device.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/device.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/device-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/device-610.patch"
+    }
+  ],
+  "finding": "A removed drive could make the parent walk repeat the same root. An unreadable root could also be recommended as a different disk. The candidate stopped at the root and required a confirmed alternative. The independent disk-selection suite went from one to four passing tests on both sources.",
+  "id": "S28",
+  "limits": "Simulated Windows drive paths with an eight-probe guard. The two patch variants target main and #610 separately. This fix is independent of the pending upgrade behavior in S27.",
+  "metrics": {
+    "610": {
+      "candidate": {
+        "test_destination_disappeared": "ok",
+        "test_detect_live_parents": "ok",
+        "test_skip_missing_drive": "ok",
+        "test_skip_unreadable_drive": "ok"
+      },
+      "original": {
+        "test_destination_disappeared": "FAIL",
+        "test_detect_live_parents": "ok",
+        "test_skip_missing_drive": "FAIL",
+        "test_skip_unreadable_drive": "FAIL"
+      }
+    },
+    "main": {
+      "candidate": {
+        "test_destination_disappeared": "ok",
+        "test_detect_live_parents": "ok",
+        "test_skip_missing_drive": "ok",
+        "test_skip_unreadable_drive": "ok"
+      },
+      "original": {
+        "test_destination_disappeared": "FAIL",
+        "test_detect_live_parents": "ok",
+        "test_skip_missing_drive": "FAIL",
+        "test_skip_unreadable_drive": "FAIL"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check a disconnected network root, read-only media and multiple mount points for the same device.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Stop probing a missing drive root when Setup looks for another disk",
+  "updates": [
+    "S12",
+    "S21"
+  ]
+}

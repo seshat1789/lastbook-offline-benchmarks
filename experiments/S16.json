@@ -1,0 +1,358 @@
+{
+  "area": "Installation",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/base-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/base-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/live-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/repair-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/repair-stock.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/results.json"
+    }
+  ],
+  "finding": "With one byte less than the payload budget plus reserve, repair began copying 135,263 map bytes on stock and 168,089 on #610. The revised checks stopped before copying and completed after retry.",
+  "id": "S16",
+  "limits": "Generated libraries and simulated free space. A failed check also let retry skip the space check. The candidate tested it again. Metadata and allocation overhead remain outside the payload estimate.",
+  "metrics": {
+    "pr610": {
+      "baseline": {
+        "both": {
+          "copied": 163993,
+          "copied_at_first_budget": 163993,
+          "first_free_above_margin": 242402,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "done"
+          ]
+        },
+        "map_only": {
+          "copied": 0,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 135262,
+          "local_payload_budget": 135263,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "done"
+          ]
+        },
+        "repair": {
+          "copied": 168089,
+          "copied_at_first_budget": 168089,
+          "first_free_above_margin": 242402,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "done"
+          ]
+        },
+        "restart": {
+          "copied": 168089,
+          "copied_at_first_budget": 168089,
+          "first_free_above_margin": 74313,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "retry": {
+          "copied": 168089,
+          "copied_at_first_budget": 168089,
+          "first_free_above_margin": 74313,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "write_full": {
+          "copied": 168089,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 242403,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        }
+      },
+      "candidate": {
+        "both": {
+          "copied": 32826,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 242402,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "map_only": {
+          "copied": 0,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 135262,
+          "local_payload_budget": 135263,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "repair": {
+          "copied": 168089,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 242402,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "restart": {
+          "copied": 168089,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 74313,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 2,
+          "worker": [
+            "no_space",
+            "no_space",
+            "done"
+          ]
+        },
+        "retry": {
+          "copied": 168089,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 74313,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "no_space",
+            "done"
+          ]
+        },
+        "write_full": {
+          "copied": 168089,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 242403,
+          "local_payload_budget": 242403,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        }
+      }
+    },
+    "stock": {
+      "baseline": {
+        "both": {
+          "copied": 0,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 209576,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "done"
+          ]
+        },
+        "map_only": {
+          "copied": 0,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 135262,
+          "local_payload_budget": 135263,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "done"
+          ]
+        },
+        "repair": {
+          "copied": 135263,
+          "copied_at_first_budget": 135263,
+          "first_free_above_margin": 209576,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "done"
+          ]
+        },
+        "restart": {
+          "copied": 135263,
+          "copied_at_first_budget": 135263,
+          "first_free_above_margin": 74313,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "retry": {
+          "copied": 135263,
+          "copied_at_first_budget": 135263,
+          "first_free_above_margin": 74313,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "write_full": {
+          "copied": 135263,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 209577,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        }
+      },
+      "candidate": {
+        "both": {
+          "copied": 0,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 209576,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "map_only": {
+          "copied": 0,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 135262,
+          "local_payload_budget": 135263,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "repair": {
+          "copied": 135263,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 209576,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        },
+        "restart": {
+          "copied": 135263,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 74313,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 2,
+          "worker": [
+            "no_space",
+            "no_space",
+            "done"
+          ]
+        },
+        "retry": {
+          "copied": 135263,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 74313,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "no_space",
+            "done"
+          ]
+        },
+        "write_full": {
+          "copied": 135263,
+          "copied_at_first_budget": 0,
+          "first_free_above_margin": 209577,
+          "local_payload_budget": 209577,
+          "pack": 74314,
+          "scans": 1,
+          "worker": [
+            "no_space",
+            "done"
+          ]
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a full removable volume during a combined map and library repair.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Budget space for map data during repair",
+  "updates": [
+    "S13",
+    "S14"
+  ]
+}

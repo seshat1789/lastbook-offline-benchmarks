@@ -1,0 +1,657 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/610.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/read-filter.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/stock.json"
+    }
+  ],
+  "finding": "With 610 stronger transcript titles, To read returned no results despite 42 matching documents. The candidate returned 30. Eight transcript hits could also suppress a broader retry. All 102 checks per revision matched the reference, with 79 unchanged.",
+  "id": "Q10",
+  "limits": "Generated catalog and real desktop Find code on both revisions. The seven-test regression failed before the patch and passed afterward. Filtering can add work for broad queries.",
+  "metrics": {
+    "610": {
+      "api_pairs": 72,
+      "direct_pairs": 30,
+      "expected_red": {
+        "exit": 1,
+        "tests": 7
+      },
+      "fixture": {
+        "catalog_records": 1274,
+        "fts_rows": 1364
+      },
+      "matched_oracle": 102,
+      "patched_tests": {
+        "exit": 0,
+        "tests": 7
+      },
+      "read": {
+        "read/- _": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": null
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": null
+          }
+        },
+        "read/almanac": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/almanac autumn": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          }
+        },
+        "read/basil": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/café": {
+          "patched": {
+            "count": 2,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 2,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/ginger": {
+          "patched": {
+            "count": 1,
+            "id_filters": 1,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/iris": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/lavender": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/lemon grove": {
+          "patched": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/lilac": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/maple": {
+          "patched": {
+            "count": 30,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 30,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/marble": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/meadow": {
+          "patched": {
+            "count": 30,
+            "id_filters": 1,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/meadow cinnamon": {
+          "patched": {
+            "count": 30,
+            "id_filters": 1,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/missing": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/orchard": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/orchard calendar": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/orchard missing": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          }
+        },
+        "read/petal": {
+          "patched": {
+            "count": 30,
+            "id_filters": 1,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/quilt": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/rose": {
+          "patched": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/rose blossom": {
+          "patched": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 7,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/tulip": {
+          "patched": {
+            "count": 30,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 30,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/willow notebook": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        }
+      },
+      "unchanged": 79
+    },
+    "stock": {
+      "api_pairs": 72,
+      "direct_pairs": 30,
+      "expected_red": {
+        "exit": 1,
+        "tests": 7
+      },
+      "fixture": {
+        "catalog_records": 1274,
+        "fts_rows": 1364
+      },
+      "matched_oracle": 102,
+      "patched_tests": {
+        "exit": 0,
+        "tests": 7
+      },
+      "read": {
+        "read/- _": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": null
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": null
+          }
+        },
+        "read/almanac": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/almanac autumn": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          }
+        },
+        "read/basil": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/café": {
+          "patched": {
+            "count": 2,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 2,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/ginger": {
+          "patched": {
+            "count": 1,
+            "id_filters": 1,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/iris": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/lavender": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/lemon grove": {
+          "patched": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/lilac": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/maple": {
+          "patched": {
+            "count": 30,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 30,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/marble": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/meadow": {
+          "patched": {
+            "count": 30,
+            "id_filters": 1,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/meadow cinnamon": {
+          "patched": {
+            "count": 30,
+            "id_filters": 1,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/missing": {
+          "patched": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/orchard": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/orchard calendar": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/orchard missing": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          }
+        },
+        "read/petal": {
+          "patched": {
+            "count": 30,
+            "id_filters": 1,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/quilt": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/rose": {
+          "patched": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/rose blossom": {
+          "patched": {
+            "count": 8,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 7,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/tulip": {
+          "patched": {
+            "count": 30,
+            "id_filters": 0,
+            "mode": "all words"
+          },
+          "stock": {
+            "count": 30,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        },
+        "read/willow notebook": {
+          "patched": {
+            "count": 1,
+            "id_filters": 0,
+            "mode": "some words"
+          },
+          "stock": {
+            "count": 0,
+            "id_filters": 0,
+            "mode": "all words"
+          }
+        }
+      },
+      "unchanged": 79
+    }
+  },
+  "needs": "",
+  "next_test": "Measure common words, broad prefixes and transcript-heavy searches against a large real catalog on slower storage.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Apply the To read filter before transcript hits hide documents",
+  "updates": []
+}

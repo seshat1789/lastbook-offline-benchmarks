@@ -1,0 +1,1267 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T15"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/check.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/probe.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/levels.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/lbt2.patch"
+    }
+  ],
+  "finding": "Across three real packs and three fixtures the selector handled 187 zoom probes. Checks included 52 present and 163 absent handler lookups. A missing cell at a supported level stayed empty. Existing Rhode Island and Delaware PNG responses remained byte-identical.",
+  "id": "T16",
+  "limits": "Sampled cells, including generated sparse, lidar and empty layers. Fresh server handles per pack. Height interpolation uses the source grid and does not imply survey precision.",
+  "metrics": {
+    "packs": [
+      {
+        "absentRows": 55,
+        "actualRows": 11,
+        "counts": {
+          "10": 506,
+          "7": 2,
+          "8": 20,
+          "9": 109
+        },
+        "levels": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "name": "Germany",
+        "probes": [
+          {
+            "metres": 34.164,
+            "name": "Berlin",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                7,
+                null
+              ],
+              [
+                8,
+                8,
+                33.1
+              ],
+              [
+                9,
+                9,
+                34
+              ],
+              [
+                10,
+                10,
+                34.1
+              ],
+              [
+                11,
+                10,
+                34.1
+              ],
+              [
+                12,
+                10,
+                34.1
+              ],
+              [
+                16,
+                10,
+                34.1
+              ],
+              [
+                19,
+                10,
+                34.1
+              ]
+            ],
+            "top": 10
+          },
+          {
+            "metres": 98.013,
+            "name": "Frankfurt",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                7,
+                96.4
+              ],
+              [
+                8,
+                8,
+                99.1
+              ],
+              [
+                9,
+                9,
+                97.5
+              ],
+              [
+                10,
+                10,
+                98.2
+              ],
+              [
+                11,
+                10,
+                98.2
+              ],
+              [
+                12,
+                10,
+                98.2
+              ],
+              [
+                16,
+                10,
+                98.2
+              ],
+              [
+                19,
+                10,
+                98.2
+              ]
+            ],
+            "top": 10
+          },
+          {
+            "metres": 2.928,
+            "name": "Kiel",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                7,
+                null
+              ],
+              [
+                8,
+                8,
+                null
+              ],
+              [
+                9,
+                9,
+                null
+              ],
+              [
+                10,
+                10,
+                3
+              ],
+              [
+                11,
+                10,
+                3
+              ],
+              [
+                12,
+                10,
+                3
+              ],
+              [
+                16,
+                10,
+                3
+              ],
+              [
+                19,
+                10,
+                3
+              ]
+            ],
+            "top": 10
+          },
+          {
+            "metres": 516.039,
+            "name": "Munich",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                7,
+                null
+              ],
+              [
+                8,
+                8,
+                516.3
+              ],
+              [
+                9,
+                9,
+                516.1
+              ],
+              [
+                10,
+                10,
+                516.4
+              ],
+              [
+                11,
+                10,
+                516.4
+              ],
+              [
+                12,
+                10,
+                516.4
+              ],
+              [
+                16,
+                10,
+                516.4
+              ],
+              [
+                19,
+                10,
+                516.4
+              ]
+            ],
+            "top": 10
+          },
+          {
+            "metres": null,
+            "name": "Outside",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                7,
+                null
+              ],
+              [
+                8,
+                8,
+                null
+              ],
+              [
+                9,
+                9,
+                null
+              ],
+              [
+                10,
+                10,
+                null
+              ],
+              [
+                11,
+                10,
+                null
+              ],
+              [
+                12,
+                10,
+                null
+              ],
+              [
+                16,
+                10,
+                null
+              ],
+              [
+                19,
+                10,
+                null
+              ]
+            ],
+            "top": 10
+          }
+        ],
+        "sha256": "b97e1857b13c7d7523dae7e2f8cb79baaf21a4ce6748ec655f9522a045033eca"
+      },
+      {
+        "absentRows": 20,
+        "actualRows": 17,
+        "counts": {
+          "10": 15,
+          "11": 54,
+          "12": 198,
+          "4": 41,
+          "5": 112,
+          "6": 344,
+          "7": 1203,
+          "8": 4,
+          "9": 6
+        },
+        "levels": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "name": "Rhode Island",
+        "probes": [
+          {
+            "legacyMatched": true,
+            "metres": 2.331,
+            "name": "Providence",
+            "samples": [
+              [
+                3,
+                4,
+                15.3
+              ],
+              [
+                4,
+                4,
+                15.3
+              ],
+              [
+                6,
+                6,
+                13.1
+              ],
+              [
+                7,
+                7,
+                6.6
+              ],
+              [
+                8,
+                8,
+                4.2
+              ],
+              [
+                9,
+                9,
+                2.9
+              ],
+              [
+                10,
+                10,
+                2.4
+              ],
+              [
+                11,
+                11,
+                2.5
+              ],
+              [
+                12,
+                12,
+                2.4
+              ],
+              [
+                16,
+                12,
+                2.4
+              ],
+              [
+                19,
+                12,
+                2.4
+              ]
+            ],
+            "top": 12
+          },
+          {
+            "legacyMatched": true,
+            "metres": 17.241,
+            "name": "Newport",
+            "samples": [
+              [
+                3,
+                4,
+                4.9
+              ],
+              [
+                4,
+                4,
+                4.9
+              ],
+              [
+                6,
+                6,
+                12
+              ],
+              [
+                7,
+                7,
+                24
+              ],
+              [
+                8,
+                8,
+                20.6
+              ],
+              [
+                9,
+                9,
+                14.2
+              ],
+              [
+                10,
+                10,
+                17.7
+              ],
+              [
+                11,
+                11,
+                18.2
+              ],
+              [
+                12,
+                12,
+                17.2
+              ],
+              [
+                16,
+                12,
+                17.2
+              ],
+              [
+                19,
+                12,
+                17.2
+              ]
+            ],
+            "top": 12
+          },
+          {
+            "legacyMatched": true,
+            "metres": null,
+            "name": "Outside",
+            "samples": [
+              [
+                3,
+                4,
+                20.6
+              ],
+              [
+                4,
+                4,
+                20.6
+              ],
+              [
+                6,
+                6,
+                26.8
+              ],
+              [
+                7,
+                7,
+                21.4
+              ],
+              [
+                8,
+                8,
+                null
+              ],
+              [
+                9,
+                9,
+                null
+              ],
+              [
+                10,
+                10,
+                null
+              ],
+              [
+                11,
+                11,
+                null
+              ],
+              [
+                12,
+                12,
+                null
+              ],
+              [
+                16,
+                12,
+                null
+              ],
+              [
+                19,
+                12,
+                null
+              ]
+            ],
+            "top": 12
+          }
+        ],
+        "sha256": "b22272d1899cbfd9c0b81e8885b216ab83c3fa23f77c41218c1c4f129ea19d58"
+      },
+      {
+        "absentRows": 20,
+        "actualRows": 17,
+        "counts": {
+          "10": 21,
+          "11": 78,
+          "12": 300,
+          "4": 41,
+          "5": 112,
+          "6": 344,
+          "7": 1203,
+          "8": 3,
+          "9": 8
+        },
+        "levels": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "name": "Delaware",
+        "probes": [
+          {
+            "legacyMatched": true,
+            "metres": 29.803,
+            "name": "Wilmington",
+            "samples": [
+              [
+                3,
+                4,
+                20.6
+              ],
+              [
+                4,
+                4,
+                20.6
+              ],
+              [
+                6,
+                6,
+                26.8
+              ],
+              [
+                7,
+                7,
+                21.4
+              ],
+              [
+                8,
+                8,
+                24
+              ],
+              [
+                9,
+                9,
+                27.7
+              ],
+              [
+                10,
+                10,
+                28.8
+              ],
+              [
+                11,
+                11,
+                29.2
+              ],
+              [
+                12,
+                12,
+                30.1
+              ],
+              [
+                16,
+                12,
+                30.1
+              ],
+              [
+                19,
+                12,
+                30.1
+              ]
+            ],
+            "top": 12
+          },
+          {
+            "legacyMatched": true,
+            "metres": 0.638,
+            "name": "Dover",
+            "samples": [
+              [
+                3,
+                4,
+                10.9
+              ],
+              [
+                4,
+                4,
+                10.9
+              ],
+              [
+                6,
+                6,
+                7.6
+              ],
+              [
+                7,
+                7,
+                6.8
+              ],
+              [
+                8,
+                8,
+                4.9
+              ],
+              [
+                9,
+                9,
+                2.7
+              ],
+              [
+                10,
+                10,
+                0.9
+              ],
+              [
+                11,
+                11,
+                0.4
+              ],
+              [
+                12,
+                12,
+                0.4
+              ],
+              [
+                16,
+                12,
+                0.4
+              ],
+              [
+                19,
+                12,
+                0.4
+              ]
+            ],
+            "top": 12
+          },
+          {
+            "legacyMatched": true,
+            "metres": null,
+            "name": "Outside",
+            "samples": [
+              [
+                3,
+                4,
+                15.3
+              ],
+              [
+                4,
+                4,
+                15.3
+              ],
+              [
+                6,
+                6,
+                13.1
+              ],
+              [
+                7,
+                7,
+                6.6
+              ],
+              [
+                8,
+                8,
+                null
+              ],
+              [
+                9,
+                9,
+                null
+              ],
+              [
+                10,
+                10,
+                null
+              ],
+              [
+                11,
+                11,
+                null
+              ],
+              [
+                12,
+                12,
+                null
+              ],
+              [
+                16,
+                12,
+                null
+              ],
+              [
+                19,
+                12,
+                null
+              ]
+            ],
+            "top": 12
+          }
+        ],
+        "sha256": "3f35aba3ee2121458d9caa4cba29e6d9b35bac93e4283a5caf422e32fe452575"
+      },
+      {
+        "absentRows": 25,
+        "actualRows": 3,
+        "counts": {
+          "10": 1,
+          "8": 2
+        },
+        "levels": [
+          8,
+          10
+        ],
+        "name": "Sparse fixture",
+        "probes": [
+          {
+            "metres": 101,
+            "name": "Gap level",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                null,
+                null
+              ],
+              [
+                8,
+                8,
+                88
+              ],
+              [
+                9,
+                8,
+                88
+              ],
+              [
+                10,
+                10,
+                101
+              ],
+              [
+                11,
+                10,
+                101
+              ],
+              [
+                12,
+                10,
+                101
+              ],
+              [
+                16,
+                10,
+                101
+              ],
+              [
+                19,
+                10,
+                101
+              ]
+            ],
+            "top": 10
+          },
+          {
+            "mesh": {
+              "feet": [
+                0,
+                0
+              ],
+              "high": 0,
+              "keys": [
+                "10/308/380"
+              ],
+              "low": 0,
+              "zoom": 10
+            },
+            "metres": null,
+            "name": "Missing cell",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                null,
+                null
+              ],
+              [
+                8,
+                8,
+                72
+              ],
+              [
+                9,
+                8,
+                72
+              ],
+              [
+                10,
+                10,
+                null
+              ],
+              [
+                11,
+                10,
+                null
+              ],
+              [
+                12,
+                10,
+                null
+              ],
+              [
+                16,
+                10,
+                null
+              ],
+              [
+                19,
+                10,
+                null
+              ]
+            ],
+            "top": 10
+          }
+        ]
+      },
+      {
+        "absentRows": 29,
+        "actualRows": 4,
+        "counts": {
+          "10": 1,
+          "8": 2
+        },
+        "levels": [
+          8,
+          10
+        ],
+        "name": "Lidar fixture",
+        "probes": [
+          {
+            "mesh": {
+              "feet": [
+                404,
+                404
+              ],
+              "high": 123.00000000000001,
+              "keys": [
+                "17/70409/42988",
+                "10/550/335"
+              ],
+              "low": 122.99999999999999,
+              "zoom": 17
+            },
+            "metres": 123,
+            "name": "Lidar",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                null,
+                null
+              ],
+              [
+                8,
+                8,
+                88
+              ],
+              [
+                9,
+                8,
+                88
+              ],
+              [
+                10,
+                10,
+                101
+              ],
+              [
+                11,
+                10,
+                101
+              ],
+              [
+                12,
+                10,
+                101
+              ],
+              [
+                16,
+                16,
+                null
+              ],
+              [
+                19,
+                17,
+                123
+              ]
+            ],
+            "top": 17
+          },
+          {
+            "mesh": {
+              "feet": [
+                331,
+                331
+              ],
+              "high": 101,
+              "keys": [
+                "17/70416/42988",
+                "10/550/335"
+              ],
+              "low": 101,
+              "zoom": 17
+            },
+            "metres": 101,
+            "name": "Lidar gap",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                null,
+                null
+              ],
+              [
+                8,
+                8,
+                88
+              ],
+              [
+                9,
+                8,
+                88
+              ],
+              [
+                10,
+                10,
+                101
+              ],
+              [
+                11,
+                10,
+                101
+              ],
+              [
+                12,
+                10,
+                101
+              ],
+              [
+                16,
+                16,
+                null
+              ],
+              [
+                19,
+                17,
+                null
+              ]
+            ],
+            "top": 17
+          },
+          {
+            "metres": null,
+            "name": "Outside circle",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                null,
+                null
+              ],
+              [
+                8,
+                8,
+                72
+              ],
+              [
+                9,
+                8,
+                72
+              ],
+              [
+                10,
+                10,
+                null
+              ],
+              [
+                11,
+                10,
+                null
+              ],
+              [
+                12,
+                10,
+                null
+              ],
+              [
+                16,
+                10,
+                null
+              ],
+              [
+                19,
+                10,
+                null
+              ]
+            ],
+            "top": 10
+          }
+        ]
+      },
+      {
+        "absentRows": 14,
+        "actualRows": 0,
+        "counts": {},
+        "levels": [],
+        "name": "Empty",
+        "probes": [
+          {
+            "metres": null,
+            "name": "Missing",
+            "samples": [
+              [
+                3,
+                null,
+                null
+              ],
+              [
+                4,
+                null,
+                null
+              ],
+              [
+                6,
+                null,
+                null
+              ],
+              [
+                7,
+                null,
+                null
+              ],
+              [
+                8,
+                null,
+                null
+              ],
+              [
+                9,
+                null,
+                null
+              ],
+              [
+                10,
+                null,
+                null
+              ],
+              [
+                11,
+                null,
+                null
+              ],
+              [
+                12,
+                null,
+                null
+              ],
+              [
+                16,
+                null,
+                null
+              ],
+              [
+                19,
+                null,
+                null
+              ]
+            ],
+            "top": 0
+          }
+        ]
+      }
+    ],
+    "refresh": true
+  },
+  "needs": "",
+  "next_test": "Check stale responses and handle reuse during a live region replacement with a different elevation pyramid.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Keep terrain gaps distinct from missing zoom levels",
+  "updates": []
+}

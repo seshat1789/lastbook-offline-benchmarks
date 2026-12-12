@@ -1,0 +1,104 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/pack_native.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/archive.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/sizes.json"
+    }
+  ],
+  "finding": "The two actual ZIPs total 1,866,774,698 bytes. All 13 extracted members passed checks and total 1,941,549,859 bytes. The new marker adds 161 ZIP bytes and 352 extracted bytes over G49. Both archives alongside the files require 3,808,324,557 bytes.",
+  "id": "G53",
+  "limits": "This pair keeps TG07 geometry and coded buildings. Its map, building and address readers are experimental. The support layers use ordinary SQLite. Allocation overhead, application files and upgrades are extra.",
+  "metrics": {
+    "below_two_billion": {
+      "extracted_bytes": 58450141,
+      "zip_bytes": 133225302
+    },
+    "changes": {
+      "EXPERIMENTAL-map.json": {
+        "bytes": -352,
+        "deflated": -161
+      },
+      "derived/geo/addresses/DE-ALL.sqlite": {
+        "bytes": 68141056,
+        "deflated": 66478352
+      },
+      "derived/geo/crops.sqlite": {
+        "bytes": 43139072,
+        "deflated": 3197083
+      },
+      "derived/geo/national.sqlite": {
+        "bytes": 29941760,
+        "deflated": 16247721
+      },
+      "derived/geo/places.sqlite": {
+        "bytes": 36499456,
+        "deflated": 7320053
+      }
+    },
+    "pair": {
+      "extracted_bytes": 1941549859,
+      "zip_bytes": 1866774698
+    },
+    "support": {
+      "crops": "resource and tile views",
+      "feat_scope": "low zoom place ranking only",
+      "places": "place view and FTS5 with column sizes",
+      "poi": "class-clustered-1",
+      "rank": "rankplace-1",
+      "rank_max_zoom": 10,
+      "rank_rows": 2320,
+      "read_only": true,
+      "render_geometry": "derived/geo/national.tg07"
+    }
+  },
+  "needs": "",
+  "next_test": "Verify packaging with ZG09 geometry and repeat timed use on a constrained device.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Reopen the German pair with compact SQL layers and v3 addresses",
+  "updates": [
+    "P04",
+    "G45",
+    "G48",
+    "G49",
+    "A23"
+  ]
+}

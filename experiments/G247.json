@@ -1,0 +1,219 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G230",
+    "G233"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/arrays.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/arrays.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/multi.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/multi.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/paired.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/proof.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/run.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/run.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/timings.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/certificate.json"
+    }
+  ],
+  "finding": "All four readers preserved the geometry and read ranges. Tables alone reduced median thread CPU from 1,324 to 1,039 ms for 24 fresh opens and 520 to 476.25 ms for three retained opens. With page reuse added, these became 1,117 and 558.5 ms. The combined reader won the first New York zoom in all four pairings but was slower in view 6 and across all 21 post-open views combined.",
+  "id": "G247",
+  "limits": "Median process peak rose from 117,276 KiB for joined UV21 to 135,132 KiB combined. Earlier isolated timings used different runs. Combining their reported gains would overstate the effect. The New York map remains partial.",
+  "metrics": {
+    "medians": {
+      "cold_both": {
+        "laterTotal": 813.74415,
+        "ny6": 66.12748,
+        "nyZoom": 32.15913,
+        "peakKiB": 135132.0,
+        "threadMs": 1117.0,
+        "viewP95": 90.46135
+      },
+      "cold_joined": {
+        "laterTotal": 1025.7028,
+        "ny6": 71.82492,
+        "nyZoom": 53.11537,
+        "peakKiB": 117276.0,
+        "threadMs": 1324.0,
+        "viewP95": 94.39807
+      },
+      "cold_pages": {
+        "laterTotal": 1107.73492,
+        "ny6": 78.0084,
+        "nyZoom": 52.9159,
+        "peakKiB": 114194.0,
+        "threadMs": 1391.25,
+        "viewP95": 103.97305
+      },
+      "cold_thin": {
+        "laterTotal": 762.83892,
+        "ny6": 60.66372,
+        "nyZoom": 33.51935,
+        "peakKiB": 130054.0,
+        "threadMs": 1039.0,
+        "viewP95": 85.98287
+      },
+      "session_both": {
+        "laterTotal": 270.92735,
+        "ny6": 59.61443,
+        "nyZoom": 1.258,
+        "peakKiB": 135132.0,
+        "threadMs": 558.5,
+        "viewP95": 82.29897
+      },
+      "session_joined": {
+        "laterTotal": 212.96565,
+        "ny6": 35.30155,
+        "nyZoom": 6.63725,
+        "peakKiB": 117276.0,
+        "threadMs": 520.0,
+        "viewP95": 93.0565
+      },
+      "session_pages": {
+        "laterTotal": 223.4678,
+        "ny6": 36.11412,
+        "nyZoom": 1.75302,
+        "peakKiB": 114194.0,
+        "threadMs": 550.25,
+        "viewP95": 92.12688
+      },
+      "session_thin": {
+        "laterTotal": 216.81827,
+        "ny6": 43.82118,
+        "nyZoom": 2.25008,
+        "peakKiB": 130054.0,
+        "threadMs": 476.25,
+        "viewP95": 71.8467
+      }
+    },
+    "narrow_controls": {
+      "normal": {
+        "duplicates": 105,
+        "extraReads": 0,
+        "hidden": 0,
+        "hitCopies": 105,
+        "hits": 30,
+        "peak": 236,
+        "rejected": true,
+        "rows": 114,
+        "sha": "6eaf1c2cc7249de24045252662a61fca142a4f35b578634d2933014b52d54547"
+      },
+      "pair": {
+        "duplicates": 105,
+        "extraReads": 0,
+        "hidden": 0,
+        "hitCopies": 105,
+        "hits": 30,
+        "peak": 236,
+        "rejected": true,
+        "rows": 114,
+        "sha": "6eaf1c2cc7249de24045252662a61fca142a4f35b578634d2933014b52d54547"
+      },
+      "reverse": {
+        "duplicates": 105,
+        "extraReads": 0,
+        "hidden": 0,
+        "hitCopies": 105,
+        "hits": 30,
+        "peak": 236,
+        "rejected": true,
+        "rows": 114,
+        "sha": "6eaf1c2cc7249de24045252662a61fca142a4f35b578634d2933014b52d54547"
+      }
+    },
+    "schedule": {
+      "core": 6,
+      "excluded": [],
+      "flags": [
+        "--single-threaded",
+        "--single-threaded-gc",
+        "--v8-pool-size=1",
+        "--max-old-space-size=80",
+        "--max-semi-space-size=4",
+        "--expose-gc"
+      ],
+      "node": "v24.22.1",
+      "tags": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    "span_digest": "7035283f938aa482a116210e9e3224372bd5ac14a1e729f31e6de884bc63d259"
+  },
+  "needs": "",
+  "next_test": "Take the table-only option into a longer constrained test. Measure first paint and peak memory alongside later frame delays.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Check whether compact tables and page reuse still help together",
+  "updates": [
+    "G228"
+  ]
+}

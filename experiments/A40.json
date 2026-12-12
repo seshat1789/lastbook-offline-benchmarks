@@ -1,0 +1,157 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A39"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/width.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/directory.py"
+    }
+  ],
+  "finding": "Across the four measured samples, SQLite requested 150,518,864 bytes with the narrower directory and 251,116,624 with the earlier reader. German centered requests fell from 30,990,144 to 17,932,096 bytes. The US centered sample fell from 92,614,376 to 54,734,568 bytes. Stress samples also used fewer bytes.",
+  "id": "A40",
+  "limits": "Totals combine the ordinary and centered samples in each region. They do not measure storage savings, process memory, energy or physical device transfers.",
+  "metrics": {
+    "results": {
+      "de_centered": {
+        "sample": {
+          "r14": {
+            "bytes": 30990144,
+            "opens": 80,
+            "reads": 3862
+          },
+          "width": {
+            "bytes": 17932096,
+            "opens": 80,
+            "reads": 2268
+          }
+        },
+        "stress": {
+          "r14": {
+            "bytes": 53275376,
+            "opens": 28,
+            "reads": 6531
+          },
+          "width": {
+            "bytes": 21498608,
+            "opens": 28,
+            "reads": 2652
+          }
+        }
+      },
+      "de_stock_order": {
+        "sample": {
+          "r14": {
+            "bytes": 36216640,
+            "opens": 80,
+            "reads": 4500
+          },
+          "width": {
+            "bytes": 23740224,
+            "opens": 80,
+            "reads": 2977
+          }
+        },
+        "stress": {
+          "r14": {
+            "bytes": 114193888,
+            "opens": 56,
+            "reads": 13995
+          },
+          "width": {
+            "bytes": 51426784,
+            "opens": 56,
+            "reads": 6333
+          }
+        }
+      },
+      "us_centered": {
+        "sample": {
+          "r14": {
+            "bytes": 92614376,
+            "opens": 202,
+            "reads": 11505
+          },
+          "width": {
+            "bytes": 54734568,
+            "opens": 202,
+            "reads": 6881
+          }
+        },
+        "stress": {
+          "r14": {
+            "bytes": 58474304,
+            "opens": 80,
+            "reads": 7217
+          },
+          "width": {
+            "bytes": 31383360,
+            "opens": 80,
+            "reads": 3910
+          }
+        }
+      },
+      "us_stock_order": {
+        "sample": {
+          "r14": {
+            "bytes": 91295464,
+            "opens": 202,
+            "reads": 11344
+          },
+          "width": {
+            "bytes": 54111976,
+            "opens": 202,
+            "reads": 6805
+          }
+        },
+        "stress": {
+          "r14": {
+            "bytes": 102415800,
+            "opens": 158,
+            "reads": 12658
+          },
+          "width": {
+            "bytes": 55344568,
+            "opens": 158,
+            "reads": 6912
+          }
+        }
+      }
+    },
+    "sample_total": {
+      "r14": 251116624,
+      "width": 150518864
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with page-cache limits and controlled storage, separating common requests from high-fanout misses.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Measure logical address reads under both ranking policies",
+  "updates": [
+    "A32",
+    "A33",
+    "A34"
+  ]
+}

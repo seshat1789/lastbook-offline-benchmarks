@@ -1,0 +1,57 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G231"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/shared.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/shared.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/components.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    }
+  ],
+  "finding": "All 4,137,601 features first visible at zoom 8 or below matched New York in order, including 812,462,144 geometry bytes. The sorted RTree leaf coordinates and IDs matched as well. Texas retained 5,714,423 higher-zoom details among 9,852,024 features.",
+  "id": "G232",
+  "limits": "These are source geometry bytes and logical leaf coordinates. They do not measure packaged savings, internal RTree traversal order or coverage of other states.",
+  "metrics": {
+    "cutoff_inclusive": 8,
+    "ny_sha256": "c3d3852c0ca90b16e9774dbef8cf6afcd189892532619c8e4797e701c5bb9587",
+    "same_features": {
+      "count": 4137601,
+      "geometry_bytes": 812462144,
+      "ids_sha256": "b9cb5785b73afb844c3c77cd765bc8c02f1f3e13234651c9564eeaa0f36ef07c"
+    },
+    "spatial_sha256": "ceec3b9e0069a0fab9721450a529a714486e0fa82d64b733ae720649fdea3329",
+    "tx_detail": 5714423,
+    "tx_sha256": "dc854398850c754c1ea302f4232d92e1a5c4e4717b10d70287975d0ac0d0d8f4",
+    "tx_total": 9852024
+  },
+  "needs": "",
+  "next_test": "Build the state detail separately, confirm ordered queries across the zoom boundary and account for a common base once.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Check the shared national geometry against Texas",
+  "updates": [
+    "G206",
+    "G208"
+  ]
+}

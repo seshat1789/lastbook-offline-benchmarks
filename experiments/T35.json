@@ -1,0 +1,106 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "T34"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/browser.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/browser-repeat.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/summary-repeat.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/decode/README.md"
+    }
+  ],
+  "finding": "With six T21 replies already available, a dedicated worker reduced median delay for a queued browser task from 13.0 to 0.2 ms and 7.9 to 0.1 ms. Completing the six height grids took longer, from 13.0 to 13.6 ms and 7.8 to 10.0 ms. Comparisons across 40 keys matched every height, shade pixel and 57,450 contour segments.",
+  "id": "T35",
+  "limits": "The offline Chromium probe used synthetic bursts. Fetch and installer costs were excluded. The 4× browser throttle did not constrain main and worker threads symmetrically. These results cannot predict phone battery use or total frame latency.",
+  "metrics": {
+    "totals": {
+      "height_values": 2621440,
+      "levels": 39,
+      "segments": 57450,
+      "shade_pixels": 2621440,
+      "tiles": 40
+    },
+    "unthrottled": [
+      {
+        "wasm": {
+          "burst_complete_max_ms": 30.8,
+          "burst_complete_p50_ms": 13,
+          "burst_queued_task_max_ms": 31,
+          "burst_queued_task_p50_ms": 13,
+          "combined_p50_ms": 5.6,
+          "combined_p95_ms": 8,
+          "decode_p50_ms": 2.1,
+          "decode_p95_ms": 2.9
+        },
+        "worker": {
+          "burst_complete_max_ms": 15.4,
+          "burst_complete_p50_ms": 13.6,
+          "burst_queued_task_max_ms": 0.2,
+          "burst_queued_task_p50_ms": 0.2,
+          "combined_p50_ms": 5.9,
+          "combined_p95_ms": 8.5,
+          "decode_p50_ms": 2.3,
+          "decode_p95_ms": 3.3
+        }
+      },
+      {
+        "wasm": {
+          "burst_complete_max_ms": 11.2,
+          "burst_complete_p50_ms": 7.8,
+          "burst_queued_task_max_ms": 11.3,
+          "burst_queued_task_p50_ms": 7.9,
+          "combined_p50_ms": 4.1,
+          "combined_p95_ms": 5.8,
+          "decode_p50_ms": 1.6,
+          "decode_p95_ms": 2.1
+        },
+        "worker": {
+          "burst_complete_max_ms": 14.5,
+          "burst_complete_p50_ms": 10,
+          "burst_queued_task_max_ms": 0.3,
+          "burst_queued_task_p50_ms": 0.1,
+          "combined_p50_ms": 4.4,
+          "combined_p95_ms": 7.1,
+          "decode_p50_ms": 1.7,
+          "decode_p95_ms": 2.9
+        }
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Test bounded queues, stale viewport cancellation and first useful frame time with real transport delays.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Separate browser responsiveness from completion of terrain bursts",
+  "updates": [
+    "T21"
+  ]
+}

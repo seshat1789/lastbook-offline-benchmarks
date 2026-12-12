@@ -1,0 +1,181 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/allocation.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/control.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/layout.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/lines.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/lp12.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/pp14.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/reopen.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/review.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/trial.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/worker.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/archives.json"
+    }
+  ],
+  "finding": "Upgrading a prepared LP12 layout to PP14 with rollback needed 897,126,667 extra logical bytes at peak, down from 1,823,412,747 for the full candidate. The total logical peak including LP12 was 2,781,282,005. The allocated peak measured 2,801,881,680. Sharing only eleven unchanged files needed 1,327,489,470 extra logical bytes.",
+  "id": "G149",
+  "limits": "This assumes an existing split LP12 installation and identical geography in different encodings. Rollback retains 957,836,826 bytes. The measurement excludes initial migration, ZIP downloads, filesystem bookkeeping and source files. A real revision may share less data.",
+  "metrics": {
+    "control": {
+      "separateGeometry": {
+        "final": [
+          1327489470,
+          1327497216
+        ],
+        "oldPlusCandidate": [
+          3211644808,
+          3213677136
+        ],
+        "peak": [
+          1327489470,
+          1329512448
+        ],
+        "peakAt": [
+          "copy derived/geo/national.pp14",
+          "copy derived/geo/national.pp14"
+        ],
+        "samples": 1272,
+        "written": 1327489470
+      },
+      "wholeCandidate": {
+        "final": [
+          1823412747,
+          1823420504
+        ],
+        "oldPlusCandidate": [
+          3707568085,
+          3741123240
+        ],
+        "peak": [
+          1823412747,
+          1856958552
+        ],
+        "peakAt": [
+          "copy derived/geo/addresses/DE-ALL.sqlite",
+          "copy derived/geo/addresses/DE-ALL.sqlite"
+        ],
+        "samples": 1753,
+        "written": 1823412747
+      }
+    },
+    "summary": {
+      "alone": 1823445091,
+      "bothAfterSwitch": 2781281917,
+      "coldReopens": 17,
+      "fullReplayCount": 12,
+      "increment": [
+        897126667,
+        917716992
+      ],
+      "netSaving": {
+        "separateGeometry": {
+          "bytes": [
+            430362803,
+            411795456
+          ],
+          "percent": [
+            32.419,
+            30.973
+          ]
+        },
+        "wholeCandidate": {
+          "bytes": [
+            926286080,
+            939241560
+          ],
+          "percent": [
+            50.8,
+            50.58
+          ]
+        }
+      },
+      "order": [
+        "logical",
+        "allocated"
+      ],
+      "osKills": 6,
+      "peak": [
+        2781282005,
+        2801881680
+      ],
+      "rollbackPrice": 957836826,
+      "sharedGeometry": 430395147,
+      "start": [
+        1884155338,
+        1884164688
+      ],
+      "support": 495923277,
+      "upgradeSourceIncludingInterruptions": 1733693051
+    }
+  },
+  "needs": "",
+  "next_test": "Measure first migration and a genuine geographic revision. Compare whole-file sharing with the split layout on low-end storage.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Share unchanged files and geometry during a reversible German upgrade",
+  "updates": [
+    "G105",
+    "G107",
+    "G109",
+    "G126"
+  ]
+}

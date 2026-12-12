@@ -1,0 +1,313 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G61"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/paired.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/engine.mjs"
+    }
+  ],
+  "finding": "Streaming reduced process CPU from 14,448 to 11,485 ms against ordinary ZG09. Against RG04, low-zoom p95 improved in both trials. Overall p95 was slower in the three-way trial and faster in the two-way repeat.",
+  "id": "G62",
+  "limits": "Three rounds and a two-round repeat on a shared Windows host. Higher zooms still follow ordinary ZG09. Neither trial isolates energy consumption or browser frame time.",
+  "metrics": {
+    "primary": {
+      "RG04": {
+        "all": {
+          "max": 389.878,
+          "n": 225,
+          "p50": 18.23,
+          "p95": 207.275,
+          "sum": 11449.65
+        },
+        "byView": {
+          "max": 268.929,
+          "n": 75,
+          "p50": 19.604,
+          "p95": 138.771,
+          "sum": 3509.026
+        },
+        "bytes": 216492255,
+        "considered": 0,
+        "copiedSectionBytes": 695122068,
+        "cpu": [
+          3754,
+          4078,
+          3907
+        ],
+        "decodedRows": 9278208,
+        "eligible": 0,
+        "high": {
+          "max": 96.365,
+          "n": 108,
+          "p50": 3.389,
+          "p95": 59.83,
+          "sum": 1507.84
+        },
+        "low": {
+          "max": 389.878,
+          "n": 117,
+          "p50": 67.382,
+          "p95": 266.922,
+          "sum": 9941.81
+        },
+        "main": [
+          2985,
+          3109,
+          2989
+        ],
+        "processMs": 11739,
+        "reads": 25665,
+        "rows": 1793379,
+        "streams": 72486,
+        "sweepLeaves": 0,
+        "sweepPages": 0,
+        "sweeps": 0,
+        "threadMs": 9083,
+        "words": 159790719
+      },
+      "ZG09": {
+        "all": {
+          "max": 411.842,
+          "n": 225,
+          "p50": 26.066,
+          "p95": 256.98,
+          "sum": 14932.163
+        },
+        "byView": {
+          "max": 330.586,
+          "n": 75,
+          "p50": 24.664,
+          "p95": 245.612,
+          "sum": 4554.74
+        },
+        "bytes": 186146325,
+        "considered": 0,
+        "copiedSectionBytes": 257911518,
+        "cpu": [
+          4763,
+          4718,
+          4967
+        ],
+        "decodedRows": 2576439,
+        "eligible": 0,
+        "high": {
+          "max": 218.237,
+          "n": 108,
+          "p50": 5.885,
+          "p95": 114.686,
+          "sum": 2867.038
+        },
+        "low": {
+          "max": 411.842,
+          "n": 117,
+          "p50": 76.898,
+          "p95": 367.418,
+          "sum": 12065.125
+        },
+        "main": [
+          3751,
+          3954,
+          4091
+        ],
+        "processMs": 14448,
+        "reads": 25617,
+        "rows": 1793379,
+        "streams": 78753,
+        "sweepLeaves": 0,
+        "sweepPages": 0,
+        "sweeps": 0,
+        "threadMs": 11796,
+        "words": 60534468
+      },
+      "sweep": {
+        "all": {
+          "max": 378.072,
+          "n": 225,
+          "p50": 24.553,
+          "p95": 227.735,
+          "sum": 12638.102
+        },
+        "byView": {
+          "max": 245.353,
+          "n": 75,
+          "p50": 21.195,
+          "p95": 201.448,
+          "sum": 3825.517
+        },
+        "bytes": 189232086,
+        "considered": 6460608,
+        "copiedSectionBytes": 80575992,
+        "cpu": [
+          3890,
+          4016,
+          3579
+        ],
+        "decodedRows": 2606979,
+        "eligible": 1342887,
+        "high": {
+          "max": 339.073,
+          "n": 108,
+          "p50": 5.909,
+          "p95": 118.495,
+          "sum": 2868.128
+        },
+        "low": {
+          "max": 378.072,
+          "n": 117,
+          "p50": 59.862,
+          "p95": 252.647,
+          "sum": 9769.974
+        },
+        "main": [
+          3201,
+          3453,
+          3139
+        ],
+        "processMs": 11485,
+        "reads": 25722,
+        "rows": 1793379,
+        "streams": 79653,
+        "sweepLeaves": 64287,
+        "sweepPages": 63450,
+        "sweeps": 195,
+        "threadMs": 9793,
+        "words": 61974963
+      }
+    },
+    "repeat": {
+      "RG04": {
+        "all": {
+          "max": 164.661,
+          "n": 150,
+          "p50": 11.761,
+          "p95": 86.41,
+          "sum": 3781.077
+        },
+        "byView": {
+          "max": 143.903,
+          "n": 75,
+          "p50": 11.761,
+          "p95": 80.601,
+          "sum": 1890.556
+        },
+        "bytes": 144328170,
+        "considered": 0,
+        "copiedSectionBytes": 463414712,
+        "cpu": [
+          2187,
+          2360
+        ],
+        "decodedRows": 6185472,
+        "eligible": 0,
+        "high": {
+          "max": 46.09,
+          "n": 72,
+          "p50": 2.926,
+          "p95": 30.768,
+          "sum": 553.299
+        },
+        "low": {
+          "max": 164.661,
+          "n": 78,
+          "p50": 36.109,
+          "p95": 122.153,
+          "sum": 3227.778
+        },
+        "main": [
+          1703,
+          1955
+        ],
+        "processMs": 4547,
+        "reads": 17110,
+        "rows": 1195586,
+        "streams": 48324,
+        "sweepLeaves": 0,
+        "sweepPages": 0,
+        "sweeps": 0,
+        "threadMs": 3658,
+        "words": 106527146
+      },
+      "sweep": {
+        "all": {
+          "max": 178.207,
+          "n": 150,
+          "p50": 10.233,
+          "p95": 66.53,
+          "sum": 3397.699
+        },
+        "byView": {
+          "max": 138.666,
+          "n": 75,
+          "p50": 9.76,
+          "p95": 70.813,
+          "sum": 1698.864
+        },
+        "bytes": 126154724,
+        "considered": 4307072,
+        "copiedSectionBytes": 53717328,
+        "cpu": [
+          1985,
+          2265
+        ],
+        "decodedRows": 1737986,
+        "eligible": 895258,
+        "high": {
+          "max": 64.063,
+          "n": 72,
+          "p50": 2.711,
+          "p95": 40.926,
+          "sum": 767.85
+        },
+        "low": {
+          "max": 178.207,
+          "n": 78,
+          "p50": 29.475,
+          "p95": 96.465,
+          "sum": 2629.849
+        },
+        "main": [
+          1548,
+          1795
+        ],
+        "processMs": 4250,
+        "reads": 17148,
+        "rows": 1195586,
+        "streams": 53102,
+        "sweepLeaves": 42858,
+        "sweepPages": 42300,
+        "sweeps": 130,
+        "threadMs": 3343,
+        "words": 41316642
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test higher zooms on the held-out route and time repeated switches across zoom 15.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Repeat the low-zoom CPU comparison with RG04",
+  "updates": []
+}

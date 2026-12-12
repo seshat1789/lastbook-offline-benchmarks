@@ -1,0 +1,189 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/build.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/compact.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/engine.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/mobile.c"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/normal.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/order.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/route.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/schedule.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/schedule.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/test.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/validation.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/verify.json"
+    }
+  ],
+  "finding": "The small-cache Wasm reader checked all 509,235 index leaves and 2,036,940 lower-tree records. Ordering the requested groups by block and restoring traversal order reduced tree decompressions from 150 to 14 across eight probes. The unchanged geometry streams matched the earlier digest.",
+  "id": "G76",
+  "limits": "This reader opens the same HG11 file with 312,444 bytes in nine reads. The browser study G74 still uses the earlier reader. The decoder reserves 4 MiB of linear memory. Its 256 KiB geometry and memo budgets each exclude JS overhead.",
+  "metrics": {
+    "route_counts": {
+      "extra": [
+        "afe0673bfb316d4a5a018f6a3525093d47335a5a8b3fd493e2d5d84f5eb2bd6d",
+        24,
+        326,
+        232257,
+        9396645
+      ],
+      "fresh": [
+        "9b0e35615c9aa7026a39fca29b77928109f23d7d1c303b492ea9ef770efd93ab",
+        16,
+        176,
+        165112,
+        7198767
+      ],
+      "main": [
+        "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa",
+        75,
+        995,
+        597793,
+        31809948
+      ]
+    },
+    "startup": {
+      "openBytes": 312444,
+      "openCalls": 9,
+      "openMs": 7.852,
+      "openPlusFirst": 160.305,
+      "scratch": 4194304
+    },
+    "verification": {
+      "all_pages": {
+        "binary": "8171db9f676fe189e6fd957e7ca610e2e2961b83addc62831685fcb17c4d2ae4",
+        "geometry_sha256": "38c4bf46b727bb20c93f7c283bafd796f790d33f09ba5b97f460baf665bbd2ac",
+        "leaves": 509235,
+        "legacy": 17,
+        "mapBytes": 1387886873,
+        "maxTreeStream": 242637,
+        "rows": 65182057,
+        "stride": 1,
+        "treeBlocks": 63,
+        "treeRows": 2036940,
+        "wasmBytes": 4194304
+      },
+      "artifact": {
+        "bytes": 1387886873,
+        "sha256": "f5ea5f345ae6b9a31d0faee3a01b930cec1882b71b0d1f0303867130681e77be"
+      },
+      "queries": {
+        "callbacks": 8,
+        "first": {
+          "original": {
+            "blocks": 29,
+            "bytes": 6320026,
+            "seeks": 10
+          },
+          "sorted": {
+            "blocks": 4,
+            "bytes": 881792,
+            "hits": 0,
+            "misses": 63,
+            "peakSlots": 63,
+            "seeks": 10
+          }
+        },
+        "original": {
+          "blocks": 150,
+          "bytes": 32727306,
+          "seeks": 20
+        },
+        "queries": 8,
+        "retainedStable": true,
+        "rows": 82534,
+        "sorted": {
+          "blocks": 14,
+          "bytes": 3085386,
+          "hits": 115,
+          "misses": 324,
+          "peakSlots": 128,
+          "seeks": 20
+        },
+        "tiles": 92
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test this reader in the desktop bridge. Compare smaller independently decodable lower-tree blocks.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Order German lower-tree reads by compressed block",
+  "updates": [
+    "G63",
+    "G64",
+    "G61"
+  ]
+}

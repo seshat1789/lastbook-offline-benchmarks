@@ -1,0 +1,80 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [
+    "A05",
+    "A04"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/near_check.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/near.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/read_v2.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/address_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/search_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/exact_index.py"
+    }
+  ],
+  "finding": "Ranking all tied candidates raised exact first hits from 72 to 120 on the new reader. Median time rose from 8.79 to 20.23 ms.",
+  "id": "A07",
+  "limits": "One 120-query set on crowded German names. This is the index prototype’s ranking experiment.",
+  "metrics": {
+    "exact_first": {
+      "legacy_cap": {
+        "1": 24,
+        "499": 24,
+        "500": 24,
+        "501": 0,
+        "last": 0
+      },
+      "ranked": {
+        "1": 24,
+        "499": 24,
+        "500": 24,
+        "501": 24,
+        "last": 24
+      }
+    },
+    "median_ms": {
+      "legacy_cap": 8.788,
+      "ranked": 20.231
+    },
+    "names": 24,
+    "queries": 120,
+    "targets": {
+      "1": 24,
+      "499": 24,
+      "500": 24,
+      "501": 24,
+      "last": 24
+    }
+  },
+  "needs": "",
+  "next_test": "Compare no-center controls, ties and prefix cases against A04.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Proximity on packed blocks"
+}

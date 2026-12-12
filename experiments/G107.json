@@ -1,0 +1,139 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/metrics.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/ordinary/reopen.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/ordinary/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/reopen.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/reopen.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/reserved/reopen.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/reserved/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/run.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/stage.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/trial.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/upgrade.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/upgrade.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/package-receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/loose.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.json"
+    }
+  ],
+  "finding": "Both full staging trials reached the projected logical peak of 1,883,816,912 bytes. Releasing temporary support and address ZIPs before streaming HG11 avoided 1,813,165,725 logical bytes against retaining both G72 archives during extraction. All 14 files matched after reopening.",
+  "id": "G107",
+  "limits": "An isolated Windows destination and read-only external sources on the same volume. This uses the loose HG11 route, independently of the G105 LP12 pair. Upgrades can retain old readers and active files. No device or production installer measurements.",
+  "metrics": {
+    "ordinary": {
+      "external_read_bytes": 1961846134,
+      "external_reads": {
+        "RESEARCH-ONLY-germany-support.zip": 177022558,
+        "RESEARCH-ONLY-germany-v3-addresses.zip": 257475263,
+        "derived/geo/national.hg11": 1527347481,
+        "loose.json": 832
+      },
+      "final_allocated": 1883824216,
+      "installed_bytes": 1883816912,
+      "observations": 2283,
+      "peak_allocated": 1884774488,
+      "peak_logical": 1883816912,
+      "peak_memory": {
+        "commit_peak": 18894848,
+        "python_peak": 5365624,
+        "rss_peak": 27914240
+      },
+      "released": 426109213,
+      "source_transfer": 1813996918,
+      "writes": 2213,
+      "written": 2309926125
+    },
+    "reserved": {
+      "external_read_bytes": 1961846134,
+      "external_reads": {
+        "RESEARCH-ONLY-germany-support.zip": 177022558,
+        "RESEARCH-ONLY-germany-v3-addresses.zip": 257475263,
+        "derived/geo/national.hg11": 1527347481,
+        "loose.json": 832
+      },
+      "final_allocated": 1883832320,
+      "installed_bytes": 1883816912,
+      "observations": 2303,
+      "peak_allocated": 1883832320,
+      "peak_logical": 1883816912,
+      "peak_memory": {
+        "commit_peak": 19218432,
+        "python_peak": 5366603,
+        "rss_peak": 28258304
+      },
+      "released": 426109213,
+      "source_transfer": 1813996918,
+      "writes": 2213,
+      "written": 2309926125
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an older installed generation, a constrained disk and real interrupted removable media.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Measure a fresh German installation that writes geometry only once",
+  "updates": [
+    "G92",
+    "G94",
+    "S21"
+  ]
+}

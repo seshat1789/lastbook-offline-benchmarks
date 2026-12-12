@@ -1,0 +1,210 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T31",
+    "G237"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/TX.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-cost.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-transport.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/split.json"
+    }
+  ],
+  "finding": "Keeping the common encoded base and predicting finer Texas tiles reduced 916,524,032 bytes of standalone T21 terrain to 695,785,472 with the base included. Level 3 compressed member bytes fell by 220,873,938. All 1,960,116,224 RGB pixels matched. On a 411-request sample the longer chain increased uncached index lookups from 411 to 1,197. With eight cached tiles each reader made 278 lookups and the chain requested 8,912,983 bytes against 10,778,733.",
+  "id": "T32",
+  "limits": "Only the Texas detail was new to this test. The 1,700 coarse tiles reused T31. Zoom 8 is independent and subsequent levels may follow up to four parent links. The 411 requests measure a particular local access pattern. The inventory-wide read model is separate.",
+  "metrics": {
+    "checked": {
+      "rgb_sha256": "994f7607c300b75c8dc5db6427bf29b5b2f6ffc862ced94aee6d9d8cf1ea575b",
+      "rows": 29909,
+      "samples": 1960116224,
+      "tx_sha256": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e"
+    },
+    "nearby": {
+      "absent": 9,
+      "cache": 8,
+      "chain": {
+        "cache_hits": 345,
+        "indexed_gets": 278,
+        "median_ms": 5.654,
+        "p95_ms": 9.13,
+        "payload_bytes": 8912983,
+        "total_ms": 1832
+      },
+      "levels": {
+        "10": {
+          "chain_calls": 84,
+          "missing": 0,
+          "requests": 84,
+          "t21_calls": 60
+        },
+        "11": {
+          "chain_calls": 48,
+          "missing": 0,
+          "requests": 84,
+          "t21_calls": 48
+        },
+        "12": {
+          "chain_calls": 49,
+          "missing": 1,
+          "requests": 73,
+          "t21_calls": 49
+        },
+        "8": {
+          "chain_calls": 48,
+          "missing": 5,
+          "requests": 85,
+          "t21_calls": 60
+        },
+        "9": {
+          "chain_calls": 49,
+          "missing": 3,
+          "requests": 85,
+          "t21_calls": 61
+        }
+      },
+      "ordered_sha256": "db6009d6cbd10272da6ee4536fa4fdae6860efe767516e5146b0c0d0f7153908",
+      "requests": 411,
+      "t21": {
+        "cache_hits": 133,
+        "indexed_gets": 278,
+        "median_ms": 5.313,
+        "p95_ms": 7.977,
+        "payload_bytes": 10778733,
+        "total_ms": 1670
+      }
+    },
+    "no_cache": {
+      "absent": 9,
+      "cache": 0,
+      "chain": {
+        "cache_hits": 0,
+        "indexed_gets": 1197,
+        "median_ms": 18.9,
+        "p95_ms": 32.581,
+        "payload_bytes": 45123885,
+        "total_ms": 7421
+      },
+      "levels": {
+        "10": {
+          "chain_calls": 250,
+          "missing": 0,
+          "requests": 84,
+          "t21_calls": 84
+        },
+        "11": {
+          "chain_calls": 336,
+          "missing": 0,
+          "requests": 84,
+          "t21_calls": 84
+        },
+        "12": {
+          "chain_calls": 361,
+          "missing": 1,
+          "requests": 73,
+          "t21_calls": 73
+        },
+        "8": {
+          "chain_calls": 85,
+          "missing": 5,
+          "requests": 85,
+          "t21_calls": 85
+        },
+        "9": {
+          "chain_calls": 165,
+          "missing": 3,
+          "requests": 85,
+          "t21_calls": 85
+        }
+      },
+      "ordered_sha256": "db6009d6cbd10272da6ee4536fa4fdae6860efe767516e5146b0c0d0f7153908",
+      "requests": 411,
+      "t21": {
+        "cache_hits": 0,
+        "indexed_gets": 411,
+        "median_ms": 5.713,
+        "p95_ms": 7.264,
+        "payload_bytes": 15935051,
+        "total_ms": 2296
+      }
+    },
+    "sizes": {
+      "common": {
+        "bytes": 54725632,
+        "payload": 54159690
+      },
+      "regional": {
+        "bytes": 641059840,
+        "payload": 632340139
+      },
+      "t21": {
+        "bytes": 916524032,
+        "payload": 906420019
+      }
+    },
+    "transport": {
+      "base": {
+        "bytes": 54725632,
+        "crc32": "fbc2dbfd",
+        "member_bytes": 54478568,
+        "sha256": "2da115d3a77e638b84c070329b48bd635e4040a65db0538ea9c0c52a40963b04",
+        "zip_stream_bytes": 54478720
+      },
+      "bytes_saved": 220738560,
+      "level": 3,
+      "member_bytes_saved": 220873938,
+      "python": "3.12.14",
+      "t21": {
+        "bytes": 916524032,
+        "crc32": "50408d14",
+        "member_bytes": 912249008,
+        "sha256": "92339be3901ccfdb44e7ca99caf0cd451b3f9ec025647e5ab5537a958e73bb05",
+        "zip_stream_bytes": 912249140
+      },
+      "tx": {
+        "bytes": 641059840,
+        "crc32": "a8292e7b",
+        "member_bytes": 636896502,
+        "sha256": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e",
+        "zip_stream_bytes": 636896654
+      },
+      "zlib": "1.3.2"
+    }
+  },
+  "needs": "",
+  "next_test": "Test rapid zoom changes, evictions and cold starts on a low-end device. Compare limited parent depth with the complete chain.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Measure parent prediction on 28,209 Texas detail tiles",
+  "updates": [
+    "T21"
+  ]
+}

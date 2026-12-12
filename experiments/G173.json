@@ -1,0 +1,197 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "hold",
+  "depends_on": [
+    "G171",
+    "G172"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/timing.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/pairs.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/check.py"
+    }
+  ],
+  "finding": "At 25 MB/s and 3 ms per discontinuity, the one-tile-first model fell from 16.89 to 14.93 seconds at 4 KiB and from 23.75 to 21.61 seconds at 64 KiB. Measured CPU tails varied. For separate tiles the two control p95 values were 250 and 312 ms, compared with 344 and 251 ms for the candidate.",
+  "id": "G173",
+  "limits": "An initially empty 1 MiB LRU and a fixed cost per missed region model one device assumption. The simulation omits read-ahead. Thread counters were coarse on a busy host. No physical slow device, heat or battery measurement.",
+  "metrics": {
+    "cpu_order": [
+      "old_1",
+      "old_2",
+      "candidate_1",
+      "candidate_2"
+    ],
+    "cpu_p95_ms": {
+      "group": [
+        125.0,
+        140.0,
+        141.0,
+        141.0
+      ],
+      "single": [
+        156.0,
+        141.0,
+        141.0,
+        141.0
+      ],
+      "tile": [
+        250.0,
+        312.0,
+        344.0,
+        251.0
+      ],
+      "viewport": [
+        141.0,
+        156.0,
+        141.0,
+        155.0
+      ]
+    },
+    "storage": {
+      "group": {
+        "halfTrim": {
+          "method": "group",
+          "misses4096": "18395",
+          "misses65536": "3593",
+          "mode": "halfTrim",
+          "modelMs4096": "11821.837",
+          "modelMs65536": "16159.834",
+          "modelP95ms4096": "461.92",
+          "modelP95ms65536": "457.494",
+          "scope": "stock",
+          "seeks4096": "2936",
+          "seeks65536": "2247"
+        },
+        "old": {
+          "method": "group",
+          "misses4096": "19271",
+          "misses65536": "3857",
+          "mode": "old",
+          "modelMs4096": "13636.361",
+          "modelMs65536": "17487.894",
+          "modelP95ms4096": "469.569",
+          "modelP95ms65536": "472.844",
+          "scope": "stock",
+          "seeks4096": "3493",
+          "seeks65536": "2459"
+        }
+      },
+      "single": {
+        "halfTrim": {
+          "method": "single",
+          "misses4096": "19945",
+          "misses65536": "4693",
+          "mode": "halfTrim",
+          "modelMs4096": "14934.789",
+          "modelMs65536": "21608.418",
+          "modelP95ms4096": "576.885",
+          "modelP95ms65536": "607.38",
+          "scope": "stock",
+          "seeks4096": "3889",
+          "seeks65536": "3102"
+        },
+        "old": {
+          "method": "single",
+          "misses4096": "21067",
+          "misses65536": "5123",
+          "mode": "old",
+          "modelMs4096": "16885.617",
+          "modelMs65536": "23749.637",
+          "modelP95ms4096": "615.434",
+          "modelP95ms65536": "625.002",
+          "scope": "stock",
+          "seeks4096": "4478",
+          "seeks65536": "3440"
+        }
+      },
+      "tile": {
+        "halfTrim": {
+          "method": "tile",
+          "misses4096": "22849",
+          "misses65536": "12001",
+          "mode": "halfTrim",
+          "modelMs4096": "25901.58",
+          "modelMs65536": "60271.901",
+          "modelP95ms4096": "1065.704",
+          "modelP95ms65536": "1970.683",
+          "scope": "stock",
+          "seeks4096": "7386",
+          "seeks65536": "9604"
+        },
+        "old": {
+          "method": "tile",
+          "misses4096": "25115",
+          "misses65536": "13499",
+          "mode": "old",
+          "modelMs4096": "29128.842",
+          "modelMs65536": "67969.819",
+          "modelP95ms4096": "1190.309",
+          "modelP95ms65536": "2318.162",
+          "scope": "stock",
+          "seeks4096": "8338",
+          "seeks65536": "10861"
+        }
+      },
+      "viewport": {
+        "halfTrim": {
+          "method": "viewport",
+          "misses4096": "18896",
+          "misses65536": "4471",
+          "mode": "halfTrim",
+          "modelMs4096": "15110.921",
+          "modelMs65536": "20612.458",
+          "modelP95ms4096": "559.27",
+          "modelP95ms65536": "664.323",
+          "scope": "stock",
+          "seeks4096": "4005",
+          "seeks65536": "2964"
+        },
+        "old": {
+          "method": "viewport",
+          "misses4096": "19965",
+          "misses65536": "4797",
+          "mode": "old",
+          "modelMs4096": "17083.066",
+          "modelMs65536": "22265.048",
+          "modelP95ms4096": "576.728",
+          "modelP95ms65536": "669.945",
+          "scope": "stock",
+          "seeks4096": "4604",
+          "seeks65536": "3230"
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure CPU, first visible tile and energy on an older device with its real filesystem cache.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Model slow storage separately from measured CPU tails",
+  "updates": [
+    "G137",
+    "G138"
+  ]
+}

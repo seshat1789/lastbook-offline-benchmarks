@@ -1,0 +1,139 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/same-edition.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/reuse-extraction.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/source-sha256.txt"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/build_books.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/paired.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/paired.json"
+    }
+  ],
+  "finding": "An identical repeated Chat lookup fell from 287.04 to 19.73 ms median across ten pairs. The repeat skipped all eight HTML parses. First-use benefits were inconsistent.",
+  "id": "E02",
+  "limits": "Joint patch, real full-text search on tiny archives and very high page overlap. Model generation and rendering excluded.",
+  "metrics": {
+    "cache_probe": {
+      "cleared_live_bytes": 28,
+      "difference_bytes": 4130720,
+      "example": "16 HTML strings, about 129,000 ASCII bytes apiece",
+      "full_live_bytes": 4130748
+    },
+    "instrumented": {
+      "baseline": {
+        "first": {
+          "content_accesses": 16,
+          "entry_lookups": 14,
+          "html_parses": 8
+        },
+        "repeat": {
+          "content_accesses": 16,
+          "entry_lookups": 14,
+          "html_parses": 8
+        }
+      },
+      "combined": {
+        "first": {
+          "content_accesses": 8,
+          "entry_lookups": 8,
+          "html_parses": 6
+        },
+        "repeat": {
+          "content_accesses": 8,
+          "entry_lookups": 8,
+          "html_parses": 0
+        }
+      },
+      "edition": {
+        "first": {
+          "content_accesses": 16,
+          "entry_lookups": 14,
+          "html_parses": 8
+        },
+        "repeat": {
+          "content_accesses": 16,
+          "entry_lookups": 14,
+          "html_parses": 8
+        }
+      },
+      "reuse": {
+        "first": {
+          "content_accesses": 8,
+          "entry_lookups": 8,
+          "html_parses": 6
+        },
+        "repeat": {
+          "content_accesses": 8,
+          "entry_lookups": 8,
+          "html_parses": 0
+        }
+      }
+    },
+    "paired": {
+      "empty": {
+        "p50_ms": {
+          "patch": 201.56,
+          "stock": 252.94
+        },
+        "pairs_faster": 8
+      },
+      "related": {
+        "p50_ms": {
+          "patch": 18.164,
+          "stock": 221.654
+        },
+        "pairs_faster": 10
+      },
+      "repeat": {
+        "p50_ms": {
+          "patch": 19.732,
+          "stock": 287.036
+        },
+        "pairs_faster": 10
+      }
+    }
+  },
+  "needs": "Paired timing includes E01. The two patches are independently testable.",
+  "next_test": "Test a large real edition, low overlap, memory retention and concurrency.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Reuse article extraction"
+}

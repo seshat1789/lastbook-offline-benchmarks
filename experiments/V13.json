@@ -1,0 +1,501 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "V12"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/core.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/main-restart.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/main-together.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/ocr-refresh.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/restart.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/staging-restart.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/staging-together.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/ocr/together.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/main-ocr.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/staging-ocr.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/scan-title.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/scan-title-610.patch"
+    }
+  ],
+  "finding": "The revised catalog added 89 bytes per OCR document and re-embedded three of 17 documents on migration. A same-length correction updated one document and a metadata-only change updated none. Removing scan text retired the old passage without embedding another. A second reader stopped returning the retired term before refreshing. After correction and removal, fresh processes found current terms and reindexed zero documents. Both snapshots passed five focused tests and six with the title-search fix. Both patch orders produced identical files.",
+  "id": "V13",
+  "limits": "Older projections omit the digest and can stay stale until a pack is rebuilt. The trial retained eight inactive vectors. The candidate includes earlier extraction and live-reader protections. The earlier slide-order candidate edits the same signature block and needs a context adjustment. Deterministic vectors tested freshness.",
+  "metrics": {
+    "main": {
+      "corrected": {
+        "after_refresh": [
+          "willowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "api": {
+          "lilacprint": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          },
+          "silverprint": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          },
+          "willowpress": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          }
+        },
+        "before_update": [
+          "meadowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "extra_catalog_bytes": 356,
+        "keyword": [
+          "willowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "reopened": [
+          "willowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "second_reader": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "semantic": [
+          "willowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "tagged_documents": 4,
+        "work": {
+          "documents": 1,
+          "embedded_chunks": 1,
+          "vector_bytes": 768
+        }
+      },
+      "migration": {
+        "after_refresh": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "api": {
+          "lilacprint": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          },
+          "silverprint": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          }
+        },
+        "before_update": [
+          "silverprint",
+          "peachprint"
+        ],
+        "extra_catalog_bytes": 267,
+        "keyword": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "reopened": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "second_reader": [
+          "silverprint"
+        ],
+        "semantic": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "tagged_documents": 3,
+        "work": {
+          "documents": 3,
+          "embedded_chunks": 3,
+          "vector_bytes": 2304
+        }
+      },
+      "patch": "9927952d22ca0638f5af1d7de5f903b43246c047e690d020d741934d4e1c0ddf",
+      "restart": {
+        "corrected": {
+          "find": [
+            "willowpress",
+            "silverprint",
+            "lilacprint"
+          ],
+          "reindexed_documents": 0,
+          "retrieve_before_update": {
+            "lilacprint": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            },
+            "silverprint": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            },
+            "willowpress": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            }
+          },
+          "retrieve_unchanged_after_update": true,
+          "semantic_before_update": [
+            "willowpress",
+            "silverprint",
+            "lilacprint"
+          ]
+        },
+        "restore_native": {
+          "find": [
+            "silverprint",
+            "lilacprint"
+          ],
+          "reindexed_documents": 0,
+          "retrieve_before_update": {
+            "lilacprint": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            },
+            "silverprint": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            }
+          },
+          "retrieve_unchanged_after_update": true,
+          "semantic_before_update": [
+            "silverprint",
+            "lilacprint"
+          ]
+        }
+      },
+      "storage": {
+        "active": 16,
+        "chunks": 24,
+        "inactive": 8,
+        "vector_bytes": 18432
+      },
+      "tests": {
+        "patched": {
+          "count": 5,
+          "failed": []
+        },
+        "stock": {
+          "count": 5,
+          "failed": [
+            "test_changed_ocr_replaces_a_passage_without_changing_the_pdf",
+            "test_ocr_revision_tracks_the_text_and_its_pages"
+          ]
+        },
+        "without_guards": {
+          "count": 5,
+          "failed": [
+            "test_changed_ocr_replaces_a_passage_without_changing_the_pdf",
+            "test_ocr_revision_tracks_the_text_and_its_pages"
+          ]
+        }
+      }
+    },
+    "staging": {
+      "corrected": {
+        "after_refresh": [
+          "willowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "api": {
+          "lilacprint": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          },
+          "silverprint": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          },
+          "willowpress": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          }
+        },
+        "before_update": [
+          "meadowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "extra_catalog_bytes": 356,
+        "keyword": [
+          "willowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "reopened": [
+          "willowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "second_reader": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "semantic": [
+          "willowpress",
+          "silverprint",
+          "lilacprint"
+        ],
+        "tagged_documents": 4,
+        "work": {
+          "documents": 1,
+          "embedded_chunks": 1,
+          "vector_bytes": 768
+        }
+      },
+      "migration": {
+        "after_refresh": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "api": {
+          "lilacprint": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          },
+          "silverprint": {
+            "found_by": [
+              "keyword",
+              "meaning"
+            ],
+            "on_current_page": true
+          }
+        },
+        "before_update": [
+          "silverprint",
+          "peachprint"
+        ],
+        "extra_catalog_bytes": 267,
+        "keyword": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "reopened": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "second_reader": [
+          "silverprint"
+        ],
+        "semantic": [
+          "silverprint",
+          "lilacprint"
+        ],
+        "tagged_documents": 3,
+        "work": {
+          "documents": 3,
+          "embedded_chunks": 3,
+          "vector_bytes": 2304
+        }
+      },
+      "patch": "9927952d22ca0638f5af1d7de5f903b43246c047e690d020d741934d4e1c0ddf",
+      "restart": {
+        "corrected": {
+          "find": [
+            "willowpress",
+            "silverprint",
+            "lilacprint"
+          ],
+          "reindexed_documents": 0,
+          "retrieve_before_update": {
+            "lilacprint": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            },
+            "silverprint": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            },
+            "willowpress": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            }
+          },
+          "retrieve_unchanged_after_update": true,
+          "semantic_before_update": [
+            "willowpress",
+            "silverprint",
+            "lilacprint"
+          ]
+        },
+        "restore_native": {
+          "find": [
+            "silverprint",
+            "lilacprint"
+          ],
+          "reindexed_documents": 0,
+          "retrieve_before_update": {
+            "lilacprint": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            },
+            "silverprint": {
+              "found_by": [
+                "keyword",
+                "meaning"
+              ],
+              "on_current_page": true
+            }
+          },
+          "retrieve_unchanged_after_update": true,
+          "semantic_before_update": [
+            "silverprint",
+            "lilacprint"
+          ]
+        }
+      },
+      "storage": {
+        "active": 16,
+        "chunks": 24,
+        "inactive": 8,
+        "vector_bytes": 18432
+      },
+      "tests": {
+        "patched": {
+          "count": 5,
+          "failed": []
+        },
+        "stock": {
+          "count": 5,
+          "failed": [
+            "test_changed_ocr_replaces_a_passage_without_changing_the_pdf",
+            "test_ocr_revision_tracks_the_text_and_its_pages"
+          ]
+        },
+        "without_guards": {
+          "count": 5,
+          "failed": [
+            "test_changed_ocr_replaces_a_passage_without_changing_the_pdf",
+            "test_ocr_revision_tracks_the_text_and_its_pages"
+          ]
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check the migration on a real library and bound inactive-vector growth through repeated OCR corrections before proposing adoption.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Refresh semantic evidence when a scan gains, loses or changes OCR",
+  "updates": [
+    "B08",
+    "V06",
+    "V07"
+  ]
+}

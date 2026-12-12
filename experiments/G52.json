@@ -1,0 +1,122 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G43"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/split.c"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/joint.c"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/joint.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/split.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/build.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/build.json"
+    }
+  ],
+  "finding": "The merged reader restored all 509,235 index pages and 65,182,057 rows, including 1,238,381,167 signed coordinate words. Reading split sections in reverse order still matched original feature names, styles, offsets and geometry.",
+  "id": "G52",
+  "limits": "Complete decoder comparison against original IX03 and inflated GX03. The production client, installation path and rendering require separate testing.",
+  "metrics": {
+    "build": {
+      "joint": {
+        "bytes": 27089,
+        "sha256": "276d1cb28ee86c3e7233975faad2b362c74bfbd28513f6ab6e186289ccc481be"
+      },
+      "merged_linear_bytes": 2949120,
+      "saved_linear_bytes": 983040,
+      "separate_linear_bytes": 3932160,
+      "split": {
+        "bytes": 21663,
+        "sha256": "b4a00a52a5f87daa64d4b79a731a8c7291eaf8668fa235a233cb5b4ecb8690b6"
+      }
+    },
+    "full": {
+      "file_bytes": 1452469366,
+      "format": "ZG09",
+      "input_sha256": "d335e112178856c9e11fb253efa4e31669fcf5490ab41d67db1f5398eb1eefe5",
+      "linear_bytes": 2949120,
+      "max_section_bytes": 100937,
+      "max_words": 83044,
+      "names": 5541407,
+      "pages": 509235,
+      "payload_bytes": 2374387669,
+      "rows": 65182057,
+      "seconds": 128.4068375,
+      "sections": 1014899,
+      "split_pages": 505664,
+      "stride": 1,
+      "wasm_sha256": "276d1cb28ee86c3e7233975faad2b362c74bfbd28513f6ab6e186289ccc481be",
+      "words": 1238381167
+    },
+    "smoke": {
+      "high": 2180,
+      "jointBytes": 2949120,
+      "low": 892,
+      "pages": 24,
+      "scratchBytes": 2752512,
+      "words": 60906
+    },
+    "tg07_sample": {
+      "file_bytes": 1445620731,
+      "format": "TG07",
+      "linear_bytes": 2949120,
+      "max_section_bytes": 13501,
+      "max_words": 27661,
+      "names": 2693,
+      "pages": 258,
+      "payload_bytes": 1218516,
+      "rows": 33001,
+      "seconds": 0.3792574000000001,
+      "sections": 258,
+      "split_pages": 0,
+      "stride": 2003,
+      "wasm_sha256": "276d1cb28ee86c3e7233975faad2b362c74bfbd28513f6ab6e186289ccc481be",
+      "words": 641410
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the decoder checks after packaging and reopening the split file with the final map marker.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Check every German ZG09 page against the original geometry",
+  "updates": [
+    "G38",
+    "G41"
+  ]
+}

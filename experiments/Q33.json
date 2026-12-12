@@ -1,0 +1,155 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/first-only-control.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/holdout.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/late-pdf-match.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/main.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/ranked-passage.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/staging.json"
+    }
+  ],
+  "finding": "On main and #610 search found a match at character 4,122 but Chat replaced it with the first 3,200 characters of the page. The PDF change retained the verified passage inside the same limit. Coverage rose from 21 to 36 of 36 prose cases in each formatting mode. All 32 focused PDF tests passed.",
+  "id": "Q33",
+  "limits": "Generated pages and a captured first model request. Reserving passage space displaces some earlier text. A reconstructed table still lost its late match. The replay does not test final answer quality or change explicit page requests.",
+  "metrics": {
+    "fixture": {
+      "html": 3,
+      "late_match_offset": 4122,
+      "pdf_chars": [
+        4682,
+        4683,
+        294
+      ],
+      "pdf_pages": 3,
+      "pdfium": "5.13.0",
+      "reportlab": "4.4.9"
+    },
+    "late_controls": {
+      "invalid_excerpt_checks": 360,
+      "late_hit_on_reconstructed_table_still_missing": true,
+      "literal_punctuation": true,
+      "matrix": {
+        "tables_0": {
+          "cases": 36,
+          "changed": 21,
+          "longest": 3200,
+          "new_hits": 36,
+          "old_hits": 21
+        },
+        "tables_1": {
+          "cases": 36,
+          "changed": 21,
+          "longest": 3200,
+          "new_hits": 36,
+          "old_hits": 21
+        }
+      }
+    },
+    "late_pdf": {
+      "after": {
+        "card_prefix_has_match": true,
+        "cited_source_has_match": true,
+        "document": "patterns",
+        "excerpt_has_match": true,
+        "initial_prompt_has_match": true,
+        "initial_prompt_length": 3200,
+        "page": 1,
+        "ranks": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_has_match": true
+      },
+      "both": {
+        "card_prefix_has_match": true,
+        "cited_source_has_match": true,
+        "document": "patterns",
+        "excerpt_has_match": true,
+        "initial_prompt_has_match": true,
+        "initial_prompt_length": 3200,
+        "page": 1,
+        "ranks": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_has_match": true
+      },
+      "no_rank_or_api_changes": true,
+      "other_cases_unchanged": 14,
+      "same_in_both_patch_orders": true,
+      "stock": {
+        "card_prefix_has_match": true,
+        "cited_source_has_match": true,
+        "document": "patterns",
+        "excerpt_has_match": true,
+        "initial_prompt_has_match": false,
+        "initial_prompt_length": 3200,
+        "page": 1,
+        "ranks": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_has_match": true
+      }
+    },
+    "unit_pdf": {
+      "both": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 32
+      },
+      "late": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 32
+      },
+      "stock": {
+        "failing_assertions": 1,
+        "failing_methods": [
+          "test_initial_pdf_context_keeps_a_match_beyond_the_cut"
+        ],
+        "tests": 32
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Try naturally formatted pages, tables and mixed Unicode in a complete offline Chat session.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Keep a late PDF search match in the first Chat request",
+  "updates": [
+    "Q17",
+    "Q21"
+  ]
+}

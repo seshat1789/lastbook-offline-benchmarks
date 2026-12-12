@@ -1,0 +1,53 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "conditional",
+  "decision": "model",
+  "depends_on": [
+    "R05"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/outcome.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/public.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/test_offline.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/README.md"
+    }
+  ],
+  "finding": "The model budgets 88.84 MB for All, including a 15.36 MB digest table and 73.49 MB of correction data.",
+  "id": "R06",
+  "limits": "Excludes filesystem and trusted state overhead. The reserve protects a narrow error pattern.",
+  "metrics": {
+    "all": {
+      "combined_bytes": 88844709,
+      "side_bytes": 73486640,
+      "table_bytes": 15358069
+    },
+    "medium": {
+      "combined_bytes": 41120975,
+      "side_bytes": 31752584,
+      "table_bytes": 9368391
+    },
+    "small": {
+      "combined_bytes": 1585460,
+      "side_bytes": 1337456,
+      "table_bytes": 248004
+    }
+  },
+  "needs": "",
+  "next_test": "Measure creation cost and prove recovery with real large members.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Reserve size"
+}

@@ -1,0 +1,34 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "superseded",
+  "depends_on": [
+    "G01"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "measurements.json"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "Lastbook-findings.md"
+    }
+  ],
+  "finding": "The first geometry-only substitution projected 4.184 GB installed and 3.469 GB for transfer.",
+  "id": "G02",
+  "limits": "Assumed two new stored ZIP members, with no integrated build.",
+  "metrics": {
+    "installed_bytes": 4184398190,
+    "transfer_bytes": 3468891638
+  },
+  "needs": "",
+  "next_test": "Use the tested workload and component accounting in G04 and G05.",
+  "replaces": [],
+  "round": "A",
+  "superseded_by": [
+    "G05"
+  ],
+  "title": "First Germany estimate"
+}

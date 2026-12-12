@@ -1,0 +1,165 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G220",
+    "G226"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/joined.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/joined-selection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/account.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/assemble.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/contribution.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/build.json"
+    }
+  ],
+  "finding": "The five UV21 archives for Rhode Island and Delaware totaled 470,123,290 ZIP bytes and 486,317,257 extracted bytes. That adds 78,718 ZIP bytes and 388 extracted bytes to the UX21 package. Geometry accounts for 78,689 and 339 of the increase, with the remaining 29 and 49 in package metadata.",
+  "id": "G227",
+  "limits": "These figures are an alternative to G220. Both versions use the same address ZIPs and unchanged supporting records. The additional New York selection remains incomplete. Both valid sets passed. The verifier rejected five mixed, missing or inconsistent inputs.",
+  "metrics": {
+    "changes": {
+      "addresses": [
+        0,
+        0
+      ],
+      "binding": [
+        29,
+        49
+      ],
+      "buildings": [
+        0,
+        0
+      ],
+      "container": [
+        0,
+        0
+      ],
+      "geometry": [
+        78689,
+        339
+      ],
+      "places": [
+        0,
+        0
+      ],
+      "retained": [
+        0,
+        0
+      ],
+      "terrain": [
+        0,
+        0
+      ],
+      "total": [
+        78718,
+        388
+      ],
+      "water": [
+        0,
+        0
+      ]
+    },
+    "origins": {
+      "bytes": 6715,
+      "sha256": "9332df63653246a9f6ceee02e813b545578d0df229d7caa38afea31b1bf87b49"
+    },
+    "selections": {
+      "DE": {
+        "archives": 3,
+        "download": 438309564,
+        "entries": 18,
+        "installed": 452282634
+      },
+      "RI": {
+        "archives": 3,
+        "download": 420210762,
+        "entries": 18,
+        "installed": 432660869
+      },
+      "RI+DE": {
+        "archives": 5,
+        "download": 470123290,
+        "entries": 29,
+        "installed": 486317257
+      }
+    },
+    "verification_controls": [
+      [
+        "original",
+        "passed"
+      ],
+      [
+        "joined",
+        "passed"
+      ],
+      [
+        "mixed Delaware geometry",
+        "rejected",
+        "de"
+      ],
+      [
+        "mixed New York geometry",
+        "rejected",
+        "ny"
+      ],
+      [
+        "wrong state address",
+        "rejected",
+        "de"
+      ],
+      [
+        "missing regional address",
+        "rejected",
+        "inventory"
+      ],
+      [
+        "misrecorded archive length",
+        "rejected",
+        "RESEARCH-ONLY-base-21-map.zip"
+      ]
+    ]
+  },
+  "needs": "",
+  "next_test": "Check release compatibility and first paint on a slow device before choosing either geometry layout.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Measure the physical package cost of the seekable UV21 layout",
+  "updates": []
+}

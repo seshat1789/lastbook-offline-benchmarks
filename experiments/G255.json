@@ -1,0 +1,308 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G254"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/measured.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/score.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/route.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/support.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/search.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/shared.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/fl.json"
+    }
+  ],
+  "finding": "Florida detail and Find occupied 115,216,143 installed bytes and 112,883,250 compressed member bytes. The absolute installed errors were 3,881,919 bytes for the ZIP-based model and 10,753,897 for the row-count model. With status included, the increment was 115,216,203 bytes installed and 112,883,302 compressed. The full set included 4,137,601 shared features and 3,468,769 detail rows. The reader matched 216 view tiles, 56 additional windows and 297 Find queries without water or addresses.",
+  "id": "G255",
+  "limits": "This compares one region against two previously fixed models. The physical totals for detail and Find exclude status, shared geometry and container overhead. A forecast revised with the known Florida result needs another independent test.",
+  "metrics": {
+    "comparison": {
+      "FL": [
+        115216143,
+        112883250
+      ],
+      "errors": {
+        "count_predictor": {
+          "error": [
+            -10753897,
+            -11139659
+          ],
+          "pct": [
+            -9.33367,
+            -9.8683
+          ],
+          "predicted": [
+            104462246,
+            101743591
+          ]
+        },
+        "zip_predictor": {
+          "error": [
+            -3881919,
+            -4312716
+          ],
+          "pct": [
+            -3.36925,
+            -3.82051
+          ],
+          "predicted": [
+            111334224,
+            108570534
+          ]
+        }
+      },
+      "keep_PR": {
+        "independent": [
+          16418788136,
+          15515348311
+        ],
+        "shared": [
+          4476090186,
+          3569044861
+        ]
+      },
+      "keep_PR_count_model": {
+        "independent": [
+          16202152717,
+          15309937870
+        ],
+        "shared": [
+          4259454767,
+          3363634420
+        ]
+      },
+      "keep_unbracketed": {
+        "independent": [
+          20025221491,
+          16461559185
+        ],
+        "shared": [
+          8560231459,
+          4993107873
+        ]
+      },
+      "order": [
+        "installed",
+        "zip_member_bytes"
+      ],
+      "original_forecast": {
+        "independent": [
+          15300015792,
+          15223369478
+        ],
+        "marginals": [
+          2879609924,
+          2799213890
+        ],
+        "original": [
+          94692781104,
+          35793036908
+        ],
+        "shared": [
+          3118463883,
+          3038139959
+        ]
+      },
+      "original_total": [
+        94692781104,
+        35793036908
+      ],
+      "primary": "3b5b3de35647d573f756660abe10ec4c41b1512d97c626c4bec1b089f78e423f",
+      "secondary": "d6e78b30f9ba28fc97e3feebc7dcca43acf082c629ed35f74896a138b203c07d",
+      "shared_dependency_51_copies": [
+        12181551909,
+        12185229519
+      ],
+      "substitute_FL_only": {
+        "independent": [
+          15303897711,
+          15227682194
+        ],
+        "shared": [
+          3122345802,
+          3042452675
+        ]
+      },
+      "unbracketed": [
+        "CA",
+        "HI",
+        "PR"
+      ]
+    },
+    "components": {
+      "base": [
+        238853959,
+        238926069
+      ],
+      "base_sha256": "7594e6c42a4f1282b6b0ac323be47c7a7c23576052682a45e8353a2835feceb3",
+      "control_zip": {
+        "bytes": 112883712,
+        "overhead": 410,
+        "sha256": "365c72d64c6bca08f6be24ab06a17122bc350e1b9817b0dbb41bc6ce20402f1f"
+      },
+      "detail_find": [
+        115216143,
+        112883250
+      ],
+      "first": [
+        354070162,
+        351809371
+      ],
+      "marginal": [
+        115216203,
+        112883302
+      ],
+      "members": {
+        "derived/geo/national-find.sqlite": {
+          "bytes": 4853760,
+          "download": 2487287,
+          "sha256": "af814d04dfee6f66426fefc50cd098f3c1bf432d77b123aea548d3343488e8d3"
+        },
+        "derived/geo/national-status.json": {
+          "bytes": 60,
+          "download": 52,
+          "sha256": "d99382ee97d77029113a9850e1ecd860deaaa530308b1a381e73ea8ad357167c"
+        },
+        "rg/national.uv21": {
+          "bytes": 110362383,
+          "download": 110395963,
+          "sha256": "b4bbbe692526c31fb2cd1a5010a5511e410123d86955a1230318131529d3f112"
+        }
+      },
+      "order": [
+        "installed",
+        "zip_member_bytes"
+      ],
+      "source": {
+        "compressed": 847831322,
+        "crc": 3460516020,
+        "member": "derived/geo/national.sqlite",
+        "sha256": "9e84deb2be09d007297723eefcbedf6d6fa534ca4738ac284b718f865cee59ae",
+        "size": 2286804992
+      },
+      "source_archive_sha256": "fcf0a78243e5bd59460cfcc316b7747b0afada1e60a742e02d5659cc49c83f5b",
+      "uv_layout": {
+        "body": 109037384,
+        "candidate": {
+          "deflate3": 110395880,
+          "sha256": "b4bbbe692526c31fb2cd1a5010a5511e410123d86955a1230318131529d3f112",
+          "size": 110362383
+        },
+        "control": {
+          "deflate3": 110345169,
+          "sha256": "17c33af99fc0f989b7bfb7d7b2337690da82f98a44d47f612ea3af9a6825b086",
+          "size": 110358601
+        },
+        "intermediate": {
+          "gx03": {
+            "sha256": "ade5e4a7595274b95fa0138724c5498f96b1157b44d89324ad1f02058c43ffdf",
+            "size": 134004369
+          },
+          "ix03": {
+            "sha256": "1043e8960e22b5397943a0d733365a1bac36c78b52bd995e37a902e3ab86caef",
+            "size": 52685522
+          }
+        },
+        "pages": 27100,
+        "rows": 3468769
+      },
+      "zlib": "1.3.2"
+    },
+    "extra": {
+      "boxes": 56,
+      "detailRows": 105545,
+      "low": 16,
+      "rows": 178396,
+      "sha256": "ac5d68b6186d57c68f9bbedb098ab558198905e2330e2b6ac9a4d856d16e2e29",
+      "words": 3062326
+    },
+    "find": {
+      "address_helper_sha256": "84b8e560e5683f70466e23d835799ceacd82d4a21741ca607d9409aabd6ac2d1",
+      "addresses": false,
+      "queries_sha256": "a56d95579f28c082c3217873e3c90253761d7d566b5e4b9f8d5824690d981eec",
+      "results_sha256": "506395cc6688cfd1673276a42dde0e741e27966f6aaedcb5f2a968a3144bb00f",
+      "server_sha256": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+      "stats": {
+        "county_queries": 45,
+        "duplicate_queries": 44,
+        "find_empty": 0,
+        "find_hits": 2644,
+        "find_queries": 297,
+        "florida_labelled_counties": 67,
+        "florida_labelled_towns": 7076,
+        "fts_queries": 192,
+        "fts_rows": 7300,
+        "importance_sql": 1842,
+        "poi_classes": 28,
+        "poi_hits": 28051,
+        "poi_queries": 1400,
+        "punctuation_queries": 28,
+        "town_queries": 180
+      },
+      "water": false
+    },
+    "route": {
+      "boxes": 216,
+      "detailRows": 96779,
+      "low": 0,
+      "rows": 101426,
+      "sha256": "ac76cf7bf61ce86d22c170df296af3a060eb559997f0260b96d7b51f2ba42be6",
+      "words": 1427250
+    },
+    "shared": {
+      "cutoff_inclusive": 8,
+      "fl_detail": 3468769,
+      "fl_sha256": "9e84deb2be09d007297723eefcbedf6d6fa534ca4738ac284b718f865cee59ae",
+      "fl_total": 7606370,
+      "ny_sha256": "c3d3852c0ca90b16e9774dbef8cf6afcd189892532619c8e4797e701c5bb9587",
+      "same_features": {
+        "count": 4137601,
+        "geometry_bytes": 812462144,
+        "ids_sha256": "b9cb5785b73afb844c3c77cd765bc8c02f1f3e13234651c9564eeaa0f36ef07c"
+      },
+      "spatial_sha256": "ceec3b9e0069a0fab9721450a529a714486e0fa82d64b733ae720649fdea3329"
+    }
+  },
+  "needs": "",
+  "next_test": "Test a region outside the training range and keep territories where the common base fails on their original layout.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Score both geometry forecasts on a Florida conversion",
+  "updates": [
+    "G234",
+    "G241"
+  ]
+}

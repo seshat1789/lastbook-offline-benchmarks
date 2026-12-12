@@ -1,0 +1,173 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G157",
+    "G163"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/queries.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/catalog.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ordered.json"
+    }
+  ],
+  "finding": "The audit verified 16 files, recovered all 509,235 OG18 directory entries and reproduced the whole OG18 digest. Ten files were unchanged. Both sets of twelve overview tiles matched and fifteen altered markers failed. The extracted address database matched the earlier order for 1,032 standard and 141 centered searches.",
+  "id": "G164",
+  "limits": "The OP18 audit inverts the envelope and verifies its identity. G157 independently decoded the underlying OG18 bytes. Address order is sampled. This package is outside the released map schema.",
+  "metrics": {
+    "address": {
+      "integrity": "ok",
+      "orderedControlSHA": "511ec545407c49585842474560a8ab05ebf73588d7393b93ecf09b064675c42c",
+      "overflow": 28548,
+      "policies": {
+        "centered": {
+          "nonempty": 136,
+          "ordered": 141,
+          "ordered_sha256": "92437393ab8c366bcc27b11f38a227be0d1b510e25425e9fc2b54c67e39ce37d"
+        },
+        "stock_order": {
+          "nonempty": 902,
+          "ordered": 1032,
+          "ordered_sha256": "8ba16e4056a34c15b90ac2655995dde67baf8275f02d7f8be8955765ea8157bc"
+        }
+      },
+      "rows": 20397572,
+      "sqlite": "3.53.1",
+      "streets": 387300
+    },
+    "audit": {
+      "addressFormat": "address-width-de-1",
+      "archivesVerified": 2,
+      "catalog": {
+        "bytes": 1241,
+        "sha256": "853928a8adbbb40edb872a85fd3983d72d3f076b0afbf892425868e23dc95fb2"
+      },
+      "contentsDatabases": 6,
+      "current": {
+        "extracted_bytes": 1785168140,
+        "zip_bytes": 1722357708
+      },
+      "logicalSHA": "babd25a6dbd0528a2d8a221e63f62defece3885ab0f28426ebbf89f9a04e6e99",
+      "matchingOverviewTiles": {
+        "5": 12,
+        "6": 12
+      },
+      "membersVerified": 16,
+      "oldFilesExcluded": [
+        "derived/geo/national.pp14",
+        "RESEARCH-ONLY-germany-v3-addresses.zip"
+      ],
+      "originalHeaderBytes": 15749834,
+      "physicalSHA": "ef69908ff3e640425a3ee8756256af25b1efb9e596976094c6c86d92619a591b",
+      "previous": {
+        "extracted_bytes": 1823412747,
+        "zip_bytes": 1752972269
+      },
+      "priorInventorySHA": "3b530c2bb65c9cc49a81069e33fef416ee1ba2cf82433edb9ad8849a4b869f0a",
+      "rejectedMutations": [
+        "schema",
+        "release",
+        "geometry/geometry",
+        "geometry/model_bytes",
+        "native_support/render_geometry",
+        "geometry/tree_block_records",
+        "precomputed/generation",
+        "precomputed/paths/6",
+        "precomputed/renderer",
+        "addresses/layout",
+        "addresses/sha256",
+        "files/derived/geo/national.op18/sha256",
+        "bytes",
+        "source/attribution",
+        "layer_receipts/derived/geo/terrain.sqlite/credit"
+      ],
+      "restoredDirectoryEntries": 509235,
+      "restoredSourceSHA": "c95b8759daf6ec7a8c453b8cd965fdf59042918718392551427fa82a0ff1c97d",
+      "saved": {
+        "extracted_bytes": 38244607,
+        "zip_bytes": 30614561
+      },
+      "treeAndStylesCheckedSeparately": true,
+      "unchanged": [
+        "derived/geo/buildings.sqlite",
+        "derived/geo/crops.sqlite",
+        "derived/geo/map.sqlite",
+        "derived/geo/national-status.json",
+        "derived/geo/national.sqlite",
+        "derived/geo/places.sqlite",
+        "derived/geo/socal-cells.json",
+        "derived/geo/terrain.sqlite",
+        "derived/geo/water.sqlite",
+        "library-data/geography/resources/atlas.sqlite"
+      ],
+      "zipSavedByArchive": {
+        "addresses": 8476011,
+        "map": 22138550
+      }
+    },
+    "readback": {
+      "gx03": {
+        "bytes": 1753143808,
+        "sha256": "c53fb4586b791a4b9fe91958155932e8064e9308fc2be0af23b96a439708a060"
+      },
+      "ix03": {
+        "bytes": 988643674,
+        "sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03"
+      },
+      "og18": {
+        "bytes": 1305178700,
+        "sha256": "c95b8759daf6ec7a8c453b8cd965fdf59042918718392551427fa82a0ff1c97d"
+      },
+      "pages": 509235,
+      "rows": 65182057,
+      "sections": 1014899,
+      "treeRecords": 2102650
+    }
+  },
+  "needs": "",
+  "next_test": "Recheck the application fallback when an archive marker is missing, old or from a different address layout.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Reopen the German pair and recover the original OG18 identity",
+  "updates": [
+    "G124",
+    "G126",
+    "A39",
+    "A42"
+  ]
+}

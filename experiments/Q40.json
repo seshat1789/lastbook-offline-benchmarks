@@ -1,0 +1,195 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "Q39"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collection-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collection-staging.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collections-main.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/collections-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/links-main.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/documents/links-staging.json"
+    }
+  ],
+  "finding": "A link advertising 12 results opened 104, with no matching items on the first page. A different link advertising eight returned none. Preserving the shelf selection returned 12 and eight respectively and paged all 61 matches in a third fixture. Direct collection requests stayed unchanged. Both candidates passed eight tests.",
+  "id": "Q40",
+  "limits": "This layers on Q39. The actual desktop bridge supplied responses. The JavaScript route functions used captured replies and a simulated document. Browser navigation, timing and installation were outside the test.",
+  "metrics": {
+    "main": {
+      "base": "312d8f3945eafc1c14b6af236747a0bd902af02688de6f1d26006c2cc0dd8c61",
+      "direct_collection_unchanged": true,
+      "javascript": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef",
+      "patch": "43d6fc620b64ce1ceb6d0b60af7e681f9f45bc407fb7224eb9bd6d0ec6741c8a",
+      "prior": {
+        "cases": {
+          "other": {
+            "advertised": 8,
+            "expected_matches": 0,
+            "first_page_matches": 0,
+            "returned": 0
+          },
+          "pages": {
+            "advertised": 61,
+            "expected_matches": 61,
+            "first_page_matches": 60,
+            "returned": 104
+          },
+          "unicode": {
+            "advertised": 7,
+            "expected_matches": 7,
+            "first_page_matches": 7,
+            "returned": 7
+          },
+          "video": {
+            "advertised": 12,
+            "expected_matches": 12,
+            "first_page_matches": 0,
+            "returned": 104
+          }
+        },
+        "tests": {
+          "count": 8,
+          "failed": [
+            "test_collection_drilldown_respects_the_filtered_shelf"
+          ]
+        }
+      },
+      "updated": {
+        "cases": {
+          "other": {
+            "advertised": 8,
+            "expected_matches": 8,
+            "first_page_matches": 8,
+            "returned": 8
+          },
+          "pages": {
+            "advertised": 61,
+            "expected_matches": 61,
+            "first_page_matches": 60,
+            "returned": 61
+          },
+          "unicode": {
+            "advertised": 7,
+            "expected_matches": 7,
+            "first_page_matches": 7,
+            "returned": 7
+          },
+          "video": {
+            "advertised": 12,
+            "expected_matches": 12,
+            "first_page_matches": 12,
+            "returned": 12
+          }
+        },
+        "tests": {
+          "count": 8,
+          "failed": []
+        }
+      }
+    },
+    "staging": {
+      "base": "c55850f32f604dc02e219ff4640ce8711e7459231ae39e91d775f37203534385",
+      "direct_collection_unchanged": true,
+      "javascript": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef",
+      "patch": "13d632cc070f1ceb0be91abb0dbac7440ff70801c361e31a2f0717bdead4ca95",
+      "prior": {
+        "cases": {
+          "other": {
+            "advertised": 8,
+            "expected_matches": 0,
+            "first_page_matches": 0,
+            "returned": 0
+          },
+          "pages": {
+            "advertised": 61,
+            "expected_matches": 61,
+            "first_page_matches": 60,
+            "returned": 104
+          },
+          "unicode": {
+            "advertised": 7,
+            "expected_matches": 7,
+            "first_page_matches": 7,
+            "returned": 7
+          },
+          "video": {
+            "advertised": 12,
+            "expected_matches": 12,
+            "first_page_matches": 0,
+            "returned": 104
+          }
+        },
+        "tests": {
+          "count": 8,
+          "failed": [
+            "test_collection_drilldown_respects_the_filtered_shelf"
+          ]
+        }
+      },
+      "updated": {
+        "cases": {
+          "other": {
+            "advertised": 8,
+            "expected_matches": 8,
+            "first_page_matches": 8,
+            "returned": 8
+          },
+          "pages": {
+            "advertised": 61,
+            "expected_matches": 61,
+            "first_page_matches": 60,
+            "returned": 61
+          },
+          "unicode": {
+            "advertised": 7,
+            "expected_matches": 7,
+            "first_page_matches": 7,
+            "returned": 7
+          },
+          "video": {
+            "advertised": 12,
+            "expected_matches": 12,
+            "first_page_matches": 12,
+            "returned": 12
+          }
+        },
+        "tests": {
+          "count": 8,
+          "failed": []
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise links, paging and Back in a browser with duplicate collection names across shelves and older saved links.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Keep shelf filters when opening a collection link",
+  "updates": []
+}

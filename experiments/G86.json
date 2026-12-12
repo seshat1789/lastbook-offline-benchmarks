@@ -1,0 +1,266 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/access.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/all_layers.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/bundle.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/elevations.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/features.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/ground.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/receipt.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/restart.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/restarts.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/terrain_probe.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/transport.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/RI.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/DE.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/de-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/ri-verify.json"
+    }
+  ],
+  "finding": "Five physical ZIPs totaled 534,821,164 bytes and extracted to 603,053,091, including both address indexes and one base. Updated markers added 12 download and 16 installed bytes to G70. Savings against published selections were 68.79% and 84.55%. The gain over G33 was 38,609,374 download and 40,048,879 installed bytes.",
+  "id": "G86",
+  "limits": "All 27 ZIP members and 18 databases were checked. Exact dependency selection and experimental readers are required. The published baseline is pinned to G23. Upgrades from G33 require a new base, extension and address ZIP.",
+  "metrics": {
+    "saved_vs_g33": {
+      "bytes": {
+        "addresses": 2009159,
+        "geometry": 36600227,
+        "headers": 0,
+        "markers": -12
+      },
+      "installed": {
+        "addresses": 2072576,
+        "geometry": 37976319,
+        "markers": -16
+      }
+    },
+    "stats": {
+      "address_queries": 128,
+      "address_rows": 953729,
+      "binary64_axes": 1907458,
+      "feature_pages": 37788,
+      "feature_rows": 4836637,
+      "handler_identical": 530,
+      "handler_requests": 568,
+      "importance_sql": 328,
+      "linked_targets": 32,
+      "number_boundary_tests": 43,
+      "ordered_features": 42085,
+      "pair_route_payload_bytes": 26328934,
+      "place_queries": 18,
+      "poi_queries": 896,
+      "poi_rows": 7420,
+      "release_controls": 96,
+      "restart_controls": 12,
+      "restart_requests": 32,
+      "restarts": 7,
+      "sqlite_integrity": 18,
+      "terrain_pixels": 267845632,
+      "terrain_reencoded": 38,
+      "tile_queries": 352,
+      "two_state_searches": 832,
+      "unmodified_engine_matches": 128,
+      "water_features": 313334,
+      "zip_members": 27
+    },
+    "totals": {
+      "both": {
+        "bytes": {
+          "addresses": 7576156,
+          "base": 414845448,
+          "extensions": 112399560,
+          "g33": 573430538,
+          "incremental_if_base_present": 119975716,
+          "published": 1713600830,
+          "saved": 1178779666,
+          "saved_pct": 68.78963,
+          "saved_pct_vs_g33": 6.73305,
+          "saved_vs_g33": 38609374,
+          "trial": 534821164
+        },
+        "installed": {
+          "addresses": 10141696,
+          "base": 447670847,
+          "extensions": 145240548,
+          "g33": 643101970,
+          "incremental_if_base_present": 155382244,
+          "published": 3903935580,
+          "saved": 3300882489,
+          "saved_pct": 84.55269,
+          "saved_pct_vs_g33": 6.22745,
+          "saved_vs_g33": 40048879,
+          "trial": 603053091
+        }
+      },
+      "de": {
+        "bytes": {
+          "addresses": 4605474,
+          "base": 414845448,
+          "extensions": 69529907,
+          "g33": 525304209,
+          "incremental_if_base_present": 74135381,
+          "published": 877998175,
+          "saved": 389017346,
+          "saved_pct": 44.30731,
+          "saved_pct_vs_g33": 6.91473,
+          "saved_vs_g33": 36323380,
+          "trial": 488980829
+        },
+        "installed": {
+          "addresses": 6234112,
+          "base": 447670847,
+          "extensions": 87967895,
+          "g33": 579616396,
+          "incremental_if_base_present": 94202007,
+          "published": 1997287983,
+          "saved": 1455415129,
+          "saved_pct": 72.86957,
+          "saved_pct_vs_g33": 6.51181,
+          "saved_vs_g33": 37743542,
+          "trial": 541872854
+        }
+      },
+      "ri": {
+        "bytes": {
+          "addresses": 2970682,
+          "base": 414845448,
+          "extensions": 42869653,
+          "g33": 496775545,
+          "incremental_if_base_present": 45840335,
+          "published": 835602655,
+          "saved": 374916872,
+          "saved_pct": 44.86784,
+          "saved_pct_vs_g33": 7.2648,
+          "saved_vs_g33": 36089762,
+          "trial": 460685783
+        },
+        "installed": {
+          "addresses": 3907584,
+          "base": 447670847,
+          "extensions": 57272653,
+          "g33": 546271311,
+          "incremental_if_base_present": 61180237,
+          "published": 1906647597,
+          "saved": 1397796513,
+          "saved_pct": 73.31174,
+          "saved_pct_vs_g33": 6.85012,
+          "saved_vs_g33": 37420227,
+          "trial": 508851084
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure peak space during upgrades and recheck all layers before sharing this base with a third state.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Rebuild the shared Rhode Island and Delaware package with UG11",
+  "updates": [
+    "G33",
+    "G68",
+    "G70",
+    "A26"
+  ]
+}

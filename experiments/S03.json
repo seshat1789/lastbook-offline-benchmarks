@@ -1,0 +1,52 @@
+{
+  "area": "Installation",
+  "confidence": "conditional",
+  "decision": "alternative",
+  "depends_on": [
+    "S02"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/delivery-measures.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/compare_delivery.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/README.md"
+    }
+  ],
+  "finding": "Two 256 MiB buffers put the projected fresh All check at 390.42 GB, versus 777.74 GB today.",
+  "id": "S03",
+  "limits": "Includes a 2 GB margin. Excludes an existing copy, add-ons and filesystem overhead.",
+  "metrics": {
+    "all": {
+      "longest_member_parts": 203,
+      "old_required": 777740279672,
+      "parts": 1445,
+      "two_buffers_plus_margin": 390415442531
+    },
+    "medium": {
+      "longest_member_parts": 24,
+      "old_required": 136968593584,
+      "parts": 252,
+      "two_buffers_plus_margin": 70028904950
+    },
+    "small": {
+      "longest_member_parts": 10,
+      "old_required": 17382838828,
+      "parts": 29,
+      "two_buffers_plus_margin": 10228399764
+    }
+  },
+  "needs": "",
+  "next_test": "Compare observed allocation with S05 on the same volume.",
+  "replaces": [],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Two-buffer budget"
+}

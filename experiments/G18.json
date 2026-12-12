@@ -1,0 +1,94 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G12"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/tree.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/layout.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/stream.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/stream.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/sample.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/germany/sample.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    }
+  ],
+  "finding": "Serializing a smaller tree and directory saved 23,269,302 bytes in Germany. The original IX03 digest matched after restoring 509,235 index pages covering 65,182,057 rows.",
+  "id": "G18",
+  "limits": "Complete geometry stream counted into SHA-256. No retained HT01 map, ZIP or independent file reopen. The encoding assumes the measured coordinate ranges.",
+  "metrics": {
+    "count": 509235,
+    "geometry_unchanged": true,
+    "output_sink": "sha256",
+    "restored_ix03": {
+      "bytes": 988643674,
+      "sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03"
+    },
+    "rows": 65182057,
+    "source": {
+      "bytes": 1715446910,
+      "rg04_sha256": "d90ae151a8e60550176e48a48c572784935bb7714c15567a3a5ffd9c94deab35"
+    },
+    "tree": {
+      "anchor_cache_bytes": 16295520,
+      "entries": 2036940,
+      "new_bytes": 28672672,
+      "original_sha256": "1249673eb3b1d4f27dcbd1103c51e9337fa956d28083f70385ef4a520f7c2d04",
+      "packed_sha256": "2a28f8d309bffb2c0102fd761533a6fc88d0681d5a4bc7365bf7395b16091bfc",
+      "prior_bytes": 48886560,
+      "restored_sha256": "1249673eb3b1d4f27dcbd1103c51e9337fa956d28083f70385ef4a520f7c2d04",
+      "saved_bytes": 20213888,
+      "spills": 19438
+    },
+    "tree_and_directory": {
+      "bytes": 1692177608,
+      "directory_bytes": 3055414,
+      "geometry_bytes": 1202382707,
+      "header_bytes": 30299836,
+      "index_bytes": 456439651,
+      "magic": "HT01",
+      "saved_bytes": 23269302,
+      "sha256": "d54359755055d5d09c5239ebc4983eae4bd18d18372310a525f83235fd4672fe"
+    }
+  },
+  "needs": "",
+  "next_test": "Build and reopen an actual HT01 file including lazy directory access and check US coordinate ranges.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Pack the geometry tree and directory",
+  "updates": [
+    "G10"
+  ]
+}

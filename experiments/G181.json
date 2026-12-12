@@ -1,0 +1,163 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G180"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/make_patch.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/forward.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/restore.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/forward.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/restored.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/build.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/summary.json"
+    }
+  ],
+  "finding": "Of 32,106 address pages, 27,373 moved intact and none stayed at its previous position. Combining 2,887 difference masks and 1,846 literals reduced the packed update plan and address data from 31,378,205 to 7,986,503 bytes. Prefetching 100 pages and reading the rest in order avoided 247,070,720 logical bytes on the previous database.",
+  "id": "G181",
+  "limits": "The address payload is already in G180. Savings depend on actual page reuse and SQLite layout. The ordered replay prefetched 819,200 bytes. Other editions can have different locality.",
+  "metrics": {
+    "address": {
+      "exact_moved": 27373,
+      "exact_pages": 27373,
+      "exact_same_position": 0,
+      "literal_pages": 1846,
+      "new_pages": 32106,
+      "old_backwards_seeks": 6,
+      "old_nonsequential_seeks": 12,
+      "old_page_bytes": 247889920,
+      "run_count": 3730,
+      "xor_pages": 2887
+    },
+    "forward": {
+      "forward_copy_pages": 30160,
+      "forward_groups": 5,
+      "groups": 12,
+      "modeled_savings_vs_full": {
+        "cached_saving": 78410422,
+        "stored_saving": 921332976
+      },
+      "old_read_bytes": 279945216,
+      "prefetch_ranges": [
+        [
+          2096,
+          2098
+        ],
+        [
+          2129,
+          2131
+        ],
+        [
+          23221,
+          23222
+        ],
+        [
+          33978,
+          34073
+        ]
+      ],
+      "prefetched_bytes": 819200,
+      "prefetched_pages": 100,
+      "prior_groups": [
+        [
+          2096,
+          2097
+        ],
+        [
+          1821,
+          1822
+        ],
+        [
+          2130,
+          2131
+        ],
+        [
+          33978,
+          33979
+        ],
+        [
+          2097,
+          2098
+        ],
+        [
+          1822,
+          2095
+        ],
+        [
+          33979,
+          34073
+        ],
+        [
+          2131,
+          2144
+        ],
+        [
+          2129,
+          2130
+        ],
+        [
+          3040,
+          29597
+        ],
+        [
+          23221,
+          23222
+        ],
+        [
+          29598,
+          32914
+        ]
+      ],
+      "prior_read_bytes_saved": 247070720,
+      "prior_seeks": 5,
+      "prior_sha256": "399f48519732e25b458433fb4970c801912845019145aa354a492fd519b41e25",
+      "rebuild_seconds": {
+        "cpu": 0.969,
+        "wall": 1.047
+      },
+      "rebuilt": {
+        "bytes": 263012352,
+        "sha256": "ee2dc972ff907f2fd6bb995f77d6ceaffb65b6a5bbc57bbf74a5e0152cb084a8"
+      }
+    },
+    "packets": 7986503
+  },
+  "needs": "",
+  "next_test": "Compare against the newer packet files and include application memory and seeks on slow storage.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Find moved address pages and replay old reads in file order",
+  "updates": [
+    "A37",
+    "A41",
+    "G174"
+  ]
+}

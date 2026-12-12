@@ -1,0 +1,292 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G186",
+    "G187",
+    "G188"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/compact/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/compact/cache.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/compact/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/compact/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/proof.json"
+    }
+  ],
+  "finding": "Reusing a 32 KiB scratch vector and copying just the written words lowered cumulative bytes assigned to OP18 vectors from 187,314,964 to 110,623,884 on the grouped route. OP18 saved 31 reads and 158,262 requested bytes, or 191 reads when returning one tile first. The revised PP14 JavaScript reader matched every read range of unswept Wasm.",
+  "id": "G192",
+  "limits": "Cumulative assignments do not measure peak memory. Copying vectors adds work. All six comparisons kept the same total modeled 4 KiB misses. Grouped OP18 acquired one extra 64 KiB miss. No speed or battery benefit was measured.",
+  "metrics": {
+    "changes": {
+      "single/OM19-io": {
+        "bytes": {
+          "delta": -845590,
+          "fewer": 32,
+          "more": 2,
+          "worst": 8776
+        },
+        "calls": {
+          "delta": -191,
+          "fewer": 32,
+          "more": 2,
+          "worst": 4
+        },
+        "miss4": {
+          "delta": 0,
+          "fewer": 0,
+          "more": 0,
+          "worst": 0
+        },
+        "miss64": {
+          "delta": -3,
+          "fewer": 4,
+          "more": 3,
+          "worst": 10
+        }
+      },
+      "single/OP18-io": {
+        "bytes": {
+          "delta": -845590,
+          "fewer": 32,
+          "more": 2,
+          "worst": 8776
+        },
+        "calls": {
+          "delta": -191,
+          "fewer": 32,
+          "more": 2,
+          "worst": 4
+        },
+        "miss4": {
+          "delta": 0,
+          "fewer": 0,
+          "more": 0,
+          "worst": 0
+        },
+        "miss64": {
+          "delta": -11,
+          "fewer": 6,
+          "more": 5,
+          "worst": 6
+        }
+      },
+      "single/PP14-js32": {
+        "bytes": {
+          "delta": -855173,
+          "fewer": 32,
+          "more": 2,
+          "worst": 9000
+        },
+        "calls": {
+          "delta": -191,
+          "fewer": 32,
+          "more": 2,
+          "worst": 4
+        },
+        "miss4": {
+          "delta": 0,
+          "fewer": 0,
+          "more": 0,
+          "worst": 0
+        },
+        "miss64": {
+          "delta": -27,
+          "fewer": 7,
+          "more": 2,
+          "worst": 2
+        }
+      },
+      "viewport/OM19-io": {
+        "bytes": {
+          "delta": -158262,
+          "fewer": 9,
+          "more": 1,
+          "worst": 2948
+        },
+        "calls": {
+          "delta": -31,
+          "fewer": 9,
+          "more": 1,
+          "worst": 2
+        },
+        "miss4": {
+          "delta": 0,
+          "fewer": 0,
+          "more": 0,
+          "worst": 0
+        },
+        "miss64": {
+          "delta": -1,
+          "fewer": 1,
+          "more": 0,
+          "worst": 0
+        }
+      },
+      "viewport/OP18-io": {
+        "bytes": {
+          "delta": -158262,
+          "fewer": 9,
+          "more": 1,
+          "worst": 2948
+        },
+        "calls": {
+          "delta": -31,
+          "fewer": 9,
+          "more": 1,
+          "worst": 2
+        },
+        "miss4": {
+          "delta": 0,
+          "fewer": 0,
+          "more": 0,
+          "worst": 0
+        },
+        "miss64": {
+          "delta": 1,
+          "fewer": 1,
+          "more": 1,
+          "worst": 2
+        }
+      },
+      "viewport/PP14-js32": {
+        "bytes": {
+          "delta": -159864,
+          "fewer": 9,
+          "more": 1,
+          "worst": 3048
+        },
+        "calls": {
+          "delta": -31,
+          "fewer": 9,
+          "more": 1,
+          "worst": 2
+        },
+        "miss4": {
+          "delta": 0,
+          "fewer": 0,
+          "more": 0,
+          "worst": 0
+        },
+        "miss64": {
+          "delta": -1,
+          "fewer": 1,
+          "more": 0,
+          "worst": 0
+        }
+      }
+    },
+    "scratch": 32768,
+    "viewport": {
+      "changes": {
+        "bytes": {
+          "delta": -158262,
+          "fewer": 9,
+          "more": 1,
+          "worst": 2948
+        },
+        "calls": {
+          "delta": -31,
+          "fewer": 9,
+          "more": 1,
+          "worst": 2
+        },
+        "miss4": {
+          "delta": 0,
+          "fewer": 0,
+          "more": 0,
+          "worst": 0
+        },
+        "miss64": {
+          "delta": 1,
+          "fewer": 1,
+          "more": 1,
+          "worst": 2
+        }
+      },
+      "compact": {
+        "bytes": 78002291,
+        "calls": 6671,
+        "checkedSlots": 4259840,
+        "coarse": {
+          "high": 0,
+          "n": 57
+        },
+        "contentSHA": "d2ef79d8b28d6fd34eafb89668208b457747ffe72aa9368c5f154056df2b1d84",
+        "memoBytes": 261176,
+        "metaCalls": 689,
+        "miss4": 18470,
+        "miss64": 4509,
+        "rangeSHA": "c5ed6ea1e48842925c99498a7e47701461bedbab115aed69d19a9fe0f79ee170",
+        "rowsSHA": "03c174ef553a9560c1b259dd0d0889e8565083cca6e28a3990b314798d56d344",
+        "vectorBytes": 261560,
+        "vectors": {
+          "assignedBytes": 110623884,
+          "capacityBytes": 186468676,
+          "copiedBytes": 110623884,
+          "decodes": 35374,
+          "inScratch": 35110,
+          "largestCapacity": 404140,
+          "usedBytes": 110623884
+        }
+      },
+      "old": {
+        "bytes": 78160553,
+        "calls": 6702,
+        "checkedSlots": 4259840,
+        "coarse": {
+          "high": 0,
+          "n": 57
+        },
+        "contentSHA": "e919992f6b3490a9f95c3c1cd3f4ebc8b14e27517a68a9a9b142ddac5c4ea56f",
+        "memoBytes": 256136,
+        "metaCalls": 689,
+        "miss4": 18470,
+        "miss64": 4508,
+        "rangeSHA": "c2a8620b237ef1d896b419c00a8cecd00c5e95ae01eefe2bf0b2121be775d3c6",
+        "rowsSHA": "03c174ef553a9560c1b259dd0d0889e8565083cca6e28a3990b314798d56d344",
+        "vectorBytes": 262108,
+        "vectors": {
+          "assignedBytes": 187314964,
+          "capacityBytes": 187314964,
+          "copiedBytes": 0,
+          "decodes": 35414,
+          "inScratch": 0,
+          "largestCapacity": 404140,
+          "usedBytes": 111123272
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure CPU time and peak live allocations together, including the copies, at several cache limits.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Give cached vectors their actual length in the JavaScript reader",
+  "updates": [
+    "G157",
+    "G166",
+    "G171"
+  ]
+}

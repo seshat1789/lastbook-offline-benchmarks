@@ -1,0 +1,619 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "P28"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/choose.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/control/find-kind-pr610.txt"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/control/find-kind.txt"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/control/results.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/find-choice-pr610.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/find-choice.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/results.json"
+    }
+  ],
+  "finding": "The 189.3 m clinic example previously moved the map automatically. Each tested reader offered both locations after the focused change. Across 82 comparative requests per revision, ten single-result cases gained a second choice, 72 stayed identical and no prior first choice or ordering changed.",
+  "id": "P29",
+  "limits": "Main, #610 and two local prepared revisions on the same deliberately enriched sample. Node simulated DOM and marker movement using actual handler responses. Same-kind branches and existing lists stay grouped. A late match beyond the 200-candidate window can still be missed.",
+  "metrics": {
+    "e245f2a": {
+      "checks": {
+        "controls": {
+          "failures": 0,
+          "ran": 3
+        },
+        "limits": {
+          "Alias": [
+            "city"
+          ],
+          "Far": [
+            "clinic",
+            "clinic"
+          ],
+          "Limit": [
+            "clinic",
+            "doctors"
+          ],
+          "Null": [
+            null
+          ],
+          "Pair": [
+            "clinic",
+            "doctors"
+          ],
+          "Twin": [
+            "clinic"
+          ]
+        },
+        "new": {
+          "failures": 0,
+          "ran": 1
+        }
+      },
+      "counts": {
+        "localities": {
+          "after_count": 325,
+          "automatic_after": 1,
+          "automatic_before": 1,
+          "before_count": 325,
+          "displaced_keys": 0,
+          "extra_choices": 0,
+          "old_first_changed": 0,
+          "one_to_several": 0,
+          "queries": 18,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 18
+        },
+        "mixed_sites": {
+          "after_count": 454,
+          "automatic_after": 0,
+          "automatic_before": 10,
+          "before_count": 444,
+          "displaced_keys": 0,
+          "extra_choices": 10,
+          "old_first_changed": 0,
+          "one_to_several": 10,
+          "queries": 48,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 38
+        },
+        "solitary": {
+          "after_count": 16,
+          "automatic_after": 16,
+          "automatic_before": 16,
+          "before_count": 16,
+          "displaced_keys": 0,
+          "extra_choices": 0,
+          "old_first_changed": 0,
+          "one_to_several": 0,
+          "queries": 16,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 16
+        }
+      },
+      "primary": {
+        "clinic": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        },
+        "doctors": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        },
+        "none": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        },
+        "ui_clinic": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        },
+        "ui_doctors": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        }
+      },
+      "rejected_broad": {
+        "after_count": 480,
+        "automatic_after": 0,
+        "automatic_before": 10,
+        "before_count": 444,
+        "displaced_keys": 16,
+        "extra_choices": 52,
+        "old_first_changed": 0,
+        "one_to_several": 10,
+        "queries": 48,
+        "reordered": 4,
+        "representative_changes": 0,
+        "unchanged": 5
+      }
+    },
+    "fd72652": {
+      "checks": {
+        "controls": {
+          "failures": 0,
+          "ran": 2
+        },
+        "limits": {
+          "Alias": [
+            "city"
+          ],
+          "Far": [
+            "clinic",
+            "clinic"
+          ],
+          "Limit": [
+            "clinic"
+          ],
+          "Null": [
+            null
+          ],
+          "Pair": [
+            "clinic",
+            "doctors"
+          ],
+          "Twin": [
+            "clinic"
+          ]
+        },
+        "new": {
+          "failures": 0,
+          "ran": 1
+        }
+      },
+      "counts": {
+        "localities": {
+          "after_count": 325,
+          "automatic_after": 1,
+          "automatic_before": 1,
+          "before_count": 325,
+          "displaced_keys": 0,
+          "extra_choices": 0,
+          "old_first_changed": 0,
+          "one_to_several": 0,
+          "queries": 18,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 18
+        },
+        "mixed_sites": {
+          "after_count": 454,
+          "automatic_after": 0,
+          "automatic_before": 10,
+          "before_count": 444,
+          "displaced_keys": 0,
+          "extra_choices": 10,
+          "old_first_changed": 0,
+          "one_to_several": 10,
+          "queries": 48,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 38
+        },
+        "solitary": {
+          "after_count": 16,
+          "automatic_after": 16,
+          "automatic_before": 16,
+          "before_count": 16,
+          "displaced_keys": 0,
+          "extra_choices": 0,
+          "old_first_changed": 0,
+          "one_to_several": 0,
+          "queries": 16,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 16
+        }
+      },
+      "primary": {
+        "clinic": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        },
+        "doctors": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        },
+        "none": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        },
+        "ui_clinic": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        },
+        "ui_doctors": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        }
+      },
+      "rejected_broad": {
+        "after_count": 480,
+        "automatic_after": 0,
+        "automatic_before": 10,
+        "before_count": 444,
+        "displaced_keys": 12,
+        "extra_choices": 48,
+        "old_first_changed": 0,
+        "one_to_several": 10,
+        "queries": 48,
+        "reordered": 4,
+        "representative_changes": 0,
+        "unchanged": 7
+      }
+    },
+    "prepared_644": {
+      "checks": {
+        "controls": {
+          "failures": 0,
+          "ran": 2
+        },
+        "limits": {
+          "Alias": [
+            "city"
+          ],
+          "Far": [
+            "clinic",
+            "clinic"
+          ],
+          "Limit": [
+            "clinic"
+          ],
+          "Null": [
+            null
+          ],
+          "Pair": [
+            "clinic",
+            "doctors"
+          ],
+          "Twin": [
+            "clinic"
+          ]
+        },
+        "new": {
+          "failures": 0,
+          "ran": 1
+        }
+      },
+      "counts": {
+        "localities": {
+          "after_count": 325,
+          "automatic_after": 1,
+          "automatic_before": 1,
+          "before_count": 325,
+          "displaced_keys": 0,
+          "extra_choices": 0,
+          "old_first_changed": 0,
+          "one_to_several": 0,
+          "queries": 18,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 18
+        },
+        "mixed_sites": {
+          "after_count": 454,
+          "automatic_after": 0,
+          "automatic_before": 10,
+          "before_count": 444,
+          "displaced_keys": 0,
+          "extra_choices": 10,
+          "old_first_changed": 0,
+          "one_to_several": 10,
+          "queries": 48,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 38
+        },
+        "solitary": {
+          "after_count": 16,
+          "automatic_after": 16,
+          "automatic_before": 16,
+          "before_count": 16,
+          "displaced_keys": 0,
+          "extra_choices": 0,
+          "old_first_changed": 0,
+          "one_to_several": 0,
+          "queries": 16,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 16
+        }
+      },
+      "primary": {
+        "clinic": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        },
+        "doctors": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        },
+        "none": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        },
+        "ui_clinic": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        },
+        "ui_doctors": {
+          "after": [
+            "doctors",
+            "clinic"
+          ],
+          "before": [
+            "doctors"
+          ]
+        }
+      },
+      "rejected_broad": {
+        "after_count": 480,
+        "automatic_after": 0,
+        "automatic_before": 10,
+        "before_count": 444,
+        "displaced_keys": 12,
+        "extra_choices": 48,
+        "old_first_changed": 0,
+        "one_to_several": 10,
+        "queries": 48,
+        "reordered": 4,
+        "representative_changes": 0,
+        "unchanged": 7
+      }
+    },
+    "prepared_combined": {
+      "checks": {
+        "controls": {
+          "failures": 0,
+          "ran": 3
+        },
+        "limits": {
+          "Alias": [
+            "city"
+          ],
+          "Far": [
+            "clinic",
+            "clinic"
+          ],
+          "Limit": [
+            "clinic",
+            "doctors"
+          ],
+          "Null": [
+            null
+          ],
+          "Pair": [
+            "clinic",
+            "doctors"
+          ],
+          "Twin": [
+            "clinic"
+          ]
+        },
+        "new": {
+          "failures": 0,
+          "ran": 1
+        }
+      },
+      "counts": {
+        "localities": {
+          "after_count": 325,
+          "automatic_after": 1,
+          "automatic_before": 1,
+          "before_count": 325,
+          "displaced_keys": 0,
+          "extra_choices": 0,
+          "old_first_changed": 0,
+          "one_to_several": 0,
+          "queries": 18,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 18
+        },
+        "mixed_sites": {
+          "after_count": 454,
+          "automatic_after": 0,
+          "automatic_before": 10,
+          "before_count": 444,
+          "displaced_keys": 0,
+          "extra_choices": 10,
+          "old_first_changed": 0,
+          "one_to_several": 10,
+          "queries": 48,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 38
+        },
+        "solitary": {
+          "after_count": 16,
+          "automatic_after": 16,
+          "automatic_before": 16,
+          "before_count": 16,
+          "displaced_keys": 0,
+          "extra_choices": 0,
+          "old_first_changed": 0,
+          "one_to_several": 0,
+          "queries": 16,
+          "reordered": 0,
+          "representative_changes": 0,
+          "unchanged": 16
+        }
+      },
+      "primary": {
+        "clinic": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        },
+        "doctors": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        },
+        "none": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        },
+        "ui_clinic": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        },
+        "ui_doctors": {
+          "after": [
+            "clinic",
+            "doctors"
+          ],
+          "before": [
+            "clinic"
+          ]
+        }
+      },
+      "rejected_broad": {
+        "after_count": 480,
+        "automatic_after": 0,
+        "automatic_before": 10,
+        "before_count": 444,
+        "displaced_keys": 16,
+        "extra_choices": 52,
+        "old_first_changed": 0,
+        "one_to_several": 10,
+        "queries": 48,
+        "reordered": 4,
+        "representative_changes": 0,
+        "unchanged": 5
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check the two-button interaction in a packaged browser and add same-name controls near rounding boundaries.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Offer both destinations when a single apparent match hides another kind",
+  "updates": [
+    "P25"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/adapter.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/checks.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/pilot.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/t21.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    }
+  ],
+  "finding": "The three physical terrain databases fell from 102,416,384 to 87,333,888 bytes. Their compressed ZIP members fell from 100,747,402 to 87,007,115 bytes. All 2,387 shuffled tile lookups recovered the original LBT2 payloads covering 156,434,432 height samples.",
+  "id": "T21",
+  "limits": "Median JavaScript decode rose from 1.43–1.57 ms to 6.40–8.11 ms over 96 lookups per layer on a shared host. This counts the common base once and excludes ZIP headers. Decoding the earlier terrain bytes still leaves the separate work of returning the original PNGs.",
+  "metrics": {
+    "controls": {
+      "generated": 48,
+      "layers": {
+        "base": {
+          "levels": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "prior": {
+            "count": 96,
+            "median_ms": 1.57,
+            "p95_ms": 5.018
+          },
+          "trial": {
+            "count": 96,
+            "median_ms": 8.109,
+            "p95_ms": 19.456
+          }
+        },
+        "de": {
+          "levels": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "prior": {
+            "count": 96,
+            "median_ms": 1.516,
+            "p95_ms": 4.729
+          },
+          "trial": {
+            "count": 96,
+            "median_ms": 6.678,
+            "p95_ms": 10.997
+          }
+        },
+        "ri": {
+          "levels": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "prior": {
+            "count": 96,
+            "median_ms": 1.434,
+            "p95_ms": 2.486
+          },
+          "trial": {
+            "count": 96,
+            "median_ms": 6.395,
+            "p95_ms": 10.737
+          }
+        }
+      },
+      "node": "v24.22.1",
+      "rejected": 34
+    },
+    "totals": {
+      "source": {
+        "bytes": 102416384,
+        "member_bytes": 100747402
+      },
+      "trial": {
+        "bytes": 87333888,
+        "member_bytes": 87007115
+      }
+    },
+    "verification": {
+      "base": {
+        "integrity": "ok",
+        "metadata_equal": true,
+        "misses": 3,
+        "payload_bytes": 81385896,
+        "pixels": 111411200,
+        "reopened": 4,
+        "restored_rows_sha256": "37ef839d2c5c6518651373b20a47397852205a69a15411b24ace9b4563c8be34",
+        "scanlines_sha256": "e1c1db8582d7007314f1775ca1b5dc69ffeb68ee2e069f5fc9f6385d698cc575",
+        "shuffled_keys": 1700,
+        "source": {
+          "bytes": 82649088,
+          "crc32": "171d7017",
+          "member_bytes": 81522241,
+          "sha256": "fc37808b4ee0ec0da074d9f2b2145c8307c4b2be9907cfb14047500ce999a797",
+          "zip_bytes": 81522377
+        },
+        "source_rows_sha256": "37ef839d2c5c6518651373b20a47397852205a69a15411b24ace9b4563c8be34",
+        "sql_plan": "SEARCH tile21 USING INDEX sqlite_autoindex_tile21_1 (z=? AND x=? AND y=?)",
+        "trial": {
+          "bytes": 72105984,
+          "crc32": "13ac8a1f",
+          "member_bytes": 71876534,
+          "sha256": "7cd8c42e3ca42e0a93cf6410dd505943b581f9c2b21a3ca4b0d3d1c7a4ea4288",
+          "zip_bytes": 71876668
+        }
+      },
+      "de": {
+        "integrity": "ok",
+        "metadata_equal": true,
+        "misses": 3,
+        "payload_bytes": 11645618,
+        "pixels": 26869760,
+        "reopened": 4,
+        "restored_rows_sha256": "dbdd5ac22f2aacde86ba2ecf8a2a5c8e02ada8581f43e455c04a408b3a7e7099",
+        "scanlines_sha256": "5be5d0343a6e13fb0155031bd167bdcbc02addda227cd1f2fe040c7cb1b99d13",
+        "shuffled_keys": 410,
+        "source": {
+          "bytes": 11948032,
+          "crc32": "a5fc05c7",
+          "member_bytes": 11609345,
+          "sha256": "6631ebccebb1683c627e4e8a23bc1f5d3f6edbe9002870cee291a431d44e23cf",
+          "zip_bytes": 11609481
+        },
+        "source_rows_sha256": "dbdd5ac22f2aacde86ba2ecf8a2a5c8e02ada8581f43e455c04a408b3a7e7099",
+        "sql_plan": "SEARCH tile21 USING INDEX sqlite_autoindex_tile21_1 (z=? AND x=? AND y=?)",
+        "trial": {
+          "bytes": 8981504,
+          "crc32": "ea9cb209",
+          "member_bytes": 8921289,
+          "sha256": "3c3ab9e5e53e5689694dba6fc6d0ba083edd434033c4e21a1c27642d5867c24a",
+          "zip_bytes": 8921423
+        }
+      },
+      "ri": {
+        "integrity": "ok",
+        "metadata_equal": true,
+        "misses": 3,
+        "payload_bytes": 7639573,
+        "pixels": 18153472,
+        "reopened": 4,
+        "restored_rows_sha256": "2fd8429c30370e696ee42a94899c7e19a89f1bf18555cc0a368a0f745a716732",
+        "scanlines_sha256": "473ac5b587ed5fe45a4563182316f0356866913b5b2d74f0bf14cc9c0796849d",
+        "shuffled_keys": 277,
+        "source": {
+          "bytes": 7819264,
+          "crc32": "e211d83b",
+          "member_bytes": 7615816,
+          "sha256": "c0eb7f81c2ae84ba8187f8a1c9f0708c56d8878092ef5bb763f1f9247606925e",
+          "zip_bytes": 7615952
+        },
+        "source_rows_sha256": "2fd8429c30370e696ee42a94899c7e19a89f1bf18555cc0a368a0f745a716732",
+        "sql_plan": "SEARCH tile21 USING INDEX sqlite_autoindex_tile21_1 (z=? AND x=? AND y=?)",
+        "trial": {
+          "bytes": 6246400,
+          "crc32": "0b8a7006",
+          "member_bytes": 6209292,
+          "sha256": "c0c66a4f974a288fd6feb8cf23bb32863e01721872f961431d90ef4db094844f",
+          "zip_bytes": 6209426
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a faster decoder against the earlier terrain reader with cold storage and limited memory before changing the default.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Predict terrain heights within a tile and restore the old compressed bytes",
+  "updates": [
+    "T10",
+    "T18",
+    "G159"
+  ]
+}

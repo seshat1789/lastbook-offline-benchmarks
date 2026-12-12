@@ -1,0 +1,196 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "V09",
+    "Q33"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/ranked-passage.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/first-only-control.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/late-pdf-match.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/main.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slide-links.patch"
+    }
+  ],
+  "finding": "Keeping only the first passage lost a match at offset 964 beyond the 900-character API cutoff. A second passage had the term at offset 47. The revised rule preserved the visible match in all 180 repeated-key fixtures. Both proposed changes passed 40 focused tests together per snapshot and 41 with the earlier slide-link fix.",
+  "id": "V10",
+  "limits": "All 180 single-match controls stayed unchanged, including 120 clipped hits. The test approximates the card with a 220-character prefix. Earlier context can be lost when moving the excerpt.",
+  "metrics": {
+    "overlap": {
+      "both": {
+        "card_prefix_has_match": true,
+        "cited_source_has_match": true,
+        "document": "edge",
+        "excerpt_has_match": true,
+        "initial_prompt_has_match": true,
+        "initial_prompt_length": 197,
+        "page": null,
+        "ranks": {
+          "keyword": 1,
+          "meaning": 1
+        },
+        "score": 32.79,
+        "tool_has_match": true
+      },
+      "first_only": {
+        "card_prefix_has_match": false,
+        "cited_source_has_match": false,
+        "document": "edge",
+        "excerpt_has_match": false,
+        "initial_prompt_has_match": false,
+        "initial_prompt_length": 900,
+        "page": null,
+        "ranks": {
+          "keyword": 1,
+          "meaning": 1
+        },
+        "score": 32.79,
+        "tool_has_match": false
+      },
+      "matches_at": [
+        964,
+        47
+      ],
+      "ranked": {
+        "card_prefix_has_match": true,
+        "cited_source_has_match": true,
+        "document": "edge",
+        "excerpt_has_match": true,
+        "initial_prompt_has_match": true,
+        "initial_prompt_length": 197,
+        "page": null,
+        "ranks": {
+          "keyword": 1,
+          "meaning": 1
+        },
+        "score": 32.79,
+        "tool_has_match": true
+      },
+      "scores": [
+        1.0,
+        0.707
+      ],
+      "stock": {
+        "card_prefix_has_match": true,
+        "cited_source_has_match": true,
+        "document": "edge",
+        "excerpt_has_match": true,
+        "initial_prompt_has_match": true,
+        "initial_prompt_length": 466,
+        "page": null,
+        "ranks": {
+          "keyword": 1,
+          "meaning": 1
+        },
+        "score": 32.79,
+        "tool_has_match": true
+      }
+    },
+    "passage_controls": {
+      "cases": 180,
+      "literal_when_top_paraphrases": {
+        "first_only": false,
+        "ranked": true,
+        "stock": true
+      },
+      "shifted_first_passage": 120,
+      "singletons_unchanged": 180,
+      "unchanged_first_passage": 60,
+      "unchanged_singletons_clipped": 120
+    },
+    "slide_links": {
+      "both_orders_equal": true,
+      "pdf": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 32
+      },
+      "sha256": "c327e22c1ae135daa27f93e2f83fb33bb72105c7a4c26e710f89cbd6142d161f",
+      "video": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 9
+      }
+    },
+    "unit": {
+      "both": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 8
+      },
+      "first_only": {
+        "failing_assertions": 1,
+        "failing_methods": [
+          "test_chat_keeps_a_visible_keyword_when_two_passages_overlap"
+        ],
+        "tests": 8
+      },
+      "ranked": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 8
+      },
+      "stock": {
+        "failing_assertions": 2,
+        "failing_methods": [
+          "test_chat_keeps_the_best_passage_on_a_page"
+        ],
+        "tests": 8
+      }
+    },
+    "unit_pdf": {
+      "both": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 32
+      },
+      "late": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 32
+      },
+      "stock": {
+        "failing_assertions": 1,
+        "failing_methods": [
+          "test_initial_pdf_context_keeps_a_match_beyond_the_cut"
+        ],
+        "tests": 32
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep the first-only control out of review. Test late single matches and compare the actual displayed card in a browser.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Recheck overlapping passages and retain the failed first-match control",
+  "updates": [
+    "Q17",
+    "Q24"
+  ]
+}

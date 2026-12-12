@@ -1,0 +1,168 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "T60"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/estimate.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/parents.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/coarse.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/code.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/coarse-code.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/basis.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/result.json"
+    }
+  ],
+  "finding": "Using every eligible zoom projects 20,746,402,570 fewer bytes with the same compact directory. The paired difference versus one parent was 1,444,799,327 bytes. The survey retained all 197 windows and 26 empty draws.",
+  "id": "T61",
+  "limits": "The sample tested immediate parent and child values. It cannot certify complete chains, archive behavior or random-read speed outside the fully tested controls. The 2.5 standard error bands have no coverage guarantee. The forecasts overlap.",
+  "metrics": {
+    "all_levels": {
+      "control_extra": {
+        "DE": 19227481,
+        "RI": 18900709,
+        "TX": 219920190
+      },
+      "control_extra_total": 258048380,
+      "extra": 4944961860,
+      "extra_adjustment": 0.1,
+      "extra_range": [
+        4694758963,
+        5195164757
+      ],
+      "extra_se": 100081159,
+      "index": 10183284,
+      "largest_variance_fraction": 0.35141019912438054,
+      "levels": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "model_range": [
+        20349414135,
+        21143391004
+      ],
+      "model_saved": 20746402570,
+      "model_se": 158795374,
+      "no_parent": 0,
+      "payload_range": [
+        19475427949,
+        20267473592
+      ],
+      "payload_saved": 19871450771,
+      "payload_se": 158409129,
+      "remaining": 13901743350,
+      "remaining_payload": 13891560066,
+      "source": 34648145920,
+      "trials": 169,
+      "unadjusted_extra": 4882105865,
+      "unadjusted_extra_se": 210458362,
+      "unadjusted_payload_saved": 19525742801,
+      "unadjusted_payload_se": 754854129,
+      "winning": 168
+    },
+    "matched": {
+      "extra": 1444799327,
+      "extra_range": [
+        911170122,
+        1978428532
+      ],
+      "extra_se": 213451682,
+      "levels": [
+        6,
+        9,
+        11
+      ],
+      "trials": 39,
+      "unadjusted_extra": 1432228128,
+      "unadjusted_extra_se": 224704609,
+      "winning": 39
+    },
+    "regional": {
+      "control_extra": {
+        "DE": 1906612,
+        "RI": 1579840,
+        "TX": 202599321
+      },
+      "control_extra_total": 206085773,
+      "extra": 4166063671,
+      "extra_adjustment": 0.1,
+      "extra_range": [
+        3799580979,
+        4532546364
+      ],
+      "extra_se": 146593077,
+      "index": 10183284,
+      "largest_variance_fraction": 0.20117837160734298,
+      "levels": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "model_range": [
+        19319149724,
+        20615859039
+      ],
+      "model_saved": 19967504381,
+      "model_se": 259341863,
+      "no_parent": 0,
+      "payload_range": [
+        18444228122,
+        19740877042
+      ],
+      "payload_saved": 19092552582,
+      "payload_se": 259329784,
+      "remaining": 14680641539,
+      "remaining_payload": 14670458255,
+      "source": 34648145920,
+      "trials": 137,
+      "unadjusted_extra": 4103207677,
+      "unadjusted_extra_se": 219596548,
+      "unadjusted_payload_saved": 18746844613,
+      "unadjusted_payload_se": 755297760,
+      "winning": 136
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the marginal benefit with the measured random-access penalty and validate complete chains on a constrained device.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Compare longer terrain dependencies with a matched national sample",
+  "updates": [
+    "G235",
+    "T32"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G149",
+    "G151"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/lines.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/review.py"
+    }
+  ],
+  "finding": "A 1 MiB cache with 4 KiB lines reduced split PP14 reads from 40,322 to 31,836 calls but raised bytes from 118,856,458 to 217,724,765. At 16 KiB, calls fell to 22,358 while bytes reached 413,222,749. All six configurations returned the same ordered digest.",
+  "id": "G154",
+  "limits": "Whole-file PP14 stayed cheaper in both calls and bytes at every matched setting. The cache bypassed reads above 64 KiB. These application counters cannot predict a particular device or battery life.",
+  "metrics": {
+    "0": {
+      "native": {
+        "digest": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+        "queries": 157,
+        "rows": 239150,
+        "start": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 108255,
+          "payloadCalls": 2,
+          "readBytes": 108255,
+          "readCalls": 2,
+          "requestedBytes": 0,
+          "requests": 0,
+          "tableBytes": 0,
+          "tableCalls": 0
+        },
+        "total": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 114749072,
+          "payloadCalls": 20418,
+          "readBytes": 114749072,
+          "readCalls": 20418,
+          "requestedBytes": 0,
+          "requests": 0,
+          "tableBytes": 0,
+          "tableCalls": 0
+        }
+      },
+      "twoFiles": {
+        "digest": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+        "queries": 157,
+        "rows": 239150,
+        "start": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 108255,
+          "payloadCalls": 2,
+          "readBytes": 140095,
+          "readCalls": 3,
+          "requestedBytes": 108255,
+          "requests": 2,
+          "tableBytes": 31840,
+          "tableCalls": 1
+        },
+        "total": {
+          "indexBytes": 35862069,
+          "indexCalls": 17744,
+          "payloadBytes": 82962549,
+          "payloadCalls": 22577,
+          "readBytes": 118856458,
+          "readCalls": 40322,
+          "requestedBytes": 114749072,
+          "requests": 20418,
+          "tableBytes": 31840,
+          "tableCalls": 1
+        }
+      }
+    },
+    "16384": {
+      "native": {
+        "cache": {
+          "hits": 8487,
+          "line": 16384,
+          "misses": 18923,
+          "peakSlots": 64
+        },
+        "digest": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+        "queries": 157,
+        "rows": 239150,
+        "start": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 124607,
+          "payloadCalls": 2,
+          "readBytes": 124607,
+          "readCalls": 2,
+          "requestedBytes": 0,
+          "requests": 0,
+          "tableBytes": 0,
+          "tableCalls": 0
+        },
+        "total": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 310215518,
+          "payloadCalls": 14855,
+          "readBytes": 310215518,
+          "readCalls": 14855,
+          "requestedBytes": 0,
+          "requests": 0,
+          "tableBytes": 0,
+          "tableCalls": 0
+        }
+      },
+      "twoFiles": {
+        "cache": {
+          "hits": 22238,
+          "line": 16384,
+          "misses": 25209,
+          "peakSlots": 64
+        },
+        "digest": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+        "queries": 157,
+        "rows": 239150,
+        "start": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 124607,
+          "payloadCalls": 2,
+          "readBytes": 156447,
+          "readCalls": 3,
+          "requestedBytes": 108255,
+          "requests": 2,
+          "tableBytes": 31840,
+          "tableCalls": 1
+        },
+        "total": {
+          "indexBytes": 173342720,
+          "indexCalls": 9877,
+          "payloadBytes": 239848189,
+          "payloadCalls": 12480,
+          "readBytes": 413222749,
+          "readCalls": 22358,
+          "requestedBytes": 114749072,
+          "requests": 20418,
+          "tableBytes": 31840,
+          "tableCalls": 1
+        }
+      }
+    },
+    "4096": {
+      "native": {
+        "cache": {
+          "hits": 7162,
+          "line": 4096,
+          "misses": 41238,
+          "peakSlots": 256
+        },
+        "digest": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+        "queries": 157,
+        "rows": 239150,
+        "start": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 112319,
+          "payloadCalls": 2,
+          "readBytes": 112319,
+          "readCalls": 2,
+          "requestedBytes": 0,
+          "requests": 0,
+          "tableBytes": 0,
+          "tableCalls": 0
+        },
+        "total": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 169091934,
+          "payloadCalls": 18404,
+          "readBytes": 169091934,
+          "readCalls": 18404,
+          "requestedBytes": 0,
+          "requests": 0,
+          "tableBytes": 0,
+          "tableCalls": 0
+        }
+      },
+      "twoFiles": {
+        "cache": {
+          "hits": 16400,
+          "line": 4096,
+          "misses": 53104,
+          "peakSlots": 256
+        },
+        "digest": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+        "queries": 157,
+        "rows": 239150,
+        "start": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 112319,
+          "payloadCalls": 2,
+          "readBytes": 144159,
+          "readCalls": 3,
+          "requestedBytes": 108255,
+          "requests": 2,
+          "tableBytes": 31840,
+          "tableCalls": 1
+        },
+        "total": {
+          "indexBytes": 87257088,
+          "indexCalls": 15264,
+          "payloadBytes": 130435837,
+          "payloadCalls": 16571,
+          "readBytes": 217724765,
+          "readCalls": 31836,
+          "requestedBytes": 114749072,
+          "requests": 20418,
+          "tableBytes": 31840,
+          "tableCalls": 1
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Try caching just the split index and directory while reading the larger geometry payloads directly.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Test a single aligned cache across the split files",
+  "updates": [
+    "G125",
+    "G128"
+  ]
+}

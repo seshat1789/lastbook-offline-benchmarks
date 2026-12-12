@@ -1,0 +1,178 @@
+{
+  "area": "Terrain",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "T67"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/ca-alternatives.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/ca-build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/README.md"
+    }
+  ],
+  "finding": "Predicting zooms 10 and 12 achieved the same 528,776,196 regional payload bytes and identical choices as the one-parent optimizer. Removing that restriction would save another 41,867,218 payload bytes. In a model with one uncached request per regional key, lookups rose from 32,667 to 81,078.",
+  "id": "T68",
+  "limits": "Record lengths were measured. The alternative layouts and access counts are modeled. The alternatives exclude file overhead. A synthetic patterned control expanded. Real cache and pan behavior can give different rankings.",
+  "metrics": {
+    "common": {
+      "actual": "chain",
+      "plans": {
+        "cap1": {
+          "cold_gets": 2899,
+          "cold_payload": 118203518,
+          "converted": 1199,
+          "different_from_fixed": 0,
+          "max_parents": 1,
+          "payload": 57660089
+        },
+        "cap2": {
+          "cold_gets": 4207,
+          "cold_payload": 171076568,
+          "converted": 1414,
+          "different_from_fixed": 413,
+          "max_parents": 2,
+          "payload": 55101396
+        },
+        "chain": {
+          "cold_gets": 5704,
+          "cold_payload": 225137148,
+          "converted": 1513,
+          "different_from_fixed": 314,
+          "max_parents": 3,
+          "payload": 54159690
+        },
+        "fixed": {
+          "cold_gets": 2899,
+          "cold_payload": 118203518,
+          "converted": 1199,
+          "different_from_fixed": 0,
+          "max_parents": 1,
+          "payload": 57660089
+        },
+        "independent": {
+          "cold_gets": 1700,
+          "cold_payload": 71480559,
+          "converted": 0,
+          "different_from_fixed": 1199,
+          "max_parents": 0,
+          "payload": 71480559
+        }
+      },
+      "png": 109634515,
+      "rows": 1700
+    },
+    "controls": "Measured lengths; one uncached request per key, modeled ancestor gets. Only actual has physical SQLite files.",
+    "regional": {
+      "actual": "fixed",
+      "plans": {
+        "cap1": {
+          "cold_gets": 32667,
+          "cold_payload": 1165663392,
+          "converted": 13377,
+          "different_from_fixed": 0,
+          "max_parents": 1,
+          "payload": 528776196
+        },
+        "cap2": {
+          "cold_gets": 47811,
+          "cold_payload": 1816317707,
+          "converted": 16011,
+          "different_from_fixed": 4356,
+          "max_parents": 2,
+          "payload": 498388687
+        },
+        "cap3": {
+          "cold_gets": 64215,
+          "cold_payload": 2613642020,
+          "converted": 16641,
+          "different_from_fixed": 3264,
+          "max_parents": 3,
+          "payload": 490418366
+        },
+        "chain": {
+          "cold_gets": 81078,
+          "cold_payload": 3487094011,
+          "converted": 16872,
+          "different_from_fixed": 3495,
+          "max_parents": 4,
+          "payload": 486908978
+        },
+        "fixed": {
+          "cold_gets": 32667,
+          "cold_payload": 1165663392,
+          "converted": 13377,
+          "different_from_fixed": 0,
+          "max_parents": 1,
+          "payload": 528776196
+        },
+        "independent": {
+          "cold_gets": 19290,
+          "cold_payload": 671245680,
+          "converted": 0,
+          "different_from_fixed": 13377,
+          "max_parents": 0,
+          "payload": 671245680
+        }
+      },
+      "png": 1231809877,
+      "rows": 19290
+    },
+    "totals": {
+      "actual": {
+        "cold_gets": 38371,
+        "cold_payload": 1390800540,
+        "converted": 14890,
+        "payload": 582935886
+      },
+      "cap1": {
+        "cold_gets": 35566,
+        "cold_payload": 1283866910,
+        "converted": 14576,
+        "payload": 586436285
+      },
+      "chain": {
+        "cold_gets": 86782,
+        "cold_payload": 3712231159,
+        "converted": 18385,
+        "payload": 541068668
+      },
+      "fixed": {
+        "cold_gets": 35566,
+        "cold_payload": 1283866910,
+        "converted": 14576,
+        "payload": 586436285
+      },
+      "independent": {
+        "cold_gets": 20990,
+        "cold_payload": 742726239,
+        "converted": 0,
+        "payload": 742726239
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the measured one-parent build with a two-parent physical build on a cold and a retained route.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Check the one-parent terrain minimum against longer California chains",
+  "updates": [
+    "T45",
+    "T52",
+    "T53"
+  ]
+}

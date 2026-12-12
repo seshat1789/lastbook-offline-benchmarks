@@ -1,0 +1,211 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "Q15"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/610.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/catalog-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/catalog.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/refresh/search-refresh.patch"
+    }
+  ],
+  "finding": "A controlled catalogue refresh mixed two editions on stock and with a reused reference. A shallow copy kept both titles from the original edition. It could also display a newly excluded item. The result cache still served old responses until the optional Q03 correction.",
+  "id": "Q16",
+  "limits": "Deterministic file replacements during and between searches on two snapshots. No synchronization of replaced indexes, earlier video filtering or edits within records. Q03 remains independent.",
+  "metrics": {
+    "proposed": {
+      "between": {
+        "exclusion_repeat": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ],
+        "exclusion_uncached": [
+          "Edition 2 item 0"
+        ],
+        "original": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "removal_uncached": [
+          "Edition 2 item 0"
+        ],
+        "replacement_repeat": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "replacement_uncached": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ]
+      },
+      "exclude_during": {
+        "in_flight": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "repeat": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "uncached": [
+          "Edition 1 item 0"
+        ]
+      },
+      "replace_during": {
+        "in_flight": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "repeat": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "uncached": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ]
+      }
+    },
+    "stock": {
+      "between": {
+        "exclusion_repeat": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ],
+        "exclusion_uncached": [
+          "Edition 2 item 0"
+        ],
+        "original": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "removal_uncached": [
+          "Edition 2 item 0"
+        ],
+        "replacement_repeat": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "replacement_uncached": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ]
+      },
+      "exclude_during": {
+        "in_flight": [
+          "Edition 1 item 0",
+          "Caption 1"
+        ],
+        "repeat": [
+          "Edition 1 item 0",
+          "Caption 1"
+        ],
+        "uncached": [
+          "Edition 1 item 0"
+        ]
+      },
+      "replace_during": {
+        "in_flight": [
+          "Edition 1 item 0",
+          "Edition 2 item 1"
+        ],
+        "repeat": [
+          "Edition 1 item 0",
+          "Edition 2 item 1"
+        ],
+        "uncached": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ]
+      }
+    },
+    "with_refresh": {
+      "between": {
+        "exclusion_repeat": [
+          "Edition 2 item 0"
+        ],
+        "exclusion_uncached": [
+          "Edition 2 item 0"
+        ],
+        "original": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "removal_uncached": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ],
+        "replacement_repeat": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ],
+        "replacement_uncached": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ]
+      },
+      "exclude_during": {
+        "in_flight": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "repeat": [
+          "Edition 1 item 0"
+        ],
+        "uncached": [
+          "Edition 1 item 0"
+        ]
+      },
+      "replace_during": {
+        "in_flight": [
+          "Edition 1 item 0",
+          "Edition 1 item 1"
+        ],
+        "repeat": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ],
+        "uncached": [
+          "Edition 2 item 0",
+          "Edition 2 item 1"
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Decide whether an exclusion must cancel an in-flight response. Compare retrying on a changed catalogue generation with clearing cached responses only.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Keep one catalogue edition throughout a Find response",
+  "updates": [
+    "Q03"
+  ]
+}

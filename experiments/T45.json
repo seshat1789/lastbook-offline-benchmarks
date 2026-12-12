@@ -1,0 +1,152 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T44"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/access.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/ACCESS.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/traces.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-cost.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-scatter.json"
+    }
+  ],
+  "finding": "Across 411 scattered Texas requests, capping depth at one cut the longer chain from 1,708 gets and 66,153,870 bytes to 673 gets and 22,377,325 bytes. The fixed rule used one fewer get. Independent tiles needed 411 gets and 13,979,028 bytes. Nearby pans required 278 gets across layouts, with the longer chain returning fewer bytes.",
+  "id": "T45",
+  "limits": "These are returned payload bytes on two traces with eight cached grids. The scattered selection has fewer high-zoom requests than uniform sampling over the inventory. Actual navigation frequency remains unknown.",
+  "metrics": {
+    "capacity": 8,
+    "node": "v24.22.1",
+    "traces": {
+      "changes": {
+        "absent": 0,
+        "chain": {
+          "cache_hits": 48,
+          "indexed_gets": 274,
+          "max_bytes": 226216,
+          "max_calls": 5,
+          "payload_bytes": 7200905
+        },
+        "changed_rows": 98,
+        "direct": {
+          "cache_hits": 0,
+          "indexed_gets": 98,
+          "max_bytes": 69603,
+          "max_calls": 1,
+          "payload_bytes": 1677820
+        },
+        "fixed": {
+          "cache_hits": 27,
+          "indexed_gets": 133,
+          "max_bytes": 119723,
+          "max_calls": 2,
+          "payload_bytes": 2382235
+        },
+        "one": {
+          "cache_hits": 20,
+          "indexed_gets": 114,
+          "max_bytes": 119328,
+          "max_calls": 2,
+          "payload_bytes": 2102941
+        },
+        "ordered_sha256": "506a1718b7b8ae168d5dd73c3acad141efe5b3873f96d7504ec995141fce9bf5",
+        "rows": 98
+      },
+      "pans": {
+        "absent": 9,
+        "chain": {
+          "cache_hits": 345,
+          "indexed_gets": 278,
+          "max_bytes": 170970,
+          "max_calls": 3,
+          "payload_bytes": 8912983
+        },
+        "changed_rows": 2,
+        "direct": {
+          "cache_hits": 133,
+          "indexed_gets": 278,
+          "max_bytes": 77250,
+          "max_calls": 1,
+          "payload_bytes": 10778733
+        },
+        "fixed": {
+          "cache_hits": 240,
+          "indexed_gets": 278,
+          "max_bytes": 116683,
+          "max_calls": 2,
+          "payload_bytes": 9930297
+        },
+        "one": {
+          "cache_hits": 240,
+          "indexed_gets": 278,
+          "max_bytes": 116683,
+          "max_calls": 2,
+          "payload_bytes": 9934318
+        },
+        "ordered_sha256": "db6009d6cbd10272da6ee4536fa4fdae6860efe767516e5146b0c0d0f7153908",
+        "rows": 411
+      },
+      "scatter": {
+        "absent": 0,
+        "chain": {
+          "cache_hits": 9,
+          "indexed_gets": 1708,
+          "max_bytes": 284238,
+          "max_calls": 5,
+          "payload_bytes": 66153870
+        },
+        "changed_rows": 1,
+        "direct": {
+          "cache_hits": 0,
+          "indexed_gets": 411,
+          "max_bytes": 78174,
+          "max_calls": 1,
+          "payload_bytes": 13979028
+        },
+        "fixed": {
+          "cache_hits": 1,
+          "indexed_gets": 672,
+          "max_bytes": 144054,
+          "max_calls": 2,
+          "payload_bytes": 22353674
+        },
+        "one": {
+          "cache_hits": 1,
+          "indexed_gets": 673,
+          "max_bytes": 144054,
+          "max_calls": 2,
+          "payload_bytes": 22377325
+        },
+        "ordered_sha256": "6168332e8b6c2a9346a08c7e54c968563eb589da72d29ea3353e154ed230e2b3",
+        "rows": 411
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test independent zoom distributions and validate the interaction costs of the simpler fixed rule.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Count indexed gets across nearby and scattered requests",
+  "updates": [
+    "T32",
+    "G239"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/bounded-build.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/build.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/study.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/tests.py"
+    }
+  ],
+  "finding": "An eight-document window cut peak traced Python allocations from 17.34 to 2.49 MB during a forced backlog. Catalog, summary, full-text index and 64 ordered search hits matched.",
+  "id": "B06",
+  "limits": "64 generated 256 KiB files and a deliberately slow first extraction. Python allocation tracking excludes SQLite, subprocesses and file caches. One large file can still dominate memory.",
+  "metrics": {
+    "bounded": {
+      "completed_before_first": 7,
+      "digest": {
+        "catalog.json": "2cae3ecc0633d3c9b773be230d228b617dd7be5e957c719edcd20377a1dba226",
+        "results": "5c82073784dc788a35b34528107e3c66e2176bf20ba558c5e7d494829a2e0091",
+        "search.sqlite": "de094fe1c666f0f44446c0c81e04e5e7eae7500165c63c2ebe07eaa9a2af1a03",
+        "summary.json": "7ac0b587c4707ee1b9fe9128180a23889ed1e4e82b1e9991d2173183771360a8"
+      },
+      "python_peak_bytes": 2489158
+    },
+    "bytes_each": 262144,
+    "documents": 64,
+    "patch_sha256": "0c597fd7c74bb76fd431cc6cb14e707ac571a0178db9264647336de0c0f601db",
+    "python": "3.12.14",
+    "sqlite": "3.53.1",
+    "stock": {
+      "completed_before_first": 63,
+      "digest": {
+        "catalog.json": "2cae3ecc0633d3c9b773be230d228b617dd7be5e957c719edcd20377a1dba226",
+        "results": "5c82073784dc788a35b34528107e3c66e2176bf20ba558c5e7d494829a2e0091",
+        "search.sqlite": "de094fe1c666f0f44446c0c81e04e5e7eae7500165c63c2ebe07eaa9a2af1a03",
+        "summary.json": "7ac0b587c4707ee1b9fe9128180a23889ed1e4e82b1e9991d2173183771360a8"
+      },
+      "python_peak_bytes": 17336999
+    }
+  },
+  "needs": "",
+  "next_test": "Measure total process memory and throughput on a mixed PDF and text library.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Limit extraction backlog while keeping document order",
+  "updates": []
+}

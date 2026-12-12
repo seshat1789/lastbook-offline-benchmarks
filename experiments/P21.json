@@ -1,0 +1,188 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/full.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/profile.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/resource-keys.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/verify.json"
+    }
+  ],
+  "finding": "The existing large #610 clustering test went from 49.59 to 4.05 seconds. CPU time fell from 42.23 to 3.63 seconds. A temporary SQLite index avoided 27,006 redundant window lookups. Four full responses and 62 additional cases matched byte for byte. Hospital lookups stayed unchanged.",
+  "id": "P21",
+  "limits": "One candidate-first pair including synthetic fixture creation and instrumentation. The grouping database used another 184 KiB per resource call. SQL views and unusual keys can still use the slower lookup. No claim about the full suite or phones.",
+  "metrics": {
+    "tests": {
+      "candidate_passed": true,
+      "control_passed_both": "test_resource_overlap_keeps_content_winner_for_repeated_source_key",
+      "matched_responses": 62,
+      "new_test": "test_disjoint_resource_keys_do_not_probe_every_other_window",
+      "stock_failure": "240 not less than 10",
+      "unchanged_tests_passed": [
+        "test_source_identity_representative_is_content_based",
+        "test_missing_source_identity_preserves_null_empty_and_local_multiplicity",
+        "test_shared_root_atlas_duplicates_use_existing_resource_rules",
+        "test_resource_duplicates_within_one_database_do_not_consume_slots",
+        "test_fish_records_across_maps_count_one_named_location",
+        "test_fish_centroid_drift_split_maps_matches_combined_inventory",
+        "test_fish_same_name_separate_maps_match_combined_sites",
+        "test_fish_cross_map_cell_and_display_keys_match_combined",
+        "test_fish_same_map_name_grouping_keeps_upstream_behavior",
+        "test_outside_resource_copy_cannot_hide_viewport_candidate",
+        "test_resource_sites_preserve_nullable_empty_and_namespaced_ids",
+        "test_resource_grouping_distinguishes_local_and_source_ids",
+        "test_resource_view_reads_only_atlases_for_every_kind",
+        "test_resource_view_without_an_atlas_matches_upstream",
+        "test_resource_view_keeps_upstream_crop_grid",
+        "test_r8_no_id_overlap_uses_seven_decimal_coordinates",
+        "test_r8_dense_resources_do_not_build_window_or_row_json_keys"
+      ]
+    },
+    "timed": {
+      "candidate": {
+        "calls": [
+          {
+            "cpu_s": 1.546875,
+            "kinds": [
+              "hospital"
+            ],
+            "poi_probe": 3001,
+            "route": "pins",
+            "sites_db_bytes": 12288,
+            "total": 9002,
+            "truncated": false,
+            "wall_s": 1.614797
+          },
+          {
+            "cpu_s": 0.109375,
+            "key_pass": 2,
+            "kinds": [
+              "mineral"
+            ],
+            "route": "pins",
+            "sites_db_bytes": 200704,
+            "total": 9002,
+            "truncated": false,
+            "wall_s": 0.186296
+          },
+          {
+            "cpu_s": 1.75,
+            "key_pass": 2,
+            "kinds": [
+              "hospital",
+              "mineral"
+            ],
+            "poi_probe": 3001,
+            "route": "pins",
+            "sites_db_bytes": 200704,
+            "total": 18004,
+            "truncated": false,
+            "wall_s": 1.886196
+          },
+          {
+            "cpu_s": 0.09375,
+            "key_pass": 2,
+            "kinds": [
+              "mineral"
+            ],
+            "route": "resource_view",
+            "sites_db_bytes": 200704,
+            "total": 9002,
+            "truncated": false,
+            "wall_s": 0.139616
+          }
+        ],
+        "cpu_s": 3.625,
+        "response_sha256": "8fb7c927992e6ba4f7df06f2d7c18b94f50bc1d51fa0b1ed3ad5d92e31482825",
+        "wall_s": 4.052499
+      },
+      "stock": {
+        "calls": [
+          {
+            "cpu_s": 1.8125,
+            "kinds": [
+              "hospital"
+            ],
+            "poi_probe": 3001,
+            "route": "pins",
+            "sites_db_bytes": 12288,
+            "total": 9002,
+            "truncated": false,
+            "wall_s": 1.894385
+          },
+          {
+            "cpu_s": 13.046875,
+            "foreign_window": 9002,
+            "kinds": [
+              "mineral"
+            ],
+            "route": "pins",
+            "sites_db_bytes": 12288,
+            "total": 9002,
+            "truncated": false,
+            "wall_s": 16.32162
+          },
+          {
+            "cpu_s": 15.140625,
+            "foreign_window": 9002,
+            "kinds": [
+              "hospital",
+              "mineral"
+            ],
+            "poi_probe": 3001,
+            "route": "pins",
+            "sites_db_bytes": 12288,
+            "total": 18004,
+            "truncated": false,
+            "wall_s": 17.924079
+          },
+          {
+            "cpu_s": 12.15625,
+            "foreign_window": 9002,
+            "kinds": [
+              "mineral"
+            ],
+            "route": "resource_view",
+            "sites_db_bytes": 12288,
+            "total": 9002,
+            "truncated": false,
+            "wall_s": 13.260431
+          }
+        ],
+        "cpu_s": 42.234375,
+        "response_sha256": "8fb7c927992e6ba4f7df06f2d7c18b94f50bc1d51fa0b1ed3ad5d92e31482825",
+        "wall_s": 49.592449
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure small and dense real views with limited temporary storage, including mixed overlaps. Keep this independent of service classes.",
+  "replaces": [],
+  "round": "L",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Index visible resource identities once for multi-map clusters",
+  "updates": []
+}

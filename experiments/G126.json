@@ -1,0 +1,132 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G124"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/cache.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/cache.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/check.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/contents.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/contract.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/generation.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/order.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/assemble.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/generation.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/sizes.json"
+    }
+  ],
+  "finding": "The complete pair totaled 1,752,972,269 ZIP bytes and 1,823,412,747 extracted bytes. This saved 60,730,910 and 60,710,247 bytes against the corresponding LP12 pair. All 16 members were verified. The 24 overview bodies and inventory contents matched, and four stale overview checks rejected the wrong generation.",
+  "id": "G126",
+  "limits": "This pair costs 537,534 more ZIP bytes and 316,796 more extracted bytes than G119 with plain PG13. Keeping both ZIPs during extraction needs 3,576,385,016 logical bytes. Research only. The released client cannot install these files.",
+  "metrics": {
+    "both_plus_extraction": 3576385016,
+    "extra_vs_plain_pg13": {
+      "extracted_bytes": 316796,
+      "zip_bytes": 537534
+    },
+    "generation": "6c490eacee1379af54aef7415ca1ffa0229020b04aba501e0011921dc50989f5",
+    "saved_vs_lp12": {
+      "extracted_bytes": 60710247,
+      "zip_bytes": 60730910
+    },
+    "totals": {
+      "extracted_bytes": 1823412747,
+      "zip_bytes": 1752972269
+    }
+  },
+  "needs": "",
+  "next_test": "Test a real staged upgrade, safe rollback and peak space with all optional inputs present or missing.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Package physical PP14 with both German overviews and the v3 address index",
+  "updates": [
+    "G105",
+    "G119"
+  ]
+}

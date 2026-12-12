@@ -1,0 +1,197 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G134"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/capture.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/cross.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/evidence.json"
+    }
+  ],
+  "finding": "Two of six additional layouts missed the pin entries and needed 7,948,580 selected bytes apiece. Adding both keys raised the file from 9,052 to 9,084 bytes. All six layouts then hit in a second browser pass, with matching canvas, list state and nonempty overlay answers.",
+  "id": "G135",
+  "limits": "The follow-up used the same six sizes after seeing their results. Generating the two entries cost 14,422,416 more one-time SQLite read bytes. This checks the repair without estimating unseen screen coverage.",
+  "metrics": {
+    "before": {
+      "desktop980": {
+        "addedReadBytes": 18929,
+        "cache": {
+          "bytes": 9052,
+          "hits": 3,
+          "misses": 0,
+          "state": "verified"
+        },
+        "pinRequests": 2,
+        "priorInputs": 654455,
+        "provisional": 0,
+        "resize": 0,
+        "selectedReadBytes": 731228,
+        "sqlCalls": 17,
+        "sqlite": {
+          "info": 57844
+        }
+      },
+      "phone395": {
+        "addedReadBytes": 18929,
+        "cache": {
+          "bytes": 9052,
+          "hits": 3,
+          "misses": 0,
+          "state": "verified"
+        },
+        "pinRequests": 2,
+        "priorInputs": 654455,
+        "provisional": 0,
+        "resize": 0,
+        "selectedReadBytes": 731228,
+        "sqlCalls": 17,
+        "sqlite": {
+          "info": 57844
+        }
+      },
+      "phone430": {
+        "addedReadBytes": 18929,
+        "cache": {
+          "bytes": 9052,
+          "hits": 3,
+          "misses": 0,
+          "state": "verified"
+        },
+        "pinRequests": 2,
+        "priorInputs": 654455,
+        "provisional": 0,
+        "resize": 0,
+        "selectedReadBytes": 731228,
+        "sqlCalls": 17,
+        "sqlite": {
+          "info": 57844
+        }
+      },
+      "short980": {
+        "addedReadBytes": 18929,
+        "cache": {
+          "bytes": 9052,
+          "hits": 1,
+          "misses": 2,
+          "state": "verified"
+        },
+        "pinRequests": 2,
+        "priorInputs": 654455,
+        "provisional": 0,
+        "resize": 0,
+        "selectedReadBytes": 7948580,
+        "sqlCalls": 1781,
+        "sqlite": {
+          "info": 57844,
+          "pins": 7217352
+        }
+      },
+      "tablet840": {
+        "addedReadBytes": 18929,
+        "cache": {
+          "bytes": 9052,
+          "hits": 2,
+          "misses": 0,
+          "state": "verified"
+        },
+        "pinRequests": 1,
+        "priorInputs": 725871,
+        "provisional": 0,
+        "resize": 0,
+        "selectedReadBytes": 802644,
+        "sqlCalls": 17,
+        "sqlite": {
+          "info": 57844
+        }
+      },
+      "tall360": {
+        "addedReadBytes": 18929,
+        "cache": {
+          "bytes": 9052,
+          "hits": 1,
+          "misses": 2,
+          "state": "verified"
+        },
+        "pinRequests": 2,
+        "priorInputs": 654455,
+        "provisional": 0,
+        "resize": 0,
+        "selectedReadBytes": 7948580,
+        "sqlCalls": 1781,
+        "sqlite": {
+          "info": 57844,
+          "pins": 7217352
+        }
+      }
+    },
+    "followup": {
+      "desktop980": {
+        "hits": 2,
+        "resize": 0
+      },
+      "phone395": {
+        "hits": 3,
+        "resize": 0
+      },
+      "phone430": {
+        "hits": 3,
+        "resize": 0
+      },
+      "short980": {
+        "hits": 3,
+        "resize": 0
+      },
+      "tablet840": {
+        "hits": 3,
+        "resize": 0
+      },
+      "tall360": {
+        "hits": 2,
+        "resize": 0
+      }
+    },
+    "postEvaluation": {
+      "delta": 32,
+      "exactLookups": 8,
+      "extraBuildReads": 14422416,
+      "missed": [
+        "tall360",
+        "short980"
+      ],
+      "updatedBytes": 9084
+    }
+  },
+  "needs": "",
+  "next_test": "Test previously unseen aspect ratios, initial centers and visible class combinations.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Repeat the two missed screen sizes in a browser with the expanded file",
+  "updates": [
+    "G122"
+  ]
+}

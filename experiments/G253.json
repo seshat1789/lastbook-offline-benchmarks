@@ -1,0 +1,102 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "T48"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/component.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/component.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/checked.json"
+    }
+  ],
+  "finding": "Replacing the base and Texas terrain records of the earlier long-chain layout with T43 containers would remove 8,918,028 raw member bytes. The base accounts for 544,479 of those bytes. The actual component ZIPs are in T48. Package totals here hold all other overhead fixed.",
+  "id": "G253",
+  "limits": "This scenario changes a shared dependency. It was not assembled as a complete package. Its benefit cannot be subtracted from the different Texas one-parent layout in G250.",
+  "metrics": {
+    "affected_base": true,
+    "maximum_one": false,
+    "parts": {
+      "base": {
+        "chain": {
+          "bytes": 54725632,
+          "sha256": "2da115d3a77e638b84c070329b48bd635e4040a65db0538ea9c0c52a40963b04"
+        },
+        "measured": {
+          "bytes": 54181153,
+          "sha256": "d1e88b863be5d47bfe30f5dd82d9cd85c302f4bb6eae11d0e9c72956d1d7869c"
+        },
+        "saved": 544479,
+        "standalone_archive": {
+          "bytes": 54181341,
+          "crc32": "3b9b7f4f",
+          "member": "terrain.lt43",
+          "sha256": "f5c92d4680fe8392e44af6f72c932f1239b92dbe63158b86215f4338f8d1b78c",
+          "stored": true
+        }
+      },
+      "tx": {
+        "chain": {
+          "bytes": 641059840,
+          "sha256": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e"
+        },
+        "measured": {
+          "bytes": 632686291,
+          "sha256": "421ad136c5c473b36fabb591da76fe07b388cf9263db39c601b23d92b18042f6"
+        },
+        "saved": 8373549,
+        "standalone_archive": {
+          "bytes": 632686479,
+          "crc32": "ca8cf167",
+          "member": "terrain.lt43",
+          "sha256": "e07f3d4a96b061ee76587cd7f6df91d96d124bd828be15ea0f4bde084dd190e3",
+          "stored": true
+        }
+      }
+    },
+    "physically_integrated": false,
+    "raw_download_installed_delta": -8918028,
+    "scenarios": {
+      "RI+DE+TX": {
+        "component_reduction": 8918028,
+        "unchanged_overhead_estimate": {
+          "download": 1692757718,
+          "installed": 1815035435
+        }
+      },
+      "TX": {
+        "component_reduction": 8918028,
+        "unchanged_overhead_estimate": {
+          "download": 1614430171,
+          "installed": 1730843916
+        }
+      }
+    },
+    "source_receipt_sha256": "8ed707fcd25281719b63b55ef83222cd171809824f1ae87066e880ae51b875b7",
+    "standalone_archive_bytes": 686867820
+  },
+  "needs": "",
+  "next_test": "Build a complete marked generation, then check every archive selection and direct lookup from that generation.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Separate a measured directory change from hypothetical package savings",
+  "updates": [
+    "G244",
+    "T43"
+  ]
+}

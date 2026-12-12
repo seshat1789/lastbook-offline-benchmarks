@@ -1,0 +1,181 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/basis.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/basis.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/coarse-code.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/coarse.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/coarse.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/code.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/estimate.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/pairs.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/parents.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/parents.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/result.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/draws.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/budget.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/build.json"
+    }
+  ],
+  "finding": "The one-parent scenario projects 19,301,603,243 fewer bytes across the 52 US terrain members including a compact directory. The estimated gain over independent records is 3,500,162,533 bytes. Predicting levels 10 and 12 alone gives 18,633,439,320 fewer bytes including that same directory.",
+  "id": "T60",
+  "limits": "This uses a fixed level policy and counts each base independently. The physical Texas trial had a different shared base and per-tile selection. Public samples preserve individual PNGs and pairs, with partial-source verification only. The estimates do not measure installed demand or reader latency.",
+  "metrics": {
+    "all_levels": {
+      "control_extra": {
+        "DE": 15165505,
+        "RI": 14966836,
+        "TX": 164008246
+      },
+      "control_extra_total": 194140587,
+      "extra": 3500162533,
+      "extra_adjustment": 0.08,
+      "extra_range": [
+        3003830944,
+        3996494121
+      ],
+      "extra_se": 198532635,
+      "index": 10183284,
+      "largest_variance_fraction": 0.19716209670906473,
+      "levels": [
+        5,
+        7,
+        10,
+        12
+      ],
+      "model_range": [
+        18706944858,
+        19896261628
+      ],
+      "model_saved": 19301603243,
+      "model_se": 237863354,
+      "no_parent": 0,
+      "payload_range": [
+        17831762198,
+        19021540690
+      ],
+      "payload_saved": 18426651444,
+      "payload_se": 237955698,
+      "remaining": 15346542677,
+      "remaining_payload": 15336359393,
+      "source": 34648145920,
+      "trials": 130,
+      "unadjusted_extra": 3449877737,
+      "unadjusted_extra_se": 217058131,
+      "unadjusted_payload_saved": 18093514673,
+      "unadjusted_payload_se": 671466463,
+      "winning": 129
+    },
+    "regional": {
+      "control_extra": {
+        "DE": 1345035,
+        "RI": 1146366,
+        "TX": 150187776
+      },
+      "control_extra_total": 152679177,
+      "extra": 2831998609,
+      "extra_adjustment": 0.08,
+      "extra_range": [
+        2321093930,
+        3342903289
+      ],
+      "extra_se": 204361872,
+      "index": 10183284,
+      "largest_variance_fraction": 0.14484192424032755,
+      "levels": [
+        10,
+        12
+      ],
+      "model_range": [
+        17908321468,
+        19358557172
+      ],
+      "model_saved": 18633439320,
+      "model_se": 290047141,
+      "no_parent": 0,
+      "payload_range": [
+        17033119223,
+        18483855818
+      ],
+      "payload_saved": 17758487521,
+      "payload_se": 290147319,
+      "remaining": 16014706600,
+      "remaining_payload": 16004523316,
+      "source": 34648145920,
+      "trials": 102,
+      "unadjusted_extra": 2781713814,
+      "unadjusted_extra_se": 211647372,
+      "unadjusted_payload_saved": 17425350750,
+      "unadjusted_payload_se": 668956656,
+      "winning": 101
+    }
+  },
+  "needs": "",
+  "next_test": "Test a preselected full high-relief region and repeat in a fresh sample. Include file, packaging and metadata limits.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Estimate national storage with a single parent per terrain tile",
+  "updates": [
+    "G235",
+    "G236",
+    "T32"
+  ]
+}

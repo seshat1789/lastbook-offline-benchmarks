@@ -1,0 +1,192 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/costs.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/exercise.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/orders.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/plans.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/published.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/reader_exit.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/registry.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/restarts.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/result.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/store.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/v2.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/v3.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/registry.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    }
+  ],
+  "finding": "The Rhode Island and Delaware manifests require 527,447,244 transfer bytes and 594,523,236 installed bytes together. Across all 120 installation orders, staging the base first needed 851,204,879 extra bytes versus 1,003,718,111 with the base last. With the right base already present, the additional transfers were 45,167,841 bytes for Rhode Island and 73,084,528 for Delaware.",
+  "id": "G194",
+  "limits": "These are logical costs from previously verified archives. The model keeps existing installed packages until replacement and drops each ZIP after extraction. Journals, filesystem allocation and safety margins are excluded. There are no additional pack savings over G159.",
+  "metrics": {
+    "add_de": {
+      "best_order": [
+        "v3/de",
+        "v3/de-addresses"
+      ],
+      "installed": 92401544,
+      "orders": 2,
+      "peak_extra_max": 161529203,
+      "peak_extra_min": 156687731,
+      "transfer": 73084528
+    },
+    "add_ri": {
+      "best_order": [
+        "v3/ri",
+        "v3/ri-addresses"
+      ],
+      "installed": 60111688,
+      "orders": 2,
+      "peak_extra_max": 102689077,
+      "peak_extra_min": 99551541,
+      "transfer": 45167841
+    },
+    "download_avoided_by_coordinating": 409194875,
+    "fresh_both": {
+      "best_order": [
+        "v3/base",
+        "v3/de",
+        "v3/de-addresses",
+        "v3/ri",
+        "v3/ri-addresses"
+      ],
+      "installed": 594523236,
+      "orders": 120,
+      "peak_extra_max": 1003718111,
+      "peak_extra_min": 851204879,
+      "transfer": 527447244
+    },
+    "fresh_de": {
+      "best_order": [
+        "v3/base",
+        "v3/de",
+        "v3/de-addresses"
+      ],
+      "installed": 534411548,
+      "orders": 6,
+      "peak_extra_max": 943606423,
+      "peak_extra_min": 851204879,
+      "transfer": 482279403
+    },
+    "fresh_ri": {
+      "best_order": [
+        "v3/base",
+        "v3/ri",
+        "v3/ri-addresses"
+      ],
+      "installed": 502121692,
+      "orders": 6,
+      "peak_extra_max": 911316567,
+      "peak_extra_min": 851204879,
+      "transfer": 454362716
+    },
+    "migration": {
+      "after": 594523236,
+      "installed_saved": 3309412344,
+      "keep_all_zips": 5025906060,
+      "order_difference": 152513232,
+      "peak_max": 4907653691,
+      "peak_min": 4755140459,
+      "prior": 3903935580
+    },
+    "replace_ri_address": {
+      "best_order": [
+        "v3/ri-addresses"
+      ],
+      "installed": 3137536,
+      "orders": 1,
+      "peak_extra_max": 5727988,
+      "peak_extra_min": 5727988,
+      "transfer": 2590452
+    },
+    "replace_shared_base": {
+      "best_order": [
+        "v3/base"
+      ],
+      "installed": 442010004,
+      "orders": 1,
+      "peak_extra_max": 851204879,
+      "peak_extra_min": 851204879,
+      "transfer": 409194875
+    }
+  },
+  "needs": "",
+  "next_test": "Test the space estimate and interrupted extraction on a real library using a disposable copy.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Plan installation space for a map base shared by two states",
+  "updates": [
+    "G159",
+    "G160",
+    "G161",
+    "G175"
+  ]
+}

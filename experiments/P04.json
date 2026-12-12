@@ -1,0 +1,107 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "P02",
+    "P03"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/pack_roofs.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/sizes.json"
+    }
+  ],
+  "finding": "Germany now totals 1,960,017,746 bytes in two ZIPs and 2,119,270,851 bytes installed. All 13 members, 323 building responses and 239,150 ordered geometry hits matched. Only the download crossed below 2 GB.",
+  "id": "P04",
+  "limits": "Research pair only. Uses the earlier TG07 geometry and verified address archive. A new building reader is required. The initial decode penalty remains.",
+  "metrics": {
+    "building_queries": 323,
+    "sizes": {
+      "baseline_compact": {
+        "extracted_bytes": 5735579761,
+        "zip_bytes": 4372357396
+      },
+      "before_compaction": 14713651785,
+      "below_decimal_2GB_by": {
+        "extracted_bytes": -119270851,
+        "zip_bytes": 39982254
+      },
+      "below_original_extracted_pct": 85.59657,
+      "building_readback_source": {
+        "bytes": 1370,
+        "sha256": "58ba21a24d63e85253f42b555b3e23691758cff39336801c82335a791394bf0e"
+      },
+      "exact_projection": true,
+      "marker_and_credits_verified": true,
+      "peak_extra_file_bytes": 3755334982,
+      "python": "3.12.14",
+      "rg04": {
+        "extracted_bytes": 2465925517,
+        "zip_bytes": 2257642069
+      },
+      "saving_vs_tg07": {
+        "extracted_bytes": 76828487,
+        "zip_bytes": 47431951
+      },
+      "tg07": {
+        "extracted_bytes": 2196099338,
+        "zip_bytes": 2007449697
+      },
+      "tg07_roofs": {
+        "extracted_bytes": 2119270851,
+        "zip_bytes": 1960017746
+      },
+      "unmodified_members": [
+        "derived/geo/addresses/DE-ALL.sqlite",
+        "derived/geo/crops.sqlite",
+        "derived/geo/map.sqlite",
+        "derived/geo/national-status.json",
+        "derived/geo/national.sqlite",
+        "derived/geo/national.tg07",
+        "derived/geo/places.sqlite",
+        "derived/geo/socal-cells.json",
+        "derived/geo/terrain.sqlite",
+        "derived/geo/water.sqlite",
+        "library-data/geography/resources/atlas.sqlite"
+      ],
+      "verified_crcs_sizes_and_extracted_sha256": 13,
+      "zlib": "1.3.2"
+    },
+    "terrain_pixels": 393216
+  },
+  "needs": "",
+  "next_test": "Measure first-view latency with both building and geometry decoding enabled.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Reopen the complete pair below two decimal GB in ZIP form",
+  "updates": [
+    "G32"
+  ]
+}

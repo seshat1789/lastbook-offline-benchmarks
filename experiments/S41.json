@@ -1,0 +1,207 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/backup-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/backup-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/buttons.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/buttons.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/worker.py"
+    }
+  ],
+  "finding": "Opening the previous library from Settings left that same path listed as an old library on main and #610. Keep sent no deletion request. Confirming Delete targeted the open library. The desktop worker removed its catalogue, WebView marker, model and saved-file marker. Restart opened the local fallback.",
+  "id": "S41",
+  "limits": "The action required explicit confirmation. Separate checks used the actual Setup JavaScript in a simulated page and the Windows deletion worker in disposable libraries with a substituted picker and window. The files were generated stand-ins.",
+  "metrics": {
+    "controls": {
+      "610": {
+        "action": "Delete it",
+        "choices": [
+          "Delete",
+          "Keep"
+        ],
+        "confirmation": "Delete it for good?",
+        "confirmedRequests": 1,
+        "confirmedTarget": "open backup",
+        "deleteButtonWithFilteredList": false,
+        "deleteRequestsBeforeConfirmation": 0,
+        "desktopSettings": "/ui/setup.html#manage",
+        "keepRequests": 0,
+        "libraryOnlySelection": true,
+        "openingRequests": [
+          "updates",
+          "state",
+          "pick",
+          "use",
+          "finish"
+        ],
+        "prompt": "The old library is still here",
+        "samePathAppearsTwice": true,
+        "twoLibrariesTarget": "first listed backup"
+      },
+      "main": {
+        "action": "Delete it",
+        "choices": [
+          "Delete",
+          "Keep"
+        ],
+        "confirmation": "Delete it for good?",
+        "confirmedRequests": 1,
+        "confirmedTarget": "open backup",
+        "deleteButtonWithFilteredList": false,
+        "deleteRequestsBeforeConfirmation": 0,
+        "desktopSettings": "/ui/setup.html#manage",
+        "keepRequests": 0,
+        "libraryOnlySelection": true,
+        "openingRequests": [
+          "updates",
+          "state",
+          "pick",
+          "use",
+          "finish"
+        ],
+        "prompt": "The old library is still here",
+        "samePathAppearsTwice": true,
+        "twoLibrariesTarget": "first listed backup"
+      }
+    },
+    "worker": {
+      "610": {
+        "active": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "portable-old"
+            ],
+            "directory_left": true,
+            "offered": [
+              "A"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "A",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false,
+          "restart": {
+            "catalog": [
+              "local"
+            ],
+            "offered": [
+              "A"
+            ]
+          }
+        },
+        "diffs": {},
+        "tests": {
+          "failed": [
+            "test_open_backup_is_not_offered_or_accepted_for_removal"
+          ],
+          "modules": [
+            "test_setup.ActiveBackupTest"
+          ],
+          "passed": 0
+        }
+      },
+      "main": {
+        "active": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "portable-old"
+            ],
+            "directory_left": true,
+            "offered": [
+              "A"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "A",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false,
+          "restart": {
+            "catalog": [
+              "local"
+            ],
+            "offered": [
+              "A"
+            ]
+          }
+        },
+        "diffs": {},
+        "tests": {
+          "failed": [
+            "test_open_backup_is_not_offered_or_accepted_for_removal"
+          ],
+          "modules": [
+            "test_setup.ActiveBackupTest"
+          ],
+          "passed": 0
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat on each supported desktop shell and check how the confirmation identifies the folder and active library.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Check what Delete targets after the reader reopens a backup",
+  "updates": [
+    "S37"
+  ]
+}

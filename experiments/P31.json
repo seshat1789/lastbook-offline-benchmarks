@@ -1,0 +1,178 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/compact-keys.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/repeat.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/retry-keys.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/resource-keys.patch"
+    }
+  ],
+  "finding": "Reassigning a source ID after the P21 scan produced three results where both before and after had two. Stock and the retry amendment returned two on both pins and resource_view. The original P21 patch needs the retry before review.",
+  "id": "P31",
+  "limits": "Real SQLite WAL commit at a controlled point on generated maps. Apply retry-keys.patch over P21 on #610. Two version reads per participating connection and one fallback to the original lookup can add work. Continuous changes have no cross-database snapshot guarantee.",
+  "metrics": {
+    "interleaving": {
+      "pins": {
+        "compact": {
+          "before": [
+            "Alpha",
+            "Zulu Y"
+          ],
+          "during": [
+            "Alpha",
+            "Zulu X"
+          ],
+          "next": [
+            "Alpha",
+            "Zulu X"
+          ]
+        },
+        "dense": {
+          "before": [
+            "Alpha",
+            "Zulu Y"
+          ],
+          "during": [
+            "Alpha",
+            "Zulu X",
+            "Zulu Y"
+          ],
+          "next": [
+            "Alpha",
+            "Zulu X"
+          ]
+        },
+        "retry": {
+          "before": [
+            "Alpha",
+            "Zulu Y"
+          ],
+          "during": [
+            "Alpha",
+            "Zulu X"
+          ],
+          "next": [
+            "Alpha",
+            "Zulu X"
+          ]
+        },
+        "stock": {
+          "before": [
+            "Alpha",
+            "Zulu Y"
+          ],
+          "during": [
+            "Alpha",
+            "Zulu X"
+          ],
+          "next": [
+            "Alpha",
+            "Zulu X"
+          ]
+        }
+      },
+      "resource_view": {
+        "compact": {
+          "before": [
+            "Alpha",
+            "Zulu Y"
+          ],
+          "during": [
+            "Alpha",
+            "Zulu X"
+          ],
+          "next": [
+            "Alpha",
+            "Zulu X"
+          ]
+        },
+        "dense": {
+          "before": [
+            "Alpha",
+            "Zulu Y"
+          ],
+          "during": [
+            "Alpha",
+            "Zulu X",
+            "Zulu Y"
+          ],
+          "next": [
+            "Alpha",
+            "Zulu X"
+          ]
+        },
+        "retry": {
+          "before": [
+            "Alpha",
+            "Zulu Y"
+          ],
+          "during": [
+            "Alpha",
+            "Zulu X"
+          ],
+          "next": [
+            "Alpha",
+            "Zulu X"
+          ]
+        },
+        "stock": {
+          "before": [
+            "Alpha",
+            "Zulu Y"
+          ],
+          "during": [
+            "Alpha",
+            "Zulu X"
+          ],
+          "next": [
+            "Alpha",
+            "Zulu X"
+          ]
+        }
+      }
+    },
+    "tests": [
+      "test_resource_key_collisions_still_compare_both_source_fields",
+      "test_resource_keys_retry_when_source_changes_between_passes",
+      "test_resource_overlap_keeps_content_winner_for_repeated_source_key",
+      "test_resource_grouping_distinguishes_local_and_source_ids"
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat with map replacement during aggregation and compare a read transaction with the bounded retry.",
+  "replaces": [],
+  "round": "M",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Retry resource aggregation after a concurrent map edit",
+  "updates": [
+    "P21"
+  ]
+}

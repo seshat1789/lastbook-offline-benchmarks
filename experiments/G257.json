@@ -1,0 +1,184 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G256"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/summary.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/AK.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/DC.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/FL.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/VT.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/WY.json"
+    }
+  ],
+  "finding": "Florida required 143,781,397 bytes against 144,148,435 predicted. Alaska used 35,124,183 bytes against 1,830,747 predicted. Its directory alone used 33,048,004 bytes to cover just 1,994 rows. Keeping the original Alaska layer limited its installed size to 4,435,968 bytes. All 70,474 rows in the 5 new regions recovered the original compressed payloads.",
+  "id": "G257",
+  "limits": "The fallback changes the size being scored. The raw candidate and fallback errors are shown separately. Purposeful selection makes the Alaska failure informative but cannot establish its frequency.",
+  "metrics": {
+    "coverage": {
+      "installed_fraction_pct": 12.4879,
+      "measured_layers": 8,
+      "published_fraction_pct": 13.1976,
+      "totals": {
+        "deflate3": 481686722,
+        "installed": 490049594,
+        "official": 875701572,
+        "raw": 1060413440
+      }
+    },
+    "physical_score": {
+      "deflate3": {
+        "absolute_error_bytes": 1686602,
+        "actual_bytes": 184167971,
+        "equal_state_mape_pct": 5.85388,
+        "net_predicted_minus_actual": -1548346,
+        "observations": 5,
+        "weighted_absolute_pct": 0.9158
+      },
+      "installed": {
+        "absolute_error_bytes": 35469516,
+        "actual_bytes": 219677325,
+        "equal_state_mape_pct": 22.96837,
+        "net_predicted_minus_actual": -34217784,
+        "observations": 5,
+        "weighted_absolute_pct": 16.14619
+      },
+      "raw_only": {
+        "absolute_error_bytes": 51930806,
+        "actual_bytes": 219677325,
+        "equal_state_mape_pct": 30.35245,
+        "net_predicted_minus_actual": -42492514,
+        "observations": 5,
+        "weighted_absolute_pct": 23.63958
+      }
+    },
+    "rule": {
+      "deflate3": 185236334,
+      "installed": 188989110,
+      "official": 333814032,
+      "raw": 392871936
+    },
+    "score": {
+      "deflate3": {
+        "absolute_error_bytes": 2754965,
+        "actual_bytes": 185236334,
+        "equal_state_mape_pct": 11.10317,
+        "net_predicted_minus_actual": -2616709,
+        "observations": 5,
+        "weighted_absolute_pct": 1.48727
+      },
+      "installed": {
+        "absolute_error_bytes": 4781301,
+        "actual_bytes": 188989110,
+        "equal_state_mape_pct": 15.75671,
+        "net_predicted_minus_actual": -3529569,
+        "observations": 5,
+        "weighted_absolute_pct": 2.52993
+      },
+      "raw_only": {
+        "absolute_error_bytes": 21242591,
+        "actual_bytes": 188989110,
+        "equal_state_mape_pct": 22.47164,
+        "net_predicted_minus_actual": -11804299,
+        "observations": 5,
+        "weighted_absolute_pct": 11.24011
+      }
+    },
+    "states": {
+      "AK": {
+        "directory": 33048004,
+        "forecast": 1830747,
+        "input": 4435968,
+        "installed": 35124183,
+        "policy": {
+          "deflate3": 3295214,
+          "installed": 4435968
+        },
+        "rows": 1994
+      },
+      "DC": {
+        "directory": 4756,
+        "forecast": 16055539,
+        "input": 30560256,
+        "installed": 15796711,
+        "policy": {
+          "deflate3": 15740555,
+          "installed": 15796711
+        },
+        "rows": 1125
+      },
+      "FL": {
+        "directory": 941124,
+        "forecast": 144148435,
+        "input": 293597184,
+        "installed": 143781397,
+        "policy": {
+          "deflate3": 142356649,
+          "installed": 143781397
+        },
+        "rows": 30755
+      },
+      "VT": {
+        "directory": 129604,
+        "forecast": 16579501,
+        "input": 47403008,
+        "installed": 16659558,
+        "policy": {
+          "deflate3": 16466048,
+          "installed": 16659558
+        },
+        "rows": 14240
+      },
+      "WY": {
+        "directory": 704884,
+        "forecast": 6845319,
+        "input": 16875520,
+        "installed": 8315476,
+        "policy": {
+          "deflate3": 7377868,
+          "installed": 8315476
+        },
+        "rows": 22360
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a directory that scales with occupied slots, then repeat against the unchanged original and dense controls.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Check the frozen building predictions against new regions",
+  "updates": [
+    "G218",
+    "G242"
+  ]
+}

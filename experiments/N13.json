@@ -1,0 +1,75 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "N12"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/preserve-saved.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/results.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/replay.py"
+    }
+  ],
+  "finding": "After the first tab saved a document, clicking Save in the second tab removed it. A second stale removal brought it back. The candidate kept the first save byte-identical and left the already removed item absent.",
+  "id": "N13",
+  "limits": "Real sequential clicks in a generated library. The second action began after the first write finished. Overlapping writers remain unprotected, and the answer-link path without a pressed button retains its earlier toggle.",
+  "metrics": {
+    "patched": {
+      "secondRemove": {
+        "displayed": "Saved",
+        "feedback": "Removed from Saved",
+        "label": "Save",
+        "pressed": false,
+        "stillAbsent": true
+      },
+      "secondSave": {
+        "displayed": "Save",
+        "feedback": "Saved on this device",
+        "identical": true,
+        "label": "Saved",
+        "pressed": true
+      }
+    },
+    "stock": {
+      "secondRemove": {
+        "displayed": "Saved",
+        "feedback": "Saved on this device",
+        "label": "Saved",
+        "pressed": true,
+        "stillAbsent": false
+      },
+      "secondSave": {
+        "displayed": "Save",
+        "feedback": "Removed from Saved",
+        "identical": false,
+        "label": "Save",
+        "pressed": false
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Force overlapping read and write cycles in two tabs and check whether independent additions survive.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Respect the action shown by a stale Save button in another tab",
+  "updates": []
+}

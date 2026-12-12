@@ -1,0 +1,210 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/pilot.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/study.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/profile.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/locality.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/train.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/tables.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/street_codec.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/atoms.py"
+    }
+  ],
+  "finding": "Across 1,657 sampled German packets the earlier payloads occupied 1,017,404 bytes. The new coding used 939,874 bytes without local origins and 856,441 with them. Predicting from a locality did worse on 1,105 changes. Using the US variant without origins also reduced the sampled payload in all three states.",
+  "id": "A43",
+  "limits": "This sampled every 251st block at one offset. The trial can compress entire packets and trains controls on samples. Payload figures exclude the database, shared tables and directory. Use A44 and A45 for file sizes.",
+  "metrics": {
+    "locality": {
+      "DE": {
+        "changes": 96,
+        "first": 45,
+        "grid_bits": 2902,
+        "prior_bits": 4876,
+        "rows": 2049,
+        "saved": 904,
+        "subsequent": 51,
+        "worse": 6
+      },
+      "DE-ALL": {
+        "changes": 32683,
+        "first": 13070,
+        "grid_bits": 1209156,
+        "prior_bits": 1719298,
+        "rows": 84208,
+        "saved": 270990,
+        "subsequent": 19613,
+        "worse": 1105
+      },
+      "NY": {
+        "changes": 1612,
+        "first": 776,
+        "grid_bits": 46554,
+        "prior_bits": 68058,
+        "rows": 24450,
+        "saved": 8238,
+        "subsequent": 836,
+        "worse": 193
+      },
+      "RI": {
+        "changes": 97,
+        "first": 53,
+        "grid_bits": 2748,
+        "prior_bits": 4596,
+        "rows": 1603,
+        "saved": 742,
+        "subsequent": 44,
+        "worse": 4
+      }
+    },
+    "pilot": {
+      "DE": {
+        "bytes": {
+          "direct": 12560,
+          "front_only": 11171,
+          "full_body_bits_rounded": 47200,
+          "new": 11991,
+          "no_reset": 11991,
+          "prior": 13392,
+          "whole": 11450
+        },
+        "concatenated_deflate": {
+          "new": 11863,
+          "prior": 12958
+        },
+        "counts": {
+          "B": 1,
+          "BD_rows": 2049,
+          "Q": 49,
+          "T": 22,
+          "anchor_count": 0,
+          "blocks": 77,
+          "legacy": 5,
+          "retained_rows": 1,
+          "verified_packets": 71,
+          "verified_rows": 2048
+        }
+      },
+      "DE-ALL": {
+        "bytes": {
+          "direct": 881323,
+          "front_only": 854401,
+          "full_body_bits_rounded": 5499200,
+          "new": 856441,
+          "no_reset": 939874,
+          "prior": 1017404,
+          "whole": 862194
+        },
+        "concatenated_deflate": {
+          "new": 852670,
+          "prior": 1005105
+        },
+        "counts": {
+          "B": 1,
+          "BD_rows": 84208,
+          "D": 2,
+          "Q": 1358,
+          "T": 205,
+          "Z": 2,
+          "anchor_count": 13070,
+          "blocks": 1657,
+          "legacy": 89,
+          "retained_rows": 66,
+          "verified_packets": 1565,
+          "verified_rows": 84142
+        }
+      },
+      "NY": {
+        "bytes": {
+          "direct": 138157,
+          "front_only": 126546,
+          "full_body_bits_rounded": 547224,
+          "new": 135374,
+          "no_reset": 135374,
+          "prior": 150313,
+          "whole": 129782
+        },
+        "concatenated_deflate": {
+          "new": 134822,
+          "prior": 148317
+        },
+        "counts": {
+          "BD_rows": 24450,
+          "Q": 277,
+          "T": 159,
+          "Z": 4,
+          "anchor_count": 0,
+          "blocks": 456,
+          "legacy": 16,
+          "verified_packets": 440,
+          "verified_rows": 24450
+        }
+      },
+      "RI": {
+        "bytes": {
+          "direct": 9088,
+          "front_only": 8871,
+          "full_body_bits_rounded": 39816,
+          "new": 8871,
+          "no_reset": 8871,
+          "prior": 10024,
+          "whole": 9059
+        },
+        "concatenated_deflate": {
+          "new": 8793,
+          "prior": 9542
+        },
+        "counts": {
+          "BD_rows": 1603,
+          "Q": 40,
+          "T": 17,
+          "anchor_count": 0,
+          "blocks": 57,
+          "verified_packets": 57,
+          "verified_rows": 1603
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an unseen region and freeze the tables before sampling.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Reset address deltas at a local origin when a place changes",
+  "updates": [
+    "A37",
+    "A38"
+  ]
+}

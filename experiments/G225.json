@@ -1,0 +1,152 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "G224"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/place-report.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/readers.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/readers.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/report.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/report_check.py"
+    }
+  ],
+  "finding": "Dropping the duplicate Delaware places file looked harmless while Rhode Island was present. Removing Rhode Island left zero hits in five searches against 62 with separate copies. The original pack report also skipped the compact place view. The report change restored 190 name and 2,452 detail entries on both snapshots.",
+  "id": "G225",
+  "limits": "The map-removal control uses #610. The scanner checks cover the place view and a synthetic fixture. There was no complete release audit. The report patch cannot restore data lost by omitting a required dependency.",
+  "metrics": {
+    "after_removal": [
+      {
+        "count": 5,
+        "digest": "a5bfed0c3b993180e1fd52b7fe413a38cdca9bfd05a2d302e502c81840f21053",
+        "hits": 62,
+        "nonempty": 5
+      },
+      {
+        "count": 5,
+        "digest": "d18d43ad5b2a30f58b4433fecb3686f0611925ccbeac9044ae653d6adabb584d",
+        "hits": 0,
+        "nonempty": 0
+      }
+    ],
+    "report": {
+      "files": {
+        "build.json": "c1f032d76c17bfcbcc74e60eac5e2c19a2ce9f59affeb67bc64cf798b407f003",
+        "place-report.patch": "4f15db77c25e1a72f35cd9154d848bcf0cca0b85f36d830b060736204e55388e",
+        "report_check.py": "d480cae752024b55b8293ec91f6816d992c4b731e742375371f33c9767f8dabb"
+      },
+      "main": {
+        "de": {
+          "failures": 0,
+          "notices": 0
+        },
+        "fixture": {
+          "compact_after": {
+            "place.detail": 2,
+            "place.name": 1
+          },
+          "compact_before": {},
+          "original": {
+            "place.detail": 2,
+            "place.name": 1
+          }
+        },
+        "places": {
+          "compact_after": {
+            "place.detail": 2452,
+            "place.name": 190
+          },
+          "compact_before": {},
+          "original": {
+            "place.detail": 2452,
+            "place.name": 190
+          }
+        },
+        "ri": {
+          "failures": 0,
+          "notices": 0
+        },
+        "scanner": "0c0366e05eeecb2005d7374f2b023ce2ac06e64b8126074178487b254b9ae2d9",
+        "writer": "d91eab1108760a5a167bd405413e441f73c4b852ca9f7c4685e57dd8072ea8db"
+      },
+      "pr610": {
+        "de": {
+          "failures": 0,
+          "notices": 0
+        },
+        "fixture": {
+          "compact_after": {
+            "place.detail": 2,
+            "place.name": 1
+          },
+          "compact_before": {},
+          "original": {
+            "place.detail": 2,
+            "place.name": 1
+          }
+        },
+        "places": {
+          "compact_after": {
+            "place.detail": 2452,
+            "place.name": 190
+          },
+          "compact_before": {},
+          "original": {
+            "place.detail": 2452,
+            "place.name": 190
+          }
+        },
+        "ri": {
+          "failures": 0,
+          "notices": 0
+        },
+        "scanner": "0c0366e05eeecb2005d7374f2b023ce2ac06e64b8126074178487b254b9ae2d9",
+        "writer": "d91eab1108760a5a167bd405413e441f73c4b852ca9f7c4685e57dd8072ea8db"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep independent place copies unless the installer can track shared ownership. Verify release reports on a full pack before adopting the view.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Retire one map and check that remaining place searches and validation still work",
+  "updates": []
+}

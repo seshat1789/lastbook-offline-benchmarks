@@ -1,0 +1,83 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "Q24"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/order.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/order.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/order-610.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slides-and-links.patch"
+    }
+  ],
+  "finding": "Moving the last slide to the front preserved the underlying part names. Both original extractors still indexed it as slide 3. The revised link found the correct text at its stored number, while the actual presentation placed it first.",
+  "id": "Q25",
+  "limits": "Generated reordered deck on both snapshots. The link change can reuse an existing index. Accounting for presentation order during extraction has separate cache, index and old-link implications.",
+  "metrics": {
+    "order": {
+      "actual_slide": 1,
+      "combined_patch_link": 3,
+      "extracted_order": [
+        "Start with paper.",
+        "Fold it twice.",
+        "Färbung and lilacfold."
+      ],
+      "indexed_page": 3,
+      "linked_text_matches": true,
+      "pptx_version": "1.0.2",
+      "presentation_order": [
+        "Färbung and lilacfold.",
+        "Start with paper.",
+        "Fold it twice."
+      ],
+      "same_slide_number": false,
+      "source": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3"
+    },
+    "order-610": {
+      "actual_slide": 1,
+      "combined_patch_link": 3,
+      "extracted_order": [
+        "Start with paper.",
+        "Fold it twice.",
+        "Färbung and lilacfold."
+      ],
+      "indexed_page": 3,
+      "linked_text_matches": true,
+      "pptx_version": "1.0.2",
+      "presentation_order": [
+        "Färbung and lilacfold.",
+        "Start with paper.",
+        "Fold it twice."
+      ],
+      "same_slide_number": false,
+      "source": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27"
+    }
+  },
+  "needs": "",
+  "next_test": "Check reordered and removed slides on a fresh build and after refreshing an existing catalog.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Separate stored slide numbers from the authored presentation order",
+  "updates": [
+    "Q23"
+  ]
+}

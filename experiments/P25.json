@@ -1,0 +1,77 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/results.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/compat.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/menu.cjs"
+    }
+  ],
+  "finding": "Two tied records 189.3 m apart shared a name and a rounded display key. The single-map preparation always returned the doctors entry. The combined source always returned the clinic, even when centered on the other record.",
+  "id": "P25",
+  "limits": "One observed pair. Neither the prevalence of this tie nor the intended winner has been established. Changing the four labels left it unchanged.",
+  "metrics": {
+    "map_only": {
+      "centered_at_clinic": {
+        "at_center": false,
+        "kind": "doctors",
+        "returned": 1
+      },
+      "centered_at_doctors": {
+        "at_center": true,
+        "kind": "doctors",
+        "returned": 1
+      },
+      "raw_order": [
+        "doctors",
+        "clinic"
+      ],
+      "same_bm25": true,
+      "same_rank": true,
+      "separation_metres": 189.3,
+      "shared_display_key": true
+    },
+    "setup_source": {
+      "centered_at_clinic": {
+        "at_center": true,
+        "kind": "clinic",
+        "returned": 1
+      },
+      "centered_at_doctors": {
+        "at_center": false,
+        "kind": "clinic",
+        "returned": 1
+      },
+      "raw_order": [
+        "doctors",
+        "clinic"
+      ],
+      "same_bm25": true,
+      "same_rank": true,
+      "separation_metres": 189.3,
+      "shared_display_key": true
+    }
+  },
+  "needs": "",
+  "next_test": "Count collisions against unrounded coordinates and compare offering both locations with the current single automatic selection.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Check which nearby names survive rounded-coordinate deduplication",
+  "updates": []
+}

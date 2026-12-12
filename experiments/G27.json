@@ -1,0 +1,253 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/base/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/base/low-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/base/low-stacked-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/base/low-tiles.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/extra.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/linear.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/ordered.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/regions.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/results.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/startup/trim.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    }
+  ],
+  "finding": "The first Berlin view took 53 reads instead of 158 for the same 602,560 bytes. Ordering cut the trip from 5,553 to 2,594 reads but requested 51,099 extra bytes. Trimming retained buffers brought it to 2,369 reads and 18.26 MB.",
+  "id": "G27",
+  "limits": "Requested bytes and reader calls for a 504-tile trip including open. Trimming needs temporary buffers. Actual device transfers depend on caches, read-ahead and block alignment.",
+  "metrics": {
+    "ties": {
+      "groups": 70,
+      "passed": true,
+      "tiedRowsCompared": 910,
+      "tiles": 13,
+      "views": 3
+    },
+    "variants": {
+      "ix24": {
+        "actual": "df58e8db63bb1f743d856f97e18220eb504690d5b66aae0225b29af17bf168c6",
+        "displayRows": 368454,
+        "first": {
+          "blockBytes": 63766528,
+          "bytes": 63598415,
+          "reads": 344,
+          "rows": 13135,
+          "seeks": 225,
+          "tiles": 9
+        },
+        "geometryMisses": 7527,
+        "rows": 270172,
+        "tiles": 504,
+        "trip": {
+          "blockBytes": 104583168,
+          "bytes": 99544612,
+          "reads": 12403,
+          "seeks": 7501
+        }
+      },
+      "ix96": {
+        "actual": "df58e8db63bb1f743d856f97e18220eb504690d5b66aae0225b29af17bf168c6",
+        "displayRows": 368454,
+        "first": {
+          "blockBytes": 63488000,
+          "bytes": 63354668,
+          "reads": 266,
+          "rows": 13135,
+          "seeks": 165,
+          "tiles": 9
+        },
+        "geometryMisses": 4761,
+        "rows": 270172,
+        "tiles": 504,
+        "trip": {
+          "blockBytes": 95023104,
+          "bytes": 87119852,
+          "reads": 9637,
+          "seeks": 6246
+        }
+      },
+      "lazy24": {
+        "actual": "df58e8db63bb1f743d856f97e18220eb504690d5b66aae0225b29af17bf168c6",
+        "displayRows": 368454,
+        "first": {
+          "blockBytes": 675840,
+          "bytes": 602560,
+          "reads": 158,
+          "rows": 13135,
+          "seeks": 126,
+          "tiles": 9
+        },
+        "geometryMisses": 5229,
+        "rows": 270172,
+        "tiles": 504,
+        "trip": {
+          "blockBytes": 24109056,
+          "bytes": 20868816,
+          "reads": 6177,
+          "seeks": 4526
+        }
+      },
+      "lazy96": {
+        "actual": "df58e8db63bb1f743d856f97e18220eb504690d5b66aae0225b29af17bf168c6",
+        "displayRows": 368454,
+        "first": {
+          "blockBytes": 675840,
+          "bytes": 602560,
+          "reads": 158,
+          "rows": 13135,
+          "seeks": 126,
+          "tiles": 9
+        },
+        "geometryMisses": 4604,
+        "rows": 270172,
+        "tiles": 504,
+        "trip": {
+          "blockBytes": 22802432,
+          "bytes": 18928978,
+          "reads": 5553,
+          "seeks": 4306
+        }
+      },
+      "linear96": {
+        "actual": "df58e8db63bb1f743d856f97e18220eb504690d5b66aae0225b29af17bf168c6",
+        "displayRows": 368454,
+        "first": {
+          "blockBytes": 675840,
+          "bytes": 602560,
+          "reads": 151,
+          "rows": 13135,
+          "seeks": 122,
+          "tiles": 9
+        },
+        "geometryMisses": 4604,
+        "rows": 270172,
+        "tiles": 504,
+        "trip": {
+          "blockBytes": 22798336,
+          "bytes": 18928978,
+          "reads": 5284,
+          "seeks": 4183
+        }
+      },
+      "ordered24": {
+        "actual": "df58e8db63bb1f743d856f97e18220eb504690d5b66aae0225b29af17bf168c6",
+        "displayRows": 368454,
+        "first": {
+          "blockBytes": 692224,
+          "bytes": 602560,
+          "reads": 53,
+          "rows": 13135,
+          "seeks": 46,
+          "tiles": 9
+        },
+        "geometryMisses": 5198,
+        "rows": 270172,
+        "tiles": 504,
+        "trip": {
+          "blockBytes": 24756224,
+          "bytes": 20778987,
+          "reads": 3148,
+          "seeks": 2202
+        }
+      },
+      "ordered96": {
+        "actual": "df58e8db63bb1f743d856f97e18220eb504690d5b66aae0225b29af17bf168c6",
+        "displayRows": 368454,
+        "first": {
+          "blockBytes": 692224,
+          "bytes": 602560,
+          "reads": 53,
+          "rows": 13135,
+          "seeks": 46,
+          "tiles": 9
+        },
+        "geometryMisses": 4643,
+        "rows": 270172,
+        "tiles": 504,
+        "trip": {
+          "blockBytes": 23441408,
+          "bytes": 18980077,
+          "reads": 2594,
+          "seeks": 2115
+        }
+      },
+      "trim96": {
+        "actual": "df58e8db63bb1f743d856f97e18220eb504690d5b66aae0225b29af17bf168c6",
+        "displayRows": 368454,
+        "first": {
+          "blockBytes": 692224,
+          "bytes": 602560,
+          "reads": 53,
+          "rows": 13135,
+          "seeks": 46,
+          "tiles": 9
+        },
+        "geometryMisses": 4417,
+        "rows": 270172,
+        "tiles": 504,
+        "trip": {
+          "blockBytes": 22446080,
+          "bytes": 18258849,
+          "reads": 2369,
+          "seeks": 2065
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test sorting and trimming separately on the same limited-memory device and include transient copy costs.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Read nearby map pages together in physical order",
+  "updates": [
+    "G15",
+    "G17"
+  ]
+}

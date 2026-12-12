@@ -1,0 +1,437 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "P34"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/resource-groups.patch"
+    }
+  ],
+  "finding": "The 9,002-row regression ran in 55.97 seconds on stock and 5.48 on the candidate. CPU fell from 43.94 to 4.39 seconds and the four responses matched the earlier digest. On both state atlases the resource-view median fell from 206.4 to 75.9 ms.",
+  "id": "P35",
+  "limits": "One large stock-first comparison on a shared Windows host, including fixture setup. Smaller controls used four alternating calls. The temporary resource database grew by 184 KiB on the large fixture. Earlier indexed controls were less favorable.",
+  "metrics": {
+    "controls": {
+      "already_indexed": {
+        "pins": {
+          "points": 4,
+          "rows": 256,
+          "sha256": "56453c4c3962921f4ce68809f991b5a011a0d7eb5918d86984c28ca764208758",
+          "stats": {
+            "candidate": {
+              "key_rows": 512,
+              "keys": 49152,
+              "max_key_cursor": 256,
+              "point": 512,
+              "site_db": 61440,
+              "source_rows": 1050
+            },
+            "stock": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 516,
+              "wide": 512
+            }
+          },
+          "truncated": false
+        },
+        "resource_view": {
+          "points": 4,
+          "rows": 256,
+          "sha256": "c5b3fc88b8823409a9a0fa0b4a26063b314064acfb4fb22562666357ba5bd554",
+          "stats": {
+            "candidate": {
+              "key_rows": 512,
+              "keys": 49152,
+              "max_key_cursor": 256,
+              "point": 512,
+              "site_db": 61440,
+              "source_rows": 1050
+            },
+            "stock": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 516,
+              "wide": 512
+            }
+          },
+          "truncated": false
+        },
+        "time": {
+          "candidate": {
+            "median_ms": 230.236,
+            "samples_ms": [
+              223.883,
+              236.588,
+              265.698,
+              196.329
+            ]
+          },
+          "stock": {
+            "median_ms": 299.788,
+            "samples_ms": [
+              189.156,
+              306.432,
+              293.145,
+              341.908
+            ]
+          }
+        }
+      },
+      "duplicate_ri": {
+        "pins": {
+          "points": 120,
+          "rows": 498,
+          "sha256": "469eab4244bc2859c691a0347ba3ff1a9af4e8348a5c49a3fdd6fb5a3fad446a",
+          "stats": {
+            "candidate": {
+              "key_rows": 832,
+              "keys": 73728,
+              "max_key_cursor": 334,
+              "point": 668,
+              "site_db": 147456,
+              "source_rows": 1653
+            },
+            "stock": {
+              "keys": 0,
+              "site_db": 73728,
+              "source_rows": 788,
+              "wide": 1330
+            }
+          },
+          "truncated": false
+        },
+        "resource_view": {
+          "points": 23,
+          "rows": 498,
+          "sha256": "35639f0b40765ab99d8a3f21ee762e06ebbb0864f45b9a02779ae1b1677fed31",
+          "stats": {
+            "candidate": {
+              "key_rows": 832,
+              "keys": 73728,
+              "max_key_cursor": 334,
+              "point": 668,
+              "site_db": 98304,
+              "source_rows": 1556
+            },
+            "stock": {
+              "keys": 0,
+              "site_db": 24576,
+              "source_rows": 691,
+              "wide": 1330
+            }
+          },
+          "truncated": false
+        },
+        "time": {
+          "candidate": {
+            "median_ms": 456.744,
+            "samples_ms": [
+              492.451,
+              386.274,
+              575.373,
+              421.037
+            ]
+          },
+          "stock": {
+            "median_ms": 763.917,
+            "samples_ms": [
+              639.894,
+              1004.774,
+              755.912,
+              771.922
+            ]
+          }
+        }
+      },
+      "overlap": {
+        "pins": {
+          "points": 4,
+          "rows": 256,
+          "sha256": "56453c4c3962921f4ce68809f991b5a011a0d7eb5918d86984c28ca764208758",
+          "stats": {
+            "candidate": {
+              "key_rows": 512,
+              "keys": 49152,
+              "max_key_cursor": 256,
+              "point": 512,
+              "site_db": 61440,
+              "source_rows": 1050
+            },
+            "stock": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 516,
+              "wide": 512
+            }
+          },
+          "truncated": false
+        },
+        "resource_view": {
+          "points": 4,
+          "rows": 256,
+          "sha256": "c5b3fc88b8823409a9a0fa0b4a26063b314064acfb4fb22562666357ba5bd554",
+          "stats": {
+            "candidate": {
+              "key_rows": 512,
+              "keys": 49152,
+              "max_key_cursor": 256,
+              "point": 512,
+              "site_db": 61440,
+              "source_rows": 1050
+            },
+            "stock": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 516,
+              "wide": 512
+            }
+          },
+          "truncated": false
+        },
+        "time": {
+          "candidate": {
+            "median_ms": 234.518,
+            "samples_ms": [
+              208.5,
+              320.202,
+              260.536,
+              194.237
+            ]
+          },
+          "stock": {
+            "median_ms": 290.516,
+            "samples_ms": [
+              438.847,
+              289.591,
+              275.498,
+              291.441
+            ]
+          }
+        }
+      },
+      "real": {
+        "pins": {
+          "points": 120,
+          "rows": 498,
+          "sha256": "469eab4244bc2859c691a0347ba3ff1a9af4e8348a5c49a3fdd6fb5a3fad446a",
+          "stats": {
+            "candidate": {
+              "key_rows": 498,
+              "keys": 49152,
+              "max_key_cursor": 334,
+              "site_db": 122880,
+              "source_rows": 640
+            },
+            "stock": {
+              "keys": 0,
+              "site_db": 73728,
+              "source_rows": 120,
+              "wide": 498
+            }
+          },
+          "truncated": false
+        },
+        "resource_view": {
+          "points": 23,
+          "rows": 498,
+          "sha256": "35639f0b40765ab99d8a3f21ee762e06ebbb0864f45b9a02779ae1b1677fed31",
+          "stats": {
+            "candidate": {
+              "key_rows": 498,
+              "keys": 49152,
+              "max_key_cursor": 334,
+              "site_db": 73728,
+              "source_rows": 543
+            },
+            "stock": {
+              "keys": 0,
+              "site_db": 24576,
+              "source_rows": 23,
+              "wide": 498
+            }
+          },
+          "truncated": false
+        },
+        "time": {
+          "candidate": {
+            "median_ms": 75.874,
+            "samples_ms": [
+              80.737,
+              70.005,
+              84.466,
+              71.012
+            ]
+          },
+          "stock": {
+            "median_ms": 206.403,
+            "samples_ms": [
+              239.572,
+              223.951,
+              188.854,
+              161.516
+            ]
+          }
+        }
+      }
+    },
+    "dense": {
+      "candidate": {
+        "calls": [
+          {
+            "kinds": [
+              "hospital"
+            ],
+            "route": "pins",
+            "stats": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 2
+            },
+            "total": 9002,
+            "wall_s": 2.340463
+          },
+          {
+            "kinds": [
+              "mineral"
+            ],
+            "route": "pins",
+            "stats": {
+              "key_rows": 9002,
+              "keys": 188416,
+              "max_key_cursor": 6001,
+              "site_db": 200704,
+              "source_rows": 9026
+            },
+            "total": 9002,
+            "wall_s": 0.195942
+          },
+          {
+            "kinds": [
+              "hospital",
+              "mineral"
+            ],
+            "route": "pins",
+            "stats": {
+              "key_rows": 9002,
+              "keys": 188416,
+              "max_key_cursor": 6001,
+              "site_db": 200704,
+              "source_rows": 9028
+            },
+            "total": 18004,
+            "wall_s": 2.401408
+          },
+          {
+            "kinds": [
+              "mineral"
+            ],
+            "route": "resource_view",
+            "stats": {
+              "key_rows": 9002,
+              "keys": 188416,
+              "max_key_cursor": 6001,
+              "site_db": 200704,
+              "source_rows": 9026
+            },
+            "total": 9002,
+            "wall_s": 0.198999
+          }
+        ],
+        "cpu_s": 4.390625,
+        "response_sha256": "8fb7c927992e6ba4f7df06f2d7c18b94f50bc1d51fa0b1ed3ad5d92e31482825",
+        "wall_s": 5.483045
+      },
+      "stock": {
+        "calls": [
+          {
+            "kinds": [
+              "hospital"
+            ],
+            "route": "pins",
+            "stats": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 2
+            },
+            "total": 9002,
+            "wall_s": 2.417069
+          },
+          {
+            "kinds": [
+              "mineral"
+            ],
+            "route": "pins",
+            "stats": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 2,
+              "wide": 9002
+            },
+            "total": 9002,
+            "wall_s": 17.230267
+          },
+          {
+            "kinds": [
+              "hospital",
+              "mineral"
+            ],
+            "route": "pins",
+            "stats": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 4,
+              "wide": 9002
+            },
+            "total": 18004,
+            "wall_s": 19.960781
+          },
+          {
+            "kinds": [
+              "mineral"
+            ],
+            "route": "resource_view",
+            "stats": {
+              "keys": 0,
+              "site_db": 12288,
+              "source_rows": 2,
+              "wide": 9002
+            },
+            "total": 9002,
+            "wall_s": 15.873723
+          }
+        ],
+        "cpu_s": 43.9375,
+        "response_sha256": "8fb7c927992e6ba4f7df06f2d7c18b94f50bc1d51fa0b1ed3ad5d92e31482825",
+        "wall_s": 55.973548
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test additional source indexes and mixed regional inputs before relying on the observed speedup.",
+  "replaces": [],
+  "round": "N",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Repeat dense grouping with the standalone recovery changes",
+  "updates": [
+    "P32"
+  ]
+}

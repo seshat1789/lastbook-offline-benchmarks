@@ -1,0 +1,313 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "S35"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/reconnect-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/reconnect-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/device-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/device-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/scenarios.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/worker.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/layers.py"
+    }
+  ],
+  "finding": "The revised Setup completed nine upgrades and two cancellations across both snapshots while a second library was unavailable. All eleven portable activations recovered. A temporary rename failure on each snapshot also recovered. On #610 the reopened Find search returned New RI and Delaware. The combined selections passed 26 focused tests each.",
+  "id": "S36",
+  "limits": "If another local library took priority, recovering the old selection required an explicit launch at the original path. This key cannot identify a changed drive letter, an alias or a different device mounted at the same path. There is no waiting-list screen.",
+  "metrics": {
+    "behavior": {
+      "610": {
+        "between": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "launch local",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit portable-new",
+            "launch local-new"
+          ],
+          "portable": "recovered"
+        },
+        "cancel": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "upgrade cancelled",
+            "explicit portable-new"
+          ],
+          "portable": "recovered"
+        },
+        "fresh": {
+          "bytes_kept": true,
+          "events": [
+            "launch setup",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit portable-new",
+            "launch local-new"
+          ],
+          "portable": "recovered"
+        },
+        "map": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit old",
+            "explicit old",
+            "launch local-new"
+          ],
+          "find": [
+            "New RI",
+            "Delaware"
+          ],
+          "portable": "recovered"
+        },
+        "moved": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit portable-new",
+            "launch local-new"
+          ],
+          "portable": "recovered"
+        },
+        "ready": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit portable-new",
+            "launch local-new"
+          ],
+          "portable": "recovered"
+        },
+        "rollback": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "rollback old",
+            "launch portable-new",
+            "launch portable-new"
+          ],
+          "portable": "recovered"
+        }
+      },
+      "main": {
+        "between": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "launch local",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit portable-new",
+            "launch local-new"
+          ],
+          "portable": "recovered"
+        },
+        "cancel": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "upgrade cancelled",
+            "explicit portable-new"
+          ],
+          "portable": "recovered"
+        },
+        "fresh": {
+          "bytes_kept": true,
+          "events": [
+            "launch setup",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit portable-new",
+            "launch local-new"
+          ],
+          "portable": "recovered"
+        },
+        "moved": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit portable-new",
+            "launch local-new"
+          ],
+          "portable": "recovered"
+        },
+        "ready": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "upgrade staged",
+            "launch local-new",
+            "launch local-new",
+            "explicit portable-new",
+            "launch local-new"
+          ],
+          "portable": "recovered"
+        },
+        "rollback": {
+          "bytes_kept": true,
+          "events": [
+            "launch local",
+            "rollback old",
+            "launch portable-new",
+            "launch portable-new"
+          ],
+          "portable": "recovered"
+        }
+      }
+    },
+    "focused": {
+      "610": {
+        "candidate": {
+          "failed": [],
+          "modules": [
+            "test_test_list",
+            "test_setup_drives",
+            "test_reconnect",
+            "test_pending_io"
+          ],
+          "passed": 26
+        },
+        "control": {
+          "failed": [
+            "test_every_test_module_is_in_the_contributing_command"
+          ],
+          "modules": [
+            "test_test_list",
+            "test_setup_drives",
+            "test_reconnect",
+            "test_pending_io"
+          ],
+          "passed": 16
+        },
+        "device": {
+          "failed": [],
+          "modules": [
+            "test_test_list",
+            "test_setup_drives"
+          ],
+          "passed": 7
+        },
+        "plain": {
+          "failed": [],
+          "modules": [
+            "test_test_list",
+            "test_reconnect"
+          ],
+          "passed": 16
+        }
+      },
+      "main": {
+        "candidate": {
+          "failed": [],
+          "modules": [
+            "test_test_list",
+            "test_setup_drives",
+            "test_reconnect",
+            "test_pending_io"
+          ],
+          "passed": 26
+        },
+        "control": {
+          "failed": [
+            "test_every_test_module_is_in_the_contributing_command"
+          ],
+          "modules": [
+            "test_test_list",
+            "test_setup_drives",
+            "test_reconnect",
+            "test_pending_io"
+          ],
+          "passed": 16
+        },
+        "device": {
+          "failed": [],
+          "modules": [
+            "test_test_list",
+            "test_setup_drives"
+          ],
+          "passed": 7
+        },
+        "plain": {
+          "failed": [],
+          "modules": [
+            "test_test_list",
+            "test_reconnect"
+          ],
+          "passed": 16
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check path changes, mapped drives and cleanup after manually choosing a different installation.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Keep a waiting record per installation while the drive is disconnected",
+  "updates": [
+    "S23",
+    "S24",
+    "S27",
+    "S28"
+  ]
+}

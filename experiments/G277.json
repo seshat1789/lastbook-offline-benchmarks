@@ -1,0 +1,451 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G269"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/check.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/gate.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/gate.patch"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/gate.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/launch.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/options.mjs"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/reads.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/replay.mjs"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/routes.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/run.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/setup.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/sim.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/stage.patch"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/timing.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/opening/wins.csv"
+    }
+  ],
+  "finding": "Keeping one final symbol for each group of 32 slots lowered lookup table storage from 3,369,456 to 1,150,224 bytes for the California and common layers. The seven profiles agreed on 109,670 ordered results over 216 tile requests and 200,820 rows across 56 boundary windows. Median CPU over 24 fresh opens fell from 1,226.5 to 1,148.5 ms, while view p95 rose from 146.10 to 159.10 ms.",
+  "id": "G277",
+  "limits": "Table counts include the typed views and context map. Process memory, idle buffer capacity, other caches and related runtime work have different costs. Only the two geometry files were exercised. Four passes on a busy host limit the timing result.",
+  "metrics": {
+    "queries": {
+      "edge": {
+        "boxes": 56,
+        "detailRows": 126365,
+        "low": 16,
+        "rows": 200820,
+        "sha256": "2d08681a1440a4bd380fbe754c819fb48eebab77386d75316e1f39eb05f33948",
+        "words": 3059770
+      },
+      "fresh": {
+        "boxes": 216,
+        "detailRows": 104257,
+        "low": 0,
+        "rows": 109670,
+        "sha256": "1a8a59e7a641636a2aeccc04247b368f66ca9c32218834ff9691e80d5c1ca98c",
+        "words": 1606048
+      },
+      "low": {
+        "boxes": 16,
+        "detailRows": 0,
+        "low": 16,
+        "rows": 27534,
+        "sha256": "0f1a11e161941d45cdfc2e0a9c216f5347eefbdbb1656e771fb890879dee08ef",
+        "words": 402762
+      },
+      "overview": {
+        "boxes": 16,
+        "detailRows": 0,
+        "low": 16,
+        "rows": 27534,
+        "sha256": "0f1a11e161941d45cdfc2e0a9c216f5347eefbdbb1656e771fb890879dee08ef",
+        "words": 402762
+      },
+      "reset": {
+        "boxes": 216,
+        "detailRows": 104257,
+        "low": 0,
+        "rows": 109670,
+        "sha256": "1a8a59e7a641636a2aeccc04247b368f66ca9c32218834ff9691e80d5c1ca98c",
+        "words": 1606048
+      },
+      "return": {
+        "boxes": 216,
+        "detailRows": 104257,
+        "low": 0,
+        "rows": 109670,
+        "sha256": "1a8a59e7a641636a2aeccc04247b368f66ca9c32218834ff9691e80d5c1ca98c",
+        "words": 1606048
+      },
+      "route": {
+        "boxes": 216,
+        "detailRows": 104257,
+        "low": 0,
+        "rows": 109670,
+        "sha256": "1a8a59e7a641636a2aeccc04247b368f66ca9c32218834ff9691e80d5c1ca98c",
+        "words": 1606048
+      }
+    },
+    "tables": {
+      "capped": 1150224,
+      "coarse": 1150224,
+      "deferred": 1150224,
+      "lean": 1150224,
+      "prior": 4756704,
+      "reuse": 3369456,
+      "tiny": 1150224
+    },
+    "timing": {
+      "edge_capped": {
+        "cpu": 1633.5,
+        "firstThree": 165.61165,
+        "laterP95": 149.26285,
+        "laterSum": 1610.9696,
+        "openSum": 2.2879,
+        "other": 38.03226,
+        "processPeakKiB": 110516.0,
+        "tileMedian": 5.98433,
+        "tileP95": 152.97995,
+        "view0": 138.63885,
+        "view1": 20.47115,
+        "view2": 6.31385,
+        "viewMedian": 5.98685,
+        "viewP95": 152.98345,
+        "wall": 1750.2176
+      },
+      "edge_coarse": {
+        "cpu": 2164.5,
+        "firstThree": 245.17495,
+        "laterP95": 218.6459,
+        "laterSum": 2278.86385,
+        "openSum": 2.63915,
+        "other": 59.74811,
+        "processPeakKiB": 103872.0,
+        "tileMedian": 7.5437,
+        "tileP95": 222.9397,
+        "view0": 215.9954,
+        "view1": 23.19445,
+        "view2": 6.2706,
+        "viewMedian": 7.54677,
+        "viewP95": 222.94415,
+        "wall": 2495.4871
+      },
+      "edge_deferred": {
+        "cpu": 1774.0,
+        "firstThree": 156.544,
+        "laterP95": 167.15445,
+        "laterSum": 1921.644,
+        "openSum": 1.42945,
+        "other": 50.39584,
+        "processPeakKiB": 106202.0,
+        "tileMedian": 7.2381,
+        "tileP95": 175.89665,
+        "view0": 131.784,
+        "view1": 18.9911,
+        "view2": 5.85275,
+        "viewMedian": 7.24087,
+        "viewP95": 175.9013,
+        "wall": 2048.6403
+      },
+      "edge_reuse": {
+        "cpu": 2195.5,
+        "firstThree": 182.58605,
+        "laterP95": 229.37715,
+        "laterSum": 2344.6135,
+        "openSum": 2.3723,
+        "other": 58.33877,
+        "processPeakKiB": 113042.0,
+        "tileMedian": 9.37712,
+        "tileP95": 229.3723,
+        "view0": 156.99045,
+        "view1": 21.609,
+        "view2": 4.7127,
+        "viewMedian": 9.38107,
+        "viewP95": 229.37715,
+        "wall": 2512.44475
+      },
+      "fresh_capped": {
+        "cpu": 1125.0,
+        "firstThree": 502.52635,
+        "laterP95": 128.449,
+        "laterSum": 636.1449,
+        "openSum": 77.3116,
+        "other": 50.41331,
+        "processPeakKiB": 110516.0,
+        "tileMedian": 13.4506,
+        "tileP95": 45.83785,
+        "view0": 287.6032,
+        "view1": 128.449,
+        "view2": 66.1944,
+        "viewMedian": 29.69775,
+        "viewP95": 133.93695,
+        "wall": 1327.64445
+      },
+      "fresh_coarse": {
+        "cpu": 1148.5,
+        "firstThree": 412.35915,
+        "laterP95": 127.6757,
+        "laterSum": 817.03115,
+        "openSum": 78.2838,
+        "other": 52.35708,
+        "processPeakKiB": 103872.0,
+        "tileMedian": 18.11718,
+        "tileP95": 48.5332,
+        "view0": 260.68885,
+        "view1": 96.4997,
+        "view2": 61.51465,
+        "viewMedian": 47.9342,
+        "viewP95": 159.10255,
+        "wall": 1546.83325
+      },
+      "fresh_deferred": {
+        "cpu": 1102.5,
+        "firstThree": 409.72105,
+        "laterP95": 92.68855,
+        "laterSum": 575.66905,
+        "openSum": 38.0165,
+        "other": 49.54429,
+        "processPeakKiB": 106202.0,
+        "tileMedian": 13.88135,
+        "tileP95": 39.67415,
+        "view0": 258.15125,
+        "view1": 90.8567,
+        "view2": 53.64215,
+        "viewMedian": 34.2865,
+        "viewP95": 96.70605,
+        "wall": 1185.2697
+      },
+      "fresh_reuse": {
+        "cpu": 1226.5,
+        "firstThree": 436.6453,
+        "laterP95": 120.10845,
+        "laterSum": 716.67995,
+        "openSum": 69.94345,
+        "other": 47.37351,
+        "processPeakKiB": 113042.0,
+        "tileMedian": 18.65682,
+        "tileP95": 45.47785,
+        "view0": 260.18085,
+        "view1": 120.10845,
+        "view2": 56.356,
+        "viewMedian": 40.0885,
+        "viewP95": 146.0977,
+        "wall": 1396.877
+      },
+      "low_capped": {
+        "cpu": 453.0,
+        "firstThree": 247.8799,
+        "laterP95": 74.26855,
+        "laterSum": 343.47835,
+        "openSum": 36.2527,
+        "other": 38.08034,
+        "processPeakKiB": 110516.0,
+        "tileMedian": 17.2505,
+        "tileP95": 146.11695,
+        "view0": 146.12065,
+        "view1": 74.26855,
+        "view2": 26.8207,
+        "viewMedian": 17.25355,
+        "viewP95": 146.12065,
+        "wall": 491.8766
+      },
+      "low_coarse": {
+        "cpu": 539.0,
+        "firstThree": 309.87785,
+        "laterP95": 93.17105,
+        "laterSum": 474.296,
+        "openSum": 51.7733,
+        "other": 57.09326,
+        "processPeakKiB": 103872.0,
+        "tileMedian": 22.57472,
+        "tileP95": 179.09605,
+        "view0": 179.1029,
+        "view1": 93.17105,
+        "view2": 40.48215,
+        "viewMedian": 22.5785,
+        "viewP95": 179.1029,
+        "wall": 655.93205
+      },
+      "low_deferred": {
+        "cpu": 453.0,
+        "firstThree": 283.0308,
+        "laterP95": 100.9275,
+        "laterSum": 359.89355,
+        "openSum": 20.36595,
+        "other": 53.35324,
+        "processPeakKiB": 106202.0,
+        "tileMedian": 14.43027,
+        "tileP95": 153.4366,
+        "view0": 153.44095,
+        "view1": 100.9275,
+        "view2": 31.0699,
+        "viewMedian": 14.43295,
+        "viewP95": 153.44095,
+        "wall": 512.8968
+      },
+      "low_reuse": {
+        "cpu": 546.5,
+        "firstThree": 269.0546,
+        "laterP95": 82.5809,
+        "laterSum": 406.52365,
+        "openSum": 39.2739,
+        "other": 47.39927,
+        "processPeakKiB": 113042.0,
+        "tileMedian": 21.46085,
+        "tileP95": 153.36315,
+        "view0": 153.36855,
+        "view1": 82.5809,
+        "view2": 33.10515,
+        "viewMedian": 21.46403,
+        "viewP95": 153.36855,
+        "wall": 562.1416
+      },
+      "route_capped": {
+        "cpu": 570.0,
+        "firstThree": 300.3363,
+        "laterP95": 48.5271,
+        "laterSum": 118.8004,
+        "openSum": 4.07245,
+        "other": 44.56646,
+        "processPeakKiB": 110516.0,
+        "tileMedian": 0.79745,
+        "tileP95": 24.3727,
+        "view0": 258.4214,
+        "view1": 36.0472,
+        "view2": 7.0859,
+        "viewMedian": 8.05757,
+        "viewP95": 89.34235,
+        "wall": 651.89765
+      },
+      "route_coarse": {
+        "cpu": 601.5,
+        "firstThree": 421.9705,
+        "laterP95": 43.85385,
+        "laterSum": 137.19555,
+        "openSum": 6.15825,
+        "other": 56.45161,
+        "processPeakKiB": 103872.0,
+        "tileMedian": 0.50303,
+        "tileP95": 42.08025,
+        "view0": 364.2152,
+        "view1": 21.3639,
+        "view2": 24.62595,
+        "viewMedian": 9.32955,
+        "viewP95": 110.80805,
+        "wall": 825.448
+      },
+      "route_deferred": {
+        "cpu": 539.5,
+        "firstThree": 280.40645,
+        "laterP95": 36.1349,
+        "laterSum": 102.03265,
+        "openSum": 2.8634,
+        "other": 42.73422,
+        "processPeakKiB": 106202.0,
+        "tileMedian": 0.65232,
+        "tileP95": 21.7454,
+        "view0": 248.20715,
+        "view1": 28.5875,
+        "view2": 4.16675,
+        "viewMedian": 7.2319,
+        "viewP95": 71.25715,
+        "wall": 585.96905
+      },
+      "route_reuse": {
+        "cpu": 617.5,
+        "firstThree": 453.74925,
+        "laterP95": 36.4518,
+        "laterSum": 124.94,
+        "openSum": 9.1021,
+        "other": 46.53014,
+        "processPeakKiB": 113042.0,
+        "tileMedian": 0.4965,
+        "tileP95": 32.15955,
+        "view0": 407.611,
+        "view1": 25.59535,
+        "view2": 18.68335,
+        "viewMedian": 9.0265,
+        "viewP95": 100.6096,
+        "wall": 827.84715
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test opening under sustained memory pressure with real map rendering and other layers active.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Validate the smaller lookup tables on California geometry",
+  "updates": [
+    "G264",
+    "G265"
+  ]
+}

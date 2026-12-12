@@ -1,0 +1,283 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/build.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/joint.c"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/joint.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/metadata.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/ordered-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/ordered-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/rg04.c"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/rg04.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/split.c"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/base/split.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/route.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/runs.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/storage.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/web.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/results.json"
+    }
+  ],
+  "finding": "Prioritizing the first eight tiles cut application reads from 9,462 to 4,048 on the main route and 2,935 to 1,414 across four held-out cities. All 830,050 ordered rows matched. Held-out p95 for the first eight tiles rose from 52.9 to 63.4 ms.",
+  "id": "G58",
+  "limits": "Three Windows Node runs per normal-cache variant. Uncontrolled OS cache and host load. The caller must pass the viewport and process a synchronous callback. The patch alone cannot repaint the browser early.",
+  "metrics": {
+    "actual": {
+      "candidate-normal": {
+        "extra": {
+          "bytes": 24423391,
+          "cpu_ms": 953,
+          "first_p95_ms": 59.697,
+          "heap_sample": 24399008,
+          "p95_ms": 133.881,
+          "process_cpu_ms": 1266,
+          "reads": 1728,
+          "rss_sample": 104566784,
+          "trip_ms": 942.826,
+          "views": 24
+        },
+        "main": {
+          "bytes": 67077279,
+          "cpu_ms": 3081,
+          "first_p95_ms": 72.456,
+          "heap_sample": 27983888,
+          "p95_ms": 164.607,
+          "process_cpu_ms": 4096,
+          "reads": 5353,
+          "rss_sample": 111616000,
+          "trip_ms": 3215.206,
+          "views": 75
+        }
+      },
+      "control-normal": {
+        "extra": {
+          "bytes": 24005633,
+          "cpu_ms": 813,
+          "first_p95_ms": 52.931,
+          "heap_sample": 26052152,
+          "p95_ms": 116.642,
+          "process_cpu_ms": 1154,
+          "reads": 2935,
+          "rss_sample": 108277760,
+          "trip_ms": 852.578,
+          "views": 24
+        },
+        "main": {
+          "bytes": 65829383,
+          "cpu_ms": 2966,
+          "first_p95_ms": 93.627,
+          "heap_sample": 28270056,
+          "p95_ms": 170.983,
+          "process_cpu_ms": 4029,
+          "reads": 9462,
+          "rss_sample": 115924992,
+          "trip_ms": 3299.872,
+          "views": 75
+        }
+      },
+      "front-normal": {
+        "extra": {
+          "bytes": 19560007,
+          "cpu_ms": 797,
+          "first_p95_ms": 63.38,
+          "heap_sample": 28564744,
+          "p95_ms": 107.786,
+          "process_cpu_ms": 1191,
+          "reads": 1414,
+          "rss_sample": 102830080,
+          "trip_ms": 785.626,
+          "views": 24
+        },
+        "main": {
+          "bytes": 53429577,
+          "cpu_ms": 2259,
+          "first_p95_ms": 79.725,
+          "heap_sample": 27837240,
+          "p95_ms": 106.899,
+          "process_cpu_ms": 3720,
+          "reads": 4048,
+          "rss_sample": 110755840,
+          "trip_ms": 2506.77,
+          "views": 75
+        }
+      }
+    },
+    "controls": [
+      {
+        "cap": "normal",
+        "condition": "empty",
+        "early": "fdbe274dfb6fdf2e63df5fe56c4ef676477280dff1a4758ad13d74cbcbea5954",
+        "rows": 0,
+        "sha": "95d15e75300129c5b4dd7f324bec76f91976db7c7b6075f942e9ea82b243e0b3",
+        "tiles": 9
+      },
+      {
+        "cap": "normal",
+        "condition": "mixed",
+        "early": "d0022ccd2e224e7a6d8500ab39be48b9796c586f466185cac6427346f69c481c",
+        "rows": 23856,
+        "sha": "183ffadde4326abd7e355e4f629c85fd7c8466ee5b8cce158c60b72bbdb12822",
+        "tiles": 30
+      },
+      {
+        "cap": "normal",
+        "condition": "repeat",
+        "early": "3c61f7ea1c481039824a176511a4471b452965d72843d004f792a192ce858d46",
+        "rows": 2686,
+        "sha": "247e3dc89a3d34f75e8f7d1b1e031a7397b8f683f4d881a1482878294eecda34",
+        "tiles": 17
+      },
+      {
+        "cap": "normal",
+        "condition": "warm",
+        "early": "751804ffea0fe5826025003b9a3db88c52fd4bd189b20fe78f9458deb163dd96",
+        "rows": 18060,
+        "sha": "17b33af557081d5fc0c3a7bc6ddeba8c1ba9a5d5560aef50b82eaa251e78b219",
+        "tiles": 28
+      },
+      {
+        "cap": "small",
+        "condition": "empty",
+        "early": "fdbe274dfb6fdf2e63df5fe56c4ef676477280dff1a4758ad13d74cbcbea5954",
+        "rows": 0,
+        "sha": "95d15e75300129c5b4dd7f324bec76f91976db7c7b6075f942e9ea82b243e0b3",
+        "tiles": 9
+      },
+      {
+        "cap": "small",
+        "condition": "mixed",
+        "early": "d0022ccd2e224e7a6d8500ab39be48b9796c586f466185cac6427346f69c481c",
+        "rows": 23856,
+        "sha": "183ffadde4326abd7e355e4f629c85fd7c8466ee5b8cce158c60b72bbdb12822",
+        "tiles": 30
+      },
+      {
+        "cap": "small",
+        "condition": "repeat",
+        "early": "3c61f7ea1c481039824a176511a4471b452965d72843d004f792a192ce858d46",
+        "rows": 2686,
+        "sha": "247e3dc89a3d34f75e8f7d1b1e031a7397b8f683f4d881a1482878294eecda34",
+        "tiles": 17
+      },
+      {
+        "cap": "small",
+        "condition": "warm",
+        "early": "751804ffea0fe5826025003b9a3db88c52fd4bd189b20fe78f9458deb163dd96",
+        "rows": 18060,
+        "sha": "17b33af557081d5fc0c3a7bc6ddeba8c1ba9a5d5560aef50b82eaa251e78b219",
+        "tiles": 28
+      }
+    ],
+    "open": {
+      "bytes": 205956,
+      "calls": 9
+    }
+  },
+  "needs": "",
+  "next_test": "Measure first paint and full redraw on a constrained device with a real viewport scheduler.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Group viewport reads while returning the first tiles early",
+  "updates": [
+    "G44",
+    "G50",
+    "G51"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/chat-storage.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/cost.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/events.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/results.json"
+    }
+  ],
+  "finding": "The browser saved the question and then rejected the answer at its real storage quota. Removing only previews repeated verbatim in final source cards reduced the attempted 5,238,461 code units to 2,683,994. Both readers displayed the answer after restart, with matching exports and eight links.",
+  "id": "N05",
+  "limits": "Isolated Chromium profiles on main and #610. The synthetic history has 51 chats and 452 source-heavy turns. Browser string units measure the stored value. Unique content can still exceed quota. This is separate from the iPad ownership model.",
+  "metrics": {
+    "main": {
+      "after": [
+        {
+          "units": 2678234
+        },
+        {
+          "units": 2683994
+        }
+      ],
+      "before": [
+        {
+          "units": 5227062
+        },
+        {
+          "error": "QuotaExceededError",
+          "units": 5238461
+        }
+      ],
+      "presentation": {
+        "export_sha": "3dbb18230e39a70482f2944fcbd02f8322d46c142fbd8e68d229379c30fec81e",
+        "html_sha": "ebe9081932829914ec6b5bd7bdd356eace44ee9447c638a130770204bdc42c1f",
+        "link_count": 8,
+        "links_sha": "5137de543fad632ca9ede52ac9c3bc68fd07013038d888f40380c472d0637b46"
+      },
+      "sizes": {
+        "attempted_units": 5238461,
+        "reduction_pct": 48.764,
+        "stored_units": 2683994
+      },
+      "tests": {
+        "expected_failures": [],
+        "passed": 25
+      }
+    },
+    "pr610": {
+      "after": [
+        {
+          "units": 2678234
+        },
+        {
+          "units": 2683994
+        }
+      ],
+      "before": [
+        {
+          "units": 5227062
+        },
+        {
+          "error": "QuotaExceededError",
+          "units": 5238461
+        }
+      ],
+      "presentation": {
+        "export_sha": "3dbb18230e39a70482f2944fcbd02f8322d46c142fbd8e68d229379c30fec81e",
+        "html_sha": "ebe9081932829914ec6b5bd7bdd356eace44ee9447c638a130770204bdc42c1f",
+        "link_count": 8,
+        "links_sha": "5137de543fad632ca9ede52ac9c3bc68fd07013038d888f40380c472d0637b46"
+      },
+      "sizes": {
+        "attempted_units": 5238461,
+        "reduction_pct": 48.764,
+        "stored_units": 2683994
+      },
+      "tests": {
+        "expected_failures": [],
+        "passed": 25
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test visibly reporting a failed save and preserving an export when no duplicate previews are available.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Preserve completed answers when the browser chat store is nearly full",
+  "updates": []
+}

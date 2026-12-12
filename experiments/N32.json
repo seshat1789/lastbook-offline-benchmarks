@@ -1,0 +1,65 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "N31"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/host.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/main-guard.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/pr610-guard.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/transition-guard.json"
+    }
+  ],
+  "finding": "One persistent Chromium folder held independent records for the desktop origin and two loopback ports. Reopening on the first port recovered its entries. A second port started empty. Saving there and alternating between both recovered each port’s own records.",
+  "id": "N32",
+  "limits": "This deliberate shared-folder control separates origins from profile location. Ordinary external browsers usually use their own folders. The Windows shell uses a fixed synthetic origin, so a changed port cannot explain its upgrade failure.",
+  "metrics": {
+    "guarded_cases": [
+      "main-guard",
+      "pr610-guard",
+      "transition-guard"
+    ],
+    "origins": 3
+  },
+  "needs": "",
+  "next_test": "Check the previous host and port when diagnosing an apparently empty browser library, keeping independent origins separate.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Distinguish a changed browser origin from a lost profile",
+  "updates": [
+    "N20",
+    "N21",
+    "N22"
+  ]
+}

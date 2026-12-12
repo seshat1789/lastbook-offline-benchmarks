@@ -1,0 +1,143 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/measurements.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/query.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/reader.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/source-sha256.txt"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/vectors.patch"
+    }
+  ],
+  "finding": "Adding 160 documents avoided 6.05 GB of repeated matrix copies. Extra traced peak dropped 76.09 → 3.31 MB. One idle pass still ran slower.",
+  "id": "V02",
+  "limits": "Joint candidate on generated vectors. Matrix copies and traced allocations do not measure disk traffic or total process memory.",
+  "metrics": {
+    "combined": {
+      "existing_rows": 49100,
+      "idle": [
+        {
+          "ms": 246.61,
+          "peak_traced_extra_bytes": 126584,
+          "prior_matrix_concat_bytes": 0,
+          "updated_docs": 0,
+          "vector_reads_bytes": 0
+        },
+        {
+          "ms": 351.58,
+          "peak_traced_extra_bytes": 126576,
+          "prior_matrix_concat_bytes": 0,
+          "updated_docs": 0,
+          "vector_reads_bytes": 0
+        }
+      ],
+      "new_documents": 160,
+      "rows_per_new_doc": 2,
+      "selected_sha256": "e7536aadf3a94eeeb5ea47d324add9dc676eb6f559648cd2bf4ae65d049dd9c3",
+      "update": {
+        "ms": 1549.17,
+        "peak_traced_extra_bytes": 3307584,
+        "prior_matrix_concat_bytes": 0,
+        "updated_docs": 160,
+        "vector_reads_bytes": 0
+      },
+      "vectors_sha256": "8b630fc64c82b041235cbfe1da6edfca2bbbb162cab56ad9faed5fb7bd99ec33"
+    },
+    "stock": {
+      "existing_rows": 49100,
+      "idle": [
+        {
+          "ms": 320.83,
+          "peak_traced_extra_bytes": 42309241,
+          "prior_matrix_concat_bytes": 0,
+          "updated_docs": 0,
+          "vector_reads_bytes": 37954560
+        },
+        {
+          "ms": 305.02,
+          "peak_traced_extra_bytes": 42309278,
+          "prior_matrix_concat_bytes": 0,
+          "updated_docs": 0,
+          "vector_reads_bytes": 37954560
+        }
+      ],
+      "new_documents": 160,
+      "rows_per_new_doc": 2,
+      "selected_sha256": "e7536aadf3a94eeeb5ea47d324add9dc676eb6f559648cd2bf4ae65d049dd9c3",
+      "update": {
+        "ms": 7384.45,
+        "peak_traced_extra_bytes": 76088679,
+        "prior_matrix_concat_bytes": 6052945920,
+        "updated_docs": 160,
+        "vector_reads_bytes": 37708800
+      },
+      "vectors_sha256": "8b630fc64c82b041235cbfe1da6edfca2bbbb162cab56ad9faed5fb7bd99ec33"
+    },
+    "vectors": {
+      "existing_rows": 49100,
+      "idle": [
+        {
+          "ms": 257.68,
+          "peak_traced_extra_bytes": 126607,
+          "prior_matrix_concat_bytes": 0,
+          "updated_docs": 0,
+          "vector_reads_bytes": 0
+        },
+        {
+          "ms": 312.8,
+          "peak_traced_extra_bytes": 126599,
+          "prior_matrix_concat_bytes": 0,
+          "updated_docs": 0,
+          "vector_reads_bytes": 0
+        }
+      ],
+      "new_documents": 160,
+      "rows_per_new_doc": 2,
+      "selected_sha256": "e7536aadf3a94eeeb5ea47d324add9dc676eb6f559648cd2bf4ae65d049dd9c3",
+      "update": {
+        "ms": 768.05,
+        "peak_traced_extra_bytes": 3307599,
+        "prior_matrix_concat_bytes": 0,
+        "updated_docs": 160,
+        "vector_reads_bytes": 0
+      },
+      "vectors_sha256": "8b630fc64c82b041235cbfe1da6edfca2bbbb162cab56ad9faed5fb7bd99ec33"
+    }
+  },
+  "needs": "",
+  "next_test": "Profile pruning, concurrent refresh and realistic models on several library sizes.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Avoid recopying existing vectors",
+  "updates": []
+}

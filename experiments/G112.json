@@ -1,0 +1,138 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "G110"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/610-terrain.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/610.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/classic-terrain.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/classic.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/fixture.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/switch.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/test_map_inventory.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/evidence.json"
+    }
+  ],
+  "finding": "An earlier descending lookup read 1,065,060 bytes with a large final tile, against 94,308 on stock. Fetching only the maximum zoom and then testing the threshold required 12,388 bytes. Eight generated layouts preserved their answers. Rhode Island and Delaware each read 20,580 terrain bytes on the real files.",
+  "id": "G112",
+  "limits": "Use the terrain-only patch matching the snapshot or its full SQL variant. Query plans can still differ without a leading zoom index. Measures SQLite requests on read-only snapshots.",
+  "metrics": {
+    "edge": {
+      "bytes": {
+        "descending": 1060964,
+        "outer_filter": 8292,
+        "stock": 57444
+      },
+      "present": true
+    },
+    "empty": {
+      "bytes": {
+        "descending": 8292,
+        "outer_filter": 8292,
+        "stock": 8292
+      },
+      "present": false
+    },
+    "holes": {
+      "bytes": {
+        "descending": 28772,
+        "outer_filter": 12388,
+        "stock": 94308
+      },
+      "present": true
+    },
+    "last_blob": {
+      "bytes": {
+        "descending": 1065060,
+        "outer_filter": 12388,
+        "stock": 94308
+      },
+      "present": true
+    },
+    "low": {
+      "bytes": {
+        "descending": 1065060,
+        "outer_filter": 12388,
+        "stock": 1130596
+      },
+      "present": false
+    },
+    "penultimate_blob": {
+      "bytes": {
+        "descending": 28772,
+        "outer_filter": 12388,
+        "stock": 94308
+      },
+      "present": true
+    },
+    "separate_index": {
+      "bytes": {
+        "descending": 8292,
+        "outer_filter": 8292,
+        "stock": 8292
+      },
+      "present": true
+    },
+    "text_zoom": {
+      "bytes": {
+        "descending": 28772,
+        "outer_filter": 12388,
+        "stock": 94308
+      },
+      "present": true
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the terrain-only change with more SQLite versions and real large tiles.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Read the maximum terrain zoom before applying the threshold",
+  "updates": [
+    "G97",
+    "G98"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "P09",
+    "G57"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/results.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/layers.json"
+    }
+  ],
+  "finding": "All 24 requests for ambulance stations, assembly points, water points and water tanks returned empty lists. Adding only four placeholder server labels in memory made all 24 nonempty. These classes contain 33,053 records including 8,540 named entries.",
+  "id": "P10",
+  "limits": "Both packages share this behavior. The diagnostic only tested a handler filter. It did not add map controls or determine which classes belong in the preset.",
+  "metrics": {
+    "before": {
+      "filtered_named": {
+        "capped": 0,
+        "map/members_nonempty": 0,
+        "map/near_nonempty": 0,
+        "map/pins_nonempty": 0,
+        "nonempty": 0,
+        "requests": 12,
+        "returned": 0,
+        "truncated": 0
+      },
+      "filtered_unnamed": {
+        "capped": 0,
+        "map/members_nonempty": 0,
+        "map/near_nonempty": 0,
+        "map/pins_nonempty": 0,
+        "nonempty": 0,
+        "requests": 12,
+        "returned": 0,
+        "truncated": 0
+      }
+    },
+    "label_control": {
+      "filtered_named": {
+        "capped": 0,
+        "map/members_nonempty": 4,
+        "map/near_nonempty": 4,
+        "map/pins_nonempty": 4,
+        "nonempty": 12,
+        "requests": 12,
+        "returned": 40,
+        "truncated": 0
+      },
+      "filtered_unnamed": {
+        "capped": 0,
+        "map/members_nonempty": 4,
+        "map/near_nonempty": 4,
+        "map/pins_nonempty": 4,
+        "nonempty": 12,
+        "requests": 12,
+        "returned": 60,
+        "truncated": 0
+      }
+    },
+    "raw": {
+      "classes": 4,
+      "named": 8540,
+      "names": [
+        "ambulance_station",
+        "assembly_point",
+        "water_point",
+        "water_tank"
+      ],
+      "rows": 33053
+    }
+  },
+  "needs": "",
+  "next_test": "Review labels and data availability per region, then compare pins, members and nearby results through the desktop map.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Recover advertised classes dropped by the desktop handler",
+  "updates": []
+}

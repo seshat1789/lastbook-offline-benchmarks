@@ -1,0 +1,50 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/singlezip/results.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/singlezip/README.md"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/singlezip/single_stage.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/singlezip/test_single.py"
+    }
+  ],
+  "finding": "A real Windows process kill left a 67.11 MB ZIP recoverable in 19 non-overlapping requests. Peak logical bytes fell from 134.22 to 71.30 MB.",
+  "id": "S04",
+  "limits": "A provisional hash can remember bad provider bytes. Blind resume then fails again. Killing a transfer in flight can repeat that chunk.",
+  "metrics": {
+    "archive_bytes": 67109900,
+    "interrupted_large_member_bytes": 23068306,
+    "matched_ordinary_unpack": true,
+    "ordinary_logical_peak": 134218816,
+    "quantum": 4194304,
+    "ranges": 19,
+    "staged_logical_peak": 71304339,
+    "tests": 15,
+    "unchanged_previous": true,
+    "wrong_source": {
+      "blind_resume_refused": true,
+      "first_refused": true,
+      "fresh_recovery": true
+    }
+  },
+  "needs": "Range-capable source, private stage and trusted release SHA-256.",
+  "next_test": "Exercise full-SHA refusal and recovery without another full download.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Single-ZIP restart"
+}

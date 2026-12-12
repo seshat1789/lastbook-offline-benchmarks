@@ -1,0 +1,63 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/results.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/pages.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/compare.json"
+    }
+  ],
+  "finding": "Measured file lengths put the German pair between 1,980,535,153 and 1,995,809,674 extracted bytes before updating the marker. DEFLATE at 16 KiB removed 127,044,510 bytes across four databases.",
+  "id": "F06",
+  "limits": "All 24 block files were built and decoded. Only the 16 KiB DEFLATE option was packaged. These files overlap the changes to crops, places and national data.",
+  "metrics": {
+    "1-128": {
+      "projected_pair": 1987602083,
+      "saved": 131668768
+    },
+    "1-16": {
+      "projected_pair": 1992226341,
+      "saved": 127044510
+    },
+    "1-64": {
+      "projected_pair": 1988440580,
+      "saved": 130830271
+    },
+    "1-8": {
+      "projected_pair": 1995809674,
+      "saved": 123461177
+    },
+    "2-16": {
+      "projected_pair": 1985540819,
+      "saved": 133730032
+    },
+    "2-64": {
+      "projected_pair": 1980535153,
+      "saved": 138735698
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the complete package, storage overhead, SQL cost and application behavior with ordinary read-only SQLite.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Estimate pair size from six choices of SQLite block layout",
+  "updates": [
+    "P04"
+  ]
+}

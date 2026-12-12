@@ -1,0 +1,118 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "P31"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/repeat.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/retry-keys.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/compact-keys.patch"
+    }
+  ],
+  "finding": "All 498 Rhode Island and Delaware minerals remained. Adding a second Rhode Island layer replaced 1,330 window probes with 668 point checks per route. With retry and compact keys, median resource-view time fell from 318 to 152 ms in one run and 336 to 141 ms in the repeat.",
+  "id": "P32",
+  "limits": "Four timed requests per median on a shared Windows host. The generated full-overlap control with an existing identity index slowed in both runs. Stationary comparisons preserved ordering, content and truncation.",
+  "metrics": {
+    "atlases": {
+      "de": "0e30e6e724e5c4aeabbf791d991337bd67ee93411335261a4333fc5defcb1682",
+      "ri": "eeb102280ad407048c4e7744909d95974c243be6b3fcc99470a39751de2442b8"
+    },
+    "median_ms": [
+      {
+        "preindexed_overlap": {
+          "compact": 142.586,
+          "dense": 139.269,
+          "retry": 137.172,
+          "stock": 135.797
+        },
+        "pressure": {
+          "compact": 173.531,
+          "dense": 200.988,
+          "retry": 193.543
+        },
+        "real": {
+          "compact": 51.432,
+          "dense": 51.994,
+          "retry": 51.307,
+          "stock": 130.677
+        },
+        "real_with_duplicate": {
+          "compact": 151.624,
+          "dense": 161.298,
+          "retry": 155.452,
+          "stock": 317.886
+        },
+        "short": {
+          "compact": 57.215,
+          "dense": 57.317,
+          "retry": 58.749,
+          "stock": 236.524
+        }
+      },
+      {
+        "preindexed_overlap": {
+          "compact": 109.973,
+          "dense": 116.945,
+          "retry": 114.663,
+          "stock": 105.662
+        },
+        "pressure": {
+          "compact": 168.187,
+          "dense": 183.368,
+          "retry": 183.984
+        },
+        "real": {
+          "compact": 59.883,
+          "dense": 56.611,
+          "retry": 57.171,
+          "stock": 124.984
+        },
+        "real_with_duplicate": {
+          "compact": 141.085,
+          "dense": 153.359,
+          "retry": 145.954,
+          "stock": 336.11
+        },
+        "short": {
+          "compact": 50.487,
+          "dense": 50.873,
+          "retry": 51.188,
+          "stock": 164.585
+        }
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Measure the case where a small viewport already has an effective index before enabling the shortcut by default.",
+  "replaces": [],
+  "round": "M",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Check resource grouping on two state atlases and repeated real data",
+  "updates": [
+    "P21"
+  ]
+}

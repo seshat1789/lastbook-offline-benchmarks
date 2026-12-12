@@ -1,0 +1,133 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G72"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/routes.json"
+    }
+  ],
+  "finding": "The previous 159 geometry queries and 239,810 ordered hits matched. Nine more tile requests brought the total to 268,561 hits across 168 queries. Earlier address, building, crop and terrain checks also matched.",
+  "id": "G73",
+  "limits": "Read-only desktop route harness and experimental adapters. These comparisons cover the sampled routes. The separate browser replay checks visible behavior.",
+  "metrics": {
+    "additional": {
+      "all_geometry_queries": 168,
+      "all_geometry_sha256": "c2354ba832f5f01cacd594c60444ba71de46a77eb30ed6969dcde09dfe49d102",
+      "all_ordered_hits": 268561,
+      "cases": [
+        {
+          "bytes": 262753,
+          "emitted_buildings": 0,
+          "emitted_features": 1766,
+          "ordered_geometry_rows": 10006,
+          "sha256": "a589b5a41a6d67c9abb1b9cf165d16ef5838229e84bc74dc8e9803b33f5b72e4",
+          "z": 8
+        },
+        {
+          "bytes": 939883,
+          "emitted_buildings": 0,
+          "emitted_features": 7269,
+          "ordered_geometry_rows": 12103,
+          "sha256": "f92976351ed3cb2d834a355e2bd748fb234589287cdf2c53f6a8123743fd75b4",
+          "z": 10
+        },
+        {
+          "bytes": 487008,
+          "emitted_buildings": 0,
+          "emitted_features": 3376,
+          "ordered_geometry_rows": 3377,
+          "sha256": "b37ff4293fb28cd849be965603cc075459185035527eee37c8410b5d6f8950af",
+          "z": 12
+        },
+        {
+          "bytes": 217708,
+          "emitted_buildings": 0,
+          "emitted_features": 1269,
+          "ordered_geometry_rows": 1270,
+          "sha256": "f9c5037b427445df214739c9d249d725d41425c76bb17b09e9f72e58cc018866",
+          "z": 14
+        },
+        {
+          "bytes": 163539,
+          "emitted_buildings": 176,
+          "emitted_features": 1363,
+          "ordered_geometry_rows": 1363,
+          "sha256": "acf3090120e57728c58b08d80fb67a77fb6ff40ce5c8f3489f0ec3669bebc80e",
+          "z": 15
+        },
+        {
+          "bytes": 58230,
+          "emitted_buildings": 173,
+          "emitted_features": 403,
+          "ordered_geometry_rows": 403,
+          "sha256": "83e86c08d816d0da9be43e3f98a1f46fe3a45255a9332b1c498900a0732a29ec",
+          "z": 16
+        },
+        {
+          "bytes": 17112,
+          "emitted_buildings": 29,
+          "emitted_features": 73,
+          "ordered_geometry_rows": 73,
+          "sha256": "dede72d863ef15a6a9654b24bf14c3bdad305f6419e85b5da641d775270aa17e",
+          "z": 17
+        },
+        {
+          "bytes": 15595,
+          "emitted_buildings": 8,
+          "emitted_features": 156,
+          "ordered_geometry_rows": 156,
+          "sha256": "a36370f47f525bbd34a82a3f34403a8267f91b2f80d5953131d439758f8592b0",
+          "z": 18
+        },
+        {
+          "bytes": 29,
+          "emitted_buildings": 0,
+          "emitted_features": 0,
+          "ordered_geometry_rows": 0,
+          "sha256": "f83f25a4b2a62d830f6a2dbba9b37c11ba80c757e047ec6da5c8fc1ac7393ba4",
+          "z": 16
+        }
+      ],
+      "framed_sha256": "3869a42b28c9935395483632c845d4ea6933509e2e2d121cb26d443286c32059",
+      "matched": 9
+    },
+    "building_responses": 323,
+    "prior": {
+      "address_results": 19,
+      "combined_geometry_queries": 159,
+      "combined_ordered_hits": 239810,
+      "terrain_pixels": 393216
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the same route through a packaged client with overlapping maps and a cache change.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Follow map and address queries through the reopened HG11 pair",
+  "updates": [
+    "G54"
+  ]
+}

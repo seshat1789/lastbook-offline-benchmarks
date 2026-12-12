@@ -1,0 +1,116 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G235"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/audit/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/audit/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/audit/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/calibration.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/heldout.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/result.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/budget.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/budget.json"
+    }
+  ],
+  "finding": "The held-out Texas sample estimated 735,265,002 fewer encoded bytes against 728,609,088 observed. In 20,000 simulated replications per design, a nominal 1.96-standard-error interval covered the constructed mixed total in 94.65% of trials. Coverage fell to 89.42% when a small number of high-mass windows had no saving. Ten regions had only two draws.",
+  "id": "G236",
+  "limits": "Simulations used constructed populations from the three available full states. Their coverage tests the method and cannot guarantee the coverage of the specific nationwide result. A separate hypothetical directory with up to 64 KiB of metadata per file projected 15,801,440,710 fewer installed bytes. This replaces the payload-only scenario. Neither a full-catalog build nor a coverage guarantee follows.",
+  "metrics": {
+    "scenarios": {
+      "heldout": {
+        "1.96": 0.9467,
+        "2.5": 0.98695,
+        "3": 0.99645
+      },
+      "mixed": {
+        "1.96": 0.9465,
+        "2.5": 0.9861,
+        "3": 0.9968
+      },
+      "rare_strong": {
+        "1.96": 0.9514,
+        "2.5": 0.9888,
+        "3": 0.99775
+      },
+      "rare_zero": {
+        "1.96": 0.89415,
+        "2.5": 0.95025,
+        "3": 0.97675
+      },
+      "texas": {
+        "1.96": 0.9404,
+        "2.5": 0.98045,
+        "3": 0.99295
+      }
+    },
+    "simulations": 20000,
+    "storage_sensitivity": {
+      "alaska_example": {
+        "payload_estimate": 4845350940.3613205,
+        "tile_estimate": 184101.6842105263,
+        "variance": 4296476206560862.5
+      },
+      "combined_estimate": 18846705210,
+      "design_se": 149130292,
+      "files": 52,
+      "modeled_index_including_metadata": 10183284,
+      "records": 552948,
+      "saved": 15801440710,
+      "stress_2p5": [
+        15428614980,
+        16174266440
+      ],
+      "unchanged_overhead_stress_2p5": [
+        14551310688,
+        15301667134
+      ],
+      "upper_metadata_per_file": 65536
+    },
+    "texas": {
+      "design_draws": 8,
+      "nominal_normal_coverage": 0.8396,
+      "p95_absolute": 67859079,
+      "sample_result": 735265002,
+      "saved": 728609088
+    },
+    "two_draw_regions": 10,
+    "windows": 197
+  },
+  "needs": "",
+  "next_test": "Use a fresh independent design to check clustered terrain, unusual source distributions and regions with only a few observations.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Stress-test national sampling uncertainty with known populations",
+  "updates": [
+    "G216"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "N20",
+    "N21"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/results.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/summarize.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/portable-history.patch"
+    }
+  ],
+  "finding": "On main and #610 all three desktop visits checked 62 document IDs apiece. Search returned the expected page and the generated note retained its bytes through both library changes. A different synthetic account initially saw no note. Restoring its fixture showed one. Both combined history changes passed ten focused checks per snapshot.",
+  "id": "N22",
+  "limits": "The test used account fixtures, buffered desktop calls and freshly loaded Python modules. A reader moving a library directory should not infer that this moves a personal profile.",
+  "metrics": {
+    "main": {
+      "negative_controls": {
+        "recent": "failed on stock",
+        "resume": "failed on stock"
+      },
+      "profile_source_checks": {
+        "linux": "per application data path",
+        "windows": "per library data path"
+      },
+      "separate_account": {
+        "after_fixture_restore": 1,
+        "before_fixture_restore": 0,
+        "same_library": "A"
+      },
+      "visits": [
+        {
+          "found": 13,
+          "library": "A",
+          "missing": 49,
+          "note_bytes_unchanged": true,
+          "page": {
+            "page": 4,
+            "pages": 6,
+            "text": "Orchard notes for edition A."
+          },
+          "query_hit": "5071f1b57661f0d9"
+        },
+        {
+          "found": 49,
+          "library": "B",
+          "missing": 13,
+          "note_bytes_unchanged": true,
+          "page": {
+            "page": 4,
+            "pages": 6,
+            "text": "Orchard notes for edition B."
+          },
+          "query_hit": "97d31ceb97a53741"
+        },
+        {
+          "found": 13,
+          "library": "A",
+          "missing": 49,
+          "note_bytes_unchanged": true,
+          "page": {
+            "page": 4,
+            "pages": 6,
+            "text": "Orchard notes for edition A."
+          },
+          "query_hit": "5071f1b57661f0d9"
+        }
+      ]
+    },
+    "pr610": {
+      "negative_controls": {
+        "recent": "failed on stock",
+        "resume": "failed on stock"
+      },
+      "profile_source_checks": {
+        "linux": "per application data path",
+        "windows": "per library data path"
+      },
+      "separate_account": {
+        "after_fixture_restore": 1,
+        "before_fixture_restore": 0,
+        "same_library": "A"
+      },
+      "visits": [
+        {
+          "found": 13,
+          "library": "A",
+          "missing": 49,
+          "note_bytes_unchanged": true,
+          "page": {
+            "page": 4,
+            "pages": 6,
+            "text": "Orchard notes for edition A."
+          },
+          "query_hit": "5071f1b57661f0d9"
+        },
+        {
+          "found": 49,
+          "library": "B",
+          "missing": 13,
+          "note_bytes_unchanged": true,
+          "page": {
+            "page": 4,
+            "pages": 6,
+            "text": "Orchard notes for edition B."
+          },
+          "query_hit": "97d31ceb97a53741"
+        },
+        {
+          "found": 13,
+          "library": "A",
+          "missing": 49,
+          "note_bytes_unchanged": true,
+          "page": {
+            "page": 4,
+            "pages": 6,
+            "text": "Orchard notes for edition A."
+          },
+          "query_hit": "5071f1b57661f0d9"
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Test two real app profiles on the same machine and compare behavior during a same-folder upgrade.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Check that notes and search results follow the intended library and account",
+  "updates": [
+    "N11",
+    "Q30"
+  ]
+}

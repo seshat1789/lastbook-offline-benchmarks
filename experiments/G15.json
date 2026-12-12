@@ -1,0 +1,168 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G13",
+    "G14"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/stack.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/memory.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/lazy.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    }
+  ],
+  "finding": "The combined reader requested 602,560 bytes through the first nine tiles. The full route took 17,002,207 bytes with the larger cache and 23,345,215 with the smaller one. Ordered readback agreed in both.",
+  "id": "G15",
+  "limits": "One German 648-tile route. Sampled heap and buffers omit some process memory. Timings for the other configurations cannot simply be combined.",
+  "metrics": {
+    "stacked_live_memory": {
+      "closed": {
+        "arrayBuffers": 1537377,
+        "heapPlusBuffers": 7595073,
+        "heapUsed": 6057696,
+        "rss": 105549824
+      },
+      "end": {
+        "arrayBuffers": 8394917,
+        "heapPlusBuffers": 19296357,
+        "heapUsed": 10901440,
+        "rss": 105545728
+      },
+      "initial": {
+        "arrayBuffers": 687029,
+        "heapPlusBuffers": 6392541,
+        "heapUsed": 5705512,
+        "rss": 44519424
+      },
+      "kind": "stacked",
+      "low": false,
+      "opened": {
+        "arrayBuffers": 1207729,
+        "heapPlusBuffers": 7054977,
+        "heapUsed": 5847248,
+        "rss": 45887488
+      },
+      "peak": {
+        "arrayBuffers": 8045091,
+        "heapPlusBuffers": 20542235,
+        "heapUsed": 12497144,
+        "rss": 100003840
+      },
+      "peakLiveAboveOpen": 13487258
+    },
+    "stacked_low_memory": {
+      "closed": {
+        "arrayBuffers": 1537381,
+        "heapPlusBuffers": 7628997,
+        "heapUsed": 6091616,
+        "rss": 88817664
+      },
+      "end": {
+        "arrayBuffers": 2767221,
+        "heapPlusBuffers": 9582309,
+        "heapUsed": 6815088,
+        "rss": 88817664
+      },
+      "initial": {
+        "arrayBuffers": 687033,
+        "heapPlusBuffers": 6416401,
+        "heapUsed": 5729368,
+        "rss": 49745920
+      },
+      "kind": "stacked",
+      "low": true,
+      "opened": {
+        "arrayBuffers": 1207733,
+        "heapPlusBuffers": 7084893,
+        "heapUsed": 5877160,
+        "rss": 50860032
+      },
+      "peak": {
+        "arrayBuffers": 3167671,
+        "heapPlusBuffers": 10157207,
+        "heapUsed": 6989536,
+        "rss": 89645056
+      },
+      "peakLiveAboveOpen": 3072314
+    },
+    "stacked_low_readback": {
+      "first": {
+        "bytes": 602560,
+        "reads": 158
+      },
+      "full": {
+        "bytes": 23345215,
+        "reads": 7100
+      },
+      "lazy_sha256": "1e59e33e3038f61a46b9a864987d799670711f69117cd9591429ef4f274fb506",
+      "open": {
+        "bytes": 99460,
+        "reads": 7
+      },
+      "output_words": 16288876,
+      "peak_memo_word_charge": 691872,
+      "peak_vector_bytes": 1047872,
+      "rows": 368454,
+      "tiles": 648,
+      "views": 72
+    },
+    "stacked_readback": {
+      "first": {
+        "bytes": 602560,
+        "reads": 158
+      },
+      "full": {
+        "bytes": 17002207,
+        "reads": 5170
+      },
+      "lazy_sha256": "1e59e33e3038f61a46b9a864987d799670711f69117cd9591429ef4f274fb506",
+      "open": {
+        "bytes": 99460,
+        "reads": 7
+      },
+      "output_words": 16288876,
+      "peak_memo_word_charge": 3044592,
+      "peak_vector_bytes": 4814540,
+      "rows": 368454,
+      "tiles": 648,
+      "views": 72
+    }
+  },
+  "needs": "",
+  "next_test": "Alternate the complete readers on the same route with equal memory and warmup.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Combine grouped queries and metadata paging",
+  "updates": []
+}

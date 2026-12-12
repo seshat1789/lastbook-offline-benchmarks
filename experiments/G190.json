@@ -1,0 +1,136 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G188",
+    "G189"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/media.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/samples.json"
+    }
+  ],
+  "finding": "The queued client cut median browser requests from 30 to 12 and geometry demand from 476,751 to 387,310 bytes. All three readers incurred 20 modeled 64 KiB misses for geometry alone. With SQLite sharing the cache, queued transfers fell from 7,274,496 to 6,684,672 modeled bytes and service fell by about 36 ms. Vector body bytes remained identical. The queued protocol added 3,544 application bytes.",
+  "id": "G190",
+  "limits": "A 1 MiB LRU, 25 MB/s transfer rate and 3 ms seek cost approximate serial reads. Logical demand omits common opening requests. The storage estimate excludes static assets and cannot explain the full measured change in wall time.",
+  "metrics": {
+    "assumptions": {
+      "bytesPerSecond": 25000000,
+      "currentAreaMinimum": 0.75,
+      "lruBytes": 1048576,
+      "op18Opening": 125043,
+      "page": 65536,
+      "seekMs": 3,
+      "throttle": 4
+    },
+    "medians": {
+      "immediate": {
+        "allApp": 3075542.0,
+        "app": 1234104.0,
+        "appReads": 1892224.0,
+        "calls": 62.0,
+        "envelope": 1740.0,
+        "estimatedDeviceBytes": 7012352.0,
+        "estimatedMs": 550.49,
+        "estimatedSeeks": 90.0,
+        "geometry": 347765.0,
+        "handlerPipe": 1640386.0,
+        "info": 15.0,
+        "isolatedGeoBytes": 1310720.0,
+        "isolatedGeoMs": 97.43,
+        "isolatedGeoSeeks": 15.0,
+        "nodeKiB": 82824.0,
+        "op18": 472808.0,
+        "payload": 1226717.0,
+        "pythonKiB": 63442.0,
+        "readerPipe": 1173678.0,
+        "requests": 10.0,
+        "script": 3852.0,
+        "sqlite": 1419416.0,
+        "sqliteCalls": 364.0,
+        "urls": 1780.0
+      },
+      "individual": {
+        "allApp": 3072505.0,
+        "app": 1231067.0,
+        "appReads": 2021210.0,
+        "calls": 108.0,
+        "envelope": 0.0,
+        "estimatedDeviceBytes": 7274496.0,
+        "estimatedMs": 569.98,
+        "estimatedSeeks": 93.0,
+        "geometry": 476751.0,
+        "handlerPipe": 1641840.0,
+        "info": 0.0,
+        "isolatedGeoBytes": 1310720.0,
+        "isolatedGeoMs": 100.43,
+        "isolatedGeoSeeks": 16.0,
+        "nodeKiB": 70408.0,
+        "op18": 601794.0,
+        "payload": 1226717.0,
+        "pythonKiB": 58394.0,
+        "readerPipe": 1173758.0,
+        "requests": 30.0,
+        "script": 0.0,
+        "sqlite": 1419416.0,
+        "sqliteCalls": 364.0,
+        "urls": 4350.0
+      },
+      "queued": {
+        "allApp": 3076049.0,
+        "app": 1234611.0,
+        "appReads": 1931769.0,
+        "calls": 71.0,
+        "envelope": 1980.0,
+        "estimatedDeviceBytes": 6684672.0,
+        "estimatedMs": 534.39,
+        "estimatedSeeks": 89.0,
+        "geometry": 387310.0,
+        "handlerPipe": 1641102.0,
+        "info": 15.0,
+        "isolatedGeoBytes": 1310720.0,
+        "isolatedGeoMs": 100.43,
+        "isolatedGeoSeeks": 16.0,
+        "nodeKiB": 74488.0,
+        "op18": 512353.0,
+        "payload": 1226717.0,
+        "pythonKiB": 60204.0,
+        "readerPipe": 1173686.0,
+        "requests": 12.0,
+        "script": 3853.0,
+        "sqlite": 1419416.0,
+        "sqliteCalls": 364.0,
+        "urls": 2046.0
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Use a device trace that includes shell assets, database reads and geometry, then compare the real ordering with the model.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Account for SQLite competition in the browser storage model",
+  "updates": [
+    "G146",
+    "G173"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "G55"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/backend.py"
+    }
+  ],
+  "finding": "Without an active pack fixture the initial view opened over the US. Supplying German bounds moved the overview to Germany and changed the control label to All. The first listed dataset still claimed US coverage.",
+  "id": "P08",
+  "limits": "Experimental German files and an offline desktop browser. This checks visible text and view position on one route. Source and data credits need review for each selected region.",
+  "metrics": {
+    "adapted": {
+      "attribution": "© OpenStreetMap contributors · Microsoft buildings · USGS · USDA · NOAA · USACE · CDFW · CalGEM · Natural Earth",
+      "firstDataset": "Main roads, towns and water for the whole US (OpenStreetMap, USGS)",
+      "whole": "All"
+    },
+    "stock": {
+      "attribution": "© OpenStreetMap contributors · Microsoft buildings · USGS · USDA · NOAA · USACE · CDFW · CalGEM · Natural Earth",
+      "firstDataset": "US place names (USGS GNIS) and Census 2025 ZIP-code and county centres",
+      "whole": "US"
+    }
+  },
+  "needs": "",
+  "next_test": "Build labels from active data sources and check mixed-region views with installation, removal and restart.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Check coverage labels and initial region on a German map",
+  "updates": []
+}

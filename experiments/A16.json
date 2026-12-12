@@ -1,0 +1,143 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/summarize.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/RI.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/DE.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/NY.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/build_us.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/test_us.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/transfer_us.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/transfers.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/us_pages.py"
+    }
+  ],
+  "finding": "All 7,425,116 records in Rhode Island, Delaware and New York matched, including row IDs and coordinate bits. Compared with compact SQL, installed bytes fell from 474,742,784 to 77,012,992 and ZIP bytes from 205,730,324 to 67,466,094.",
+  "id": "A16",
+  "limits": "Three single-entry ZIPs per layout, including rebuilt flat ZIPs for RI and DE. Requires a new reader. New York exceeds the German 16-bit number dictionary. Locality IDs and same-number runs still have 16-bit limits.",
+  "metrics": {
+    "bitwise_axes": 14850232,
+    "by_state": {
+      "DE": {
+        "compact_bytes": 35340288,
+        "compact_zip_bytes": 16382737,
+        "coordinate_bits_compared": 71972864,
+        "flat_bytes": 71106560,
+        "flat_zip_bytes": 22039103,
+        "pages_bytes": 7118848,
+        "pages_zip_bytes": 5442675,
+        "percent_saved_vs_compact_bytes": 79.86,
+        "percent_saved_vs_compact_zip_bytes": 66.78,
+        "percent_saved_vs_flat_bytes": 89.99,
+        "percent_saved_vs_flat_zip_bytes": 75.3,
+        "records": 562288
+      },
+      "NY": {
+        "compact_bytes": 415547392,
+        "compact_zip_bytes": 177519402,
+        "coordinate_bits_compared": 828337536,
+        "flat_bytes": 783671296,
+        "flat_zip_bytes": 236229049,
+        "pages_bytes": 64798720,
+        "pages_zip_bytes": 57880911,
+        "percent_saved_vs_compact_bytes": 84.41,
+        "percent_saved_vs_compact_zip_bytes": 67.39,
+        "percent_saved_vs_flat_bytes": 91.73,
+        "percent_saved_vs_flat_zip_bytes": 75.5,
+        "records": 6471387
+      },
+      "RI": {
+        "compact_bytes": 23855104,
+        "compact_zip_bytes": 11828185,
+        "coordinate_bits_compared": 50104448,
+        "flat_bytes": 44769280,
+        "flat_zip_bytes": 15816858,
+        "pages_bytes": 5095424,
+        "pages_zip_bytes": 4142508,
+        "percent_saved_vs_compact_bytes": 78.64,
+        "percent_saved_vs_compact_zip_bytes": 64.98,
+        "percent_saved_vs_flat_bytes": 88.62,
+        "percent_saved_vs_flat_zip_bytes": 73.81,
+        "records": 391441
+      },
+      "total": {
+        "compact_bytes": 474742784,
+        "compact_zip_bytes": 205730324,
+        "coordinate_bits_compared": 950414848,
+        "flat_bytes": 899547136,
+        "flat_zip_bytes": 274085010,
+        "pages_bytes": 77012992,
+        "pages_zip_bytes": 67466094,
+        "percent_saved_vs_compact_bytes": 83.78,
+        "percent_saved_vs_compact_zip_bytes": 67.21,
+        "percent_saved_vs_flat_bytes": 91.44,
+        "percent_saved_vs_flat_zip_bytes": 75.38,
+        "records": 7425116
+      }
+    },
+    "flat_zip_sources": {
+      "DE": "local rebuild, level 6",
+      "NY": "existing, header only",
+      "RI": "local rebuild, level 6"
+    },
+    "numbers": {
+      "DE": 37977,
+      "NY": 70665,
+      "RI": 10603
+    },
+    "ordered_comparisons": {
+      "candidates": 20743,
+      "centered": 624,
+      "nonempty": 383,
+      "order_640": 624,
+      "queries": 394
+    }
+  },
+  "needs": "",
+  "next_test": "Test a larger dictionary, a large same-number group and a memory-limited build.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Store exact US address pages by street and number",
+  "updates": [
+    "A06"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T36"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tiles.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/sample.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-tiles.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/ri-trial.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/de-trial.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/README.md"
+    }
+  ],
+  "finding": "The unmodified databases passed SQLite quick checks and yielded 29,909 distinct in-bounds Texas keys, 2,110 Delaware keys and 1,977 Rhode Island keys. Indexed selections of 27, 27 and 25 tiles respectively retained all 5,177,344 sampled RGB pixels through the LBT2 and T21 conversions.",
+  "id": "T37",
+  "limits": "The Rhode Island trial explicitly allowed the known 45-byte ZIP comment while verifying the canonical archive digest. The image comparisons are samples, including some shared keys. They do not establish whole-state savings or equivalence.",
+  "metrics": {
+    "DE": {
+      "picks": 27,
+      "png_bytes": 125976874,
+      "sample": {
+        "lbt2": 1092556,
+        "png": 1513258,
+        "t21": 974113
+      },
+      "source": {
+        "bytes": 855959072,
+        "canonical_sha256": "50ad2e0332da02f6d1657204655208371562d64527d4042018c7dc80a0b8ded6",
+        "comment_bytes": 0,
+        "descriptor_verified": true,
+        "members": 11,
+        "pinned_crc_entries": 8,
+        "raw_sha256": "50ad2e0332da02f6d1657204655208371562d64527d4042018c7dc80a0b8ded6"
+      },
+      "tiles": 2110
+    },
+    "RI": {
+      "picks": 25,
+      "png_bytes": 120874124,
+      "sample": {
+        "lbt2": 1015967,
+        "png": 1400622,
+        "t21": 918428
+      },
+      "source": {
+        "bytes": 819785842,
+        "canonical_sha256": "4f3a85ba87874a011950082bf5340bc4b70a825237ca23ed0597bd62b67e4cf6",
+        "comment_bytes": 45,
+        "descriptor_verified": true,
+        "members": 11,
+        "pinned_crc_entries": 8,
+        "raw_sha256": "6eedb9832ab3bfc34ff9519146d9bec63b44e205958e8d285e8a9fb890818763"
+      },
+      "tiles": 1977
+    },
+    "TX": {
+      "picks": 27,
+      "png_bytes": 1635029107,
+      "sample": {
+        "lbt2": 1255266,
+        "png": 1729736,
+        "t21": 1137556
+      },
+      "source": {
+        "bytes": 3469355657,
+        "canonical_sha256": "1552fe988b213ffba4368f06d4af2b765b30f27b23e98299cc5d1315f6ec4cfa",
+        "comment_bytes": 0,
+        "descriptor_verified": true,
+        "members": 11,
+        "pinned_crc_entries": 8,
+        "raw_sha256": "1552fe988b213ffba4368f06d4af2b765b30f27b23e98299cc5d1315f6ec4cfa"
+      },
+      "tiles": 29909
+    }
+  },
+  "needs": "",
+  "next_test": "Compare all tile keys and pixel identities with the integrated archive verification and independently sampled application heights.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Exercise the original terrain indexes across three regional sizes",
+  "updates": [
+    "T21"
+  ]
+}

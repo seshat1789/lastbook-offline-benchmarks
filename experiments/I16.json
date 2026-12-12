@@ -1,0 +1,337 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "S47",
+    "S51",
+    "M04",
+    "Q36",
+    "Q38",
+    "N26",
+    "N28",
+    "P37"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/test.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/deferred-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/recover-complete.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/pdf-cache.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/scan-title.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/resume.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/coherent-shell.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/stage.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/deferred-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/scan-title-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/coherent-shell-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/detached-transcript.patch"
+    }
+  ],
+  "finding": "The main combination changed 25 files and passed 40 focused tests including 36 new Python cases. The #610 combination changed 35 files and passed 47 including 43 additions. Earlier patch identities matched. The late transcript guard shared context with the cue index and applied as a separate exact step. Changed sources passed Python and JavaScript syntax checks.",
+  "id": "I16",
+  "limits": "An initial test collection targeted a shared bridge class and stopped before running tests. The corrected harness ran both buffer and stream cases. These counts cover selected tests. The OCR refresh, final ZIP, map topic and profile proposals were outside this combination.",
+  "metrics": {
+    "main": {
+      "additional": 9,
+      "files": 25,
+      "late": {
+        "delta": "ef83965210cc2343b980431ada99848eb22f218423f51e00e187b5a7573ab52e",
+        "onBase": {
+          "outputs": {
+            "web/app.js": "479f550649e0c25ab1830504daaa62120563f7188be3e3753a63edaddc4b50af"
+          },
+          "patches": [
+            {
+              "changes": [
+                {
+                  "hunks": 1,
+                  "name": "web/app.js",
+                  "sha256": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef",
+                  "shifted": []
+                }
+              ],
+              "file": "detached-transcript.patch",
+              "sha256": "f87ff480ac5f5227a062eb09e350d09a826449a5da7637dfcfe8039d1492aeae"
+            }
+          ]
+        },
+        "onCombined": {
+          "outputs": {
+            "web/app.js": "6efab2902ae03f746bb7f06b660be3d296f8df2f30730f527de046d7589c401b"
+          },
+          "patches": [
+            {
+              "changes": [
+                {
+                  "hunks": 1,
+                  "name": "web/app.js",
+                  "sha256": "137c11cb875ee3f3e8b737fdb96f1ee984709ae07c63bd4dbab6f67a46892761",
+                  "shifted": [
+                    [
+                      835,
+                      882
+                    ]
+                  ]
+                }
+              ],
+              "file": "detached-transcript.patch",
+              "sha256": "f87ff480ac5f5227a062eb09e350d09a826449a5da7637dfcfe8039d1492aeae"
+            }
+          ]
+        }
+      },
+      "methods": [
+        "app.tests.test_bridge.BufferTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs",
+        "app.tests.test_bridge.StreamTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs",
+        "app.tests.test_bridge.BufferTests.test_pdf_page_without_a_writable_cache",
+        "app.tests.test_bridge.StreamTests.test_pdf_page_without_a_writable_cache",
+        "app.tests.test_chat_steps.ChatWindows.test_retry_after_a_failed_write_leaves_a_later_deletion_alone",
+        "app.tests.test_chat_steps.ChatWindows.test_two_writers_to_one_chat_cannot_both_claim_success",
+        "app.tests.test_chat_steps.SavedChat.test_an_interrupted_answer_explains_the_empty_reply",
+        "app.tests.test_chat_steps.SavedChat.test_completed_answer_fits_with_all_its_sources",
+        "app.tests.test_chat_steps.SavedChat.test_do_not_discard_earlier_history",
+        "app.tests.test_chat_steps.SavedChat.test_keep_incomplete_or_distinct_previews",
+        "app.tests.test_chat_steps.SavedChat.test_retry_success_clears_the_error_without_rewriting",
+        "app.tests.test_download_writes.CompletePartial.test_blocked_rename_can_be_retried",
+        "app.tests.test_download_writes.CompletePartial.test_complete_after_last_checkpoint",
+        "app.tests.test_download_writes.CompletePartial.test_different_publication_does_not_match",
+        "app.tests.test_download_writes.CompletePartial.test_exact_bytes_without_validator",
+        "app.tests.test_download_writes.CompletePartial.test_incomplete_prefix_needs_its_validator",
+        "app.tests.test_download_writes.CompletePartial.test_parallel_hole_keeps_only_the_hashed_run",
+        "app.tests.test_download_writes.CompletePartial.test_pause_keeps_all_bytes",
+        "app.tests.test_download_writes.CompletePartial.test_read_error_is_not_a_bad_hash",
+        "app.tests.test_library_extract.PdfOcrCache.test_find_scan_by_title_without_inventing_a_page_hit",
+        "app.tests.test_notes.Notes.test_a_failed_edit_releases_the_lock",
+        "app.tests.test_notes.Notes.test_another_writer_in_the_settings_folder",
+        "app.tests.test_notes.Notes.test_confirmed_delete_after_a_lost_reply",
+        "app.tests.test_notes.Notes.test_confirmed_delete_at_the_retention_limit",
+        "app.tests.test_notes.Notes.test_confirmed_list_cannot_clear_a_different_note",
+        "app.tests.test_notes.Notes.test_failed_read_does_not_replace_notes",
+        "app.tests.test_notes.Notes.test_failure_to_replace_is_reported",
+        "app.tests.test_notes.Notes.test_notes_client",
+        "app.tests.test_notes.Notes.test_partial_or_unrecognized_file_is_preserved",
+        "app.tests.test_notes.Notes.test_unavailable_is_not_an_empty_list",
+        "app.tests.test_notes.Notes.test_unversioned_list_remains_writable",
+        "app.tests.test_setup.ActiveBackupTest.test_open_backup_is_not_offered_or_accepted_for_removal",
+        "app.tests.test_setup.DeferredChoiceTest.test_cannot_select_the_folder_about_to_be_removed",
+        "app.tests.test_setup.DeferredChoiceTest.test_file_still_in_use_leaves_the_switch_retryable",
+        "app.tests.test_setup.DeferredChoiceTest.test_selecting_another_library_keeps_the_only_model",
+        "app.tests.test_video_transcripts.VideoSearch.test_slide_search_keeps_the_number_past_a_blank_slide"
+      ],
+      "patch_digests": [
+        "a755f882ebaeac0f13816f94a7b0f1a77a24601b1bfa816665bf32bab0fa0707",
+        "fc665a6b8235cae8698d0bfa8c123b39a6c7055c5608b3b3719277526ec776e7",
+        "5fb14c2e27b1b252ee271c65f327c8104e46a2f372dc187a36103b68ca81da3b",
+        "ae943c2e8237f48ed73cddd4d5926b0b05310ecde7eb7f57c8b1cf242ab8686d",
+        "bb63591eb998f30fc6f4a1dfbcb82225b79b06e086236462981fd1392fd8df7e",
+        "96cae3ba6580eb27d66500e883b99e02a1b2c4cd4486957600fa3d0cab8d6039",
+        "cae1d340c8159b1ea188306c53918db97932fedc7d27bf8dda6f6a877b2d0088",
+        "9c35d4aabcdc2a9d2ba2b954c6d138c85776a418fecb3b5eaf56eb57af23f07c",
+        "0836ca12d9f7d1bc1e304a4fccbccf9f220f8dff1d135104b4f2733a54b5e4f2",
+        "5bbd6b796b3227486d33c58446da555b3908a26584fa3f1aba94c2f70342561c",
+        "7ea4edd8dd5a36e7d6da29aa7b61a247bad75eac8d8246078e54f333d4209b5e",
+        "80f2364bf93f778d8adc957e536d5a66c9f2635006ef7ec1e2aeb70e78842a6f",
+        "84e24221b0ca1da5df22f84bff7159c91e9febefb51e6996111e4ee0221d55bf",
+        "c917d57a684a0d176d6c5ff2a0a364b503fd50092177c84925971c50b947693f",
+        "5f393777dff8c68649f6755e38b1ddc42cf2ac3c766e7820897188bad9b67f64"
+      ],
+      "previous": 7,
+      "selected_passes": 40
+    },
+    "pr610": {
+      "additional": 9,
+      "files": 35,
+      "late": {
+        "delta": "ef83965210cc2343b980431ada99848eb22f218423f51e00e187b5a7573ab52e",
+        "onBase": {
+          "outputs": {
+            "web/app.js": "479f550649e0c25ab1830504daaa62120563f7188be3e3753a63edaddc4b50af"
+          },
+          "patches": [
+            {
+              "changes": [
+                {
+                  "hunks": 1,
+                  "name": "web/app.js",
+                  "sha256": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef",
+                  "shifted": []
+                }
+              ],
+              "file": "detached-transcript.patch",
+              "sha256": "f87ff480ac5f5227a062eb09e350d09a826449a5da7637dfcfe8039d1492aeae"
+            }
+          ]
+        },
+        "onCombined": {
+          "outputs": {
+            "web/app.js": "6efab2902ae03f746bb7f06b660be3d296f8df2f30730f527de046d7589c401b"
+          },
+          "patches": [
+            {
+              "changes": [
+                {
+                  "hunks": 1,
+                  "name": "web/app.js",
+                  "sha256": "137c11cb875ee3f3e8b737fdb96f1ee984709ae07c63bd4dbab6f67a46892761",
+                  "shifted": [
+                    [
+                      835,
+                      882
+                    ]
+                  ]
+                }
+              ],
+              "file": "detached-transcript.patch",
+              "sha256": "f87ff480ac5f5227a062eb09e350d09a826449a5da7637dfcfe8039d1492aeae"
+            }
+          ]
+        }
+      },
+      "methods": [
+        "app.tests.test_bridge.BufferTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs",
+        "app.tests.test_bridge.StreamTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs",
+        "app.tests.test_bridge.BufferTests.test_pdf_page_without_a_writable_cache",
+        "app.tests.test_bridge.StreamTests.test_pdf_page_without_a_writable_cache",
+        "app.tests.test_chat_steps.ChatWindows.test_retry_after_a_failed_write_leaves_a_later_deletion_alone",
+        "app.tests.test_chat_steps.ChatWindows.test_two_writers_to_one_chat_cannot_both_claim_success",
+        "app.tests.test_chat_steps.SavedChat.test_an_interrupted_answer_explains_the_empty_reply",
+        "app.tests.test_chat_steps.SavedChat.test_completed_answer_fits_with_all_its_sources",
+        "app.tests.test_chat_steps.SavedChat.test_do_not_discard_earlier_history",
+        "app.tests.test_chat_steps.SavedChat.test_keep_incomplete_or_distinct_previews",
+        "app.tests.test_chat_steps.SavedChat.test_retry_success_clears_the_error_without_rewriting",
+        "app.tests.test_download_writes.CompletePartial.test_blocked_rename_can_be_retried",
+        "app.tests.test_download_writes.CompletePartial.test_complete_after_last_checkpoint",
+        "app.tests.test_download_writes.CompletePartial.test_different_publication_does_not_match",
+        "app.tests.test_download_writes.CompletePartial.test_exact_bytes_without_validator",
+        "app.tests.test_download_writes.CompletePartial.test_incomplete_prefix_needs_its_validator",
+        "app.tests.test_download_writes.CompletePartial.test_parallel_hole_keeps_only_the_hashed_run",
+        "app.tests.test_download_writes.CompletePartial.test_pause_keeps_all_bytes",
+        "app.tests.test_download_writes.CompletePartial.test_read_error_is_not_a_bad_hash",
+        "app.tests.test_geometry_pair.GeometryPair.test_equal_counts_unequal_pairs",
+        "app.tests.test_geometry_pair.GeometryPair.test_find_after_live_update_and_restart",
+        "app.tests.test_geometry_pair.GeometryPair.test_inflated_limit_and_original_demo_limit",
+        "app.tests.test_geometry_pair.GeometryPair.test_pair_is_explicit_and_needs_the_current_reader",
+        "app.tests.test_geometry_pair.GeometryPair.test_rehashed_structural_damage",
+        "app.tests.test_geometry_pair.GeometryPair.test_valid_zip_replaces_only_ri",
+        "app.tests.test_library_extract.PdfOcrCache.test_find_scan_by_title_without_inventing_a_page_hit",
+        "app.tests.test_map_sets.MapSetsTest.test_pending_map_before_desktop_data_selection",
+        "app.tests.test_notes.Notes.test_a_failed_edit_releases_the_lock",
+        "app.tests.test_notes.Notes.test_another_writer_in_the_settings_folder",
+        "app.tests.test_notes.Notes.test_confirmed_delete_after_a_lost_reply",
+        "app.tests.test_notes.Notes.test_confirmed_delete_at_the_retention_limit",
+        "app.tests.test_notes.Notes.test_confirmed_list_cannot_clear_a_different_note",
+        "app.tests.test_notes.Notes.test_failed_read_does_not_replace_notes",
+        "app.tests.test_notes.Notes.test_failure_to_replace_is_reported",
+        "app.tests.test_notes.Notes.test_notes_client",
+        "app.tests.test_notes.Notes.test_partial_or_unrecognized_file_is_preserved",
+        "app.tests.test_notes.Notes.test_unavailable_is_not_an_empty_list",
+        "app.tests.test_notes.Notes.test_unversioned_list_remains_writable",
+        "app.tests.test_setup.ActiveBackupTest.test_open_backup_is_not_offered_or_accepted_for_removal",
+        "app.tests.test_setup.DeferredChoiceTest.test_cannot_select_the_folder_about_to_be_removed",
+        "app.tests.test_setup.DeferredChoiceTest.test_file_still_in_use_leaves_the_switch_retryable",
+        "app.tests.test_setup.DeferredChoiceTest.test_selecting_another_library_keeps_the_only_model",
+        "app.tests.test_video_transcripts.VideoSearch.test_slide_search_keeps_the_number_past_a_blank_slide"
+      ],
+      "patch_digests": [
+        "a755f882ebaeac0f13816f94a7b0f1a77a24601b1bfa816665bf32bab0fa0707",
+        "fc665a6b8235cae8698d0bfa8c123b39a6c7055c5608b3b3719277526ec776e7",
+        "5fb14c2e27b1b252ee271c65f327c8104e46a2f372dc187a36103b68ca81da3b",
+        "ae943c2e8237f48ed73cddd4d5926b0b05310ecde7eb7f57c8b1cf242ab8686d",
+        "bb63591eb998f30fc6f4a1dfbcb82225b79b06e086236462981fd1392fd8df7e",
+        "96cae3ba6580eb27d66500e883b99e02a1b2c4cd4486957600fa3d0cab8d6039",
+        "cae1d340c8159b1ea188306c53918db97932fedc7d27bf8dda6f6a877b2d0088",
+        "c0f3b95ebc949f9e52fe2670cd3769c19994d73269cf5314f1956ef2124d32b1",
+        "3ff06bf57377199a6943cf389a64b2eeb646356716c0ce4e5cad9c53b0f2a371",
+        "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac",
+        "be64f8f9993fcf576c816452c8f4effc1875cdaa714b60e9d90eed331f94919e",
+        "3060f7cd662726361973e4ffc34536d0c91cdf0fd397c92a8d9e908db08cc9e4",
+        "5bbd6b796b3227486d33c58446da555b3908a26584fa3f1aba94c2f70342561c",
+        "7ea4edd8dd5a36e7d6da29aa7b61a247bad75eac8d8246078e54f333d4209b5e",
+        "65497e64c6e63aaf425bed3b1724f545af890645bc8ba79ad2512c1430d6eeff",
+        "84e24221b0ca1da5df22f84bff7159c91e9febefb51e6996111e4ee0221d55bf",
+        "63745287a5bbfbbf04244e120c0b536293cbb8712b481e789b82568fe3f7512d",
+        "67a967c92bc7d2ece4811244be6abc6e72f3d2223d92d820ac0491a4c4735968"
+      ],
+      "previous": 10,
+      "selected_passes": 47
+    }
+  },
+  "needs": "",
+  "next_test": "Keep contributions independent and check the complete contributor command on each intended target before release.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check sixteen main and nineteen #610 changes together on the focused tests",
+  "updates": [
+    "I14",
+    "I15"
+  ]
+}

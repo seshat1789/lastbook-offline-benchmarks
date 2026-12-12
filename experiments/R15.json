@@ -1,0 +1,119 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/batched.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/maps.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/preflight.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/preflight.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/retry/results.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geographic-pair.patch"
+    }
+  ],
+  "finding": "Both validators accepted 17,435,147 records across three US pairs. Batching reduced summed median validation time from 31.768 to 27.024 s. Keeping both formats added 1,654,514,845 bytes on top of the SQLite files.",
+  "id": "R15",
+  "limits": "Two trials per state. SQLite companion checked by lookup and nine sample features. Neither installation time nor rendering is included. This is the LBIX/LBG2 proposal.",
+  "metrics": {
+    "cap": 4194304,
+    "cost": {
+      "baseline_median_cpu_seconds": 29.171875,
+      "baseline_median_seconds": 31.768183,
+      "batched_median_cpu_seconds": 24.203125,
+      "batched_median_seconds": 27.024014,
+      "blocks": 136213,
+      "companion": 5342068736,
+      "extra_staged_and_stored_zip": 3309029690,
+      "features": 17435147,
+      "legacy_and_pair": 6996583581,
+      "pair": 1654514845,
+      "pair_logical_read_bytes": 3309029690,
+      "time_reduction_pct": 14.93
+    },
+    "tests": {
+      "accepted": 357,
+      "refused": 561,
+      "synthetic_setup_tests": 5,
+      "valid_block_reads": {
+        "1": [
+          1,
+          1
+        ],
+        "1023": [
+          1023,
+          1
+        ],
+        "127": [
+          127,
+          1
+        ],
+        "128": [
+          128,
+          1
+        ],
+        "129": [
+          129,
+          1
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "31": [
+          31,
+          1
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the full staged-install trial from slow storage and separate the compatibility cost from any future reader rollout.",
+  "replaces": [],
+  "round": "H",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Batch index reads during map staging",
+  "updates": [
+    "R10",
+    "R14"
+  ]
+}

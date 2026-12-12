@@ -1,0 +1,217 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G183"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/mount.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/check.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/independent.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/packed.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/tables.json"
+    }
+  ],
+  "finding": "The sparse OP18 prefix occupies 91,708 bytes against 125,043 originally. The smallest combined encoding uses 79,525. Estimated aligned 4 KiB page counts fall from 31 to 23 or 20. Both beat unmodified PP14, but applying the same encodings to PP14 leaves OP18 larger by 12,951 and 11,460 bytes respectively.",
+  "id": "G184",
+  "limits": "These are physically encoded opening prefixes used with unchanged bodies. No revised complete archive or reader was shipped. Independent reconstruction covered the five non-Brotli variants. JavaScript checked all seven. Avoid subtracting the prefix savings from G176.",
+  "metrics": {
+    "budgets": {
+      "brotli": {
+        "bytes": 102830,
+        "extraOverSamePP14": 12784,
+        "pages4K": 26,
+        "saved": 22213,
+        "savedOverPP14": 5425,
+        "transferMsSaved": {
+          "100": 0.212,
+          "2": 10.592,
+          "20": 1.059
+        }
+      },
+      "combo": {
+        "bytes": 79525,
+        "extraOverSamePP14": 11460,
+        "pages4K": 20,
+        "saved": 45518,
+        "savedOverPP14": 28730,
+        "transferMsSaved": {
+          "100": 0.434,
+          "2": 21.705,
+          "20": 2.17
+        }
+      },
+      "delta": {
+        "bytes": 107032,
+        "extraOverSamePP14": 16333,
+        "pages4K": 27,
+        "saved": 18011,
+        "savedOverPP14": 1223,
+        "transferMsSaved": {
+          "100": 0.172,
+          "2": 8.588,
+          "20": 0.859
+        }
+      },
+      "model": {
+        "bytes": 116237,
+        "extraOverSamePP14": 13742,
+        "pages4K": 29,
+        "saved": 8806,
+        "savedOverPP14": -7982,
+        "transferMsSaved": {
+          "100": 0.084,
+          "2": 4.199,
+          "20": 0.42
+        }
+      },
+      "planes": {
+        "bytes": 101009,
+        "extraOverSamePP14": 16731,
+        "pages4K": 25,
+        "saved": 24034,
+        "savedOverPP14": 7246,
+        "transferMsSaved": {
+          "100": 0.229,
+          "2": 11.46,
+          "20": 1.146
+        }
+      },
+      "raw": {
+        "bytes": 125043,
+        "extraOverSamePP14": 16788,
+        "pages4K": 31,
+        "saved": 0,
+        "savedOverPP14": -16788,
+        "transferMsSaved": {
+          "100": 0.0,
+          "2": 0.0,
+          "20": 0.0
+        }
+      },
+      "sparse": {
+        "bytes": 91708,
+        "extraOverSamePP14": 12951,
+        "pages4K": 23,
+        "saved": 33335,
+        "savedOverPP14": 16547,
+        "transferMsSaved": {
+          "100": 0.318,
+          "2": 15.895,
+          "20": 1.59
+        }
+      }
+    },
+    "independent": {
+      "OP18": {
+        "delta": {
+          "bytes": 107032,
+          "packedSHA": "7ff3a5256a162f8eb977b9b7d9df35b63716d5cfa1ae00e00470a8b7a13c6f9f",
+          "restoredSHA": "859d72753961855a5005230e7be675c3aa15399973f3522498692789ea9cdb7b"
+        },
+        "model": {
+          "bytes": 116237,
+          "packedSHA": "4f820f8647941d8607ad3548caee029b1bf80aac3d01f1caa14e2b12c9792ce9",
+          "restoredSHA": "859d72753961855a5005230e7be675c3aa15399973f3522498692789ea9cdb7b"
+        },
+        "planes": {
+          "bytes": 101009,
+          "packedSHA": "e4c61e9e90c266e57e76be55f8655c287e9b62fbc467f93110bc676f7e121962",
+          "restoredSHA": "859d72753961855a5005230e7be675c3aa15399973f3522498692789ea9cdb7b"
+        },
+        "raw": {
+          "bytes": 125043,
+          "packedSHA": "6ee9a24f15fe9166045549545704a8c8f9235dfefede695ff10407eec3c056dd",
+          "restoredSHA": "859d72753961855a5005230e7be675c3aa15399973f3522498692789ea9cdb7b"
+        },
+        "sparse": {
+          "bytes": 91708,
+          "packedSHA": "8f3540927090f69f2c9f01d859d84e54992420ccbd676374bd2e84a797c2f8ea",
+          "restoredSHA": "859d72753961855a5005230e7be675c3aa15399973f3522498692789ea9cdb7b"
+        }
+      },
+      "PP14": {
+        "delta": {
+          "bytes": 90699,
+          "packedSHA": "48b7b61a5ace4d53a18f64a48bb1f42e8d7b0a1ef491fe06f366ab479b4ef0d0",
+          "restoredSHA": "51ba7691ce6b070106845785810f429cc13afdd1379f10916e0a7f5db93bf1ce"
+        },
+        "model": {
+          "bytes": 102495,
+          "packedSHA": "a82455cf64419ca0fc18003b4d1863d9982907ccfb47d8f46c9ac8540e2fa88e",
+          "restoredSHA": "51ba7691ce6b070106845785810f429cc13afdd1379f10916e0a7f5db93bf1ce"
+        },
+        "planes": {
+          "bytes": 84278,
+          "packedSHA": "1c3449c612063cda2986bd4acf6e6f59014ca466441fdf8aca0f087e972cc50b",
+          "restoredSHA": "51ba7691ce6b070106845785810f429cc13afdd1379f10916e0a7f5db93bf1ce"
+        },
+        "raw": {
+          "bytes": 108255,
+          "packedSHA": "e2f2c9a6f168d998b18f1de2e6d28227bd5d1eb194feaee6749497d05a921f3d",
+          "restoredSHA": "51ba7691ce6b070106845785810f429cc13afdd1379f10916e0a7f5db93bf1ce"
+        },
+        "sparse": {
+          "bytes": 78757,
+          "packedSHA": "a5bea2f95403e772f23664f0c3b6c33f206ba25beb9a26c7096e3d6242da536c",
+          "restoredSHA": "51ba7691ce6b070106845785810f429cc13afdd1379f10916e0a7f5db93bf1ce"
+        }
+      }
+    },
+    "tables": {
+      "OP18": {
+        "retained": 1518656,
+        "slots": 4259840,
+        "tableSHA": "65227fff3433c3532cfbec07f2a898019eda138dcd658c7a6f952be0ce3d323e"
+      },
+      "PP14": {
+        "retained": 735488,
+        "slots": 1703936,
+        "tableSHA": "22c306f0ae7ebaf48c7359fc9eb5008d304bd362032df3850ef2c2a0dd4d31c7"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test opening directly from a repacked file and measure prefix reads under readahead and filesystem alignment.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Compare alternative opening prefixes on both geometry formats",
+  "updates": [
+    "G124",
+    "G155",
+    "G166"
+  ]
+}

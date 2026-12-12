@@ -1,0 +1,231 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G44"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/route.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/sessions.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/README.md"
+    }
+  ],
+  "finding": "At 20 MiB/s plus 1 ms per missed read, the modeled route took 18.724 s for RG04 and 16.634 s for ZG09. At 1,000 MiB/s plus 0.01 ms the ordering reversed to 3.301 and 3.741 s.",
+  "id": "G51",
+  "limits": "The model removes measured read time and charges for serial misses against a 64-page cache of 4 KiB blocks. The route excludes file opening. Neither results nor CPU scaling measure actual battery drain.",
+  "metrics": {
+    "RG04": {
+      "missBytes": 105697280,
+      "missCalls": 10590,
+      "models": [
+        {
+          "ioMs": 206.701,
+          "latencyMs": 0.01,
+          "mibs": 1000,
+          "p95Ms": 159.632,
+          "passTotalsMs": [
+            2940.297,
+            3503.662,
+            3300.554
+          ],
+          "totalMs": 3300.554,
+          "tripleWorkP95Ms": 462.422,
+          "tripleWorkTotalMs": 9488.261
+        },
+        {
+          "ioMs": 932.703,
+          "latencyMs": 0.05,
+          "mibs": 250,
+          "p95Ms": 188.373,
+          "passTotalsMs": [
+            3666.299,
+            4229.664,
+            4026.557
+          ],
+          "totalMs": 4026.557,
+          "tripleWorkP95Ms": 491.163,
+          "tripleWorkTotalMs": 10214.263
+        },
+        {
+          "ioMs": 1899.007,
+          "latencyMs": 0.1,
+          "mibs": 120,
+          "p95Ms": 236.893,
+          "passTotalsMs": [
+            4632.603,
+            5195.968,
+            4992.86
+          ],
+          "totalMs": 4992.86,
+          "tripleWorkP95Ms": 529.543,
+          "tripleWorkTotalMs": 11180.567
+        },
+        {
+          "ioMs": 15630.039,
+          "latencyMs": 1,
+          "mibs": 20,
+          "p95Ms": 959.471,
+          "passTotalsMs": [
+            18363.635,
+            18927,
+            18723.892
+          ],
+          "totalMs": 18723.892,
+          "tripleWorkP95Ms": 1236.226,
+          "tripleWorkTotalMs": 24911.599
+        }
+      ]
+    },
+    "TG07": {
+      "missBytes": 85938176,
+      "missCalls": 8944,
+      "models": [
+        {
+          "ioMs": 171.397,
+          "latencyMs": 0.01,
+          "mibs": 1000,
+          "p95Ms": 237.911,
+          "passTotalsMs": [
+            5417.451,
+            3696.756,
+            4854.016
+          ],
+          "totalMs": 4854.016,
+          "tripleWorkP95Ms": 700.245,
+          "tripleWorkTotalMs": 14219.254
+        },
+        {
+          "ioMs": 775.028,
+          "latencyMs": 0.05,
+          "mibs": 250,
+          "p95Ms": 262.02,
+          "passTotalsMs": [
+            6021.082,
+            4300.387,
+            5457.647
+          ],
+          "totalMs": 5457.647,
+          "tripleWorkP95Ms": 724.355,
+          "tripleWorkTotalMs": 14822.885
+        },
+        {
+          "ioMs": 1577.375,
+          "latencyMs": 0.1,
+          "mibs": 120,
+          "p95Ms": 293.828,
+          "passTotalsMs": [
+            6823.429,
+            5102.734,
+            6259.994
+          ],
+          "totalMs": 6259.994,
+          "tripleWorkP95Ms": 756.163,
+          "tripleWorkTotalMs": 15625.232
+        },
+        {
+          "ioMs": 13041.852,
+          "latencyMs": 1,
+          "mibs": 20,
+          "p95Ms": 833.791,
+          "passTotalsMs": [
+            18287.905,
+            16567.21,
+            17724.471
+          ],
+          "totalMs": 17724.471,
+          "tripleWorkP95Ms": 1224.666,
+          "tripleWorkTotalMs": 27089.709
+        }
+      ]
+    },
+    "ZG09": {
+      "missBytes": 86040576,
+      "missCalls": 8962,
+      "models": [
+        {
+          "ioMs": 171.675,
+          "latencyMs": 0.01,
+          "mibs": 1000,
+          "p95Ms": 182.825,
+          "passTotalsMs": [
+            3740.931,
+            2554.628,
+            4622.168
+          ],
+          "totalMs": 3740.931,
+          "tripleWorkP95Ms": 542.788,
+          "tripleWorkTotalMs": 10879.444
+        },
+        {
+          "ioMs": 776.319,
+          "latencyMs": 0.05,
+          "mibs": 250,
+          "p95Ms": 205.924,
+          "passTotalsMs": [
+            4345.575,
+            3159.272,
+            5226.812
+          ],
+          "totalMs": 4345.575,
+          "tripleWorkP95Ms": 552.819,
+          "tripleWorkTotalMs": 11484.089
+        },
+        {
+          "ioMs": 1579.989,
+          "latencyMs": 0.1,
+          "mibs": 120,
+          "p95Ms": 242.68,
+          "passTotalsMs": [
+            5149.246,
+            3962.942,
+            6030.482
+          ],
+          "totalMs": 5149.246,
+          "tripleWorkP95Ms": 583.409,
+          "tripleWorkTotalMs": 12287.759
+        },
+        {
+          "ioMs": 13064.734,
+          "latencyMs": 1,
+          "mibs": 20,
+          "p95Ms": 811.99,
+          "passTotalsMs": [
+            16633.991,
+            15447.687,
+            17515.228
+          ],
+          "totalMs": 16633.991,
+          "tripleWorkP95Ms": 1114.586,
+          "tripleWorkTotalMs": 23772.504
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Check the crossover with real cold reads, energy measurements and sustained use on a constrained device.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Compare warm and constrained storage assumptions",
+  "updates": [
+    "G40"
+  ]
+}

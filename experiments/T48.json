@@ -1,0 +1,298 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/alt-build.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/alt-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/build.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/deflate.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/direct.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/t48alt.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/t48cache.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/t48deflate.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/t48pack.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/t48reads.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/t48report.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/t48verify.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/t49.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/direct/zip64.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/wide/wide.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-transport.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-verify.json"
+    }
+  ],
+  "finding": "Keeping every compressed terrain record unchanged, two wide directories reduced the Texas and shared base files from 695,785,472 to 686,867,444 bytes. The two stored ZIPs totaled 686,867,820 bytes against 691,375,454 for the compressed SQLite controls. Moving the warning from the archive to the member kept the length unchanged and reduced bytes requested for 96 fresh hits from 9,626,529 to 3,339,393. Direct reads reproduced the metadata and every encoded record across all 29,909 keys.",
+  "id": "T48",
+  "limits": "This measures the terrain container only. Direct record equality extends the earlier pixel proof. Lookups that follow dependencies can require more reads. Fresh misses still requested 510,288 bytes instead of 353,664 on SQLite. Both files fit below 4 GiB.",
+  "metrics": {
+    "checked": {
+      "base": {
+        "depth": {
+          "4": {
+            "0": 41
+          },
+          "5": {
+            "0": 13,
+            "1": 99
+          },
+          "6": {
+            "0": 30,
+            "1": 4,
+            "2": 310
+          },
+          "7": {
+            "0": 103,
+            "1": 7,
+            "2": 5,
+            "3": 1088
+          }
+        },
+        "member_offset": 42,
+        "metadata_equal": true,
+        "reads": 1735,
+        "requested_bytes": 54246852,
+        "returned": 54159690,
+        "rows": 1700,
+        "sqlite_sha256": "234541523d80f311d4d3d0eb90d39fcb6f7828911b1866ac21602dce68193386",
+        "stored_sha256": "234541523d80f311d4d3d0eb90d39fcb6f7828911b1866ac21602dce68193386"
+      },
+      "tx": {
+        "depth": {
+          "10": {
+            "0": 30,
+            "2": 1365
+          },
+          "11": {
+            "0": 135,
+            "3": 5244
+          },
+          "12": {
+            "0": 1132,
+            "1": 2,
+            "4": 19820
+          },
+          "8": {
+            "0": 105
+          },
+          "9": {
+            "0": 10,
+            "1": 366
+          }
+        },
+        "member_offset": 42,
+        "metadata_equal": true,
+        "reads": 28658,
+        "requested_bytes": 632751990,
+        "returned": 632340139,
+        "rows": 28209,
+        "sqlite_sha256": "992e148ed0708de2f94948239e53335f39a4aee832d91e8b6e5c58fdc3918b15",
+        "stored_sha256": "992e148ed0708de2f94948239e53335f39a4aee832d91e8b6e5c58fdc3918b15"
+      }
+    },
+    "deflated_sqlite_zip": 691375454,
+    "fresh_hits": {
+      "archive_comment": {
+        "bytes": 9626529,
+        "reads": 960
+      },
+      "cached": {
+        "bytes": 3339393,
+        "reads": 864,
+        "stored_hits": 0,
+        "sum_of_layer_peaks": 135374
+      },
+      "counts": {
+        "lookups": 96,
+        "opens": 96,
+        "requests": 96,
+        "returned": 2828277
+      },
+      "member_comment": {
+        "bytes": 3339393,
+        "reads": 864
+      },
+      "raw": {
+        "bytes": 3319425,
+        "reads": 384
+      },
+      "sqlite": {
+        "bytes": 3494272,
+        "reads": 3499
+      }
+    },
+    "fresh_misses": {
+      "archive_comment": {
+        "bytes": 6797424,
+        "reads": 864
+      },
+      "cached": {
+        "bytes": 510288,
+        "reads": 768,
+        "stored_hits": 0,
+        "sum_of_layer_peaks": 0
+      },
+      "counts": {
+        "lookups": 96,
+        "missing": 96,
+        "opens": 96,
+        "requests": 96
+      },
+      "member_comment": {
+        "bytes": 510288,
+        "reads": 768
+      },
+      "raw": {
+        "bytes": 490320,
+        "reads": 288
+      },
+      "sqlite": {
+        "bytes": 353664,
+        "reads": 432
+      }
+    },
+    "physical": {
+      "base": {
+        "archive": {
+          "bytes": 54181341,
+          "crc32": "3b9b7f4f",
+          "member": "terrain.lt43",
+          "sha256": "f5c92d4680fe8392e44af6f72c932f1239b92dbe63158b86215f4338f8d1b78c",
+          "stored": true
+        },
+        "sqlite": {
+          "bytes": 54725632,
+          "payload": 54159690,
+          "sha256": "2da115d3a77e638b84c070329b48bd635e4040a65db0538ea9c0c52a40963b04"
+        },
+        "t43": {
+          "blocks": 27,
+          "bytes": 54181153,
+          "entries": 20400,
+          "extra_over_t29": 112,
+          "header": 24,
+          "max_payload": 1782579200,
+          "metadata": 607,
+          "overhead": 21463,
+          "payload": 54159690,
+          "root": 432,
+          "rows": 1700,
+          "sha256": "d1e88b863be5d47bfe30f5dd82d9cd85c302f4bb6eae11d0e9c72956d1d7869c"
+        }
+      },
+      "tx": {
+        "archive": {
+          "bytes": 632686479,
+          "crc32": "ca8cf167",
+          "member": "terrain.lt43",
+          "sha256": "e07f3d4a96b061ee76587cd7f6df91d96d124bd828be15ea0f4bde084dd190e3",
+          "stored": true
+        },
+        "sqlite": {
+          "bytes": 641059840,
+          "payload": 632340139,
+          "sha256": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e"
+        },
+        "t43": {
+          "blocks": 441,
+          "bytes": 632686291,
+          "entries": 338508,
+          "extra_over_t29": 1768,
+          "header": 24,
+          "max_payload": 29579280384,
+          "metadata": 564,
+          "overhead": 346152,
+          "payload": 632340139,
+          "root": 7056,
+          "rows": 28209,
+          "sha256": "421ad136c5c473b36fabb591da76fe07b388cf9263db39c601b23d92b18042f6"
+        }
+      }
+    },
+    "totals": {
+      "archive": 686867820,
+      "sqlite": 695785472,
+      "t43": 686867444
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise access from the full state archive and compare random, grouped and failed reads with bounded memory.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Read the Texas parent chain through wide directories inside ZIPs",
+  "updates": [
+    "T29",
+    "T30",
+    "T32",
+    "T43"
+  ]
+}

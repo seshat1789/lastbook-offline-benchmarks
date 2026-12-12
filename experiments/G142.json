@@ -1,0 +1,92 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G140"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/lookup.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/compact.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/receipt.json"
+    }
+  ],
+  "finding": "For the unchanged PG13 model, the smallest tested table layout retained 700,000 bytes instead of 1,916,928. The new model needed 1,518,656 instead of 4,792,320. The best block widths were 16 and 32 slots respectively. The checks compared every table entry.",
+  "id": "G142",
+  "limits": "Table storage only. Sharing blocks adds a dependent lookup per symbol. No disk reduction, process memory or timing benefit follows from these counts. Applying it to PG13 alone does not require re-encoding the files.",
+  "metrics": {
+    "checks": {
+      "test": {
+        "decoded": "561fbbb59ee961980d64a4a3d5ed3ab1d0500017c9e5ec61ed25921e8f98033e",
+        "directWords": 7503524,
+        "pages": 3072,
+        "rows": 393216,
+        "sections": 6126,
+        "segmentHash": "7f3d671a02c69cb0a32dc9ac29b1f9d2562b02d75b4bbcb21ef34767f9243528"
+      },
+      "test_large": {
+        "decoded": "898aecd5a8b060aa072ac9cef0f26a5572074e517e5a4d7f3bfd180e8177406b",
+        "directWords": 509485,
+        "pages": 20,
+        "rows": 2560,
+        "sections": 39,
+        "segmentHash": "8b37a55714a39702d6344d746af25ae05ca488debbcf1a27455a18e4b4c6763e"
+      },
+      "test_mass": {
+        "decoded": "7534459c71c7874dd122bbf0e807a1ef53ae053de97990a0d2eb7243876d1c48",
+        "directWords": 3871478,
+        "pages": 1280,
+        "rows": 163840,
+        "sections": 2544,
+        "segmentHash": "043cb582414a5a5190827e79406c567fa7486326737ead6bd8b5178fc4c29537"
+      }
+    },
+    "retained_by_block_width": {
+      "control": {
+        "0": 1916928,
+        "128": 970112,
+        "16": 700000,
+        "32": 735488,
+        "4": 1156084,
+        "64": 833536,
+        "8": 799088
+      },
+      "tables": {
+        "0": 4792320,
+        "128": 1881088,
+        "16": 1546864,
+        "32": 1518656,
+        "4": 2855788,
+        "64": 1653568,
+        "8": 1899488
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure steady-state memory and CPU with the original PG13 model first, then test the larger candidate using the same reader.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Share constant blocks in inverse decoding tables",
+  "updates": [
+    "G115",
+    "G116"
+  ]
+}

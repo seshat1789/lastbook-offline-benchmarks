@@ -1,0 +1,43 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G63",
+    "G64"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/build.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/build.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/sizes.json"
+    }
+  ],
+  "finding": "Replacing only the geometry member in G53 projects 1,883,816,001 extracted bytes. That is 57,733,858 below the measured pair. It allows for the 6,848,635-byte growth from TG07 to ZG09 before applying the HG11 reduction.",
+  "id": "G71",
+  "limits": "Installed member substitution with the original marker length. No ZIP projection. This excludes the separate linked-building experiment. The HG11 prototype opens more slowly.",
+  "metrics": {
+    "intermediate": 1452469366,
+    "old_geometry": 1445620731,
+    "original_pair": 1941549859,
+    "projected_extracted": 1883816001,
+    "replacement": 1387886873
+  },
+  "needs": "",
+  "next_test": "Package and reopen the complete pair with an updated marker, then measure the actual archive and first visible view.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Estimate an installed German pair after replacing TG07 with HG11",
+  "updates": [
+    "G53"
+  ]
+}

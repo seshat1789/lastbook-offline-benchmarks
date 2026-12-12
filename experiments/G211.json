@@ -1,0 +1,370 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G210"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/DE-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/DE-pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/NY-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/NY-pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/RI-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/RI-pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/adversarial.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/all.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/challenge.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/challenge.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/check_all.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/confirm.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/confirm.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/fixtures.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/fullreads.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/fullreads.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/gate.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/memory.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/results.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/results.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/tails.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/wire.py"
+    }
+  ],
+  "finding": "On the 624-query replay the filter cut logical SQLite reads from 414.6 to 277.9 MB with #640 ordering and 416.2 to 279.0 MB with centered ordering. Over four repeated batches p95 fell from 6.94 to 4.81 ms and 7.15 to 5.79 ms respectively. The comparison retained result order in 1,572 fixed, 720 synthetic, 456 generated and 72 additional cases.",
+  "id": "G211",
+  "limits": "The ordinary #640 sample had a slightly higher median despite the lower p95. Timings came from a shared host. The filter inherits the earlier parser. A58 tests the A56 correction separately. G220 uses the existing A45 address files.",
+  "metrics": {
+    "checks": {
+      "address_rows": 7425116,
+      "diverse_ordered": 72,
+      "frozen_ordered": 1572,
+      "generated_ordered": 456,
+      "packets": 147996,
+      "synthetic_ordered": 720,
+      "verified_masks": 137398
+    },
+    "sizes": {
+      "pilot": {
+        "installed": 46145536,
+        "zip": 42090858
+      },
+      "r18": {
+        "installed": 46145536,
+        "zip": 42048654
+      },
+      "r21": {
+        "installed": 45891584,
+        "zip": 42021598
+      }
+    },
+    "timings": {
+      "centered": {
+        "diverse": {
+          "origin": {
+            "calls": 36,
+            "cpu_ms": 257.8125,
+            "packets": 7447,
+            "sqlite_bytes": 84708088,
+            "wall_max_ms": 37.387,
+            "wall_median_ms": 5.26,
+            "wall_p95_ms": 17.2579
+          },
+          "trial": {
+            "calls": 36,
+            "cpu_ms": 203.125,
+            "packets": 3106,
+            "sqlite_bytes": 47893240,
+            "wall_max_ms": 26.407,
+            "wall_median_ms": 4.6983,
+            "wall_p95_ms": 12.15
+          }
+        },
+        "ordinary": {
+          "origin": {
+            "calls": 96,
+            "cpu_ms": 242.1875,
+            "packets": 3573,
+            "sqlite_bytes": 62693400,
+            "wall_max_ms": 14.182,
+            "wall_median_ms": 2.0402,
+            "wall_p95_ms": 7.3525
+          },
+          "trial": {
+            "calls": 96,
+            "cpu_ms": 218.75,
+            "packets": 1340,
+            "sqlite_bytes": 42229784,
+            "wall_max_ms": 7.373,
+            "wall_median_ms": 1.9926,
+            "wall_p95_ms": 4.6297
+          }
+        },
+        "public": {
+          "origin": {
+            "max_ms": 36.762,
+            "median_ms": 2.8212,
+            "n": 624,
+            "p95_ms": 8.8213,
+            "total_ms": 2320.78
+          },
+          "trial": {
+            "max_ms": 14.685,
+            "median_ms": 2.6911,
+            "n": 624,
+            "p95_ms": 7.1339,
+            "total_ms": 2054.25
+          }
+        },
+        "public_repeated": {
+          "origin": {
+            "calls": 624,
+            "cpu_ms": 1796.875,
+            "sqlite_bytes": 416164536,
+            "wall": {
+              "max_ms": 34.196,
+              "median_ms": 2.2218,
+              "n": 2496,
+              "p95_ms": 7.1483,
+              "total_ms": 7423.93
+            }
+          },
+          "trial": {
+            "calls": 624,
+            "cpu_ms": 1554.6875,
+            "sqlite_bytes": 279005880,
+            "wall": {
+              "max_ms": 16.49,
+              "median_ms": 2.1924,
+              "n": 2496,
+              "p95_ms": 5.7861,
+              "total_ms": 6543.92
+            }
+          }
+        },
+        "stress": {
+          "origin": {
+            "calls": 28,
+            "cpu_ms": 156.25,
+            "packets": 1921,
+            "sqlite_bytes": 31473472,
+            "wall_max_ms": 18.846,
+            "wall_median_ms": 5.0023,
+            "wall_p95_ms": 15.5606
+          },
+          "trial": {
+            "calls": 28,
+            "cpu_ms": 140.625,
+            "packets": 497,
+            "sqlite_bytes": 17719104,
+            "wall_max_ms": 17.256,
+            "wall_median_ms": 4.4467,
+            "wall_p95_ms": 10.3285
+          }
+        }
+      },
+      "stock_order": {
+        "diverse": {
+          "origin": {
+            "calls": 36,
+            "cpu_ms": 250.0,
+            "packets": 7207,
+            "sqlite_bytes": 81259256,
+            "wall_max_ms": 30.739,
+            "wall_median_ms": 4.471,
+            "wall_p95_ms": 17.8686
+          },
+          "trial": {
+            "calls": 36,
+            "cpu_ms": 187.5,
+            "packets": 2982,
+            "sqlite_bytes": 45550328,
+            "wall_max_ms": 17.963,
+            "wall_median_ms": 4.1709,
+            "wall_p95_ms": 10.8158
+          }
+        },
+        "ordinary": {
+          "origin": {
+            "calls": 96,
+            "cpu_ms": 390.625,
+            "packets": 3536,
+            "sqlite_bytes": 62038040,
+            "wall_max_ms": 25.505,
+            "wall_median_ms": 3.1036,
+            "wall_p95_ms": 8.7546
+          },
+          "trial": {
+            "calls": 96,
+            "cpu_ms": 335.9375,
+            "packets": 1312,
+            "sqlite_bytes": 41664536,
+            "wall_max_ms": 16.227,
+            "wall_median_ms": 3.1997,
+            "wall_p95_ms": 7.2378
+          }
+        },
+        "public": {
+          "origin": {
+            "max_ms": 20.068,
+            "median_ms": 1.9666,
+            "n": 624,
+            "p95_ms": 6.1547,
+            "total_ms": 1636.83
+          },
+          "trial": {
+            "max_ms": 11.446,
+            "median_ms": 1.9282,
+            "n": 624,
+            "p95_ms": 4.599,
+            "total_ms": 1423.79
+          }
+        },
+        "public_repeated": {
+          "origin": {
+            "calls": 624,
+            "cpu_ms": 1617.1875,
+            "sqlite_bytes": 414616248,
+            "wall": {
+              "max_ms": 29.988,
+              "median_ms": 2.0877,
+              "n": 2496,
+              "p95_ms": 6.944,
+              "total_ms": 7051.97
+            }
+          },
+          "trial": {
+            "calls": 624,
+            "cpu_ms": 1406.25,
+            "sqlite_bytes": 277859000,
+            "wall": {
+              "max_ms": 14.898,
+              "median_ms": 1.9202,
+              "n": 2496,
+              "p95_ms": 4.8059,
+              "total_ms": 5720.97
+            }
+          }
+        },
+        "stress": {
+          "origin": {
+            "calls": 56,
+            "cpu_ms": 296.875,
+            "packets": 3338,
+            "sqlite_bytes": 55508408,
+            "wall_max_ms": 23.092,
+            "wall_median_ms": 4.9388,
+            "wall_p95_ms": 14.1375
+          },
+          "trial": {
+            "calls": 56,
+            "cpu_ms": 289.0625,
+            "packets": 828,
+            "sqlite_bytes": 31784376,
+            "wall_max_ms": 19.311,
+            "wall_median_ms": 4.4346,
+            "wall_p95_ms": 12.4651
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check memory, overflow and cold reads on additional states, then combine with the parser change and retest ambiguous names.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Time the seven-range filter under both address rankings",
+  "updates": [
+    "A55"
+  ]
+}

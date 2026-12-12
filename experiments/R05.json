@@ -1,0 +1,71 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [
+    "R04",
+    "A01"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/address-trial.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/outcome.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/README.md"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/address_trial.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/offline.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/aid/test_offline.py"
+    }
+  ],
+  "finding": "On a copy of the real 440.90 MB database, 65,149 prepared bytes restored a lost first 4 KiB offline. Search went from three hits to zero and back to the same three.",
+  "id": "R05",
+  "limits": "Generated library around a real index. Requires readable bytes, temporary space for the full file and one short burst within one 4 MiB block per group of 16. Damage in a different file in the same group may prevent recovery.",
+  "metrics": {
+    "prepared_bytes": 65149,
+    "random_bursts": 96,
+    "tests": 9,
+    "trial": {
+      "address_database_bytes": 440896512,
+      "after_damage": 0,
+      "after_recovery": 3,
+      "before": 3,
+      "enrolment_provider_bytes": 200,
+      "extra_local_read": 62914574,
+      "network_bytes": 0,
+      "ordered_results_match": true,
+      "other_payload_bytes_read": 0,
+      "parity_bytes": 57808,
+      "replacement_bytes": 440896512,
+      "reused_bytes": 436702208,
+      "seconds_only_recovery": 1.2049,
+      "sha256": "0e9fcb046cac179154b06c84472e99933c877c5a4bc271c71685b1ef027da19d",
+      "sha256_matches": true,
+      "sqlite_integrity": "ok",
+      "stripes_recovered": 1,
+      "supplied_locally": 4194304,
+      "table_bytes": 7341
+    }
+  },
+  "needs": "Recovery data and reference hashes prepared on a healthy library.",
+  "next_test": "Exercise low-space recovery, adjacent damage and clean refusal outside coverage.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Offline recovery"
+}

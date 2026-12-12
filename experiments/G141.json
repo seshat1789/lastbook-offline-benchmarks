@@ -1,0 +1,207 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "hold",
+  "depends_on": [
+    "G140"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/holdout.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/speed.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/speed.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/build.json"
+    }
+  ],
+  "finding": "Applying the ordinary holdout ratio to 901,847,840 PG13 path bytes and charging 159,744 additional model bytes suggests 21.8 MB of further savings. Decode steps barely changed, from 9,300,551 to 9,299,471. CPU and elapsed totals were higher in the four-pass in-memory check.",
+  "id": "G141",
+  "limits": "Germany-wide savings are extrapolated from the ordinary sample. Host utilization was 99.99%. These timings cannot establish a dependable slowdown or a device speedup. Do not combine this estimate with other projections.",
+  "metrics": {
+    "estimated_saving": 21804951,
+    "model_increase": 159744,
+    "path_bytes": 901847840,
+    "process_cpu_ms": {
+      "original": 4989,
+      "revised": 5854
+    },
+    "timings": {
+      "hash": "bff18de0b2066489cc8d2de928fd55ce72a3c03a449d5da2868cb1d2f0c0026d",
+      "high": {
+        "calls": 3054,
+        "original": {
+          "bytes": 2224228,
+          "cpu_ms": [
+            610,
+            594,
+            608,
+            735
+          ],
+          "main_ms": [
+            607,
+            592,
+            594,
+            734
+          ],
+          "wall_ms": [
+            1127.588,
+            1164.788,
+            927.35,
+            1262.485
+          ]
+        },
+        "revised": {
+          "bytes": 2136076,
+          "cpu_ms": [
+            906,
+            781,
+            735,
+            812
+          ],
+          "main_ms": [
+            893,
+            783,
+            734,
+            813
+          ],
+          "wall_ms": [
+            1595.536,
+            1384.699,
+            1185.962,
+            1641.631
+          ]
+        }
+      },
+      "host_busy_pct": 99.99,
+      "low": {
+        "calls": 3054,
+        "original": {
+          "bytes": 3132996,
+          "cpu_ms": [
+            578,
+            640,
+            580,
+            596
+          ],
+          "main_ms": [
+            576,
+            641,
+            577,
+            594
+          ],
+          "wall_ms": [
+            871.815,
+            1039.492,
+            1117.427,
+            1009.505
+          ]
+        },
+        "revised": {
+          "bytes": 3089137,
+          "cpu_ms": [
+            656,
+            594,
+            655,
+            685
+          ],
+          "main_ms": [
+            643,
+            578,
+            656,
+            688
+          ],
+          "wall_ms": [
+            905.124,
+            1249.409,
+            1166.087,
+            1018.354
+          ]
+        }
+      },
+      "mode": "ILFBCSMU",
+      "node": "v24.22.1",
+      "rounds": 4,
+      "sample": {
+        "pages": 3072,
+        "sha256": "ca8cedfe3d8d20c865e8e5cd5c25ddfe34f398974b53b0e227e5ca502377ccd7"
+      },
+      "steps": [
+        9300551,
+        9299471
+      ],
+      "unsplit": {
+        "calls": 18,
+        "original": {
+          "bytes": 52794,
+          "cpu_ms": [
+            16,
+            16,
+            16,
+            0
+          ],
+          "main_ms": [
+            16,
+            16,
+            16,
+            0
+          ],
+          "wall_ms": [
+            25.266,
+            7.746,
+            45.842,
+            28.225
+          ]
+        },
+        "revised": {
+          "bytes": 51697,
+          "cpu_ms": [
+            15,
+            0,
+            15,
+            0
+          ],
+          "main_ms": [
+            15,
+            0,
+            15,
+            0
+          ],
+          "wall_ms": [
+            15.765,
+            12.339,
+            13.652,
+            13.271
+          ]
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with controlled load and a matched implementation of the original decoder before selecting a model.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Estimate further German path savings and check the extra decoder work",
+  "updates": [
+    "G99",
+    "G100"
+  ]
+}

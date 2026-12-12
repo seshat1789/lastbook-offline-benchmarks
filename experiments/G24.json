@@ -1,0 +1,260 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "A16",
+    "G20",
+    "G22"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/directory.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/november.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/model.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/model.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/regions.csv"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/find.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ri-payload.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/de-payload.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-payload.json"
+    }
+  ],
+  "finding": "Applying the three measured state rates to the November catalog suggests 90.83 GB less installed and 20.99 GB less downloaded. Fitting only RI and DE overestimated NY’s replacement components by 12.4% installed and 8.0% transferred.",
+  "id": "G24",
+  "limits": "Only three northeastern states measured. Map layers outside national geometry, residual and Find tables remain fixed. The address and geometry components overlap other estimates. Sensitivity ranges are not confidence intervals.",
+  "metrics": {
+    "available_indexes": 49,
+    "download": {
+      "baseline": 89684451995,
+      "held_constant": 49031337014,
+      "holdout": {
+        "DE": {
+          "address": {
+            "estimate": 5423379,
+            "observed": 5442675,
+            "signed_error_pct": -0.355
+          },
+          "combined": {
+            "estimate": 293565725,
+            "observed": 307173939,
+            "signed_error_pct": -4.43
+          },
+          "national": {
+            "estimate": 288142346,
+            "observed": 301731264,
+            "signed_error_pct": -4.504
+          }
+        },
+        "NY": {
+          "address": {
+            "estimate": 59813530,
+            "observed": 57880911,
+            "signed_error_pct": 3.339
+          },
+          "combined": {
+            "estimate": 543421774,
+            "observed": 502944681,
+            "signed_error_pct": 8.048
+          },
+          "national": {
+            "estimate": 483608244,
+            "observed": 445063770,
+            "signed_error_pct": 8.66
+          }
+        },
+        "RI": {
+          "address": {
+            "estimate": 3878063,
+            "observed": 4142508,
+            "signed_error_pct": -6.384
+          },
+          "combined": {
+            "estimate": 285748560,
+            "observed": 301913296,
+            "signed_error_pct": -5.354
+          },
+          "national": {
+            "estimate": 281870497,
+            "observed": 297770788,
+            "signed_error_pct": -5.34
+          }
+        }
+      },
+      "layers": {
+        "address": 4860080777,
+        "buildings": 6635288976,
+        "map": 84824371218,
+        "national": 35793034204,
+        "other": 725188910,
+        "terrain": 34648145920,
+        "water": 7022713208
+      },
+      "sample_baseline": 4108921828,
+      "sample_component_savings": 1186341031,
+      "saved_if_pooled": 20987011368,
+      "savings_pct": 23.4,
+      "sensitivity_savings_range": [
+        20212014103,
+        21789273042
+      ],
+      "trial_if_pooled": 68697440627,
+      "weighted_trial_over_source": {
+        "address": 0.2461503,
+        "national": 0.5160164
+      }
+    },
+    "installed": {
+      "baseline": 172485263824,
+      "held_constant": 61634486736,
+      "holdout": {
+        "DE": {
+          "address": {
+            "estimate": 5999141,
+            "observed": 7118848,
+            "signed_error_pct": -15.729
+          },
+          "combined": {
+            "estimate": 292972251,
+            "observed": 309571280,
+            "signed_error_pct": -5.362
+          },
+          "national": {
+            "estimate": 286973109,
+            "observed": 302452432,
+            "signed_error_pct": -5.118
+          }
+        },
+        "NY": {
+          "address": {
+            "estimate": 82605437,
+            "observed": 64798720,
+            "signed_error_pct": 27.48
+          },
+          "combined": {
+            "estimate": 579246820,
+            "observed": 515433352,
+            "signed_error_pct": 12.381
+          },
+          "national": {
+            "estimate": 496641383,
+            "observed": 450634632,
+            "signed_error_pct": 10.209
+          }
+        },
+        "RI": {
+          "address": {
+            "estimate": 3766707,
+            "observed": 5095424,
+            "signed_error_pct": -26.077
+          },
+          "combined": {
+            "estimate": 282861573,
+            "observed": 303370777,
+            "signed_error_pct": -6.76
+          },
+          "national": {
+            "estimate": 279094866,
+            "observed": 298275353,
+            "signed_error_pct": -6.43
+          }
+        }
+      },
+      "layers": {
+        "address": 16157999104,
+        "buildings": 8491536384,
+        "map": 156327264720,
+        "national": 94692777984,
+        "other": 2397512144,
+        "terrain": 34648145920,
+        "water": 16097292288
+      },
+      "sample_baseline": 8692913806,
+      "sample_component_savings": 5113240463,
+      "saved_if_pooled": 90831135122,
+      "savings_pct": 52.66,
+      "sensitivity_savings_range": [
+        89535166124,
+        91806571662
+      ],
+      "trial_if_pooled": 81654128702,
+      "weighted_trial_over_source": {
+        "address": 0.0856131,
+        "national": 0.1968081
+      }
+    },
+    "sample_components": {
+      "DE": {
+        "address": [
+          7118848,
+          5442675
+        ],
+        "national": [
+          302452432,
+          301731264
+        ]
+      },
+      "NY": {
+        "address": [
+          64798720,
+          57880911
+        ],
+        "national": [
+          450634632,
+          445063770
+        ]
+      },
+      "RI": {
+        "address": [
+          5095424,
+          4142508
+        ],
+        "national": [
+          298275353,
+          297770788
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure a western, sparse and mountainous state before extending the projection.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Model the 52 US map packs and 49 available indexes",
+  "updates": []
+}

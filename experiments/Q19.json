@@ -1,0 +1,375 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/610.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/after-q03.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/refresh-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/refresh.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/refresh/search-refresh.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/catalog.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/catalog/catalog-610.patch"
+    }
+  ],
+  "finding": "Stock returned a newly excluded item both during the edit and on repeat. Q03 corrected only the repeat. Rechecking file revisions and retrying once removed it from both responses. The revised patch preserved 24 stable response digests and passed seven tests per source, eight with Q15.",
+  "id": "Q19",
+  "limits": "Use the standalone patch matching the clean snapshot or after-q03.patch over the earlier change. Two consecutive conflicts return an uncached empty list. No transaction spans the database and JSON files.",
+  "metrics": {
+    "610": {
+      "details": {
+        "during_reload": {
+          "in_flight": [
+            "Edition 2 item 0",
+            "Edition 2 item 1"
+          ],
+          "repeat": [
+            "Edition 2 item 0",
+            "Edition 2 item 1"
+          ],
+          "uncached": [
+            "Edition 2 item 0",
+            "Edition 2 item 1"
+          ]
+        },
+        "sidecars": {
+          "journal_hits": 0,
+          "wal_hits": 0,
+          "wal_in_flight": [
+            "Edition 1 item 0"
+          ],
+          "wal_repeat": [
+            "Edition 1 item 0"
+          ]
+        },
+        "stable": {
+          "catalog_calls": {
+            "all": 631,
+            "read": 601,
+            "video": 632
+          },
+          "ordered_digest": "1ea9fce186013db294b339af5e6d0b8c352eb7672e6930068bd664851bd5fa01",
+          "responses": 24
+        },
+        "warm_interruption": {
+          "before": [
+            "Edition 1 item 0",
+            "Edition 1 item 1"
+          ],
+          "overlapping_cache_hit": [
+            "Edition 1 item 0"
+          ],
+          "revision_reads": 3
+        }
+      },
+      "during_exclusion": {
+        "catalog": {
+          "in_flight": [
+            "Edition 1 item 0",
+            "Edition 1 item 1"
+          ],
+          "repeat": [
+            "Edition 1 item 0",
+            "Edition 1 item 1"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "combined": {
+          "in_flight": [
+            "Edition 1 item 0"
+          ],
+          "repeat": [
+            "Edition 1 item 0"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "old_combined": {
+          "in_flight": [
+            "Edition 1 item 0",
+            "Edition 1 item 1"
+          ],
+          "repeat": [
+            "Edition 1 item 0"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "proposed": {
+          "in_flight": [
+            "Edition 1 item 0"
+          ],
+          "repeat": [
+            "Edition 1 item 0"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "q03": {
+          "in_flight": [
+            "Edition 1 item 0",
+            "Caption 1"
+          ],
+          "repeat": [
+            "Edition 1 item 0"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "stock": {
+          "in_flight": [
+            "Edition 1 item 0",
+            "Caption 1"
+          ],
+          "repeat": [
+            "Edition 1 item 0",
+            "Caption 1"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        }
+      },
+      "tests": {
+        "catalog": {
+          "failures": 0,
+          "tests": 7
+        },
+        "combined": {
+          "failures": 0,
+          "tests": 8
+        },
+        "old_combined": {
+          "failures": 0,
+          "tests": 7
+        },
+        "proposed": {
+          "failures": 0,
+          "tests": 7
+        },
+        "q03": {
+          "failures": 0,
+          "tests": 6
+        },
+        "q03_red": {
+          "failures": 1,
+          "tests": 7
+        },
+        "stock": {
+          "failures": 0,
+          "tests": 6
+        },
+        "stock_red": {
+          "failures": 1,
+          "tests": 7
+        }
+      }
+    },
+    "stock": {
+      "details": {
+        "during_reload": {
+          "in_flight": [
+            "Edition 2 item 0",
+            "Edition 2 item 1"
+          ],
+          "repeat": [
+            "Edition 2 item 0",
+            "Edition 2 item 1"
+          ],
+          "uncached": [
+            "Edition 2 item 0",
+            "Edition 2 item 1"
+          ]
+        },
+        "sidecars": {
+          "journal_hits": 0,
+          "wal_hits": 0,
+          "wal_in_flight": [
+            "Edition 1 item 0"
+          ],
+          "wal_repeat": [
+            "Edition 1 item 0"
+          ]
+        },
+        "stable": {
+          "catalog_calls": {
+            "all": 631,
+            "read": 601,
+            "video": 632
+          },
+          "ordered_digest": "1ea9fce186013db294b339af5e6d0b8c352eb7672e6930068bd664851bd5fa01",
+          "responses": 24
+        },
+        "warm_interruption": {
+          "before": [
+            "Edition 1 item 0",
+            "Edition 1 item 1"
+          ],
+          "overlapping_cache_hit": [
+            "Edition 1 item 0"
+          ],
+          "revision_reads": 3
+        }
+      },
+      "during_exclusion": {
+        "catalog": {
+          "in_flight": [
+            "Edition 1 item 0",
+            "Edition 1 item 1"
+          ],
+          "repeat": [
+            "Edition 1 item 0",
+            "Edition 1 item 1"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "combined": {
+          "in_flight": [
+            "Edition 1 item 0"
+          ],
+          "repeat": [
+            "Edition 1 item 0"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "old_combined": {
+          "in_flight": [
+            "Edition 1 item 0",
+            "Edition 1 item 1"
+          ],
+          "repeat": [
+            "Edition 1 item 0"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "proposed": {
+          "in_flight": [
+            "Edition 1 item 0"
+          ],
+          "repeat": [
+            "Edition 1 item 0"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "q03": {
+          "in_flight": [
+            "Edition 1 item 0",
+            "Caption 1"
+          ],
+          "repeat": [
+            "Edition 1 item 0"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        },
+        "stock": {
+          "in_flight": [
+            "Edition 1 item 0",
+            "Caption 1"
+          ],
+          "repeat": [
+            "Edition 1 item 0",
+            "Caption 1"
+          ],
+          "uncached": [
+            "Edition 1 item 0"
+          ]
+        }
+      },
+      "tests": {
+        "catalog": {
+          "failures": 0,
+          "tests": 7
+        },
+        "combined": {
+          "failures": 0,
+          "tests": 8
+        },
+        "old_combined": {
+          "failures": 0,
+          "tests": 7
+        },
+        "proposed": {
+          "failures": 0,
+          "tests": 7
+        },
+        "q03": {
+          "failures": 0,
+          "tests": 6
+        },
+        "q03_red": {
+          "failures": 1,
+          "tests": 7
+        },
+        "stock": {
+          "failures": 0,
+          "tests": 6
+        },
+        "stock_red": {
+          "failures": 1,
+          "tests": 7
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Agree on whether to indicate a changing library after two conflicts. Check real storage updates and browser refresh.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Retry a Find response when the library changes during search",
+  "updates": [
+    "Q03",
+    "Q15",
+    "Q16"
+  ]
+}

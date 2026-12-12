@@ -1,0 +1,212 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A59",
+    "G231",
+    "G234",
+    "G239",
+    "G240",
+    "G242",
+    "G243"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/account.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/account.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/assemble.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/components.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/results.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/support.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    }
+  ],
+  "finding": "The published map and address archives occupy 3,967,414,477 download bytes and 7,336,735,283 uncompressed bytes. The three research ZIPs, including the complete shared base, measured 1,623,348,199 and 1,739,761,944 bytes respectively. The 18 entries include the experimental maps, source metadata, markers and the A59 address layout.",
+  "id": "G244",
+  "limits": "This counts package data only. Uncompressed size omits filesystem allocation, temporary copies and reader code. The formats require experimental readers, dependency handling and compatibility checks. Stock installation compatibility remains untested.",
+  "metrics": {
+    "components": {
+      "published": {
+        "address": [
+          498058820,
+          1557028864
+        ],
+        "buildings": [
+          481420467,
+          597504000
+        ],
+        "national": [
+          1019455272,
+          2728190012
+        ],
+        "places": [
+          9097940,
+          31490048
+        ],
+        "support": [
+          7464939,
+          23003639
+        ],
+        "terrain": [
+          1683738624,
+          1683738624
+        ],
+        "total": [
+          3967414477,
+          7336735283
+        ],
+        "water": [
+          268178415,
+          715780096
+        ]
+      },
+      "research": {
+        "address": [
+          81160329,
+          89653248
+        ],
+        "buildings": [
+          263224869,
+          268072595
+        ],
+        "national": [
+          408386406,
+          411906162
+        ],
+        "places": [
+          6266133,
+          15454208
+        ],
+        "support": [
+          7467558,
+          23008710
+        ],
+        "terrain": [
+          695785472,
+          695785472
+        ],
+        "total": [
+          1623348199,
+          1739761944
+        ],
+        "water": [
+          161057432,
+          235881549
+        ]
+      },
+      "saved": {
+        "address": [
+          416898491,
+          1467375616
+        ],
+        "buildings": [
+          218195598,
+          329431405
+        ],
+        "national": [
+          611068866,
+          2316283850
+        ],
+        "places": [
+          2831807,
+          16035840
+        ],
+        "support": [
+          -2619,
+          -5071
+        ],
+        "terrain": [
+          987953152,
+          987953152
+        ],
+        "total": [
+          2344066278,
+          5596973339
+        ],
+        "water": [
+          107120983,
+          479898547
+        ]
+      }
+    },
+    "totals": {
+      "archives": 3,
+      "installed": 1739761944,
+      "members": 18,
+      "original_installed": 7336735283,
+      "original_zip": 3967414477,
+      "zip": 1623348199
+    }
+  },
+  "needs": "",
+  "next_test": "Test a clean offline installation and recovery across interrupted replacements, with a second installed state and a live old reader.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Package the complete Texas selection with a shared base and address index",
+  "updates": [
+    "G220",
+    "G227"
+  ]
+}

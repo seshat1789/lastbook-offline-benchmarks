@@ -1,0 +1,236 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T44"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/baseline.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/build.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/build.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/component.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/component.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/reference.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/topology.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/topology.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/selection/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/build.json"
+    }
+  ],
+  "finding": "The complete Texas selection grew from 1,623,348,199 to 1,675,950,059 ZIP bytes and from 1,739,761,944 to 1,792,363,802 extracted member bytes. Of the 52,601,860 additional download bytes, four came from the updated marker. All three states together reached 1,754,277,606 and 1,876,555,321 bytes respectively. Six archives and a 529,868,752-byte Texas prefix stayed identical.",
+  "id": "G250",
+  "limits": "This limits dependencies only on the Texas regional file. The shared base and the two other states keep their previous prediction chains. Extracted sizes are sums of uncompressed members. No stock installation or rendering cost is implied.",
+  "metrics": {
+    "controls": [
+      "four parents",
+      "stale terrain layout",
+      "wrong base map",
+      "other state addresses",
+      "stale terrain source",
+      "stale base terrain",
+      "old package layout",
+      "release flag"
+    ],
+    "reused": {
+      "central_bytes": 568,
+      "central_equal": true,
+      "entries": 8,
+      "prefix_bytes": 529868752,
+      "prefix_equal": true
+    },
+    "selections": {
+      "DE": {
+        "after": {
+          "archives": 3,
+          "download": 419318077,
+          "entries": 18,
+          "installed": 432988734
+        },
+        "before": {
+          "archives": 3,
+          "download": 419318077,
+          "entries": 18,
+          "installed": 432988734
+        },
+        "delta": {
+          "download": 0,
+          "installed": 0
+        }
+      },
+      "DE+TX": {
+        "after": {
+          "archives": 5,
+          "download": 1724011428,
+          "entries": 29,
+          "installed": 1844106604
+        },
+        "before": {
+          "archives": 5,
+          "download": 1671409568,
+          "entries": 29,
+          "installed": 1791504746
+        },
+        "delta": {
+          "download": 52601860,
+          "installed": 52601858
+        }
+      },
+      "RI": {
+        "after": {
+          "archives": 3,
+          "download": 401522886,
+          "entries": 18,
+          "installed": 413694649
+        },
+        "before": {
+          "archives": 3,
+          "download": 401522886,
+          "entries": 18,
+          "installed": 413694649
+        },
+        "delta": {
+          "download": 0,
+          "installed": 0
+        }
+      },
+      "RI+DE": {
+        "after": {
+          "archives": 5,
+          "download": 449584255,
+          "entries": 29,
+          "installed": 465437451
+        },
+        "before": {
+          "archives": 5,
+          "download": 449584255,
+          "entries": 29,
+          "installed": 465437451
+        },
+        "delta": {
+          "download": 0,
+          "installed": 0
+        }
+      },
+      "RI+DE+TX": {
+        "after": {
+          "archives": 7,
+          "download": 1754277606,
+          "entries": 40,
+          "installed": 1876555321
+        },
+        "before": {
+          "archives": 7,
+          "download": 1701675746,
+          "entries": 40,
+          "installed": 1823953463
+        },
+        "delta": {
+          "download": 52601860,
+          "installed": 52601858
+        }
+      },
+      "RI+TX": {
+        "after": {
+          "archives": 5,
+          "download": 1706216237,
+          "entries": 29,
+          "installed": 1824812519
+        },
+        "before": {
+          "archives": 5,
+          "download": 1653614377,
+          "entries": 29,
+          "installed": 1772210661
+        },
+        "delta": {
+          "download": 52601860,
+          "installed": 52601858
+        }
+      },
+      "TX": {
+        "after": {
+          "archives": 3,
+          "download": 1675950059,
+          "entries": 18,
+          "installed": 1792363802
+        },
+        "before": {
+          "archives": 3,
+          "download": 1623348199,
+          "entries": 18,
+          "installed": 1739761944
+        },
+        "delta": {
+          "download": 52601860,
+          "installed": 52601858
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure whether the extra transfer is justified by response times under scattered use. Include the unchanged base on overview navigation.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Measure the package cost of limiting Texas detail to one parent",
+  "updates": [
+    "G244",
+    "G245",
+    "G246"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G237"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/audit/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/audit/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/audit/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/budget.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/budget.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/calibrate.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/calibration.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/draws.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/encode.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/estimate.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/heldout.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/result.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/sample.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    }
+  ],
+  "finding": "Complete PNG-to-T21 counts in Rhode Island, Delaware and Texas plus 197 sampled windows in the other 49 regions give an estimated 14,926,488,911 fewer terrain payload bytes. Of the 197 windows, 171 contained records and supplied one size-weighted encoding trial each. The estimated sampling standard error was 150,071,289 bytes.",
+  "id": "G235",
+  "limits": "This concerns encoded record payloads in separate regional databases. It excludes SQLite structure, packaging, maps installed per user and any cross-state sharing. Sampling uncertainty excludes model misspecification. T22P was not projected. The same bytes recur in G237–239 and package studies.",
+  "metrics": {
+    "alaska": {
+      "draws": 38,
+      "estimate": 4400277612,
+      "se": 65487013
+    },
+    "approx95": [
+      14625465961,
+      15227511861
+    ],
+    "bootstrap95": [
+      14622643414,
+      15207108894
+    ],
+    "catalog": 34648145920,
+    "cells": 1589,
+    "census": {
+      "coded": 1064406014,
+      "member": 1936830464,
+      "payload": 1881880105,
+      "saved": 817474091
+    },
+    "coded": 18836521926,
+    "design": "mean over fixed independent within-state windows sampled with replacement; tile probability proportional to PNG bytes; 0.45 fixed control",
+    "largest_term": 145130736,
+    "max_variance_share": 0.20699082810566516,
+    "max_weight": 0.016164194624859025,
+    "nonempty": 171,
+    "payload": 33763010837,
+    "sampled_members": 32711315456,
+    "saved_fraction_of_databases": 0.4308019524476799,
+    "saving": 14926488911,
+    "sensitivity_coded_overhead": {
+      "0%": 15811623994,
+      "1%": 15623258775,
+      "2%": 15434893556,
+      "4%": 15058163117,
+      "8%": 14304702240
+    },
+    "standard_error": 150071289,
+    "unadjusted_saving": 14643636936,
+    "unadjusted_standard_error": 560312502,
+    "weight_effective": 138.4507875795314,
+    "welch_df": 52.863884396000685,
+    "windows": 197
+  },
+  "needs": "",
+  "next_test": "Preselect holdout regions and compare full independent encodes to the recorded estimates. Increase sampling in regions contributing most variance.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Estimate independent tile savings across the 52 US map archives",
+  "updates": [
+    "G216",
+    "T21"
+  ]
+}

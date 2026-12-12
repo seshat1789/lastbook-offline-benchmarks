@@ -1,0 +1,271 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G68"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/trim.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/query.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/ug11.mjs"
+    }
+  ],
+  "finding": "All 146 state queries returned the same 156,107 rows. Combined empty-cache page reads fell 11.66%, but retained geometry buffers grew. Copying vectors to their used length cut the new peak from 5.86 to 3.27 MB in Rhode Island and 4.76 to 2.49 MB in Delaware.",
+  "id": "G69",
+  "limits": "The 108-tile read trace excludes opening bytes. Trimming copied 20,849,008 bytes per codec across the probes. Transient allocations, extra CPU and actual device latency remain unknown.",
+  "metrics": {
+    "cost": {
+      "de": {
+        "ordinary": {
+          "rg04": {
+            "disabled": {
+              "blocks": 574,
+              "leaves": 624,
+              "payload": 2401117,
+              "requests": 632
+            },
+            "empty": {
+              "blocks": 211,
+              "leaves": 214,
+              "payload": 787255,
+              "requests": 231
+            },
+            "immediate_repeat": {
+              "blocks": 0,
+              "leaves": 0,
+              "payload": 0,
+              "requests": 0
+            },
+            "open_bytes": 3990304,
+            "peak_geometry_buffers": 3733012,
+            "peak_memo_estimate": 2534480
+          },
+          "ug11": {
+            "disabled": {
+              "blocks": 574,
+              "leaves": 624,
+              "payload": 1951533,
+              "requests": 611
+            },
+            "empty": {
+              "blocks": 211,
+              "leaves": 214,
+              "payload": 651341,
+              "requests": 228
+            },
+            "immediate_repeat": {
+              "blocks": 0,
+              "leaves": 0,
+              "payload": 0,
+              "requests": 0
+            },
+            "open_bytes": 1984878,
+            "peak_geometry_buffers": 4757856,
+            "peak_memo_estimate": 2534480
+          }
+        },
+        "trimmed": {
+          "rg04": {
+            "copies": {
+              "bytes": 8889976,
+              "discarded": 4376252,
+              "pages": 908
+            },
+            "disabled": {
+              "blocks": 574,
+              "leaves": 624,
+              "payload": 2401117,
+              "requests": 632
+            },
+            "empty": {
+              "blocks": 211,
+              "leaves": 214,
+              "payload": 787255,
+              "requests": 231
+            },
+            "immediate_repeat": {
+              "blocks": 0,
+              "leaves": 0,
+              "payload": 0,
+              "requests": 0
+            },
+            "open_bytes": 3990304,
+            "peak_geometry_buffers": 2490128,
+            "peak_memo_estimate": 2534480
+          },
+          "ug11": {
+            "copies": {
+              "bytes": 8889976,
+              "discarded": 7830848,
+              "pages": 908
+            },
+            "disabled": {
+              "blocks": 574,
+              "leaves": 624,
+              "payload": 1951533,
+              "requests": 611
+            },
+            "empty": {
+              "blocks": 211,
+              "leaves": 214,
+              "payload": 651341,
+              "requests": 228
+            },
+            "immediate_repeat": {
+              "blocks": 0,
+              "leaves": 0,
+              "payload": 0,
+              "requests": 0
+            },
+            "open_bytes": 1984878,
+            "peak_geometry_buffers": 2490128,
+            "peak_memo_estimate": 2534480
+          }
+        }
+      },
+      "ri": {
+        "ordinary": {
+          "rg04": {
+            "disabled": {
+              "blocks": 516,
+              "leaves": 604,
+              "payload": 2158346,
+              "requests": 649
+            },
+            "empty": {
+              "blocks": 224,
+              "leaves": 234,
+              "payload": 722016,
+              "requests": 246
+            },
+            "immediate_repeat": {
+              "blocks": 0,
+              "leaves": 0,
+              "payload": 0,
+              "requests": 0
+            },
+            "open_bytes": 3855619,
+            "peak_geometry_buffers": 4854960,
+            "peak_memo_estimate": 2754640
+          },
+          "ug11": {
+            "disabled": {
+              "blocks": 516,
+              "leaves": 604,
+              "payload": 2122479,
+              "requests": 640
+            },
+            "empty": {
+              "blocks": 224,
+              "leaves": 234,
+              "payload": 682009,
+              "requests": 244
+            },
+            "immediate_repeat": {
+              "blocks": 0,
+              "leaves": 0,
+              "payload": 0,
+              "requests": 0
+            },
+            "open_bytes": 1928295,
+            "peak_geometry_buffers": 5864336,
+            "peak_memo_estimate": 2754640
+          }
+        },
+        "trimmed": {
+          "rg04": {
+            "copies": {
+              "bytes": 11959032,
+              "discarded": 5250924,
+              "pages": 1222
+            },
+            "disabled": {
+              "blocks": 516,
+              "leaves": 604,
+              "payload": 2158346,
+              "requests": 649
+            },
+            "empty": {
+              "blocks": 224,
+              "leaves": 234,
+              "payload": 722016,
+              "requests": 246
+            },
+            "immediate_repeat": {
+              "blocks": 0,
+              "leaves": 0,
+              "payload": 0,
+              "requests": 0
+            },
+            "open_bytes": 3855619,
+            "peak_geometry_buffers": 3274184,
+            "peak_memo_estimate": 2754640
+          },
+          "ug11": {
+            "copies": {
+              "bytes": 11959032,
+              "discarded": 8949084,
+              "pages": 1222
+            },
+            "disabled": {
+              "blocks": 516,
+              "leaves": 604,
+              "payload": 2122479,
+              "requests": 640
+            },
+            "empty": {
+              "blocks": 224,
+              "leaves": 234,
+              "payload": 682009,
+              "requests": 244
+            },
+            "immediate_repeat": {
+              "blocks": 0,
+              "leaves": 0,
+              "payload": 0,
+              "requests": 0
+            },
+            "open_bytes": 1928295,
+            "peak_geometry_buffers": 3274184,
+            "peak_memo_estimate": 2754640
+          }
+        }
+      }
+    },
+    "query": {
+      "ordered_hash": "04202a2dace4ceeeb2e00919ed02a4931ab201f376a3f3cd235a50cfdbf236d7",
+      "overlap": 72359,
+      "queries": 146,
+      "rows": 156107
+    }
+  },
+  "needs": "",
+  "next_test": "Measure trimmed and untrimmed readers with a memory limit and include startup and repeated views.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Check US queries and retained geometry buffers",
+  "updates": []
+}

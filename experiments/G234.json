@@ -1,0 +1,155 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G232"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/results.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/build.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/report.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/retained/tx/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/shared.json"
+    }
+  ],
+  "finding": "Opening the common base and Texas detail requested 224,540 bytes instead of 3,792,436. UV21 restored all 44,644 detail page bindings. Geometry results matched SQL on 216 viewport tiles and 56 additional boxes. With 24 fresh opens, requests fell from 94,196,431 to 9,035,506 bytes. With one retained open they fell from 5,219,488 to 1,831,775.",
+  "id": "G234",
+  "limits": "Post-opening bytes rose for nine retained views. The two physical layers together grew by 63,282 bytes installed and 175,163 under level 3 DEFLATE. Application read requests do not measure disk or frame latency. This comparison excludes the G233 page reuse change.",
+  "metrics": {
+    "comparison": {
+      "detail": {
+        "candidate": 165327087,
+        "change": 33383,
+        "deflate3change": 97730,
+        "opening": 115925,
+        "prior": 165293704,
+        "priorOpen": 2139238,
+        "rows": 5714423
+      },
+      "edge": {
+        "afterOpen": 2320,
+        "candidate": 9801084,
+        "candidatePayload": 9576544,
+        "exact": {
+          "boxes": 56,
+          "detailRows": 136874,
+          "low": 16,
+          "rows": 197482,
+          "sha256": "146a051237740f2b7a94dee47f7f4bba3b705b266d281a26ff3a4e2ca55e3b6d",
+          "words": 3418874
+        },
+        "largerPayload": 1,
+        "prior": 13056983,
+        "priorAfterOpen": 4760,
+        "priorPayload": 9264547
+      },
+      "fresh": {
+        "afterOpen": 698,
+        "candidate": 9035506,
+        "candidatePayload": 3646546,
+        "exact": {
+          "boxes": 216,
+          "detailRows": 116164,
+          "low": 0,
+          "rows": 120942,
+          "sha256": "d6d92ad73f78dc0820b6119ac05897d14620ba0dca011a7a783a8eed9a704e22",
+          "words": 1840442
+        },
+        "largerPayload": 24,
+        "prior": 94196431,
+        "priorAfterOpen": 1426,
+        "priorPayload": 3177967
+      },
+      "pair": {
+        "candidate": 404181046,
+        "change": 63282,
+        "deflate3change": 175163,
+        "opening": 224540,
+        "prior": 404117764,
+        "priorOpen": 3792436,
+        "rows": 9852024
+      },
+      "route": {
+        "afterOpen": 290,
+        "candidate": 1831775,
+        "candidatePayload": 1607235,
+        "exact": {
+          "boxes": 216,
+          "detailRows": 116164,
+          "low": 0,
+          "rows": 120942,
+          "sha256": "d6d92ad73f78dc0820b6119ac05897d14620ba0dca011a7a783a8eed9a704e22",
+          "words": 1840442
+        },
+        "largerPayload": 9,
+        "prior": 5219488,
+        "priorAfterOpen": 654,
+        "priorPayload": 1427052
+      }
+    },
+    "detail": {
+      "bodyBytes": 163154466,
+      "bodySHA": "9fc9336319597ba8131bd1d4b5dea6cae6fe46769f5cffbde10dabf8623c65c1",
+      "candidate": {
+        "deflate3": 165377066,
+        "sha256": "083a43f041fb3ed3f418022e5f0f770e875168b40f5598f0744734d41586c1fd",
+        "size": 165327087
+      },
+      "control": {
+        "deflate3": 165279336,
+        "sha256": "071690a42659671ba1f43d6ee40049b530c014cf20c3c679c49e54268b5b7916",
+        "size": 165293704
+      },
+      "directoryBlocks": 88,
+      "directoryBytes": 145708,
+      "opening": 115925,
+      "pages": 44644,
+      "prefixSHA": "d0f5befb9a24860ad5d02219a43fb838edca2ab26a83c6a9f33f0f29f044b5fb",
+      "priorOpen": 2139238,
+      "rows": 5714423,
+      "tableSHA": "3ac29c7feaec9e294e750582da471a5e867f6bc9c359e00c6268abd8ef1fc27a",
+      "treeBlocks": 698,
+      "treeBytes": 1910988,
+      "treeSHA": "0d47ee48aacc48eddeeaa99b4c84f2b6e6aea058922712bc192998b1bd1262ad"
+    },
+    "pages": 44644
+  },
+  "needs": "",
+  "next_test": "Test both opening and navigation across a cold device cache and a long session. Separate first-use CPU and memory overhead from bytes read.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Apply the seekable geometry directory to Texas",
+  "updates": [
+    "G226",
+    "G228"
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/core.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/main-checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/main.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/staging-checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street.patch"
+    }
+  ],
+  "finding": "Across Rhode Island, Delaware and New York, 72,521 indexed rows had the targeted two-word keys. On each snapshot the original search missed all 588 targeted queries. The change found 578 sampled points and ten matching labels at other points. Raising the result limit to 256 recovered all ten. The 144 fresh probes all found their target. All 36 desktop calls showed a label, 35 at the sampled point.",
+  "id": "A56",
+  "limits": "The row count measures a naming pattern. The search sample was deliberately targeted and is not an estimate of general failure rates. A printed label can refer to several coordinates. Both sources used the same three regional indexes.",
+  "metrics": {
+    "610": {
+      "patch": "91289cb4533a1c8c3d91ac15eda7e107f6f44b463950ff70ce5599fe5b95b932",
+      "python": "3.12.14",
+      "source": "e245f2a",
+      "sqlite": "3.53.1",
+      "states": {
+        "DE": {
+          "bytes": 71106560,
+          "census": {
+            "ambiguous_labels": 0,
+            "eligible": 3057,
+            "full_postal_keys": 2383,
+            "rows": 3066,
+            "two_word_keys": 38,
+            "unreadable_number": 9
+          },
+          "changed": 196,
+          "held_controls_identical": 16,
+          "leading_keys": [
+            [
+              "w st",
+              589
+            ],
+            [
+              "ct dr",
+              331
+            ],
+            [
+              "s st",
+              245
+            ],
+            [
+              "n st",
+              242
+            ],
+            [
+              "w dr",
+              237
+            ],
+            [
+              "e st",
+              167
+            ]
+          ],
+          "lost_target": 0,
+          "tests": {
+            "amended": {
+              "by_group": {
+                "abbrev": {
+                  "queries": 18,
+                  "target_first": 15,
+                  "target_present": 18
+                },
+                "first": {
+                  "queries": 32,
+                  "target_first": 23,
+                  "target_present": 32
+                },
+                "fresh": {
+                  "queries": 48,
+                  "target_first": 48,
+                  "target_present": 48
+                },
+                "holdout": {
+                  "only_other_points": 4,
+                  "queries": 80,
+                  "same_label_other_point": 4,
+                  "target_at_256": 4,
+                  "target_first": 63,
+                  "target_present": 76
+                },
+                "locality": {
+                  "queries": 18,
+                  "target_first": 15,
+                  "target_present": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 0,
+                "target_present": 12
+              },
+              "other_nonempty": 16,
+              "other_queries": 16,
+              "unexpected": 0
+            },
+            "original": {
+              "by_group": {
+                "abbrev": {
+                  "empty": 18,
+                  "queries": 18
+                },
+                "first": {
+                  "empty": 32,
+                  "queries": 32
+                },
+                "fresh": {
+                  "empty": 48,
+                  "queries": 48
+                },
+                "holdout": {
+                  "empty": 80,
+                  "queries": 80
+                },
+                "locality": {
+                  "empty": 18,
+                  "queries": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 12,
+                "target_present": 0
+              },
+              "other_nonempty": 16,
+              "other_queries": 16,
+              "unexpected": 0
+            }
+          }
+        },
+        "NY": {
+          "bytes": 783671296,
+          "census": {
+            "ambiguous_labels": 0,
+            "eligible": 65244,
+            "full_postal_keys": 47752,
+            "literal_ending": 2513,
+            "missing_city": 3739,
+            "missing_zip": 1,
+            "rows": 65989,
+            "two_word_keys": 115,
+            "unreadable_number": 520
+          },
+          "changed": 196,
+          "held_controls_identical": 16,
+          "leading_keys": [
+            [
+              "e ave",
+              7201
+            ],
+            [
+              "n st",
+              7027
+            ],
+            [
+              "s st",
+              5992
+            ],
+            [
+              "w ave",
+              4747
+            ],
+            [
+              "w st",
+              4396
+            ],
+            [
+              "s ave",
+              3690
+            ]
+          ],
+          "lost_target": 0,
+          "tests": {
+            "amended": {
+              "by_group": {
+                "abbrev": {
+                  "queries": 18,
+                  "target_first": 18,
+                  "target_present": 18
+                },
+                "first": {
+                  "literal_ending": 2,
+                  "only_other_points": 1,
+                  "queries": 32,
+                  "same_label_other_point": 1,
+                  "target_at_256": 1,
+                  "target_first": 30,
+                  "target_present": 31
+                },
+                "fresh": {
+                  "literal_ending": 5,
+                  "queries": 48,
+                  "target_first": 48,
+                  "target_present": 48
+                },
+                "holdout": {
+                  "literal_ending": 3,
+                  "only_other_points": 5,
+                  "queries": 80,
+                  "same_label_other_point": 5,
+                  "target_at_256": 5,
+                  "target_first": 69,
+                  "target_present": 75
+                },
+                "locality": {
+                  "queries": 18,
+                  "target_first": 18,
+                  "target_present": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 0,
+                "target_present": 11
+              },
+              "other_nonempty": 16,
+              "other_queries": 16,
+              "unexpected": 0
+            },
+            "original": {
+              "by_group": {
+                "abbrev": {
+                  "empty": 18,
+                  "queries": 18
+                },
+                "first": {
+                  "empty": 32,
+                  "literal_ending": 2,
+                  "queries": 32
+                },
+                "fresh": {
+                  "empty": 48,
+                  "literal_ending": 5,
+                  "queries": 48
+                },
+                "holdout": {
+                  "empty": 80,
+                  "literal_ending": 3,
+                  "queries": 80
+                },
+                "locality": {
+                  "empty": 18,
+                  "queries": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 12,
+                "target_present": 0
+              },
+              "other_nonempty": 16,
+              "other_queries": 16,
+              "unexpected": 0
+            }
+          }
+        },
+        "RI": {
+          "bytes": 44769280,
+          "census": {
+            "ambiguous_labels": 0,
+            "eligible": 3423,
+            "full_postal_keys": 3441,
+            "literal_ending": 56,
+            "missing_city": 2800,
+            "rows": 3466,
+            "two_word_keys": 41,
+            "unreadable_number": 43
+          },
+          "changed": 196,
+          "held_controls_identical": 13,
+          "leading_keys": [
+            [
+              "e ave",
+              495
+            ],
+            [
+              "n rd",
+              364
+            ],
+            [
+              "s rd",
+              316
+            ],
+            [
+              "ter ave",
+              316
+            ],
+            [
+              "w st",
+              262
+            ],
+            [
+              "e st",
+              237
+            ]
+          ],
+          "lost_target": 0,
+          "tests": {
+            "amended": {
+              "by_group": {
+                "abbrev": {
+                  "queries": 18,
+                  "target_first": 18,
+                  "target_present": 18
+                },
+                "first": {
+                  "queries": 32,
+                  "target_first": 32,
+                  "target_present": 32
+                },
+                "fresh": {
+                  "literal_ending": 1,
+                  "queries": 48,
+                  "target_first": 48,
+                  "target_present": 48
+                },
+                "holdout": {
+                  "queries": 80,
+                  "target_first": 79,
+                  "target_present": 80
+                },
+                "locality": {
+                  "queries": 18,
+                  "target_first": 18,
+                  "target_present": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 0,
+                "target_present": 12
+              },
+              "other_nonempty": 13,
+              "other_queries": 13,
+              "unexpected": 0
+            },
+            "original": {
+              "by_group": {
+                "abbrev": {
+                  "empty": 18,
+                  "queries": 18
+                },
+                "first": {
+                  "empty": 32,
+                  "queries": 32
+                },
+                "fresh": {
+                  "empty": 48,
+                  "literal_ending": 1,
+                  "queries": 48
+                },
+                "holdout": {
+                  "empty": 80,
+                  "queries": 80
+                },
+                "locality": {
+                  "empty": 18,
+                  "queries": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 12,
+                "target_present": 0
+              },
+              "other_nonempty": 13,
+              "other_queries": 13,
+              "unexpected": 0
+            }
+          }
+        }
+      }
+    },
+    "main": {
+      "patch": "d32666836dd832f1c81381816fda8ce9354dc45a3c64f45dac301661dc76e161",
+      "python": "3.12.14",
+      "source": "fd72652",
+      "sqlite": "3.53.1",
+      "states": {
+        "DE": {
+          "bytes": 71106560,
+          "census": {
+            "ambiguous_labels": 0,
+            "eligible": 3057,
+            "full_postal_keys": 2383,
+            "rows": 3066,
+            "two_word_keys": 38,
+            "unreadable_number": 9
+          },
+          "changed": 196,
+          "held_controls_identical": 16,
+          "leading_keys": [
+            [
+              "w st",
+              589
+            ],
+            [
+              "ct dr",
+              331
+            ],
+            [
+              "s st",
+              245
+            ],
+            [
+              "n st",
+              242
+            ],
+            [
+              "w dr",
+              237
+            ],
+            [
+              "e st",
+              167
+            ]
+          ],
+          "lost_target": 0,
+          "tests": {
+            "amended": {
+              "by_group": {
+                "abbrev": {
+                  "queries": 18,
+                  "target_first": 16,
+                  "target_present": 18
+                },
+                "first": {
+                  "only_other_points": 1,
+                  "queries": 32,
+                  "same_label_other_point": 1,
+                  "target_at_256": 1,
+                  "target_first": 23,
+                  "target_present": 31
+                },
+                "fresh": {
+                  "queries": 48,
+                  "target_first": 48,
+                  "target_present": 48
+                },
+                "holdout": {
+                  "only_other_points": 3,
+                  "queries": 80,
+                  "same_label_other_point": 3,
+                  "target_at_256": 3,
+                  "target_first": 66,
+                  "target_present": 77
+                },
+                "locality": {
+                  "queries": 18,
+                  "target_first": 16,
+                  "target_present": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 0,
+                "target_present": 12
+              },
+              "other_nonempty": 16,
+              "other_queries": 16,
+              "unexpected": 0
+            },
+            "original": {
+              "by_group": {
+                "abbrev": {
+                  "empty": 18,
+                  "queries": 18
+                },
+                "first": {
+                  "empty": 32,
+                  "queries": 32
+                },
+                "fresh": {
+                  "empty": 48,
+                  "queries": 48
+                },
+                "holdout": {
+                  "empty": 80,
+                  "queries": 80
+                },
+                "locality": {
+                  "empty": 18,
+                  "queries": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 12,
+                "target_present": 0
+              },
+              "other_nonempty": 16,
+              "other_queries": 16,
+              "unexpected": 0
+            }
+          }
+        },
+        "NY": {
+          "bytes": 783671296,
+          "census": {
+            "ambiguous_labels": 0,
+            "eligible": 65244,
+            "full_postal_keys": 47752,
+            "literal_ending": 2513,
+            "missing_city": 3739,
+            "missing_zip": 1,
+            "rows": 65989,
+            "two_word_keys": 115,
+            "unreadable_number": 520
+          },
+          "changed": 196,
+          "held_controls_identical": 16,
+          "leading_keys": [
+            [
+              "e ave",
+              7201
+            ],
+            [
+              "n st",
+              7027
+            ],
+            [
+              "s st",
+              5992
+            ],
+            [
+              "w ave",
+              4747
+            ],
+            [
+              "w st",
+              4396
+            ],
+            [
+              "s ave",
+              3690
+            ]
+          ],
+          "lost_target": 0,
+          "tests": {
+            "amended": {
+              "by_group": {
+                "abbrev": {
+                  "queries": 18,
+                  "target_first": 18,
+                  "target_present": 18
+                },
+                "first": {
+                  "literal_ending": 2,
+                  "only_other_points": 1,
+                  "queries": 32,
+                  "same_label_other_point": 1,
+                  "target_at_256": 1,
+                  "target_first": 31,
+                  "target_present": 31
+                },
+                "fresh": {
+                  "literal_ending": 5,
+                  "queries": 48,
+                  "target_first": 48,
+                  "target_present": 48
+                },
+                "holdout": {
+                  "literal_ending": 3,
+                  "only_other_points": 5,
+                  "queries": 80,
+                  "same_label_other_point": 5,
+                  "target_at_256": 5,
+                  "target_first": 68,
+                  "target_present": 75
+                },
+                "locality": {
+                  "queries": 18,
+                  "target_first": 18,
+                  "target_present": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 0,
+                "target_present": 11
+              },
+              "other_nonempty": 16,
+              "other_queries": 16,
+              "unexpected": 0
+            },
+            "original": {
+              "by_group": {
+                "abbrev": {
+                  "empty": 18,
+                  "queries": 18
+                },
+                "first": {
+                  "empty": 32,
+                  "literal_ending": 2,
+                  "queries": 32
+                },
+                "fresh": {
+                  "empty": 48,
+                  "literal_ending": 5,
+                  "queries": 48
+                },
+                "holdout": {
+                  "empty": 80,
+                  "literal_ending": 3,
+                  "queries": 80
+                },
+                "locality": {
+                  "empty": 18,
+                  "queries": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 12,
+                "target_present": 0
+              },
+              "other_nonempty": 16,
+              "other_queries": 16,
+              "unexpected": 0
+            }
+          }
+        },
+        "RI": {
+          "bytes": 44769280,
+          "census": {
+            "ambiguous_labels": 0,
+            "eligible": 3423,
+            "full_postal_keys": 3441,
+            "literal_ending": 56,
+            "missing_city": 2800,
+            "rows": 3466,
+            "two_word_keys": 41,
+            "unreadable_number": 43
+          },
+          "changed": 196,
+          "held_controls_identical": 13,
+          "leading_keys": [
+            [
+              "e ave",
+              495
+            ],
+            [
+              "n rd",
+              364
+            ],
+            [
+              "s rd",
+              316
+            ],
+            [
+              "ter ave",
+              316
+            ],
+            [
+              "w st",
+              262
+            ],
+            [
+              "e st",
+              237
+            ]
+          ],
+          "lost_target": 0,
+          "tests": {
+            "amended": {
+              "by_group": {
+                "abbrev": {
+                  "queries": 18,
+                  "target_first": 18,
+                  "target_present": 18
+                },
+                "first": {
+                  "queries": 32,
+                  "target_first": 32,
+                  "target_present": 32
+                },
+                "fresh": {
+                  "literal_ending": 1,
+                  "queries": 48,
+                  "target_first": 48,
+                  "target_present": 48
+                },
+                "holdout": {
+                  "queries": 80,
+                  "target_first": 79,
+                  "target_present": 80
+                },
+                "locality": {
+                  "queries": 18,
+                  "target_first": 18,
+                  "target_present": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 0,
+                "target_present": 12
+              },
+              "other_nonempty": 13,
+              "other_queries": 13,
+              "unexpected": 0
+            },
+            "original": {
+              "by_group": {
+                "abbrev": {
+                  "empty": 18,
+                  "queries": 18
+                },
+                "first": {
+                  "empty": 32,
+                  "queries": 32
+                },
+                "fresh": {
+                  "empty": 48,
+                  "literal_ending": 1,
+                  "queries": 48
+                },
+                "holdout": {
+                  "empty": 80,
+                  "queries": 80
+                },
+                "locality": {
+                  "empty": 18,
+                  "queries": 18
+                }
+              },
+              "contradictions": 24,
+              "desktop": {
+                "calls": 12,
+                "empty": 12,
+                "target_present": 0
+              },
+              "other_nonempty": 13,
+              "other_queries": 13,
+              "unexpected": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Review the branch-specific patch alongside the ambiguity checks in A57 and sample addresses outside these states.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Find US streets whose entire name consists of direction or street-type words",
+  "updates": []
+}

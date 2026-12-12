@@ -1,0 +1,124 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "S51"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons-610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/backup-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/backup-610.patch"
+    }
+  ],
+  "finding": "After explicit Delete confirmation, the user could still choose the backup being removed. Finish returned success for a vanished folder on both originals and with the narrow active-backup and deferred changes. The broader backup ownership candidate blocked the selection.",
+  "id": "S52",
+  "limits": "A barrier paused the deletion worker before removal. This is separate from changing libraries without requesting deletion. The wider backup alternative has its own file-identity and remount limits.",
+  "metrics": {
+    "610": {
+      "active": {
+        "choice": "done",
+        "explicit_removal": true,
+        "finish_ok": true,
+        "selected_gone_at_finish": true
+      },
+      "candidate": {
+        "choice": "done",
+        "explicit_removal": true,
+        "finish_ok": true,
+        "selected_gone_at_finish": true
+      },
+      "control": {
+        "choice": "done",
+        "explicit_removal": true,
+        "finish_ok": true,
+        "selected_gone_at_finish": true
+      },
+      "whole": {
+        "choice": "busy",
+        "explicit_removal": true,
+        "finish_ok": false,
+        "selected_gone_at_finish": false
+      }
+    },
+    "main": {
+      "active": {
+        "choice": "done",
+        "explicit_removal": true,
+        "finish_ok": true,
+        "selected_gone_at_finish": true
+      },
+      "candidate": {
+        "choice": "done",
+        "explicit_removal": true,
+        "finish_ok": true,
+        "selected_gone_at_finish": true
+      },
+      "control": {
+        "choice": "done",
+        "explicit_removal": true,
+        "finish_ok": true,
+        "selected_gone_at_finish": true
+      },
+      "whole": {
+        "choice": "busy",
+        "explicit_removal": true,
+        "finish_ok": false,
+        "selected_gone_at_finish": false
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Coordinate a pending removal with the picker and exercise a second process before considering the wider alternative.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check a selection while a confirmed backup removal is already running",
+  "updates": [
+    "S37",
+    "S41",
+    "S42",
+    "S43"
+  ]
+}

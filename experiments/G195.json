@@ -1,0 +1,184 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G194"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/result.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/exercise.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/orders.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/store.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/plans.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/restarts.py"
+    }
+  ],
+  "finding": "All 280 scripted operation orders preserved required data. A hypothetical cleanup based only on installed states would free a required base in 205 orders. Unfinished work needed it in 168, open readers in 123, with overlap. Two processes coordinated one transfer, reassigned a cancelled request and resumed a 16,426-byte test object at byte 10,000. The former owner’s stale callback was rejected.",
+  "id": "G195",
+  "limits": "The schedules are exhaustive within a small four-step model. These counts describe the fixture. They cannot establish a failure rate or a bug in the existing client. The shared-base design remains experimental.",
+  "metrics": {
+    "handoff": {
+      "old_nonce_rejected": true,
+      "staged_owner_survived": true,
+      "transfer_reassigned": true
+    },
+    "orders": [
+      {
+        "commit": false,
+        "first_examples": {
+          "pending": [
+            "remove_ri",
+            "sweep_ri",
+            "close_ri",
+            "begin_de",
+            "fetch_de",
+            "sweep_ri"
+          ]
+        },
+        "legitimate_refetch": 15,
+        "pending_at_risk": 41,
+        "reader": false,
+        "reader_at_risk": 0,
+        "traces": 70,
+        "visible_only_unsafe": 41
+      },
+      {
+        "commit": true,
+        "first_examples": {
+          "pending": [
+            "remove_ri",
+            "sweep_ri",
+            "close_ri",
+            "begin_de",
+            "fetch_de",
+            "sweep_ri"
+          ]
+        },
+        "legitimate_refetch": 15,
+        "pending_at_risk": 41,
+        "reader": false,
+        "reader_at_risk": 0,
+        "traces": 70,
+        "visible_only_unsafe": 41
+      },
+      {
+        "commit": false,
+        "first_examples": {
+          "pending": [
+            "remove_ri",
+            "sweep_ri",
+            "close_ri",
+            "begin_de",
+            "sweep_ri"
+          ],
+          "reader": [
+            "remove_ri",
+            "sweep_ri"
+          ]
+        },
+        "legitimate_refetch": 1,
+        "pending_at_risk": 43,
+        "reader": true,
+        "reader_at_risk": 70,
+        "traces": 70,
+        "visible_only_unsafe": 70
+      },
+      {
+        "commit": true,
+        "first_examples": {
+          "pending": [
+            "remove_ri",
+            "sweep_ri",
+            "close_ri",
+            "begin_de",
+            "sweep_ri"
+          ],
+          "reader": [
+            "remove_ri",
+            "sweep_ri"
+          ]
+        },
+        "legitimate_refetch": 1,
+        "pending_at_risk": 43,
+        "reader": true,
+        "reader_at_risk": 53,
+        "traces": 70,
+        "visible_only_unsafe": 53
+      }
+    ],
+    "partials": {
+      "discard_then_retry": true,
+      "foreign_generation_reuse": false,
+      "resumed_at": 10000,
+      "test_payload_bytes": 16426,
+      "wrong_prefix_refused": true
+    },
+    "race": {
+      "final_copies": 1,
+      "owner_cancelled": true,
+      "processes": 2,
+      "retry_ok": true,
+      "roles": [
+        "fetch",
+        "wait"
+      ],
+      "stale_rejected": true,
+      "writer_lock": "SQLITE_BUSY"
+    },
+    "removal": {
+      "de": {
+        "first_freed": 92401544,
+        "last_after_close_freed": 502121692,
+        "last_with_reader_freed": 0
+      },
+      "paused_only": {
+        "logical": 534411548,
+        "packages": [
+          "v3/base",
+          "v3/de",
+          "v3/de-addresses"
+        ]
+      },
+      "ri": {
+        "first_freed": 60111688,
+        "last_after_close_freed": 534411548,
+        "last_with_reader_freed": 0
+      },
+      "stale_decisions_rejected": 4
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with external package files and simultaneous install, cancellation and reader exit on separate processes.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Protect a shared map while a reader or unfinished install still needs it",
+  "updates": [
+    "G37",
+    "G159",
+    "G175"
+  ]
+}

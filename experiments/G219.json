@@ -1,0 +1,111 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/b21.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/control.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/control.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/sqlite.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/sqlite_test.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/vector.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/vector.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    }
+  ],
+  "finding": "Rebuilding the two SQLite files with rowid tables and the same 4 KiB pages reduced installed bytes from 70,037,504 to 64,454,656. With the unchanged reader, the 425 shuffled requests took 2,598 file calls and 10,633,416 logical bytes instead of 11,448 and 46,883,016. A fresh copy retaining WITHOUT ROWID reproduced the original read counts.",
+  "id": "G219",
+  "limits": "This is an alternative to G218. The two compressed streams saved only 74,487 bytes. The counts reflect SQLite file requests on these two regions. The operating system cache and physical storage were unmeasured.",
+  "metrics": {
+    "controls": {
+      "de": {
+        "bytes_read": 30617700,
+        "file_reads": 7476,
+        "output": 14676700,
+        "queries": 211,
+        "sha256": "b7d36c9709c41c07157e97ff86c278cd8269d3a7a294a53751a8abf211d44132"
+      },
+      "ri": {
+        "bytes_read": 16265316,
+        "file_reads": 3972,
+        "output": 5434032,
+        "queries": 214,
+        "sha256": "ae0a50d033ed931642c52a6be61dcfce2a251f095324eafbec172f9c3d21e843"
+      }
+    },
+    "rowid": {
+      "bytes": 64454656,
+      "bytes_read": 10633416,
+      "deflate": 60455518,
+      "file_reads": 2598
+    },
+    "source": {
+      "bytes_read": 46883016,
+      "file_reads": 11448,
+      "output": 20110732,
+      "queries": 425
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the packaged build on larger states, checking lookup plans and the effects of repeated queries before changing the builder.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Keep the ordinary building reader and change only the SQLite table layout",
+  "updates": [
+    "G159"
+  ]
+}

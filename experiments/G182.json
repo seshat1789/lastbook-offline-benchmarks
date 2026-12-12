@@ -1,0 +1,121 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G180",
+    "G181"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/fused.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/fused.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/forward.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/forward.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/budget.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/budget.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/check.py"
+    }
+  ],
+  "finding": "The single-pass receiver matched all 16 hashes while processing 879,500,665 ZIP bytes. Combined with forward address reads this avoids an estimated 1,126,440,363 logical bytes over the conservative update. Against a single-pass full download, the update costs 764,577,643 more local bytes when archives already exist. Counting download writes reverses that to a 78,344,911-byte saving.",
+  "id": "G182",
+  "limits": "Both modeled paths reuse ten files. Counts exclude filesystem behavior and the extra SQL comparison. The receiver used an already verified local fixture and learned the final ZIP hash only after processing. Disk traffic is distinct from transfer savings.",
+  "metrics": {
+    "one_pass": {
+      "ahead_peak": 844369,
+      "all_target_members": 16,
+      "cached_saved_vs_one_pass_full": -764577643,
+      "cached_saved_vs_two_pass_full": 957780065,
+      "elapsed": {
+        "cpu": 13.375,
+        "wall": 14.938
+      },
+      "logical_io": 5840474370,
+      "patch": {
+        "bytes": 879435154,
+        "sha256": "5286c7777678ec062ffecbd35ece43a47327a43cb6a822c93f60b791a999872b"
+      },
+      "prior_read_bytes": 1824231947,
+      "saved_vs_two_pass": 1126440363,
+      "staged_reread_and_write": 3136741758,
+      "stored_saved_vs_one_pass_full": 78344911,
+      "stored_saved_vs_two_pass_full": 1800702619,
+      "zip_discontinuities": 8,
+      "zip_overread": 65511,
+      "zip_reads": 879500665,
+      "zip_saved_vs_two_pass": 879369643
+    },
+    "two_pass": {
+      "additional_prior_reads": 1854505406,
+      "cached_full": 6798254435,
+      "cached_saving": -168660298,
+      "cached_update": 6966914733,
+      "decimal_bytes": true,
+      "model_only": true,
+      "retained_in_both": 216797261,
+      "saved_disk_seconds_at_MBps": {
+        "100": {
+          "cached": -1.69,
+          "stored": 6.74
+        },
+        "20": {
+          "cached": -8.43,
+          "stored": 33.71
+        },
+        "5": {
+          "cached": -33.73,
+          "stored": 134.85
+        },
+        "50": {
+          "cached": -3.37,
+          "stored": 13.49
+        }
+      },
+      "saved_transfer_seconds_at_mbps": {
+        "100": 67.43,
+        "25": 269.74,
+        "5": 1348.68,
+        "500": 13.49
+      },
+      "stored_full": 8520612143,
+      "stored_saving": 674262256,
+      "stored_update": 7846349887,
+      "write_and_reread_in_both": 3136741758
+    }
+  },
+  "needs": "",
+  "next_test": "Measure end-to-end update energy with both cold and retained downloads on an older device before selecting a default.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Check the disk cost of a smaller German update",
+  "updates": [
+    "G163",
+    "G168",
+    "G174"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/ocr_probe.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/main-ocr.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/staging-ocr.json"
+    }
+  ],
+  "finding": "The stock semantic index skipped new OCR on a previously empty scan. An index created with the first OCR kept its old word after a same-length correction. Keyword search returned the correction, while hybrid search still returned both words after reopening. Adding the extracted-text digest to the signature in a diagnostic updated one document per change and none on a repeat.",
+  "id": "V12",
+  "limits": "One generated page retained the same PDF bytes and page count. Marker vectors tested real chunking, SQLite and retrieval with deterministic inputs. The diagnostic supplied a digest directly. The title change leaves this separate gap open.",
+  "metrics": {
+    "reopened": {
+      "digest_trial_from_first_ocr": {
+        "hybrid": [
+          "willowpress"
+        ],
+        "semantic": [
+          "willowpress"
+        ],
+        "updated": 0
+      },
+      "digest_trial_from_scan": {
+        "hybrid": [
+          "willowpress"
+        ],
+        "semantic": [
+          "willowpress"
+        ],
+        "updated": 0
+      },
+      "stock_from_first_ocr": {
+        "hybrid": [
+          "meadowpress",
+          "willowpress"
+        ],
+        "semantic": [
+          "meadowpress"
+        ],
+        "updated": 0
+      },
+      "stock_from_scan": {
+        "hybrid": [
+          "willowpress"
+        ],
+        "semantic": [],
+        "updated": 0
+      }
+    },
+    "spec": "b3a6e978c72c2d38abdd92f6583494e3589b0dd1a5d4b3eb4af31ca796f06749",
+    "stages": {
+      "before": {
+        "digest_trial_from_scan": {
+          "active_chunks": 0,
+          "hybrid": [],
+          "semantic": [],
+          "updated": 1
+        },
+        "keyword": [],
+        "stock_from_scan": {
+          "active_chunks": 0,
+          "hybrid": [],
+          "semantic": [],
+          "updated": 1
+        }
+      },
+      "corrected_ocr": {
+        "digest_trial_from_first_ocr": {
+          "active_chunks": 1,
+          "hybrid": [
+            "willowpress"
+          ],
+          "semantic": [
+            "willowpress"
+          ],
+          "updated": 1
+        },
+        "digest_trial_from_scan": {
+          "active_chunks": 1,
+          "hybrid": [
+            "willowpress"
+          ],
+          "semantic": [
+            "willowpress"
+          ],
+          "updated": 1
+        },
+        "keyword": [
+          "willowpress"
+        ],
+        "stock_from_first_ocr": {
+          "active_chunks": 1,
+          "hybrid": [
+            "meadowpress",
+            "willowpress"
+          ],
+          "semantic": [
+            "meadowpress"
+          ],
+          "updated": 0
+        },
+        "stock_from_scan": {
+          "active_chunks": 0,
+          "hybrid": [
+            "willowpress"
+          ],
+          "semantic": [],
+          "updated": 0
+        }
+      },
+      "first_ocr": {
+        "digest_trial_from_first_ocr": {
+          "active_chunks": 1,
+          "hybrid": [
+            "meadowpress"
+          ],
+          "semantic": [
+            "meadowpress"
+          ],
+          "updated": 1
+        },
+        "digest_trial_from_scan": {
+          "active_chunks": 1,
+          "hybrid": [
+            "meadowpress"
+          ],
+          "semantic": [
+            "meadowpress"
+          ],
+          "updated": 1
+        },
+        "keyword": [
+          "meadowpress"
+        ],
+        "stock_from_first_ocr": {
+          "active_chunks": 1,
+          "hybrid": [
+            "meadowpress"
+          ],
+          "semantic": [
+            "meadowpress"
+          ],
+          "updated": 1
+        },
+        "stock_from_scan": {
+          "active_chunks": 0,
+          "hybrid": [
+            "meadowpress"
+          ],
+          "semantic": [],
+          "updated": 0
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Carry a verified page-text digest through a real pack build and test added, replaced and removed OCR with the B08 cache controls.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check semantic results after adding or correcting OCR on the same scan",
+  "updates": [
+    "B08",
+    "V06",
+    "V07"
+  ]
+}

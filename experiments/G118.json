@@ -1,0 +1,180 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "G117"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/check.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/terrain-only.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/guarded.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/views.patch"
+    }
+  ],
+  "finding": "The terrain-only guard retained the stock answer on all 64 layer, 13 contour and 6 merged checks. Guarding ordinary tables also passed. A separate extension for two recognized research views passed the same checks. Each alternative retried the stock probe where applicable.",
+  "id": "G118",
+  "limits": "The smallest change checks for an integer leading zoom key. Use either terrain-only.patch or guarded.patch on a clean #610. The optional views.patch requires the latter. The conservative fallback can forgo earlier compact-view savings. No fresh real-pack timing.",
+  "metrics": {
+    "builders": {
+      "build_crops.py": {
+        "alternate": true,
+        "searches": [
+          "SEARCH resource USING COVERING INDEX resource_kind",
+          "SEARCH resource USING COVERING INDEX resource_kind (kind=?)",
+          "SEARCH resource USING COVERING INDEX resource_kind (kind>?)"
+        ],
+        "temporary_sort": false,
+        "values": [
+          "a",
+          "z"
+        ]
+      },
+      "build_map.py": {
+        "alternate": true,
+        "searches": [
+          "SEARCH poi USING COVERING INDEX poi_cls",
+          "SEARCH poi USING COVERING INDEX poi_cls (cls=?)",
+          "SEARCH poi USING COVERING INDEX poi_cls (cls>?)"
+        ],
+        "temporary_sort": false,
+        "values": [
+          "a",
+          "z"
+        ]
+      },
+      "build_terrain.py": {
+        "alternate": true,
+        "searches": [],
+        "temporary_sort": false,
+        "values": [
+          1
+        ]
+      },
+      "build_water.py": {
+        "alternate": true,
+        "searches": [
+          "SEARCH resource USING COVERING INDEX resource_kind",
+          "SEARCH resource USING COVERING INDEX resource_kind (kind=?)",
+          "SEARCH resource USING COVERING INDEX resource_kind (kind>?)"
+        ],
+        "temporary_sort": false,
+        "values": [
+          "a",
+          "z"
+        ]
+      },
+      "compact_crops": {
+        "alternate": true,
+        "searches": [
+          "SEARCH d USING COVERING INDEX crop_by_kind",
+          "SEARCH d USING COVERING INDEX crop_by_kind (kind>?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH p USING COVERING INDEX crop_by_style (style=?)"
+        ],
+        "temporary_sort": false,
+        "values": [
+          "corn",
+          "rye"
+        ]
+      },
+      "compact_poi": {
+        "alternate": true,
+        "searches": [
+          "SEARCH c USING COVERING INDEX sqlite_autoindex_category_1",
+          "SEARCH c USING COVERING INDEX sqlite_autoindex_category_1 (cls>?)",
+          "SEARCH p USING PRIMARY KEY (k=?)"
+        ],
+        "temporary_sort": false,
+        "values": [
+          "tower",
+          "well"
+        ]
+      }
+    },
+    "differences": {
+      "base": {
+        "layers": 0,
+        "merged": 0,
+        "terrain": 0
+      },
+      "guarded": {
+        "layers": 0,
+        "merged": 0,
+        "terrain": 0
+      },
+      "guarded_views": {
+        "layers": 0,
+        "merged": 0,
+        "terrain": 0
+      },
+      "inventory": {
+        "layers": 10,
+        "merged": 4,
+        "terrain": 1
+      },
+      "metadata": {
+        "layers": 4,
+        "merged": 3,
+        "terrain": 1
+      },
+      "terrain_only": {
+        "layers": 0,
+        "merged": 0,
+        "terrain": 0
+      }
+    },
+    "fallback": {
+      "changed_view_retried": true,
+      "retried": [
+        [
+          "guarded",
+          "SELECT 1 FROM tile WHERE z>=11 LIMIT 1"
+        ],
+        [
+          "guarded",
+          "SELECT DISTINCT kind FROM resource"
+        ],
+        [
+          "guarded_views",
+          "SELECT 1 FROM tile WHERE z>=11 LIMIT 1"
+        ],
+        [
+          "guarded_views",
+          "SELECT DISTINCT kind FROM resource"
+        ]
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Remeasure the smallest guard on Germany and both US states before deciding whether the larger table or view rules are worthwhile.",
+  "replaces": [],
+  "round": "O",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Guard terrain seeks separately from the broader layer optimization",
+  "updates": [
+    "G110",
+    "G112"
+  ]
+}

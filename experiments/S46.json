@@ -1,0 +1,123 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "S42",
+    "S43",
+    "S44"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-after-backup.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-main-active.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-main-backup.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-main-only.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-pr610-active.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-pr610-backup.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-pr610-only.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/profile.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/backup-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/backup-610.patch"
+    }
+  ],
+  "finding": "In six configurations the deletion guard preserved a known profile, rechecked for a profile arriving after confirmation and removed an ordinary backup without one. It also blocks a directory containing only cache files or no files at all.",
+  "id": "S46",
+  "limits": "Only the relevant predecessor API changes were combined with the deletion guard. This experiment ran separately from the forward handoff. No recovery or deliberate override is offered. A final check cannot make deletion atomic.",
+  "metrics": {
+    "historical-main-active": {
+      "empty_backup": "removed ordinary backup",
+      "focused_tests": 1,
+      "late": "worker preserved newly arrived marker",
+      "prior": "refused with profile warning"
+    },
+    "historical-main-backup": {
+      "empty_backup": "removed ordinary backup",
+      "focused_tests": 1,
+      "late": "worker preserved newly arrived marker",
+      "prior": "refused with profile warning"
+    },
+    "historical-main-only": {
+      "empty_backup": "removed ordinary backup",
+      "focused_tests": 1,
+      "late": "worker preserved newly arrived marker",
+      "prior": "refused with profile warning"
+    },
+    "historical-pr610-active": {
+      "empty_backup": "removed ordinary backup",
+      "focused_tests": 1,
+      "late": "worker preserved newly arrived marker",
+      "prior": "refused with profile warning"
+    },
+    "historical-pr610-backup": {
+      "empty_backup": "removed ordinary backup",
+      "focused_tests": 1,
+      "late": "worker preserved newly arrived marker",
+      "prior": "refused with profile warning"
+    },
+    "historical-pr610-only": {
+      "empty_backup": "removed ordinary backup",
+      "focused_tests": 1,
+      "late": "worker preserved newly arrived marker",
+      "prior": "refused with profile warning"
+    }
+  },
+  "needs": "",
+  "next_test": "Design an explicit recovery choice for older backup folders, including cache-only cases, before enabling a deletion guard.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Keep a historical profile from being discarded with a backup",
+  "updates": [
+    "S37"
+  ]
+}

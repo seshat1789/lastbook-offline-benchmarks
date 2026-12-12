@@ -1,0 +1,92 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/resize.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/resize.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/early-resize.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/phone360.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/tablet.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/guard-phone360.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/guard-tablet.json"
+    }
+  ],
+  "finding": "A resize during startup caused an undefined selector error in the chat listener. A one-line guard stopped the controlled error and still resized an empty chat later. Separate phone and tablet replays preserved the map pixels.",
+  "id": "P20",
+  "limits": "The uncontrolled event is intermittent. Chromium with emulated viewports on the main snapshot. The guard affects chat layout and can be evaluated independently of map changes.",
+  "metrics": {
+    "control": {
+      "after": {
+        "early": [],
+        "late": {
+          "errors": [],
+          "reset": true
+        },
+        "prior": []
+      },
+      "before": {
+        "early": [
+          "Uncaught ReferenceError: $ is not defined"
+        ],
+        "late": {
+          "errors": [],
+          "reset": true
+        },
+        "prior": []
+      },
+      "browser": "151.0.7922.34",
+      "chat": "ed02059f4f1e75428b3bc903f37e02ecda24d84efe30a7005aad768114fb9f5b",
+      "patched": "543f589194f9870d7ba204053e617a99be403d0e36fa2408206d08e25b0d95e3"
+    },
+    "profiles": {
+      "phone360": {
+        "observedAfter": 0,
+        "observedBefore": 1,
+        "samePixels": true
+      },
+      "tablet": {
+        "observedAfter": 0,
+        "observedBefore": 1,
+        "samePixels": true
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Run early and later resize events during normal startup in another browser engine.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Ignore early browser resizes until the selector helper is defined",
+  "updates": []
+}

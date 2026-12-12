@@ -1,0 +1,309 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G130"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/guarded.patch"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/views.patch"
+    }
+  ],
+  "finding": "With four categories in 64 rows the table guard raised SQLite progress callbacks from 207 to 311. At 4,096 rows it lowered them from 12,303 to 311. With 129 categories it retried the stock scan and cost 5,300 callbacks versus 652. Changing the compact companion key from INTEGER to TEXT or BLOB retained 24 classes but introduced a scan.",
+  "id": "G131",
+  "limits": "Generated layer cases use a callback every instruction. The companion controls use every hundred instructions, reporting 11 callbacks with INTEGER and 523 or 525 with TEXT or BLOB. These counters do not measure elapsed time.",
+  "metrics": {
+    "companions": {
+      "BLOB": {
+        "stock": {
+          "classes": 24,
+          "point_steps": [
+            "SCAN p"
+          ],
+          "vm_callbacks_every_100": 1045
+        },
+        "views": {
+          "classes": 24,
+          "point_steps": [
+            "SCAN p",
+            "SEARCH p USING PRIMARY KEY"
+          ],
+          "vm_callbacks_every_100": 525
+        }
+      },
+      "INTEGER": {
+        "stock": {
+          "classes": 24,
+          "point_steps": [
+            "SEARCH p USING PRIMARY KEY (k=?)"
+          ],
+          "vm_callbacks_every_100": 42
+        },
+        "views": {
+          "classes": 24,
+          "point_steps": [
+            "SEARCH p USING PRIMARY KEY (k=?)"
+          ],
+          "vm_callbacks_every_100": 11
+        }
+      },
+      "TEXT": {
+        "stock": {
+          "classes": 24,
+          "point_steps": [
+            "SCAN p"
+          ],
+          "vm_callbacks_every_100": 1045
+        },
+        "views": {
+          "classes": 24,
+          "point_steps": [
+            "SCAN p",
+            "SEARCH p USING PRIMARY KEY"
+          ],
+          "vm_callbacks_every_100": 523
+        }
+      }
+    },
+    "layers": {
+      "at_cap": {
+        "guarded": {
+          "stock_scan": false,
+          "vm_callbacks": 4644
+        },
+        "input_rows": 128,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 647
+        },
+        "unique": 128,
+        "views": {
+          "stock_scan": false,
+          "vm_callbacks": 4674
+        }
+      },
+      "empty": {
+        "guarded": {
+          "stock_scan": false,
+          "vm_callbacks": 172
+        },
+        "input_rows": 0,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 7
+        },
+        "unique": 0,
+        "views": {
+          "stock_scan": false,
+          "vm_callbacks": 202
+        }
+      },
+      "empty_string": {
+        "guarded": {
+          "stock_scan": false,
+          "vm_callbacks": 241
+        },
+        "input_rows": 3,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 20
+        },
+        "unique": 2,
+        "views": {
+          "stock_scan": false,
+          "vm_callbacks": 271
+        }
+      },
+      "four_unique": {
+        "guarded": {
+          "stock_scan": false,
+          "vm_callbacks": 311
+        },
+        "input_rows": 4,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 27
+        },
+        "unique": 4,
+        "views": {
+          "stock_scan": false,
+          "vm_callbacks": 341
+        }
+      },
+      "four_x_1024": {
+        "guarded": {
+          "stock_scan": false,
+          "vm_callbacks": 311
+        },
+        "input_rows": 4096,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 12303
+        },
+        "unique": 4,
+        "views": {
+          "stock_scan": false,
+          "vm_callbacks": 341
+        }
+      },
+      "four_x_128": {
+        "guarded": {
+          "stock_scan": false,
+          "vm_callbacks": 311
+        },
+        "input_rows": 512,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 1551
+        },
+        "unique": 4,
+        "views": {
+          "stock_scan": false,
+          "vm_callbacks": 341
+        }
+      },
+      "four_x_16": {
+        "guarded": {
+          "stock_scan": false,
+          "vm_callbacks": 311
+        },
+        "input_rows": 64,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 207
+        },
+        "unique": 4,
+        "views": {
+          "stock_scan": false,
+          "vm_callbacks": 341
+        }
+      },
+      "mixed": {
+        "guarded": {
+          "stock_scan": true,
+          "vm_callbacks": 258
+        },
+        "input_rows": 2,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 17
+        },
+        "unique": 2,
+        "views": {
+          "stock_scan": true,
+          "vm_callbacks": 288
+        }
+      },
+      "nulls": {
+        "guarded": {
+          "stock_scan": true,
+          "vm_callbacks": 157
+        },
+        "input_rows": 2,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 17
+        },
+        "unique": 2,
+        "views": {
+          "stock_scan": true,
+          "vm_callbacks": 187
+        }
+      },
+      "numeric_tie": {
+        "guarded": {
+          "stock_scan": true,
+          "vm_callbacks": 108
+        },
+        "input_rows": 3,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 20
+        },
+        "unique": 2,
+        "views": {
+          "stock_scan": true,
+          "vm_callbacks": 138
+        }
+      },
+      "past_cap": {
+        "guarded": {
+          "stock_scan": true,
+          "vm_callbacks": 5300
+        },
+        "input_rows": 129,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 652
+        },
+        "unique": 129,
+        "views": {
+          "stock_scan": true,
+          "vm_callbacks": 5330
+        }
+      },
+      "rtrim": {
+        "guarded": {
+          "stock_scan": true,
+          "vm_callbacks": 75
+        },
+        "input_rows": 3,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 20
+        },
+        "unique": 2,
+        "views": {
+          "stock_scan": true,
+          "vm_callbacks": 105
+        }
+      },
+      "uppercase_nocase": {
+        "guarded": {
+          "stock_scan": true,
+          "vm_callbacks": 68
+        },
+        "input_rows": 3,
+        "stock": {
+          "stock_scan": true,
+          "vm_callbacks": 20
+        },
+        "unique": 2,
+        "views": {
+          "stock_scan": true,
+          "vm_callbacks": 97
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Prefer the smaller terrain guard until the query can skip unprofitable scans and reject unsuitable companion layouts.",
+  "replaces": [],
+  "round": "P",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Find where the guarded layer query adds work",
+  "updates": [
+    "G117",
+    "G118"
+  ]
+}

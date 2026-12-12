@@ -1,0 +1,286 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "hold",
+  "depends_on": [
+    "G14",
+    "G16"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trim.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trim.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/lazy-io.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/lazy-io.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/readers/lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/readers/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/requests.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/evidence.json"
+    }
+  ],
+  "finding": "With 96 entries the lazy reader requested 21.1 MB instead of 74.3 MB across the trip, but modeled runs rose from 3,762 to 4,604. Trimming vectors would save 339 geometry loads at the cost of 36.0 MB of copies.",
+  "id": "G17",
+  "limits": "504 tile requests. Logical requests observed. Run counts and vector trimming modeled separately. Trimming did not reduce misses in the small 24-entry cache.",
+  "metrics": {
+    "trim": {
+      "capacityWords": 11654877,
+      "fast": "b8829c2fbce55536cea3ec6582dea8b057a7f82e42ad9984b52fde63bb3a6568",
+      "pages": 3500,
+      "rawGeometryBudget": 1048576,
+      "sparePercent": 28.297381430966627,
+      "trip": {
+        "192": [
+          {
+            "copies": 0,
+            "copyBytes": 0,
+            "largestCopy": 0,
+            "loads": 5146,
+            "peakBytes": 1048576,
+            "threshold": 0
+          },
+          {
+            "copies": 3596,
+            "copyBytes": 34952152,
+            "largestCopy": 194132,
+            "loads": 4678,
+            "peakBytes": 1048572,
+            "threshold": 0.8
+          },
+          {
+            "copies": 4626,
+            "copyBytes": 43566432,
+            "largestCopy": 194132,
+            "loads": 4626,
+            "peakBytes": 1048576,
+            "threshold": 1
+          }
+        ],
+        "24": [
+          {
+            "copies": 0,
+            "copyBytes": 0,
+            "largestCopy": 0,
+            "loads": 7527,
+            "peakBytes": 1048176,
+            "threshold": 0
+          },
+          {
+            "copies": 6012,
+            "copyBytes": 65781212,
+            "largestCopy": 194132,
+            "loads": 7527,
+            "peakBytes": 764692,
+            "threshold": 0.8
+          },
+          {
+            "copies": 7527,
+            "copyBytes": 78923208,
+            "largestCopy": 194132,
+            "loads": 7527,
+            "peakBytes": 762848,
+            "threshold": 1
+          }
+        ],
+        "96": [
+          {
+            "copies": 0,
+            "copyBytes": 0,
+            "largestCopy": 0,
+            "loads": 5146,
+            "peakBytes": 1048576,
+            "threshold": 0
+          },
+          {
+            "copies": 3717,
+            "copyBytes": 35960220,
+            "largestCopy": 194132,
+            "loads": 4807,
+            "peakBytes": 1048572,
+            "threshold": 0.8
+          },
+          {
+            "copies": 4772,
+            "copyBytes": 44869720,
+            "largestCopy": 194132,
+            "loads": 4772,
+            "peakBytes": 1048576,
+            "threshold": 1
+          }
+        ]
+      },
+      "words": 8356852
+    },
+    "variants": {
+      "24": {
+        "fast": {
+          "metadataBytes": 56624552,
+          "metadataRequests": 7,
+          "opened": {
+            "blockBytes": 56631296,
+            "reads": 7,
+            "requested": 56624552,
+            "seeks": 2
+          },
+          "p95ExcludingOpen": {
+            "blockBytes": 1368064,
+            "seeks": 251
+          },
+          "payload": {
+            "bytes": 25869221,
+            "reads": 7726
+          },
+          "rows": 270172,
+          "throughFirstView": {
+            "blockBytes": 57167872,
+            "reads": 216,
+            "requested": 57230366,
+            "seeks": 117
+          },
+          "throughTrip": {
+            "blockBytes": 80547840,
+            "reads": 7733,
+            "requested": 82493773,
+            "seeks": 4222
+          },
+          "tiles": 504
+        },
+        "lazy": {
+          "metadataBytes": 3449988,
+          "metadataRequests": 825,
+          "opened": {
+            "blockBytes": 114688,
+            "reads": 7,
+            "requested": 99460,
+            "seeks": 4
+          },
+          "p95ExcludingOpen": {
+            "blockBytes": 1519616,
+            "seeks": 262
+          },
+          "payload": {
+            "bytes": 25869221,
+            "reads": 7726
+          },
+          "rows": 270172,
+          "throughFirstView": {
+            "blockBytes": 897024,
+            "reads": 237,
+            "requested": 791290,
+            "seeks": 174
+          },
+          "throughTrip": {
+            "blockBytes": 28270592,
+            "reads": 8551,
+            "requested": 29319209,
+            "seeks": 5159
+          },
+          "tiles": 504
+        }
+      },
+      "96": {
+        "fast": {
+          "metadataBytes": 56624552,
+          "metadataRequests": 7,
+          "opened": {
+            "blockBytes": 56631296,
+            "reads": 7,
+            "requested": 56624552,
+            "seeks": 2
+          },
+          "p95ExcludingOpen": {
+            "blockBytes": 1290240,
+            "seeks": 247
+          },
+          "payload": {
+            "bytes": 17656654,
+            "reads": 5344
+          },
+          "rows": 270172,
+          "throughFirstView": {
+            "blockBytes": 57106432,
+            "reads": 138,
+            "requested": 57044228,
+            "seeks": 103
+          },
+          "throughTrip": {
+            "blockBytes": 77545472,
+            "reads": 5351,
+            "requested": 74281206,
+            "seeks": 3762
+          },
+          "tiles": 504
+        },
+        "lazy": {
+          "metadataBytes": 3445892,
+          "metadataRequests": 824,
+          "opened": {
+            "blockBytes": 114688,
+            "reads": 7,
+            "requested": 99460,
+            "seeks": 4
+          },
+          "p95ExcludingOpen": {
+            "blockBytes": 1425408,
+            "seeks": 258
+          },
+          "payload": {
+            "bytes": 17656654,
+            "reads": 5344
+          },
+          "rows": 270172,
+          "throughFirstView": {
+            "blockBytes": 675840,
+            "reads": 159,
+            "requested": 605152,
+            "seeks": 124
+          },
+          "throughTrip": {
+            "blockBytes": 24752128,
+            "reads": 6168,
+            "requested": 21102546,
+            "seeks": 4604
+          },
+          "tiles": 504
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure transient allocations and CPU before enabling any copy threshold.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Trade fewer misses for buffer copies and small reads",
+  "updates": []
+}

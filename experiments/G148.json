@@ -1,0 +1,167 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G146"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/trials.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/batch.js"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/endpoint.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/analyze.cjs"
+    }
+  ],
+  "finding": "Leaving with responses held cost 255,554 geometry bytes for ordinary tiles, 75,225 with one tile first and 203,533 with the full group. Only the first tile had started in the middle case. The test rejected a deliberately stale reply and fell back to the tile path on a malformed batch.",
+  "id": "G148",
+  "limits": "Controlled navigation and delayed replies. Dropping stale responses cannot undo reads already performed. The fallback can duplicate work.",
+  "metrics": {
+    "bad-single": {
+      "accepted": 0,
+      "demand": 384712,
+      "events": [
+        "unpack",
+        "fallback"
+      ],
+      "items": 13,
+      "requests": 13
+    },
+    "fallback": {
+      "accepted": 0,
+      "demand": 384712,
+      "events": [],
+      "items": 12,
+      "requests": 12
+    },
+    "jump-group": {
+      "accepted": 12,
+      "demand": 309785,
+      "events": [
+        "cancel",
+        "unpack"
+      ],
+      "held": {
+        "bytes": 822929,
+        "items": 12,
+        "requests": 1
+      },
+      "items": 24,
+      "requests": 2
+    },
+    "jump-single": {
+      "accepted": 12,
+      "demand": 232892,
+      "events": [
+        "cancel",
+        "unpack",
+        "unpack"
+      ],
+      "held": {
+        "bytes": 45929,
+        "items": 1,
+        "requests": 1
+      },
+      "items": 13,
+      "requests": 3
+    },
+    "jump-tile": {
+      "accepted": 0,
+      "demand": 506969,
+      "events": [],
+      "held": {
+        "bytes": 605788,
+        "items": 8,
+        "requests": 8
+      },
+      "items": 20,
+      "requests": 20
+    },
+    "late-single": {
+      "accepted": 12,
+      "demand": 297774,
+      "events": [
+        "cancel",
+        "deliberate-late",
+        "late-rejected",
+        "unpack",
+        "unpack"
+      ],
+      "held": {
+        "bytes": 45929,
+        "items": 1,
+        "requests": 1
+      },
+      "items": 13,
+      "requests": 3
+    },
+    "leave-group": {
+      "accepted": 0,
+      "demand": 203533,
+      "events": [
+        "cancel"
+      ],
+      "held": {
+        "bytes": 822929,
+        "items": 12,
+        "requests": 1
+      },
+      "items": 12,
+      "requests": 1
+    },
+    "leave-single": {
+      "accepted": 0,
+      "demand": 75225,
+      "events": [
+        "cancel"
+      ],
+      "held": {
+        "bytes": 45929,
+        "items": 1,
+        "requests": 1
+      },
+      "items": 1,
+      "requests": 1
+    },
+    "leave-tile": {
+      "accepted": 0,
+      "demand": 255554,
+      "events": [],
+      "held": {
+        "bytes": 605788,
+        "items": 8,
+        "requests": 8
+      },
+      "items": 8,
+      "requests": 8
+    }
+  },
+  "needs": "",
+  "next_test": "Stress consecutive pans, repeated cancellations and a map revision change while earlier tiles are still pending.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Check wasted work on navigation, malformed batches and a delayed response",
+  "updates": [
+    "G133"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G121"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/guards.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/guards.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/pins.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/check.py"
+    }
+  ],
+  "finding": "All 22 handler responses and six cluster member lists matched the live path. The tested missing, stale or damaged inputs produced 12 misses and no false hits. Disabling Hospitals used live data in both the desktop and tablet layouts. Restoring it reused the cached answers.",
+  "id": "G123",
+  "limits": "The file must match its generation and exact normalized request. No guarantee that the same class choices or saved street bounds will hit. Checking the live fallback remains necessary.",
+  "metrics": {
+    "controls": {
+      "broken-1": {
+        "bytes": 7672,
+        "hits": 0,
+        "misses": 1,
+        "state": "digest"
+      },
+      "cached-3": {
+        "bytes": 0,
+        "hits": 0,
+        "misses": 1,
+        "state": "generation"
+      },
+      "cached-4": {
+        "bytes": 2,
+        "hits": 0,
+        "misses": 1,
+        "state": "digest"
+      },
+      "cached-5": {
+        "bytes": 0,
+        "hits": 0,
+        "misses": 1,
+        "state": "size"
+      },
+      "cached-6": {
+        "bytes": 7672,
+        "hits": 0,
+        "misses": 1,
+        "state": "digest"
+      },
+      "generation": {
+        "bytes": 7845,
+        "hits": 0,
+        "misses": 1,
+        "state": "generation"
+      },
+      "missing-0": {
+        "bytes": 0,
+        "hits": 0,
+        "misses": 1,
+        "state": "missing"
+      },
+      "not json": {
+        "bytes": 9,
+        "hits": 0,
+        "misses": 1,
+        "state": "invalid"
+      },
+      "oversize": {
+        "bytes": 151,
+        "hits": 0,
+        "misses": 1,
+        "state": "invalid"
+      },
+      "stale-2": {
+        "bytes": 0,
+        "hits": 0,
+        "misses": 1,
+        "state": "generation"
+      },
+      "trailing": {
+        "bytes": 7673,
+        "hits": 0,
+        "misses": 1,
+        "state": "invalid"
+      },
+      "truncated": {
+        "bytes": 7669,
+        "hits": 0,
+        "misses": 1,
+        "state": "invalid"
+      }
+    },
+    "layers": {
+      "smallDesktop": [
+        {
+          "canvas": "c24598d0c756dd95e63cd47e0af7ff1504faccc9972f06ee4849af1cf2747cad",
+          "count": "· 8",
+          "label": "open",
+          "near": "734805c3c7d5696c312ce08cefdb65068aec3e31a9c889246e60019e838454fc",
+          "pins": "dd8176a1108c70631db436a609a022f62b25655ef3f4b90009f299012be0288b",
+          "status": "126,242 places in view"
+        },
+        {
+          "canvas": "fa259c71f21afaae89922693f64380d4d5ef91236dfcd7d49d32e8b31235dd2a",
+          "count": "· 7",
+          "label": "off",
+          "near": "2c1df46b6e5fc32d9c9d7bf8b29b7374e32a8857851510e528819c98da6fc6d9",
+          "pins": "8cd3dc48c83ea473b83a2f569432914819d60c6d9638e47f06aefcc64dec6b10",
+          "status": "123,801 places in view"
+        },
+        {
+          "canvas": "c24598d0c756dd95e63cd47e0af7ff1504faccc9972f06ee4849af1cf2747cad",
+          "count": "· 8",
+          "label": "restored",
+          "near": "734805c3c7d5696c312ce08cefdb65068aec3e31a9c889246e60019e838454fc",
+          "pins": "dd8176a1108c70631db436a609a022f62b25655ef3f4b90009f299012be0288b",
+          "status": "126,242 places in view"
+        }
+      ],
+      "tablet": [
+        {
+          "canvas": "881f4055b9636a1dce649f1bed0967ec3ac6ed91be9f258c36af919f409852e5",
+          "count": "· 8",
+          "label": "open",
+          "near": "734805c3c7d5696c312ce08cefdb65068aec3e31a9c889246e60019e838454fc",
+          "pins": "8b1da6e81c7c97a25dbc0b727bc8b4d7b8431847aa0707ce06b81971155b24f4",
+          "status": "126,242 places in view"
+        },
+        {
+          "canvas": "f79fdbb642b1fdebc8fa9bb149ba1d46b12ffba47f357357e254d054a5081a39",
+          "count": "· 7",
+          "label": "off",
+          "near": "2c1df46b6e5fc32d9c9d7bf8b29b7374e32a8857851510e528819c98da6fc6d9",
+          "pins": "699f5961aa8774457ce3b13deb54e2f131c25a1bfe8158eb1f54c59a3af0b666",
+          "status": "123,801 places in view"
+        },
+        {
+          "canvas": "881f4055b9636a1dce649f1bed0967ec3ac6ed91be9f258c36af919f409852e5",
+          "count": "· 8",
+          "label": "restored",
+          "near": "734805c3c7d5696c312ce08cefdb65068aec3e31a9c889246e60019e838454fc",
+          "pins": "8b1da6e81c7c97a25dbc0b727bc8b4d7b8431847aa0707ce06b81971155b24f4",
+          "status": "126,242 places in view"
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat during a map switch while requests are in flight, then exercise a saved view and a changed process cache.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Check overlay changes, restored layers and damaged optional files",
+  "updates": [
+    "G106"
+  ]
+}

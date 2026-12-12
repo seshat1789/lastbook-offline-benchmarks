@@ -1,0 +1,62 @@
+{
+  "area": "Installation",
+  "confidence": "conditional",
+  "decision": "model",
+  "depends_on": [
+    "S04"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/model.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/model.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/singlezip/README.md"
+    }
+  ],
+  "finding": "With one 256 MiB buffer, the fresh check projects to 9.96 GB for Small, 69.76 GB for Medium and 390.15 GB for All.",
+  "id": "S05",
+  "limits": "Assumes a clean job. No allowance for retained failed files, filesystem overhead or optional layers.",
+  "metrics": {
+    "buffer_bytes": 268435456,
+    "editions": {
+      "all": {
+        "archive": 387878571619,
+        "directory": 9257342,
+        "payload": 387861708053,
+        "projected": 390147053379,
+        "requests": 1447,
+        "stock": 777740279672
+      },
+      "medium": {
+        "archive": 67492034038,
+        "directory": 8486105,
+        "payload": 67476559546,
+        "projected": 69760477622,
+        "requests": 254,
+        "stock": 136968593584
+      },
+      "small": {
+        "archive": 7691528852,
+        "directory": 121707,
+        "payload": 7691309976,
+        "projected": 9959965300,
+        "requests": 31,
+        "stock": 17382838828
+      }
+    },
+    "margin_bytes": 2000000000
+  },
+  "needs": "",
+  "next_test": "Measure actual peak allocation, journal cost and retries on Small.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "One-buffer budget"
+}

@@ -1,0 +1,91 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G63"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/earlier.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/fresh.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.json"
+    }
+  ],
+  "finding": "Despite fewer bytes requested on both routes, HG11 increased view p95 from 92.2 to 105.3 ms and from 137.9 to 175.3 ms. Opening once took 488 and 664 ms against 199 and 260 ms for ZG09.",
+  "id": "G64",
+  "limits": "Two rounds on each route and one opening per reader. JavaScript on a shared Windows host. Timing differences mix CPU, allocation, file access and concurrent load.",
+  "metrics": {
+    "earlier": {
+      "hg11": {
+        "cpu_ms": 6141,
+        "median_ms": 30.211,
+        "p95_ms": 105.274,
+        "read_bytes": 34665820,
+        "reads": 16220,
+        "startup_once_ms": 488.479,
+        "total_ms": 5968.098
+      },
+      "zg09": {
+        "cpu_ms": 4999,
+        "median_ms": 29.841,
+        "p95_ms": 92.2,
+        "read_bytes": 35970274,
+        "reads": 16220,
+        "startup_once_ms": 198.7,
+        "total_ms": 5209.844
+      }
+    },
+    "fresh": {
+      "hg11": {
+        "cpu_ms": 12303,
+        "median_ms": 49.707,
+        "p95_ms": 175.324,
+        "read_bytes": 66138972,
+        "reads": 32272,
+        "startup_once_ms": 663.542,
+        "total_ms": 12592.768
+      },
+      "zg09": {
+        "cpu_ms": 11196,
+        "median_ms": 43.19,
+        "p95_ms": 137.885,
+        "read_bytes": 68561106,
+        "reads": 32276,
+        "startup_once_ms": 259.529,
+        "total_ms": 10967.508
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Profile index restoration, defer tree work until demand and compare time to visible tiles.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Time first opening and map reads with the smaller index",
+  "updates": []
+}

@@ -1,0 +1,54 @@
+{
+  "area": "Upgrades",
+  "confidence": "conditional",
+  "decision": "alternative",
+  "depends_on": [
+    "U03"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/delivery-measures.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/compare_delivery.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/README.md"
+    }
+  ],
+  "finding": "Whole parts save 9.66 GB. Individual large files save 53.76 GB. Grouping with a 7.61 MB header file saves 60.54 GB in 1,300 requests.",
+  "id": "U04",
+  "limits": "Healthy Medium installation. Accounting includes the first and last 256 MiB parts. Every nonempty file individually would need 47,956 requests.",
+  "metrics": {
+    "all_files": {
+      "local_bytes": 60695549062,
+      "remaining": 327183022557,
+      "requests": 47956
+    },
+    "grouped": {
+      "groups": 82,
+      "net_saved": 60536034203,
+      "remaining": 327342537416,
+      "requests": 1300,
+      "sidecar": 7606224,
+      "threshold_mib": 16
+    },
+    "large_files": {
+      "local_bytes": 53760310510,
+      "remaining": 334118261109,
+      "requests": 1809
+    },
+    "whole_only_requests": 1409,
+    "whole_only_saved_bytes": 9663676416
+  },
+  "needs": "",
+  "next_test": "Compare request overhead and local reads against U07.",
+  "replaces": [],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Request cost"
+}

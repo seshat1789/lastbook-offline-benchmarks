@@ -1,0 +1,456 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/center.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/fixtures.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/region_packet.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/region_reader.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/candidates.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/find.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/fast.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_reader.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_session.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/packet.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/reader_v3.py"
+    }
+  ],
+  "finding": "All 212 US and 180 German two-coordinate address responses matched the reference scan, including order. Separate probes exercised 65,536 prefix states and 2,400 distance comparisons. An intentionally unsorted legacy stream returned 2, 3, 4 instead of 1, 2, 3. Both sorted controls passed.",
+  "id": "A35",
+  "limits": "Generated packets and shared parsing rules. The invalid sort order illustrates a writer precondition. No evidence of such a fault in existing packs. Final deduplication can still leave fewer hits than requested.",
+  "metrics": {
+    "de": {
+      "cap_examples": [
+        {
+          "k": 1,
+          "policy": "stock",
+          "query": "E 1",
+          "rows": 1,
+          "winner": 50.25
+        },
+        {
+          "k": 1,
+          "policy": "stock",
+          "query": "Weg 1",
+          "rows": 1,
+          "winner": 50.125
+        },
+        {
+          "k": 2,
+          "policy": "stock",
+          "query": "Wall 1",
+          "rows": 1,
+          "winner": 50.5
+        },
+        {
+          "k": 1,
+          "policy": "centered",
+          "query": "E 1",
+          "rows": 1,
+          "winner": 50.0
+        },
+        {
+          "k": 1,
+          "policy": "centered",
+          "query": "Weg 1",
+          "rows": 1,
+          "winner": 50.0
+        },
+        {
+          "k": 2,
+          "policy": "centered",
+          "query": "Wall 1",
+          "rows": 2,
+          "winner": 50.0
+        }
+      ],
+      "groups": 2,
+      "mutation_controls": {
+        "count_coordinates_twice": {
+          "control": [
+            [
+              "Dom 1",
+              50.0,
+              10.0
+            ],
+            [
+              "Dom 1",
+              50.125,
+              10.0
+            ]
+          ],
+          "k": 2,
+          "query": "Dom 1",
+          "variant": [
+            [
+              "Dom 1",
+              50.0,
+              10.0
+            ],
+            [
+              "Dome 1",
+              50.0,
+              10.0
+            ]
+          ]
+        },
+        "discard_distance_ties": {
+          "control": [
+            [
+              "Tal 1",
+              50.125,
+              10.0
+            ]
+          ],
+          "k": 1,
+          "query": "Tal 1",
+          "variant": [
+            [
+              "Tal 1",
+              49.875,
+              10.0
+            ]
+          ]
+        },
+        "drop_non_ascii_guard": {
+          "control": [
+            [
+              "Übersicht 1",
+              50.0,
+              10.0
+            ]
+          ],
+          "k": 1,
+          "query": "Über 1 Ähre",
+          "variant": []
+        },
+        "omit_longitude_weight": {
+          "control": [
+            [
+              "Nord 1",
+              50.0,
+              11.0
+            ]
+          ],
+          "k": 1,
+          "query": "Nord 1",
+          "variant": [
+            [
+              "Nord 1",
+              50.75,
+              10.0
+            ]
+          ]
+        },
+        "refill_raw_cap": {
+          "control": [
+            [
+              "Eck 1",
+              50.25,
+              10.0
+            ]
+          ],
+          "k": 1,
+          "query": "E 1",
+          "variant": [
+            [
+              "Eid 1",
+              50.0,
+              10.0
+            ]
+          ]
+        }
+      },
+      "packets": {
+        "B": 9,
+        "C": 2,
+        "D": 6
+      },
+      "public_checks": {
+        "centered": 68,
+        "nonempty": 164,
+        "stock": 112
+      },
+      "rows": 2147,
+      "sha256": {
+        "default_mode": "810c08c29ecc5e5273bdd2a05f4b8d7d401c4dab2b8b53707ef11c019d62a52a",
+        "ranked_mode": "4a4ac88800a6bc02badfbd24112513cdc2ea530dac83d4b6c45a9e3016651d69"
+      }
+    },
+    "distance": {
+      "groups_reduced_before_order_reversal": 624,
+      "nonfinite_or_absent_no_op": 3,
+      "ordered_comparisons": 2400
+    },
+    "stream_order": {
+      "ordered_legacy": {
+        "capped": [
+          1,
+          2,
+          3
+        ],
+        "full_first_three": [
+          1,
+          2,
+          3
+        ],
+        "matches": true,
+        "stream": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "out_of_contract_legacy": {
+        "capped": [
+          2,
+          3,
+          4
+        ],
+        "full_first_three": [
+          1,
+          2,
+          3
+        ],
+        "matches": false,
+        "stream": [
+          2,
+          3,
+          4,
+          1
+        ]
+      },
+      "reordered_by_us2": {
+        "capped": [
+          1,
+          2,
+          3
+        ],
+        "full_first_three": [
+          1,
+          2,
+          3
+        ],
+        "matches": true,
+        "stream": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "tracker": {
+      "disabled_limits": 5,
+      "prefix_states": 65536,
+      "states_per_sequence": 4
+    },
+    "us": {
+      "cap_examples": [
+        {
+          "k": 2,
+          "policy": "stock",
+          "query": "1 spring",
+          "rows": 1,
+          "winner": 40.375
+        },
+        {
+          "k": 2,
+          "policy": "centered",
+          "query": "1 spring",
+          "rows": 2,
+          "winner": 40.0
+        }
+      ],
+      "groups": 3,
+      "mutation_controls": {
+        "accept_city_initial_only": {
+          "control": [
+            [
+              "1 Birchwood",
+              40.25,
+              -74.0
+            ]
+          ],
+          "k": 1,
+          "query": "1 birch water",
+          "variant": []
+        },
+        "count_raw_hits": {
+          "control": [
+            [
+              "1 OAK",
+              40.5,
+              -74.0
+            ],
+            [
+              "1 Oaks",
+              40.25,
+              -74.0
+            ]
+          ],
+          "k": 2,
+          "query": "1 oak",
+          "variant": [
+            [
+              "1 OAK",
+              40.5,
+              -74.0
+            ]
+          ]
+        },
+        "remove_raw_cap": {
+          "control": [
+            [
+              "1 Spring",
+              40.375,
+              -74.0
+            ]
+          ],
+          "k": 2,
+          "query": "1 spring",
+          "variant": [
+            [
+              "1 Spring",
+              40.375,
+              -74.0
+            ]
+          ]
+        },
+        "skip_equal_lengths": {
+          "control": [
+            [
+              "1 Jet",
+              40.0,
+              -74.0
+            ]
+          ],
+          "k": 1,
+          "query": "1 j",
+          "variant": [
+            [
+              "1 Jab",
+              40.25,
+              -74.0
+            ]
+          ]
+        },
+        "skip_later_forms": {
+          "control": [
+            [
+              "1 1st",
+              41.0,
+              -74.0
+            ]
+          ],
+          "k": 1,
+          "query": "1 first",
+          "variant": [
+            [
+              "1 First",
+              40.0,
+              -74.0
+            ]
+          ]
+        },
+        "skip_long_band": {
+          "control": [
+            [
+              "1 Quintero",
+              40.0,
+              -74.0
+            ]
+          ],
+          "k": 1,
+          "query": "1 q",
+          "variant": []
+        },
+        "truncate_before_postcode": {
+          "control": [
+            [
+              "1 Pine",
+              40.0,
+              -74.0
+            ]
+          ],
+          "k": 1,
+          "query": "1 pine 01002",
+          "variant": []
+        }
+      },
+      "packets": {
+        "B": 27,
+        "D": 4,
+        "R": 1
+      },
+      "public_checks": {
+        "centered": 80,
+        "nonempty": 196,
+        "stock": 132
+      },
+      "rows": 245,
+      "sha256": {
+        "default_mode": "64030b9c554391179a404e87dce55c832bda83d23768da36d284bc1294239c33",
+        "ranked_mode": "399929a65e4a5ac14695e9fd528e7831fbca2616393ea7ecf7ae869cf24bae5f"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep sort validation at write time. Test real long streets and sparse neighborhoods with the same full-scan oracle.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Check prefix and distance shortcuts against a full scan",
+  "updates": [
+    "A33",
+    "A34"
+  ]
+}

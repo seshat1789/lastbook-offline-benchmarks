@@ -1,0 +1,213 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G206"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/build_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/check_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/collect_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/combined_find.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/combined_geometry.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/conditional.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/conditional.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/exact_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/ny-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/peers.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/projection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/routes_checked.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/routes_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/sources.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/together.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/ny-verify.json"
+    }
+  ],
+  "finding": "The seven archives totaled 696,055,291 ZIP bytes and 770,631,876 extracted bytes, counting the US17 base once. The combined reader matched 1,248 ordered address comparisons across two ranking policies. Forty geometry windows returned 56,006 merged results, including 12 overlap windows.",
+  "id": "G207",
+  "limits": "The three-state comparisons used width-coded addresses, with New York limited to the G206 subset. Matching selected queries does not verify every possible result, desktop map composition or reader speed.",
+  "metrics": {
+    "find": {
+      "centered": {
+        "groups": {
+          "de": {
+            "hits": 548,
+            "nonempty": 184,
+            "queries": 208
+          },
+          "ny": {
+            "hits": 544,
+            "nonempty": 182,
+            "queries": 208
+          },
+          "ri": {
+            "hits": 617,
+            "nonempty": 184,
+            "queries": 208
+          }
+        },
+        "hits": 1709,
+        "nonempty": 550,
+        "ordered_sha256": "8ca2a92b88549ec70ba822be34154663150bc8db53b88068c91cf6f4792899a8",
+        "queries": 624
+      },
+      "stable": {
+        "groups": {
+          "de": {
+            "hits": 548,
+            "nonempty": 184,
+            "queries": 208
+          },
+          "ny": {
+            "hits": 544,
+            "nonempty": 182,
+            "queries": 208
+          },
+          "ri": {
+            "hits": 617,
+            "nonempty": 184,
+            "queries": 208
+          }
+        },
+        "hits": 1709,
+        "nonempty": 550,
+        "ordered_sha256": "b550bb1a1cb9818da48d1ce078cd2b23e42b8611a673053a759589e5527814ef",
+        "queries": 624
+      }
+    },
+    "geometry": {
+      "fixed": {
+        "duplicate_occurrences": 107540,
+        "hits": 55891,
+        "queries": 28
+      },
+      "ordered_sha256": "02955c8d9ecac7c785f1cd2f0784837ab01314be034af4e028dba47656d76ab1",
+      "overlap": {
+        "duplicate_occurrences": 129,
+        "hits": 115,
+        "queries": 12
+      }
+    },
+    "totals": {
+      "all": {
+        "bytes": 696055291,
+        "installed": 770631876
+      },
+      "base": {
+        "bytes": 409194875,
+        "installed": 442010004
+      },
+      "increment": {
+        "bytes": 168608047,
+        "installed": 176108640
+      },
+      "ny_with_base": {
+        "bytes": 577802922,
+        "installed": 618118644
+      },
+      "ri_de": {
+        "bytes": 527447244,
+        "installed": 594523236
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the same crossing windows and address queries with the newer shared package.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Open Rhode Island, Delaware and the New York subset together on US17",
+  "updates": [
+    "G144",
+    "G162"
+  ]
+}

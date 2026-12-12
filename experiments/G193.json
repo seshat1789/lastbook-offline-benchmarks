@@ -1,0 +1,631 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G189",
+    "G190",
+    "G191"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/mixed/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/mixed/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/mixed/report.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/mixed/samples.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/mixed/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/samples.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/README.md"
+    }
+  ],
+  "finding": "All 64 frames matched with grouping limited to zoom. Median requests fell from 30 to 21, but geometry demand grew by 1,059 bytes and application traffic by 3,650 bytes. Under both slowdowns zoom finished earlier in four of four pairs, by a median 467 ms. The unchanged opening policy also finished 432 ms earlier in those four pairs. Without pacing or CPU throttling, zoom improved in two of four pairs.",
+  "id": "G193",
+  "limits": "This separate run covered 16 sessions and eight exit controls. Exiting on opening cost the same. An interrupted queued zoom had already requested all twelve tiles. The control changed nearly as much as the apparent gain, so the timing cannot be attributed to grouping.",
+  "metrics": {
+    "controls": {
+      "openAfter": {
+        "individual": {
+          "envelope": 0,
+          "geometry": 277268,
+          "groups": 0,
+          "misses": 76,
+          "payload": 656693,
+          "reads": 54,
+          "requests": 9,
+          "seeks": 66,
+          "sqlite": 603412,
+          "tiles": 9,
+          "url": 1305
+        },
+        "mixed": {
+          "envelope": 0,
+          "geometry": 277268,
+          "groups": 0,
+          "misses": 76,
+          "payload": 656693,
+          "reads": 54,
+          "requests": 9,
+          "seeks": 66,
+          "sqlite": 603412,
+          "tiles": 9,
+          "url": 1305
+        }
+      },
+      "openBefore": {
+        "individual": {
+          "envelope": 0,
+          "geometry": 248324,
+          "groups": 0,
+          "misses": 68,
+          "payload": 605788,
+          "reads": 48,
+          "requests": 8,
+          "seeks": 61,
+          "sqlite": 603412,
+          "tiles": 8,
+          "url": 1160
+        },
+        "mixed": {
+          "envelope": 0,
+          "geometry": 248324,
+          "groups": 0,
+          "misses": 68,
+          "payload": 605788,
+          "reads": 48,
+          "requests": 8,
+          "seeks": 61,
+          "sqlite": 603412,
+          "tiles": 8,
+          "url": 1160
+        }
+      },
+      "zoomAfter": {
+        "individual": {
+          "envelope": 0,
+          "geometry": 37483,
+          "groups": 0,
+          "misses": 13,
+          "payload": 160799,
+          "reads": 16,
+          "requests": 9,
+          "seeks": 10,
+          "sqlite": 266540,
+          "tiles": 9,
+          "url": 1305
+        },
+        "mixed": {
+          "envelope": 576,
+          "geometry": 35897,
+          "groups": 3,
+          "misses": 13,
+          "payload": 212389,
+          "reads": 14,
+          "requests": 3,
+          "seeks": 10,
+          "sqlite": 266540,
+          "tiles": 12,
+          "url": 579
+        }
+      },
+      "zoomBefore": {
+        "individual": {
+          "envelope": 0,
+          "geometry": 35921,
+          "groups": 0,
+          "misses": 4,
+          "payload": 135167,
+          "reads": 15,
+          "requests": 8,
+          "seeks": 3,
+          "sqlite": 0,
+          "tiles": 8,
+          "url": 1160
+        },
+        "mixed": {
+          "envelope": 576,
+          "geometry": 35897,
+          "groups": 3,
+          "misses": 4,
+          "payload": 212389,
+          "reads": 14,
+          "requests": 3,
+          "seeks": 3,
+          "sqlite": 0,
+          "tiles": 12,
+          "url": 579
+        }
+      }
+    },
+    "frames": 64,
+    "host": [
+      53.6,
+      69.0,
+      96.6
+    ],
+    "routes": {
+      "individual": {
+        "app": [
+          1231067,
+          1231067.0,
+          1231067
+        ],
+        "envelope": [
+          0,
+          0.0,
+          0
+        ],
+        "estBytes": [
+          7274496,
+          7274496.0,
+          7536640
+        ],
+        "estMs": [
+          569.98,
+          569.98,
+          589.47
+        ],
+        "geometry": [
+          476751,
+          476751.0,
+          476751
+        ],
+        "handlerKiB": [
+          57968,
+          58762.0,
+          59688
+        ],
+        "info": [
+          0,
+          0.0,
+          0
+        ],
+        "isolatedEstBytes": [
+          1310720,
+          1310720.0,
+          1310720
+        ],
+        "misses": [
+          111,
+          111.0,
+          115
+        ],
+        "op18Bytes": [
+          601794,
+          601794.0,
+          601794
+        ],
+        "payload": [
+          1226717,
+          1226717.0,
+          1226717
+        ],
+        "readerKiB": [
+          69600,
+          72786.0,
+          79472
+        ],
+        "reads": [
+          108,
+          108.0,
+          108
+        ],
+        "requests": [
+          30,
+          30.0,
+          30
+        ],
+        "script": [
+          0,
+          0.0,
+          0
+        ],
+        "seeks": [
+          93,
+          93.0,
+          96
+        ],
+        "sqlite": [
+          1419416,
+          1419416.0,
+          1464872
+        ],
+        "url": [
+          4350,
+          4350.0,
+          4350
+        ]
+      },
+      "mixed": {
+        "app": [
+          1234717,
+          1234717.0,
+          1234717
+        ],
+        "envelope": [
+          576,
+          576.0,
+          576
+        ],
+        "estBytes": [
+          7340032,
+          7340032.0,
+          7340032
+        ],
+        "estMs": [
+          575.6,
+          575.6,
+          575.6
+        ],
+        "geometry": [
+          477810,
+          477810.0,
+          477810
+        ],
+        "handlerKiB": [
+          58012,
+          58388.0,
+          59688
+        ],
+        "info": [
+          15,
+          15.0,
+          15
+        ],
+        "isolatedEstBytes": [
+          1310720,
+          1310720.0,
+          1310720
+        ],
+        "misses": [
+          112,
+          112.0,
+          112
+        ],
+        "op18Bytes": [
+          602853,
+          602853.0,
+          602853
+        ],
+        "payload": [
+          1226717,
+          1226717.0,
+          1226717
+        ],
+        "readerKiB": [
+          69464,
+          70522.0,
+          78764
+        ],
+        "reads": [
+          107,
+          107.0,
+          107
+        ],
+        "requests": [
+          21,
+          21.0,
+          21
+        ],
+        "script": [
+          4220,
+          4220.0,
+          4220
+        ],
+        "seeks": [
+          94,
+          94.0,
+          94
+        ],
+        "sqlite": [
+          1419416,
+          1419416.0,
+          1419416
+        ],
+        "url": [
+          3189,
+          3189.0,
+          3189
+        ]
+      }
+    },
+    "timing": {
+      "both": {
+        "remainingAfterFirstMs": {
+          "individual": [
+            670.1,
+            794.2,
+            1128.9
+          ],
+          "lower": 4,
+          "mixed": [
+            370.5,
+            387.7,
+            461.6
+          ]
+        },
+        "saved": {
+          "complete": {
+            "delta": [
+              -593.9,
+              -431.6,
+              -378.2
+            ],
+            "faster": 4,
+            "individual": [
+              3014.6,
+              3386.8,
+              3488.7
+            ],
+            "mixed": [
+              2531.1,
+              2900.75,
+              3109
+            ]
+          },
+          "first": {
+            "delta": [
+              -491.7,
+              -319.6,
+              -61.5
+            ],
+            "faster": 4,
+            "individual": [
+              1825.6,
+              1973.7,
+              2327
+            ],
+            "mixed": [
+              1623.9,
+              1724.2,
+              1835.3
+            ]
+          },
+          "usable": {
+            "delta": [
+              -591.9,
+              -443.65,
+              -55.2
+            ],
+            "faster": 4,
+            "individual": [
+              2394.5,
+              2539.25,
+              2980
+            ],
+            "mixed": [
+              1978.3,
+              2215.7,
+              2508.9
+            ]
+          }
+        },
+        "zoom": {
+          "complete": {
+            "delta": [
+              -767.3,
+              -466.65,
+              -280.6
+            ],
+            "faster": 4,
+            "individual": [
+              911.2,
+              1126.0,
+              1381.1
+            ],
+            "mixed": [
+              613.8,
+              635.55,
+              678.2
+            ]
+          },
+          "first": {
+            "delta": [
+              -72.1,
+              -60.15,
+              -8.9
+            ],
+            "faster": 4,
+            "individual": [
+              241.1,
+              291.05,
+              333.7
+            ],
+            "mixed": [
+              169,
+              252.45,
+              281.7
+            ]
+          },
+          "usable": {
+            "delta": [
+              -218.7,
+              -108.4,
+              -95.1
+            ],
+            "faster": 4,
+            "individual": [
+              532.3,
+              758.25,
+              832.3
+            ],
+            "mixed": [
+              418.3,
+              627.0,
+              678.2
+            ]
+          }
+        }
+      },
+      "local": {
+        "remainingAfterFirstMs": {
+          "individual": [
+            104.3,
+            114.9,
+            155.9
+          ],
+          "lower": 2,
+          "mixed": [
+            85.7,
+            109.25,
+            114.9
+          ]
+        },
+        "saved": {
+          "complete": {
+            "delta": [
+              -121.6,
+              -20.45,
+              192.4
+            ],
+            "faster": 2,
+            "individual": [
+              880.7,
+              1035.6,
+              1082.3
+            ],
+            "mixed": [
+              922.6,
+              1028.25,
+              1085
+            ]
+          },
+          "first": {
+            "delta": [
+              -72.5,
+              -2.5,
+              166.6
+            ],
+            "faster": 2,
+            "individual": [
+              540.4,
+              661.5,
+              682.4
+            ],
+            "mixed": [
+              599.6,
+              664.15,
+              707
+            ]
+          },
+          "usable": {
+            "delta": [
+              -69.6,
+              -28.9,
+              186.7
+            ],
+            "faster": 3,
+            "individual": [
+              639.1,
+              784.35,
+              816.5
+            ],
+            "mixed": [
+              714.3,
+              771.75,
+              825.8
+            ]
+          }
+        },
+        "zoom": {
+          "complete": {
+            "delta": [
+              -50.6,
+              -19.3,
+              15.1
+            ],
+            "faster": 2,
+            "individual": [
+              165.9,
+              188.3,
+              237.7
+            ],
+            "mixed": [
+              156.9,
+              181.05,
+              187.1
+            ]
+          },
+          "first": {
+            "delta": [
+              -9.6,
+              -4.1,
+              14.6
+            ],
+            "faster": 2,
+            "individual": [
+              56.4,
+              76.0,
+              81.8
+            ],
+            "mixed": [
+              71,
+              71.7,
+              72.6
+            ]
+          },
+          "usable": {
+            "delta": [
+              -18.2,
+              -0.5,
+              14.5
+            ],
+            "faster": 2,
+            "individual": [
+              119.8,
+              138.65,
+              141.1
+            ],
+            "mixed": [
+              121.1,
+              135.5,
+              141.4
+            ]
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with alternating identical clients as a control on a quieter device and sample more routes before choosing a scheduling policy.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Try grouping only on zoom and retain ordinary opening as a control",
+  "updates": [
+    "G146",
+    "G147",
+    "G148"
+  ]
+}

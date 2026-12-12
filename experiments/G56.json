@@ -1,0 +1,105 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G55"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/check.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/check.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/container.mjs"
+    }
+  ],
+  "finding": "The TG07 reader requested 33,461,746 bytes on open. The first national overview brought the total to 127,580,921 bytes. Starting directly at zoom 16 needed 33,669,710. Reopening the four cached overview tiles added no reader requests.",
+  "id": "G56",
+  "limits": "Logical reader traffic from the older TG07 adapter. The four overview tiles accounted for 97.5% of demand bytes on this route. OS cache state, physical reads, elapsed time and energy were not isolated.",
+  "metrics": {
+    "accounting": {
+      "files": {
+        "round7/germany/deliver/container.mjs": "e5bd0c0dd72bbee4d40f37b51caeae34181b84b6f5e8b6ee3c10acb4de718017",
+        "upstream/web/terrain3d.js": "c1e86c56444fa9322d6c3918c3c270599195e9cc890583ffb4db17aac0a6de19"
+      },
+      "fullTripVectorBytes": 6214053,
+      "geometryOpenBytes": 33461746,
+      "geometryOpenReads": [
+        32,
+        13312,
+        106496,
+        32,
+        56,
+        30249712,
+        36692,
+        3055414
+      ],
+      "overviewColdReaderBytes": 127580921,
+      "overviewPercentDemandBytes": 97.5,
+      "terrainLBT2": {
+        "10": 506,
+        "7": 2,
+        "8": 20,
+        "9": 109
+      },
+      "zoom16ColdReaderBytes": 33669710
+    },
+    "first_view": {
+      "bytes": 94119175,
+      "geometryMisses": 26249,
+      "hits": 91227,
+      "indexMisses": 26335,
+      "reads": 26677,
+      "tiles": 4
+    },
+    "replay": {
+      "additionalReaderBytes": 0,
+      "additionalTileBuilds": 0,
+      "diskBytes": 248763,
+      "matched": 4
+    },
+    "trip": {
+      "bytes": 96532630,
+      "geometryMisses": 27283,
+      "hits": 137599,
+      "indexMisses": 27203,
+      "peakGeometryBytes": 6759784,
+      "peakMemoBytes": 3121952,
+      "reads": 27732,
+      "tiles": 61
+    }
+  },
+  "needs": "",
+  "next_test": "Compare lazy metadata and split zoom sections on the same initial overview with both tile caches empty.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Separate German map opening costs from first-view demand",
+  "updates": [
+    "G44",
+    "G51"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G269"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/forecast.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/score.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/measured.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/score.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/replay.md"
+    }
+  ],
+  "finding": "The original ZIP-size predictor underestimated California detail and Find by 4.30% installed and 4.39% compressed. The row-count predictor underestimated them by 11.47% and 11.78% even with the correct number of detail rows. For the six measured regions the national components totaled 860,977,260 compressed bytes when sharing one base.",
+  "id": "G274",
+  "limits": "Errors are divided by observed bytes. California was deliberately chosen for this extrapolation. These six regions include New York components from a partial map. They are not a representative sample of full packages.",
+  "metrics": {
+    "actual_first_saving": [
+      2439711475,
+      639337694
+    ],
+    "actual_six_components": {
+      "independent": [
+        2070414124,
+        2055607605
+      ],
+      "marginal_sum": [
+        637290370,
+        622051191
+      ],
+      "original": [
+        13234364776,
+        4964082580
+      ],
+      "shared": [
+        876144329,
+        860977260
+      ],
+      "states": [
+        "CA",
+        "DE",
+        "FL",
+        "NY",
+        "RI",
+        "TX"
+      ]
+    },
+    "comparisons": {
+      "primary": {
+        "detail_find": {
+          "actual": [
+            198735302,
+            194244026
+          ],
+          "percent_of_actual": [
+            -4.29797,
+            -4.38641
+          ],
+          "predicted": [
+            190193728,
+            185723677
+          ],
+          "prediction_minus_actual": [
+            -8541574,
+            -8520349
+          ]
+        },
+        "first": {
+          "actual": [
+            437589321,
+            433170147
+          ],
+          "percent_of_actual": [
+            -1.95196,
+            -1.96698
+          ],
+          "predicted": [
+            429047747,
+            424649798
+          ],
+          "prediction_minus_actual": [
+            -8541574,
+            -8520349
+          ]
+        },
+        "marginal": {
+          "actual": [
+            198735362,
+            194244078
+          ],
+          "percent_of_actual": [
+            -4.29796,
+            -4.38641
+          ],
+          "predicted": [
+            190193788,
+            185723729
+          ],
+          "prediction_minus_actual": [
+            -8541574,
+            -8520349
+          ]
+        }
+      },
+      "secondary": {
+        "detail_find": {
+          "actual": [
+            198735302,
+            194244026
+          ],
+          "percent_of_actual": [
+            -11.46619,
+            -11.77651
+          ],
+          "predicted": [
+            175947940,
+            171368853
+          ],
+          "prediction_minus_actual": [
+            -22787362,
+            -22875173
+          ]
+        },
+        "first": {
+          "actual": [
+            437589321,
+            433170147
+          ],
+          "percent_of_actual": [
+            -5.20748,
+            -5.28087
+          ],
+          "predicted": [
+            414801959,
+            410294974
+          ],
+          "prediction_minus_actual": [
+            -22787362,
+            -22875173
+          ]
+        },
+        "marginal": {
+          "actual": [
+            198735362,
+            194244078
+          ],
+          "percent_of_actual": [
+            -11.46618,
+            -11.77651
+          ],
+          "predicted": [
+            175948000,
+            171368905
+          ],
+          "prediction_minus_actual": [
+            -22787362,
+            -22875173
+          ]
+        }
+      }
+    },
+    "conditional_detail_rows": 5842520,
+    "conditional_row_match": true,
+    "forecast": "92db85a33aac107cfede96bee3f878dace496a3a9dc85353482c6fe51676f674",
+    "hypothetical_52": {
+      "optimistic": {
+        "independent": [
+          15312439285,
+          15236202543
+        ],
+        "original_states": [],
+        "shared": [
+          3130887376,
+          3050973024
+        ]
+      },
+      "retained_HI_PR": {
+        "independent": [
+          17585510016,
+          15822221491
+        ],
+        "original_states": [
+          "HI",
+          "PR"
+        ],
+        "shared": [
+          5881666025,
+          4114844110
+        ]
+      },
+      "retained_PR": {
+        "independent": [
+          16427329710,
+          15523868660
+        ],
+        "original_states": [
+          "PR"
+        ],
+        "shared": [
+          4484631760,
+          3577565210
+        ]
+      }
+    },
+    "observed_detail_rows": 5842520,
+    "order": [
+      "installed",
+      "zip_member_bytes"
+    ],
+    "shared_base": [
+      238853959,
+      238926069
+    ],
+    "source": [
+      2877300796,
+      1072507841
+    ]
+  },
+  "needs": "",
+  "next_test": "Keep Hawaii and Puerto Rico separate until measured and compare results with a preselected sample within the prior range.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Compare both national predictors outside their calibration range",
+  "updates": [
+    "G254",
+    "G255"
+  ]
+}

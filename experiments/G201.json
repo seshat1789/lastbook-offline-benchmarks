@@ -1,0 +1,435 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G198",
+    "G200"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/adapters.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/check.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/profiles.csv"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/comparisons.csv"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/pair.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/join.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/holdout.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/holdout.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/proof.json"
+    }
+  ],
+  "finding": "Grouping consecutive tree misses cut tree reads from 884 to 428 with the same bytes. With paired body reads as well, OP18 used 5,500 reads versus 6,656 and requested 194,112 fewer bytes. PP14 saved 1,164 reads and 216,179 bytes. Across 690 comparisons on three layouts and two delivery schedules, 425 needed fewer calls and none needed extra calls or bytes. Fourteen separate holdout frames saved 527 calls on OP18 and 534 on PP14.",
+  "id": "G201",
+  "limits": "The body read window doubles from 32 to 64 KiB. A simpler joining rule added 60,331 PP14 bytes. A tighter limit saved 881,071 bytes but increased calls on some views. The holdout compared reads and exact results without timings.",
+  "metrics": {
+    "holdout": {
+      "frames": [
+        [
+          16,
+          24777,
+          "37f183a1d65e784ed33d015568a19fe225968811fd93378532eb50638e826901"
+        ],
+        [
+          9,
+          5629,
+          "a1208e50d81cd4951b9f1f3f54f5f98d78b7d7eb42107f757329b689baa6d088"
+        ],
+        [
+          6,
+          2595,
+          "0079a2b23e41e47aa1dc0cd52e5f0d0367cbd8d8c585becc8274a8436f402e75"
+        ],
+        [
+          12,
+          7533,
+          "c415fa3acc9ade5bf0239201049cc64a7db42ca28dbea30f74c54c6b91c6dd26"
+        ],
+        [
+          1,
+          0,
+          "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05"
+        ],
+        [
+          1,
+          11,
+          "4c281628ce04d5d2680583f480ff693f56008b59d6b3f62efe30e1fbb59cc2eb"
+        ],
+        [
+          9,
+          640,
+          "daea703d00295779818eb0a95165937ef7a0d7764c6ec24a91b8e69e684c79e5"
+        ],
+        [
+          30,
+          11114,
+          "228636b29d4ab9bf4eeb45a8b348312afb81823fa91ad73f93349967a9310909"
+        ],
+        [
+          8,
+          3563,
+          "90900204524362ef2375876a87e887aa990f212d767f016f0815e5d28c1fe9a8"
+        ],
+        [
+          30,
+          11114,
+          "0ffaa081766a4131591ab76aa497706031dde51a9d27fe0e9345fa5a9cdae45d"
+        ],
+        [
+          30,
+          11114,
+          "228636b29d4ab9bf4eeb45a8b348312afb81823fa91ad73f93349967a9310909"
+        ],
+        [
+          15,
+          27122,
+          "689fdceccb57bc33f2c084e8ee90cd2808a7a1b52e36f458187f04244b379f6d"
+        ],
+        [
+          9,
+          622,
+          "e94692e9778074bbc2dd8cb390cec10891a1cb8d772ee16698cf49d911f9194e"
+        ],
+        [
+          15,
+          27122,
+          "689fdceccb57bc33f2c084e8ee90cd2808a7a1b52e36f458187f04244b379f6d"
+        ]
+      ],
+      "reads": {
+        "OM19-pair": [
+          2989,
+          24833874
+        ],
+        "OM19-wasm": [
+          3516,
+          24874650
+        ],
+        "OP18-pair": [
+          2983,
+          24834898
+        ],
+        "OP18-wasm": [
+          3510,
+          24875674
+        ],
+        "PP14-io": [
+          3531,
+          25369430
+        ],
+        "PP14-pair": [
+          2997,
+          25323586
+        ]
+      }
+    },
+    "viewport": {
+      "OP18-pair": {
+        "blocks": 884,
+        "bodyBytes": 74900103,
+        "bodyCalls": 4383,
+        "bytes": 77940563,
+        "calls": 5500,
+        "firstBytes": 56919314,
+        "firstCalls": 3602,
+        "firstP95": 60.697,
+        "jsTables": 0,
+        "loops": 4,
+        "metaBytes": 1506816,
+        "metaCalls": 689,
+        "miss4": 18469,
+        "miss64": 4510,
+        "modelMs4": 14677.961,
+        "modelMs64": 20792.694,
+        "otherBusy": 14.6,
+        "p95Bytes": 2608497,
+        "p95Calls": 164,
+        "p95Ms": 84.338,
+        "processMs": 3062.5,
+        "seek4": 3884,
+        "seek64": 2990,
+        "sweeps": 54,
+        "threadMs": 3046.5,
+        "treeBytes": 1533644,
+        "treeCalls": 428,
+        "vectorScratch": 0,
+        "wallMs": 3150.502,
+        "wasm": 2883584,
+        "window": 65536
+      },
+      "OP18-wasm": {
+        "blocks": 884,
+        "bodyBytes": 75094215,
+        "bodyCalls": 5083,
+        "bytes": 78134675,
+        "calls": 6656,
+        "firstBytes": 57015868,
+        "firstCalls": 4662,
+        "firstP95": 68.654,
+        "jsTables": 0,
+        "loops": 4,
+        "metaBytes": 1506816,
+        "metaCalls": 689,
+        "miss4": 18470,
+        "miss64": 4510,
+        "modelMs4": 15002.125,
+        "modelMs64": 20798.694,
+        "otherBusy": 22.7,
+        "p95Bytes": 2612094,
+        "p95Calls": 197,
+        "p95Ms": 102.833,
+        "processMs": 3344.0,
+        "seek4": 3992,
+        "seek64": 2992,
+        "sweeps": 54,
+        "threadMs": 3344.5,
+        "treeBytes": 1533644,
+        "treeCalls": 884,
+        "vectorScratch": 0,
+        "wallMs": 3485.654,
+        "wasm": 2883584,
+        "window": 32768
+      },
+      "PP14-io": {
+        "blocks": 884,
+        "bodyBytes": 76686538,
+        "bodyCalls": 5134,
+        "bytes": 79730582,
+        "calls": 6719,
+        "firstBytes": 58181036,
+        "firstCalls": 4705,
+        "firstP95": 64.244,
+        "jsTables": 0,
+        "loops": 4,
+        "metaBytes": 1510400,
+        "metaCalls": 701,
+        "miss4": 18896,
+        "miss64": 4471,
+        "modelMs4": 15110.921,
+        "modelMs64": 20612.458,
+        "otherBusy": 17.85,
+        "p95Bytes": 2664647,
+        "p95Calls": 199,
+        "p95Ms": 93.395,
+        "processMs": 2999.5,
+        "seek4": 4005,
+        "seek64": 2964,
+        "sweeps": 54,
+        "threadMs": 3000.0,
+        "treeBytes": 1533644,
+        "treeCalls": 884,
+        "vectorScratch": 0,
+        "wallMs": 3139.522,
+        "wasm": 2228224,
+        "window": 32768
+      },
+      "PP14-join": {
+        "blocks": 884,
+        "bodyBytes": 76746869,
+        "bodyCalls": 4299,
+        "bytes": 79790913,
+        "calls": 5428,
+        "firstBytes": 58213167,
+        "firstCalls": 3561,
+        "firstP95": null,
+        "jsTables": 0,
+        "loops": 0,
+        "metaBytes": 1510400,
+        "metaCalls": 701,
+        "miss4": 18897,
+        "miss64": 4471,
+        "modelMs4": 14778.084,
+        "modelMs64": 20612.458,
+        "otherBusy": null,
+        "p95Bytes": 2668274,
+        "p95Calls": 160,
+        "p95Ms": null,
+        "processMs": null,
+        "seek4": 3894,
+        "seek64": 2964,
+        "sweeps": 54,
+        "threadMs": null,
+        "treeBytes": 1533644,
+        "treeCalls": 428,
+        "vectorScratch": 0,
+        "wallMs": null,
+        "wasm": 2228224,
+        "window": 65536
+      },
+      "PP14-limit": {
+        "blocks": 884,
+        "bodyBytes": 75805467,
+        "bodyCalls": 4622,
+        "bytes": 78849511,
+        "calls": 5751,
+        "firstBytes": 57794074,
+        "firstCalls": 3702,
+        "firstP95": null,
+        "jsTables": 0,
+        "loops": 0,
+        "metaBytes": 1510400,
+        "metaCalls": 701,
+        "miss4": 18897,
+        "miss64": 4471,
+        "modelMs4": 14853.084,
+        "modelMs64": 20609.458,
+        "otherBusy": null,
+        "p95Bytes": 2648682,
+        "p95Calls": 163,
+        "p95Ms": null,
+        "processMs": null,
+        "seek4": 3919,
+        "seek64": 2963,
+        "sweeps": 54,
+        "threadMs": null,
+        "treeBytes": 1533644,
+        "treeCalls": 428,
+        "vectorScratch": 0,
+        "wallMs": null,
+        "wasm": 2228224,
+        "window": 65536
+      },
+      "PP14-pair": {
+        "blocks": 884,
+        "bodyBytes": 76470359,
+        "bodyCalls": 4426,
+        "bytes": 79514403,
+        "calls": 5555,
+        "firstBytes": 58066651,
+        "firstCalls": 3636,
+        "firstP95": 58.097,
+        "jsTables": 0,
+        "loops": 4,
+        "metaBytes": 1510400,
+        "metaCalls": 701,
+        "miss4": 18897,
+        "miss64": 4471,
+        "modelMs4": 14790.084,
+        "modelMs64": 20612.458,
+        "otherBusy": 16.7,
+        "p95Bytes": 2660966,
+        "p95Calls": 163,
+        "p95Ms": 81.189,
+        "processMs": 2836.0,
+        "seek4": 3898,
+        "seek64": 2964,
+        "sweeps": 54,
+        "threadMs": 2836.0,
+        "treeBytes": 1533644,
+        "treeCalls": 428,
+        "vectorScratch": 0,
+        "wallMs": 3007.086,
+        "wasm": 2228224,
+        "window": 65536
+      },
+      "PP14-tree": {
+        "blocks": 884,
+        "bodyBytes": 76686538,
+        "bodyCalls": 5134,
+        "bytes": 79730582,
+        "calls": 6263,
+        "firstBytes": 58181036,
+        "firstCalls": 4249,
+        "firstP95": null,
+        "jsTables": 0,
+        "loops": 0,
+        "metaBytes": 1510400,
+        "metaCalls": 701,
+        "miss4": 18896,
+        "miss64": 4471,
+        "modelMs4": 15110.921,
+        "modelMs64": 20612.458,
+        "otherBusy": null,
+        "p95Bytes": 2664647,
+        "p95Calls": 183,
+        "p95Ms": null,
+        "processMs": null,
+        "seek4": 4005,
+        "seek64": 2964,
+        "sweeps": 54,
+        "threadMs": null,
+        "treeBytes": 1533644,
+        "treeCalls": 428,
+        "vectorScratch": 0,
+        "wallMs": null,
+        "wasm": 2228224,
+        "window": 32768
+      },
+      "PP14-wide": {
+        "blocks": 884,
+        "bodyBytes": 76764392,
+        "bodyCalls": 4095,
+        "bytes": 79808436,
+        "calls": 5224,
+        "firstBytes": 58218074,
+        "firstCalls": 3380,
+        "firstP95": null,
+        "jsTables": 0,
+        "loops": 0,
+        "metaBytes": 1510400,
+        "metaCalls": 701,
+        "miss4": 18897,
+        "miss64": 4471,
+        "modelMs4": 14643.084,
+        "modelMs64": 20609.458,
+        "otherBusy": null,
+        "p95Bytes": 2671376,
+        "p95Calls": 154,
+        "p95Ms": null,
+        "processMs": null,
+        "seek4": 3849,
+        "seek64": 2963,
+        "sweeps": 54,
+        "threadMs": null,
+        "treeBytes": 1533644,
+        "treeCalls": 428,
+        "vectorScratch": 0,
+        "wallMs": null,
+        "wasm": 2228224,
+        "window": 131072
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Try mixed zoom and pan traces with cancellations and compare alignment on several physical drives.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Join adjacent tree misses and pair short reads without increasing any tested viewport",
+  "updates": [
+    "G171",
+    "G172",
+    "G186",
+    "G187"
+  ]
+}

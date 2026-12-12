@@ -1,0 +1,310 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/610.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/after-read-filter.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/chat-extra.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/other-books.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/places/read-filter.patch"
+    }
+  ],
+  "finding": "One long book blocked other documents at the 600-page cutoff. A supplemental source query expanded a reading search from one result to 30. In 92 comparisons per snapshot, 11 responses grew and 81 stayed identical. All original result prefixes matched.",
+  "id": "Q12",
+  "limits": "Generated 7,791-page index. Use other-books.patch alone or after-read-filter.patch after Q10. Supplemental entries get one excerpt apiece. The second query can scan every remaining match.",
+  "metrics": {
+    "610": {
+      "after_read_filter": {
+        "after_sha256": "7aecbe0909fc963d4add27f9c1d0d441180f6304512ffb8b7566da872e58d367",
+        "extended": {
+          "find/all/lavender": [
+            1,
+            30
+          ],
+          "find/all/lavender notebook": [
+            1,
+            30
+          ],
+          "find/all/ribbon600": [
+            1,
+            2
+          ],
+          "find/read/lavender": [
+            1,
+            30
+          ],
+          "find/read/lavender notebook": [
+            1,
+            30
+          ],
+          "find/read/ribbon600": [
+            1,
+            2
+          ],
+          "find_limit/100": [
+            1,
+            44
+          ],
+          "find_limit/2": [
+            1,
+            2
+          ],
+          "find_limit/30": [
+            1,
+            30
+          ],
+          "find_limit/50": [
+            1,
+            44
+          ],
+          "find_limit/7": [
+            1,
+            7
+          ]
+        },
+        "responses": 92,
+        "unchanged": 81
+      },
+      "fixture": {
+        "first_book": 3000,
+        "pages": 7791,
+        "records": 1304,
+        "scan_plan": [
+          "SCAN pages VIRTUAL TABLE INDEX 0:M7"
+        ],
+        "second_book": 1800
+      },
+      "oracle": {
+        "ordered_best_page_checks": 20,
+        "total_matches": 5098
+      },
+      "standalone": {
+        "after_sha256": "553cf431189fd3950d40ed28a23d0ba2e00e119d58a221a3d3efb1c8b71ba894",
+        "extended": {
+          "find/all/lavender": [
+            1,
+            30
+          ],
+          "find/all/lavender notebook": [
+            1,
+            30
+          ],
+          "find/all/ribbon600": [
+            1,
+            2
+          ],
+          "find/read/lavender": [
+            1,
+            30
+          ],
+          "find/read/lavender notebook": [
+            1,
+            30
+          ],
+          "find/read/ribbon600": [
+            1,
+            2
+          ],
+          "find_limit/100": [
+            1,
+            44
+          ],
+          "find_limit/2": [
+            1,
+            2
+          ],
+          "find_limit/30": [
+            1,
+            30
+          ],
+          "find_limit/50": [
+            1,
+            44
+          ],
+          "find_limit/7": [
+            1,
+            7
+          ]
+        },
+        "responses": 92,
+        "unchanged": 81
+      },
+      "unit": {
+        "book_red": "one expected failure",
+        "books": 7,
+        "both": 9,
+        "chat": 8,
+        "chat_red": "one expected failure",
+        "joined": 8,
+        "read": 7,
+        "stock": 6
+      }
+    },
+    "stock": {
+      "after_read_filter": {
+        "after_sha256": "7aecbe0909fc963d4add27f9c1d0d441180f6304512ffb8b7566da872e58d367",
+        "extended": {
+          "find/all/lavender": [
+            1,
+            30
+          ],
+          "find/all/lavender notebook": [
+            1,
+            30
+          ],
+          "find/all/ribbon600": [
+            1,
+            2
+          ],
+          "find/read/lavender": [
+            1,
+            30
+          ],
+          "find/read/lavender notebook": [
+            1,
+            30
+          ],
+          "find/read/ribbon600": [
+            1,
+            2
+          ],
+          "find_limit/100": [
+            1,
+            44
+          ],
+          "find_limit/2": [
+            1,
+            2
+          ],
+          "find_limit/30": [
+            1,
+            30
+          ],
+          "find_limit/50": [
+            1,
+            44
+          ],
+          "find_limit/7": [
+            1,
+            7
+          ]
+        },
+        "responses": 92,
+        "unchanged": 81
+      },
+      "fixture": {
+        "first_book": 3000,
+        "pages": 7791,
+        "records": 1304,
+        "scan_plan": [
+          "SCAN pages VIRTUAL TABLE INDEX 0:M7"
+        ],
+        "second_book": 1800
+      },
+      "oracle": {
+        "ordered_best_page_checks": 20,
+        "total_matches": 5098
+      },
+      "standalone": {
+        "after_sha256": "553cf431189fd3950d40ed28a23d0ba2e00e119d58a221a3d3efb1c8b71ba894",
+        "extended": {
+          "find/all/lavender": [
+            1,
+            30
+          ],
+          "find/all/lavender notebook": [
+            1,
+            30
+          ],
+          "find/all/ribbon600": [
+            1,
+            2
+          ],
+          "find/read/lavender": [
+            1,
+            30
+          ],
+          "find/read/lavender notebook": [
+            1,
+            30
+          ],
+          "find/read/ribbon600": [
+            1,
+            2
+          ],
+          "find_limit/100": [
+            1,
+            44
+          ],
+          "find_limit/2": [
+            1,
+            2
+          ],
+          "find_limit/30": [
+            1,
+            30
+          ],
+          "find_limit/50": [
+            1,
+            44
+          ],
+          "find_limit/7": [
+            1,
+            7
+          ]
+        },
+        "responses": 92,
+        "unchanged": 81
+      },
+      "unit": {
+        "book_red": "one expected failure",
+        "books": 7,
+        "both": 9,
+        "chat": 8,
+        "chat_red": "one expected failure",
+        "joined": 8,
+        "read": 7,
+        "stock": 6
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure large libraries with real titles and confirm that additions remain useful across different result limits.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Recover books hidden by a crowded Find results window",
+  "updates": [
+    "Q10",
+    "Q11"
+  ]
+}

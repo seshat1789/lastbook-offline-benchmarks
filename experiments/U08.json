@@ -1,0 +1,50 @@
+{
+  "area": "Upgrades",
+  "confidence": "high",
+  "decision": "parked",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/model.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/model.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/windows.tsv"
+    }
+  ],
+  "finding": "All contains 231.75 GB of MP4s, with 2,324 distinct file hashes for 2,324 videos. Exact duplicates across all file types account for just 179.57 MB.",
+  "id": "U08",
+  "limits": "File-list evidence cannot rule out common sequences or equivalent media encodings.",
+  "metrics": {
+    "all": {
+      "distinct_video_hashes": 2324,
+      "duplicate_bytes": 179573918,
+      "video_bytes": 231749488118,
+      "videos": 2324
+    },
+    "medium": {
+      "distinct_video_hashes": 573,
+      "duplicate_bytes": 169824935,
+      "video_bytes": 39365141184,
+      "videos": 573
+    },
+    "small": {
+      "distinct_video_hashes": 41,
+      "duplicate_bytes": 2610940,
+      "video_bytes": 2198809297,
+      "videos": 41
+    }
+  },
+  "needs": "",
+  "next_test": "Revisit only for a different unit of reuse or a new release.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Exact duplicates"
+}

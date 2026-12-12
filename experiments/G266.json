@@ -1,0 +1,182 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G255",
+    "G257",
+    "G259"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/extra.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/extra.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/fl.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/fl.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/package.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/predictions.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/ranges.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/ranges.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/scenario.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/terrain.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/selection.json"
+    }
+  ],
+  "finding": "Keeping the published terrain unchanged, the two experimental map ZIPs with a full base weighed 865,483,183 bytes against 1,544,559,289. Extracted member lengths fell from 3,284,013,617 to 920,449,515. Ten deliberately inconsistent manifest combinations were rejected.",
+  "id": "G266",
+  "limits": "This is a map only. The optional Florida address file is outside both totals. Readback and component tests do not establish end-to-end rendering or released installer support. Reusing the smaller regional ZIP requires the exact two shared files.",
+  "metrics": {
+    "base": [
+      311028129,
+      310263414
+    ],
+    "first": [
+      920449515,
+      865483183
+    ],
+    "layers": {
+      "buildings": {
+        "base": [
+          0,
+          0
+        ],
+        "first": [
+          143781397,
+          142356649
+        ],
+        "published": [
+          293597184,
+          259456969
+        ],
+        "regional": [
+          143781397,
+          142356649
+        ]
+      },
+      "national": {
+        "base": [
+          238853959,
+          238926069
+        ],
+        "first": [
+          354070162,
+          351809371
+        ],
+        "published": [
+          2286805052,
+          847831374
+        ],
+        "regional": [
+          115216203,
+          112883302
+        ]
+      },
+      "water": {
+        "base": [
+          72173600,
+          71336597
+        ],
+        "first": [
+          125733138,
+          108028431
+        ],
+        "published": [
+          406749184,
+          173984175
+        ],
+        "regional": [
+          53559538,
+          36691834
+        ]
+      }
+    },
+    "negative_controls": 10,
+    "order": [
+      "installed",
+      "download"
+    ],
+    "original": [
+      3284013617,
+      1544559289
+    ],
+    "regional": [
+      609421386,
+      555219769
+    ],
+    "retained": [
+      "derived/geo/crops.sqlite",
+      "derived/geo/map.sqlite",
+      "derived/geo/national-status.json",
+      "derived/geo/places.sqlite",
+      "derived/geo/socal-cells.json",
+      "derived/geo/terrain.sqlite",
+      "library-data/geography/resources/atlas.sqlite",
+      "provenance/original-map-set.json"
+    ],
+    "saved": [
+      2363564102,
+      679076106
+    ]
+  },
+  "needs": "",
+  "next_test": "Exercise an independent Florida adapter, upgrade, rollback and missing-layer recovery with ordinary saved views.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Reopen a Florida map after replacing three layers",
+  "updates": [
+    "G244"
+  ]
+}

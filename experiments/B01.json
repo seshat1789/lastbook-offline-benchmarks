@@ -1,0 +1,75 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/check_current.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/current.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/current-files.patch"
+    }
+  ],
+  "finding": "After one source went missing, a repeat build logged a problem but exited successfully with a broken link and 20 stale search rows. The patch failed cleanly like a fresh build.",
+  "id": "B01",
+  "limits": "Controlled repeat builds verified HTML, caption and text paths. This establishes no impact on an actual published pack.",
+  "metrics": {
+    "cases": [
+      "main",
+      "sidecars",
+      "both"
+    ],
+    "missing_html": {
+      "fresh": {
+        "dangling_references": [],
+        "exit_code": 1,
+        "incomplete": 1,
+        "lesson_1_exists": false,
+        "problems": 1,
+        "records": 12,
+        "search_rows_lesson_1": 0
+      },
+      "incremental_candidate": {
+        "dangling_references": [],
+        "exit_code": 1,
+        "incomplete": 1,
+        "lesson_1_exists": false,
+        "problems": 1,
+        "records": 12,
+        "search_rows_lesson_1": 0
+      },
+      "incremental_stock": {
+        "dangling_references": [
+          "documents/course01.html"
+        ],
+        "exit_code": 0,
+        "incomplete": 0,
+        "lesson_1_exists": false,
+        "problems": 1,
+        "records": 13,
+        "search_rows_lesson_1": 20
+      },
+      "restored_files_reproduce_original": true,
+      "shipped_bytes_match_fresh": true
+    },
+    "tested_together_with_reuse": true
+  },
+  "needs": "",
+  "next_test": "Remove a video and thumbnail separately, rebuild and verify shipped links and exit status.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Stale publisher catalog"
+}

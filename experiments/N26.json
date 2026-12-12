@@ -1,0 +1,79 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/resume.patch"
+    }
+  ],
+  "finding": "An older tab paused at 31 seconds overwrote another tab’s 82-second position when the older tab closed the reader. Both snapshots then offered 31 seconds. The candidate skipped the repeated save and offered 82 seconds. An intentional rewind to 24 seconds still saved. The eight existing checks passed and the new ninth check failed on stock and passed with the fix.",
+  "id": "N26",
+  "limits": "The real player ran in two Chromium tabs with native playback and local API fixtures. The service worker was blocked. The candidate suppresses a duplicate time in one player. Two active players can still race. The separate Q30 playback patch has a different purpose.",
+  "metrics": {
+    "browser": "153.0.8010.12",
+    "candidate": {
+      "afterLeaving": 82,
+      "offer": "You stopped at 1:22",
+      "rewind": 24
+    },
+    "checks": {
+      "patched": {
+        "checks": 9,
+        "ok": true
+      },
+      "stock": {
+        "checks": 8,
+        "ok": true
+      },
+      "stockFailsNewCase": true
+    },
+    "inputs": {
+      "app/tests/test_video_watched.py": "2840f1f0666f608520a09036818796d3949ecfd4b6dbb0bf7b8d14f3ea941faf",
+      "app/tests/video_watched_test.mjs": "552e8cdd7cc3185a4c792573920c0b2578568690d8d670d2f5406db8286fb628",
+      "web/app.js": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef"
+    },
+    "old": {
+      "afterLeaving": 31,
+      "later": 82,
+      "offer": "You stopped at 0:31",
+      "rewind": 24,
+      "stopped": 31
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with delayed pause events, a genuinely changed final time and a second active player in a packaged WebView.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Keep a paused tab from undoing a newer video resume point",
+  "updates": [
+    "N21",
+    "N23",
+    "Q30",
+    "Q31"
+  ]
+}

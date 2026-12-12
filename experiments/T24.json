@@ -1,0 +1,414 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/FORMAT.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/bench.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/hot192.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/hot24.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/inventory.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/reference.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/ring.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/ring.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/water.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    }
+  ],
+  "finding": "For Rhode Island and Delaware the water files fell from 111,943,680 to 80,529,753 installed bytes. Three separate ZIPs fell from 82,835,876 to 77,675,337 bytes together. Verification covered 175,822 unique stored features and 313,334 spatial entries. The two states order their shared low-zoom features differently.",
+  "id": "T24",
+  "limits": "This comparison includes each state’s point tables and counts the shared outlines once. It covers the water component alone. The state index order matters for overlapping outlines. T25 covers decoded geometry and selected queries.",
+  "metrics": {
+    "counts": {
+      "boxes": 380,
+      "features": 175822,
+      "leaf_entries": 313334,
+      "rows": 22642,
+      "terms": 20
+    },
+    "layers": {
+      "base": {
+        "bounds": 0,
+        "directory_bytes": 0,
+        "feature_bytes": 72173600,
+        "features": 137512,
+        "installed": 72173600,
+        "name_bytes": 449481,
+        "original_zip": {
+          "bytes": 72749573,
+          "files": {
+            "water-ring.sqlite": {
+              "bytes": 81887232,
+              "deflated": 72749441
+            }
+          },
+          "sha256": "493b09137b762b2da4e3a88c39b7ab7addb501b24afe0556b4316b241df632ba"
+        },
+        "packed_zip": {
+          "bytes": 71336721,
+          "files": {
+            "outlines.wo21": {
+              "bytes": 72173600,
+              "deflated": 71336597
+            }
+          },
+          "sha256": "d19fbeb14c461156ffdd099d67f3c499750358d959565e18a7f7a6ac5bce8913"
+        },
+        "prior": 81887232,
+        "prior_member": 72749441,
+        "rice_bytes": 70065389,
+        "tree_bytes": 0
+      },
+      "de": {
+        "bounds": 156806,
+        "directory_bytes": 68628,
+        "feature_bytes": 1147008,
+        "features": 19294,
+        "installed": 4507129,
+        "name_bytes": 4084,
+        "original_zip": {
+          "bytes": 5105340,
+          "files": {
+            "water-ring.sqlite": {
+              "bytes": 15282176,
+              "deflated": 5105208
+            }
+          },
+          "sha256": "a4e8870e3f60513b5b8211acbf76fd036dda3dc4f2ca9edc1f2488aff2121d48"
+        },
+        "packed_zip": {
+          "bytes": 3235748,
+          "files": {
+            "outlines.wo21": {
+              "bytes": 3098105,
+              "deflated": 2900537
+            },
+            "points.sqlite": {
+              "bytes": 1409024,
+              "deflated": 334985
+            }
+          },
+          "sha256": "60530e61b378f42031ec045cd0934e8becaf03d03da3c9da60b614dc60bd482f"
+        },
+        "prior": 15282176,
+        "prior_member": 5105208,
+        "rice_bytes": 910874,
+        "tree_bytes": 1951097
+      },
+      "ri": {
+        "bounds": 156528,
+        "directory_bytes": 68488,
+        "feature_bytes": 1146828,
+        "features": 19016,
+        "installed": 3849024,
+        "name_bytes": 9107,
+        "original_zip": {
+          "bytes": 4980963,
+          "files": {
+            "water-ring.sqlite": {
+              "bytes": 14774272,
+              "deflated": 4980831
+            }
+          },
+          "sha256": "9e2063c78ce82501471fa5e5499a56017a20fb83f277af58607e058cba4f4b85"
+        },
+        "packed_zip": {
+          "bytes": 3102868,
+          "files": {
+            "outlines.wo21": {
+              "bytes": 3095360,
+              "deflated": 2901558
+            },
+            "points.sqlite": {
+              "bytes": 753664,
+              "deflated": 201084
+            }
+          },
+          "sha256": "e2725357c64811e232c451690789a706f72e6adcd0ad128919ea7fd1c1a2630e"
+        },
+        "prior": 14774272,
+        "prior_member": 4980831,
+        "rice_bytes": 908960,
+        "tree_bytes": 1948532
+      }
+    },
+    "proof": {
+      "base": {
+        "features": {
+          "count": 137512,
+          "original_bytes_from_prefix": 186558804,
+          "rice_bytes": 70065389,
+          "sha256": "777d0522226400dace72349b365bf6c346556f3921b9361b40ee31d62d56a568"
+        },
+        "files": {
+          "outlines.wo21": {
+            "sha256": "d3b5b1b278f80a499e99e4e6e2a334910378a249d07c52169c04e5e16db100f0",
+            "size": 72173600
+          }
+        },
+        "open_read_bytes": 8582,
+        "verified_archive_bytes": 71336721
+      },
+      "de": {
+        "features": {
+          "count": 19294,
+          "original_bytes_from_prefix": 2636444,
+          "rice_bytes": 910874,
+          "sha256": "94ab885a0ab98cddb66d3c3c140af45483333c447c7a240fd81f3e8e18e7fac4"
+        },
+        "files": {
+          "outlines.wo21": {
+            "sha256": "86115966b438c999f402d2e14026adf8283539208aa14969ebcf084e771a60d7",
+            "size": 3098105
+          },
+          "points.sqlite": {
+            "sha256": "e3549fde89dbb21c65b28aacab4405e08eaa0931c9b35918c7145d8311c92a55",
+            "size": 1409024
+          }
+        },
+        "open_read_bytes": 69146,
+        "support": {
+          "fts_matches": 936,
+          "fts_queries": 10,
+          "tables": {
+            "meta": 57,
+            "resource": 3767,
+            "spatial": 3767,
+            "spatial_node": 122,
+            "spatial_parent": 121,
+            "spatial_rowid": 3767,
+            "split_info": 1,
+            "water_fts": 787,
+            "water_fts_config": 1,
+            "water_fts_content": 787,
+            "water_fts_data": 7,
+            "water_fts_docsize": 787,
+            "water_fts_idx": 5
+          }
+        },
+        "tree": {
+          "bounds_sha256": "f5a60af2a144daa7de775f47994a6cd3dba6a914d2c62e5f8939432ccd6c71e9",
+          "entries": 156806,
+          "low_zoom_order_sha256": "bc89274d424d697d08fd326b2b0039952168f7e481f605137ff89ac790e18b53"
+        },
+        "verified_archive_bytes": 3235748,
+        "windows": {
+          "edge": {
+            "boxes": 72,
+            "nonempty": 64,
+            "original_bytes_from_prefix": 3427544,
+            "peak_requested": 72918,
+            "reads": 1567,
+            "requested": 2345595,
+            "rice_bytes": 1369686,
+            "rows": 136,
+            "sha256": "e46a718853d9a7082dd2df766c3043b84890183957dc580ecacc5bf2cba31c19"
+          },
+          "empty": {
+            "boxes": 2,
+            "nonempty": 0,
+            "original_bytes_from_prefix": 0,
+            "peak_requested": 0,
+            "reads": 0,
+            "requested": 0,
+            "rice_bytes": 0,
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "held_out": {
+            "boxes": 60,
+            "nonempty": 59,
+            "original_bytes_from_prefix": 10810188,
+            "peak_requested": 274927,
+            "reads": 11149,
+            "requested": 6484737,
+            "rice_bytes": 4040898,
+            "rows": 3992,
+            "sha256": "8468211f29d7d02783797aa40149867a65031324ed85f525b6c7a890564b9643"
+          },
+          "r7": {
+            "boxes": 56,
+            "nonempty": 56,
+            "original_bytes_from_prefix": 40218240,
+            "peak_requested": 1581957,
+            "reads": 14592,
+            "requested": 17223391,
+            "rice_bytes": 15378696,
+            "rows": 6174,
+            "sha256": "6817d5f9cf741fabe82e87b041c86a7a9e79a93b4583b0bbeb8c80c4fe8e44a8"
+          }
+        }
+      },
+      "python": "3.12.14",
+      "ri": {
+        "features": {
+          "count": 19016,
+          "original_bytes_from_prefix": 2598840,
+          "rice_bytes": 908960,
+          "sha256": "20e04cae642eabaf943c6089ccfe872c6c0e1a95df706b204a1c3c5e6dbca708"
+        },
+        "files": {
+          "outlines.wo21": {
+            "sha256": "d96c18aeea710ceb7a5c9d10b529057fa542e4b583e91e8b2852a4ff3ee0b96a",
+            "size": 3095360
+          },
+          "points.sqlite": {
+            "sha256": "991fc7e347709d268f4f76cbb0189802f260f826f64e03561242d395ac3ca4f8",
+            "size": 753664
+          }
+        },
+        "open_read_bytes": 69053,
+        "support": {
+          "fts_matches": 1565,
+          "fts_queries": 10,
+          "tables": {
+            "meta": 57,
+            "resource": 1510,
+            "spatial": 1510,
+            "spatial_node": 48,
+            "spatial_parent": 47,
+            "spatial_rowid": 1510,
+            "split_info": 1,
+            "water_fts": 1278,
+            "water_fts_config": 1,
+            "water_fts_content": 1278,
+            "water_fts_data": 12,
+            "water_fts_docsize": 1278,
+            "water_fts_idx": 10
+          }
+        },
+        "tree": {
+          "bounds_sha256": "ed2072f8838c8abf313e5d71ef18bf6f0bad6e83a9ff1a7318f5292eca10fa01",
+          "entries": 156528,
+          "low_zoom_order_sha256": "5883339c0382721421af33ddb5a7e7060d674afa52047dae4361a39fbd650382"
+        },
+        "verified_archive_bytes": 3102868,
+        "windows": {
+          "edge": {
+            "boxes": 72,
+            "nonempty": 57,
+            "original_bytes_from_prefix": 1861268,
+            "peak_requested": 52202,
+            "reads": 1145,
+            "requested": 1489509,
+            "rice_bytes": 770431,
+            "rows": 91,
+            "sha256": "40d9a5686f2733e5732ce5914e6883d40de2d1c8a72f539e5d771ca71977af34"
+          },
+          "empty": {
+            "boxes": 2,
+            "nonempty": 0,
+            "original_bytes_from_prefix": 0,
+            "peak_requested": 0,
+            "reads": 0,
+            "requested": 0,
+            "rice_bytes": 0,
+            "rows": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "held_out": {
+            "boxes": 60,
+            "nonempty": 59,
+            "original_bytes_from_prefix": 9258224,
+            "peak_requested": 214621,
+            "reads": 15334,
+            "requested": 6118530,
+            "rice_bytes": 3527285,
+            "rows": 5986,
+            "sha256": "8ff99688474ddc9411ddcd38c2f2ecfefeb931aa2e10ca6e7c1c360eaf415516"
+          },
+          "r7": {
+            "boxes": 56,
+            "nonempty": 56,
+            "original_bytes_from_prefix": 29837720,
+            "peak_requested": 1588957,
+            "reads": 14801,
+            "requested": 13288827,
+            "rice_bytes": 11429231,
+            "rows": 6263,
+            "sha256": "3aae2709e1ad48bcb28ab3eb953184ecd985d09fc9a9dacabe9bb8e0377961ca"
+          }
+        }
+      },
+      "sqlite": "3.53.1"
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the complete package, retaining both state orderings and checking feature selection in the map reader.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Pack shared water outlines and preserve each state’s spatial order",
+  "updates": [
+    "T11",
+    "T12",
+    "G159"
+  ]
+}

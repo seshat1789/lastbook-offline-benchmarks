@@ -1,0 +1,81 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "N17"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/results.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/serialized-saves.patch"
+    }
+  ],
+  "finding": "After one window saved a newer title, an older editor could still rename or delete that note under the earlier proposal. Saving a new note at the same video position also overwrote the newer one. The candidate kept the newer version in all three cases, retained both text drafts and allowed a reviewed retry.",
+  "id": "N18",
+  "limits": "Sequential stale edits need a content comparison as well as a lock. This tested generated notes in one desktop profile. No history or restore system was introduced.",
+  "metrics": {
+    "candidate_new": {
+      "draft_retained": true,
+      "preserved": true,
+      "remaining": [
+        "Other editor"
+      ],
+      "reviewed_retry": true
+    },
+    "candidate_remove": {
+      "preserved": true,
+      "remaining": [
+        "Other editor"
+      ],
+      "reviewed_retry": true
+    },
+    "candidate_rename": {
+      "draft_retained": true,
+      "preserved": true,
+      "remaining": [
+        "Other editor"
+      ],
+      "reviewed_retry": true
+    },
+    "prior_new": {
+      "preserved": false,
+      "remaining": [
+        "Local draft"
+      ]
+    },
+    "prior_remove": {
+      "preserved": false,
+      "remaining": []
+    },
+    "prior_rename": {
+      "preserved": false,
+      "remaining": [
+        "Local draft"
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Check the review flow when several edits arrive while a reader is deciding which title to keep.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Preserve another window’s newer video note",
+  "updates": [
+    "N12",
+    "N13"
+  ]
+}

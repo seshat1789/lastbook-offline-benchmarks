@@ -1,0 +1,192 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/analyze.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/batch.js"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/endpoint.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/extra-summary.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/extra-trials.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/extra.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/observe.js"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/patch.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/trials.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/proof.json"
+    }
+  ],
+  "finding": "On the saved Berlin view and three moves, tile-by-tile loading made 30 vector requests and read 490,468 geometry bytes. Returning one tile first used 8 requests and 359,599 bytes. Whole groups used 4 requests and 314,758 bytes. Final frames and 1,226,717 vector payload bytes matched across the three schedules.",
+  "id": "G146",
+  "limits": "An experimental desktop transport over pipes in offline Chromium. Including scripts and framing, app traffic increased by 2,382 bytes for one tile first and 1,387 for whole groups. SQLite requests remained at 1,419,416 bytes. These figures measure different parts of the same route.",
+  "metrics": {
+    "passes": 3,
+    "reference": {
+      "east": {
+        "bytes": 144511,
+        "camera": {
+          "canvas": "f0f86557ab8edf4c534de606ecc0769f2ddd6e19d72863af35116f5e43383516",
+          "lat": 52.51558,
+          "lon": 13.39294,
+          "z": 16
+        },
+        "sha": "70865982b3ba7334573a3a777bb045d88e854c3ad1e5b4dab83942ac5cde592a",
+        "tiles": 3
+      },
+      "saved": {
+        "bytes": 822595,
+        "camera": {
+          "canvas": "fa6f8b4d8dd256f9c7cb7e68241fa7a45608a2ebd11d930f336a37f06528138c",
+          "lat": 52.51558,
+          "lon": 13.38651,
+          "z": 16
+        },
+        "sha": "53d57c366558d5c11dcd298fa790d7d389767c4a488b28e757ced9f24596498e",
+        "tiles": 12
+      },
+      "west": {
+        "bytes": 47222,
+        "camera": {
+          "canvas": "e29501e53b8385fe50d59c7f0ee5fe5d594b3959421a5a6c89964496e5822bc8",
+          "lat": 52.51558,
+          "lon": 13.38973,
+          "z": 17
+        },
+        "sha": "ca1f017d8d257f3321c31405f96c63d7408ecc8887a837836f88cd683006930d",
+        "tiles": 3
+      },
+      "zoom": {
+        "bytes": 212389,
+        "camera": {
+          "canvas": "2e8f1d1b3fb0e224984c205b745b9245e96bd78911dbaf5dcb0b5e7875458844",
+          "lat": 52.51558,
+          "lon": 13.39294,
+          "z": 17
+        },
+        "sha": "ece610b6eec882643f6c4b8b4f95669ca75dd552f291df4ec8c6c92c13309f6a",
+        "tiles": 12
+      }
+    },
+    "totals": {
+      "group": {
+        "allApp": 3073826,
+        "allPaths": 3550,
+        "allRequests": 38,
+        "allResponses": 3070276,
+        "appIncludingScript": 1232394,
+        "framing": 1012,
+        "geometry": 314758,
+        "handlerPipe": 1638210,
+        "nodePeakKiB": 74312,
+        "payload": 1226717,
+        "pyPeakKiB": 62820,
+        "readerPipe": 1173654,
+        "reads": 43,
+        "sqlite": 1419416,
+        "urls": 974,
+        "vectorApp": 1228703,
+        "vectorRequests": 4
+      },
+      "single": {
+        "allApp": 3074821,
+        "allPaths": 4074,
+        "allRequests": 42,
+        "allResponses": 3070747,
+        "appIncludingScript": 1233389,
+        "framing": 1484,
+        "geometry": 359599,
+        "handlerPipe": 1639630,
+        "nodePeakKiB": 77980,
+        "payload": 1226717,
+        "pyPeakKiB": 63004,
+        "readerPipe": 1173670,
+        "reads": 57,
+        "sqlite": 1419416,
+        "urls": 1498,
+        "vectorApp": 1229699,
+        "vectorRequests": 8
+      },
+      "tile": {
+        "allApp": 3072439,
+        "allPaths": 6866,
+        "allRequests": 64,
+        "allResponses": 3065573,
+        "appIncludingScript": 1231007,
+        "framing": 0,
+        "geometry": 490468,
+        "handlerPipe": 1641780,
+        "nodePeakKiB": 67240,
+        "payload": 1226717,
+        "pyPeakKiB": 58472,
+        "readerPipe": 1173758,
+        "reads": 105,
+        "sqlite": 1419416,
+        "urls": 4290,
+        "vectorApp": 1231007,
+        "vectorRequests": 30
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with the native desktop transport and profile the work between the first tile arriving and a painted frame.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Batch map requests across a browser and the desktop handler",
+  "updates": [
+    "G125",
+    "G128",
+    "G132",
+    "G133"
+  ]
+}

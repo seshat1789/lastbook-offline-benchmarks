@@ -1,0 +1,865 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "S41",
+    "S42"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/backup-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/backup-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/worker.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/results-610.json"
+    }
+  ],
+  "finding": "Setup offered another library’s backup first and accepted removal of a replacement at a reused path. A wider alternative blocked both cases, recovered an absent backup listing on reconnect and still removed the intended inactive backup. On each snapshot it passed 11 checks alone, 34 in combination and 39 with profile handoff.",
+  "id": "S43",
+  "limits": "Use this instead of the narrow patch only after review. Device and file IDs depend on filesystem support. The test did not cover ID reuse, a concurrent second app or a changed drive letter. Removing an eligible backup still discards unique files in it.",
+  "metrics": {
+    "610": {
+      "candidate": {
+        "foreign": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": true,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": false
+        },
+        "owner": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "B",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false
+        },
+        "return": {
+          "absent": {
+            "catalog": [
+              "local"
+            ],
+            "offered": []
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          },
+          "unchanged_files": 4
+        },
+        "reuse": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "other-drive"
+            ],
+            "directory_left": true,
+            "offered": [],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          }
+        },
+        "tests": {
+          "failed": [],
+          "modules": [
+            "test_backup",
+            "test_test_list"
+          ],
+          "passed": 11
+        }
+      },
+      "combined": {
+        "foreign": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": true,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": false
+        },
+        "owner": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "B",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false
+        },
+        "return": {
+          "absent": {
+            "catalog": [
+              "local"
+            ],
+            "offered": []
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          },
+          "unchanged_files": 4
+        },
+        "reuse": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "other-drive"
+            ],
+            "directory_left": true,
+            "offered": [],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          }
+        },
+        "tests": {
+          "failed": [],
+          "modules": [
+            "test_backup",
+            "test_test_list",
+            "test_pending_io",
+            "test_reconnect",
+            "test_setup_drives"
+          ],
+          "passed": 34
+        }
+      },
+      "original": {
+        "foreign": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "A",
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "A",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false
+        },
+        "owner": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "A",
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "B",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false
+        },
+        "return": {
+          "absent": {
+            "catalog": [
+              "local"
+            ],
+            "offered": []
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": []
+          },
+          "unchanged_files": 4
+        },
+        "reuse": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "other-drive"
+            ],
+            "directory_left": false,
+            "offered": [
+              "A"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "A",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": []
+          }
+        },
+        "tests": {
+          "failed": [
+            "test_cannot_choose_folder_being_removed",
+            "test_disconnect_then_reconnect",
+            "test_open_backup_is_neither_offered_nor_removed",
+            "test_selected_folder_is_protected_before_restart",
+            "test_two_upgrades_are_attributed_to_the_right_libraries",
+            "test_worker_checks_for_a_replacement_at_the_same_path"
+          ],
+          "modules": [
+            "test_backup"
+          ],
+          "passed": 2
+        }
+      },
+      "profile": {
+        "foreign": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": true,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": true
+        },
+        "owner": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "B",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": true
+        },
+        "return": {
+          "absent": {
+            "catalog": [
+              "local"
+            ],
+            "offered": []
+          },
+          "profile_in_current": true,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          },
+          "unchanged_files": 3
+        },
+        "reuse": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "other-drive"
+            ],
+            "directory_left": true,
+            "offered": [],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": true,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          }
+        },
+        "tests": {
+          "failed": [],
+          "modules": [
+            "test_backup",
+            "test_test_list",
+            "test_pending_io",
+            "test_reconnect",
+            "test_setup_drives",
+            "test_setup.WindowProfileUpgrade"
+          ],
+          "passed": 39
+        }
+      }
+    },
+    "main": {
+      "candidate": {
+        "foreign": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": true,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": false
+        },
+        "owner": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "B",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false
+        },
+        "return": {
+          "absent": {
+            "catalog": [
+              "local"
+            ],
+            "offered": []
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          },
+          "unchanged_files": 4
+        },
+        "reuse": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "other-drive"
+            ],
+            "directory_left": true,
+            "offered": [],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          }
+        },
+        "tests": {
+          "failed": [],
+          "modules": [
+            "test_backup",
+            "test_test_list"
+          ],
+          "passed": 11
+        }
+      },
+      "combined": {
+        "foreign": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": true,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": false
+        },
+        "owner": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "B",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false
+        },
+        "return": {
+          "absent": {
+            "catalog": [
+              "local"
+            ],
+            "offered": []
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          },
+          "unchanged_files": 4
+        },
+        "reuse": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "other-drive"
+            ],
+            "directory_left": true,
+            "offered": [],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          }
+        },
+        "tests": {
+          "failed": [],
+          "modules": [
+            "test_backup",
+            "test_test_list",
+            "test_pending_io",
+            "test_reconnect",
+            "test_setup_drives"
+          ],
+          "passed": 34
+        }
+      },
+      "original": {
+        "foreign": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "A",
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "A",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false
+        },
+        "owner": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "A",
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "B",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false
+        },
+        "return": {
+          "absent": {
+            "catalog": [
+              "local"
+            ],
+            "offered": []
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": []
+          },
+          "unchanged_files": 4
+        },
+        "reuse": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "other-drive"
+            ],
+            "directory_left": false,
+            "offered": [
+              "A"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "A",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": false,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": []
+          }
+        },
+        "tests": {
+          "failed": [
+            "test_cannot_choose_folder_being_removed",
+            "test_disconnect_then_reconnect",
+            "test_open_backup_is_neither_offered_nor_removed",
+            "test_selected_folder_is_protected_before_restart",
+            "test_two_upgrades_are_attributed_to_the_right_libraries",
+            "test_worker_checks_for_a_replacement_at_the_same_path"
+          ],
+          "modules": [
+            "test_backup"
+          ],
+          "passed": 2
+        }
+      },
+      "profile": {
+        "foreign": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": true,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              true,
+              false,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": true
+        },
+        "owner": {
+          "action": {
+            "accepted": true,
+            "catalog": [
+              "local-new"
+            ],
+            "directory_left": false,
+            "offered": [
+              "B"
+            ],
+            "present": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "request": "B",
+            "worker_reached_removal": true
+          },
+          "profile_in_current": true
+        },
+        "return": {
+          "absent": {
+            "catalog": [
+              "local"
+            ],
+            "offered": []
+          },
+          "profile_in_current": true,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          },
+          "unchanged_files": 3
+        },
+        "reuse": {
+          "action": {
+            "accepted": false,
+            "catalog": [
+              "other-drive"
+            ],
+            "directory_left": true,
+            "offered": [],
+            "present": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "request": "A",
+            "worker_reached_removal": false
+          },
+          "profile_in_current": true,
+          "reconnected": {
+            "catalog": [
+              "portable-new"
+            ],
+            "offered": [
+              "A"
+            ]
+          }
+        },
+        "tests": {
+          "failed": [],
+          "modules": [
+            "test_backup",
+            "test_test_list",
+            "test_pending_io",
+            "test_reconnect",
+            "test_setup_drives",
+            "test_setup.WindowProfileUpgrade"
+          ],
+          "passed": 39
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test an older record without device IDs, remounted media and a second process before considering the broader change.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Test backup ownership across two libraries and a reused path",
+  "updates": [
+    "S36",
+    "S37"
+  ]
+}

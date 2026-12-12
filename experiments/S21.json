@@ -1,0 +1,71 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/catalog-sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/pack-peak.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/page_checks.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/install/results.json"
+    }
+  ],
+  "finding": "The catalog quote for All plus local AI fell from 794,687,821,400 to 777,740,279,672 bytes including reserve. Setup deletes its archive before downloading the model. The correction lets a disk with 780 GB free pass the estimate.",
+  "id": "S21",
+  "limits": "Based on the November 13 catalog and the actual planner sequence. The transfer, installed size and worker peak stay the same. No full-size library was downloaded. A user-supplied ZIP stays on disk.",
+  "metrics": {
+    "catalog": "2026-11-13",
+    "quotes": {
+      "all": {
+        "after": 777740279672,
+        "before": 794687821400,
+        "decimal_reduction": 16947541728,
+        "transfer": 404826113347
+      },
+      "medium": {
+        "after": 136968593584,
+        "before": 153916135312,
+        "decimal_reduction": 16947541728,
+        "transfer": 84439575766
+      },
+      "small": {
+        "after": 26638851704,
+        "before": 34330380556,
+        "decimal_reduction": 7691528852,
+        "transfer": 24639070580
+      }
+    },
+    "reserve": 2000000000
+  },
+  "needs": "",
+  "next_test": "Recheck the order on pending setup branches and model a simultaneous regional upgrade before combining estimates.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Quote disk space for sequential pack and model downloads",
+  "updates": [
+    "S12",
+    "S13",
+    "S14"
+  ]
+}

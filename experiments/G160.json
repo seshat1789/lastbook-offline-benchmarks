@@ -1,0 +1,110 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G159"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/updates.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/updates.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/matched.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/restored.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/stage.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/restore.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/prior.json"
+    }
+  ],
+  "finding": "Upgrading both states from G86 needed 225,042,558 archive bytes, 302,404,686 fewer than downloading the whole new set. Reconstruction matched all 27 target files. Unchanged support data accounts for 320,508,026 installed bytes. The changed members still occupy 274,015,210 bytes.",
+  "id": "G160",
+  "limits": "This applies to a verified G86 installation. Retaining it, the update archives and the changed files adds up to 1,102,110,859 logical bytes, compared with 1,422,618,885 when writing every new member. These sums exclude allocation overhead and do not measure installation peaks.",
+  "metrics": {
+    "reopened": {
+      "both": {
+        "files": 27,
+        "installed": 594523236,
+        "sent": 225042558
+      },
+      "de": {
+        "files": 17,
+        "installed": 534411548,
+        "sent": 218193023
+      },
+      "ri": {
+        "files": 17,
+        "installed": 502121692,
+        "sent": 216379536
+      }
+    },
+    "updates": {
+      "both": {
+        "changed_output": 274015210,
+        "full_download": 527447244,
+        "new_installed": 594523236,
+        "prior_installed": 603053091,
+        "prior_plus_upgrade_plus_changed": 1102110859,
+        "prior_plus_upgrade_plus_full_extraction": 1422618885,
+        "saved_transfer": 302404686,
+        "unchanged_support": 320508026,
+        "upgrade_bytes": 225042558
+      },
+      "de": {
+        "changed_output": 262179038,
+        "full_download": 482279403,
+        "new_installed": 534411548,
+        "prior_installed": 541872854,
+        "prior_plus_upgrade_plus_changed": 1022244915,
+        "prior_plus_upgrade_plus_full_extraction": 1294477425,
+        "saved_transfer": 264086380,
+        "unchanged_support": 272232510,
+        "upgrade_bytes": 218193023
+      },
+      "ri": {
+        "changed_output": 257782942,
+        "full_download": 454362716,
+        "new_installed": 502121692,
+        "prior_installed": 508851084,
+        "prior_plus_upgrade_plus_changed": 983013562,
+        "prior_plus_upgrade_plus_full_extraction": 1227352312,
+        "saved_transfer": 237983180,
+        "unchanged_support": 244338750,
+        "upgrade_bytes": 216379536
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test all switch boundaries with one state removed and a live shared reader before deleting old files.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Keep the unchanged support files during a two-state upgrade",
+  "updates": [
+    "G86",
+    "G88"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T29",
+    "G235"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/wide/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/wide/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/wide/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/wide/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/wide/cost.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/wide/wide.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/tilepack.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/draws.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/national/budget.json"
+    }
+  ],
+  "finding": "A 64-bit directory root and local 32-bit ends handled virtual terrain payloads immediately below, at and above 4 GiB. The small physical file preserved metadata and all 129 records with 16 extra bytes. The reader also passed 130 missing-key checks and rejected 17 invalid cases.",
+  "id": "T43",
+  "limits": "The Alaska sample suggests roughly 184,102 records and 4.85 GB of encoded payload. The corresponding experiment allocated a real 2,256,304-byte in-memory directory with synthetic keys. At that count the wider index adds 11,512 bytes over T29. This calculation is conditional. The large files were simulated with synthetic data. No full Alaska database, ZIP64 path or device measurements were tested.",
+  "metrics": {
+    "alaska_scenario": {
+      "blocks": 2877,
+      "cells": 386,
+      "conditional_n": 184102,
+      "count_vector": [
+        7,
+        7,
+        15,
+        7,
+        18,
+        13,
+        6,
+        8,
+        7,
+        15,
+        12,
+        8,
+        7,
+        7,
+        0,
+        7,
+        15,
+        14,
+        13,
+        0,
+        7,
+        8,
+        7,
+        8,
+        14,
+        15,
+        8,
+        12,
+        7,
+        8,
+        8,
+        15,
+        7,
+        7,
+        7,
+        19,
+        35,
+        8
+      ],
+      "crosschecked_saving": {
+        "draws": 38,
+        "estimate": 4400277612,
+        "se": 65487013
+      },
+      "draws": 38,
+      "extra_over_t29": 11512,
+      "illustrative_m_1024": {
+        "blocks": 2877,
+        "entries": 2209224,
+        "extra_over_t29": 11512,
+        "header": 24,
+        "max_payload": 193044938752,
+        "metadata": 1024,
+        "overhead": 2256304,
+        "root": 46032,
+        "rows": 184102
+      },
+      "max_supported_metadata": {
+        "blocks": 2877,
+        "entries": 2209224,
+        "extra_over_t29": 11512,
+        "header": 24,
+        "max_payload": 193044938752,
+        "metadata": 65536,
+        "overhead": 2320816,
+        "root": 46032,
+        "rows": 184102
+      },
+      "member_bytes": 9502011392,
+      "overhead_before_metadata": 2255280,
+      "rough_t21_payload": {
+        "point": 4845350940.361321,
+        "standard_error": 65620954.022142015
+      },
+      "rough_tile_count": {
+        "point": 184101.6842105263,
+        "standard_error": 17541.347751092522
+      },
+      "sample_ak_sha256": "dd8ed76a896ce522400341a7c9e2777309d246163f77dd9b583c7e5a8c90a8e8",
+      "theoretical_max": {
+        "blocks": 16384,
+        "entries": 12582912,
+        "extra_over_t29": 65540,
+        "header": 24,
+        "max_payload": 1099511627776,
+        "metadata": 65536,
+        "overhead": 12910616,
+        "root": 262144,
+        "rows": 1048576
+      },
+      "windows": 18124
+    },
+    "invalid_cases": [
+      "T43 as T29",
+      "T29 as T43",
+      "dimensions (0, 1)",
+      "dimensions (1048577, 1)",
+      "dimensions (1, 0)",
+      "dimensions (1, 65537)",
+      "record over cap",
+      "legacy header cannot encode 4 GiB",
+      "legacy item cannot encode 4 GiB",
+      "truncated",
+      "header wrap",
+      "root CRC",
+      "high root wrap",
+      "block CRC",
+      "oversize",
+      "endpoint",
+      "body"
+    ],
+    "physical": {
+      "full_reads": 129,
+      "metadata_equal": true,
+      "missing_keys": 130,
+      "new": {
+        "blocks": 3,
+        "bytes": 43495,
+        "entries": 1548,
+        "extra_over_t29": 16,
+        "header": 24,
+        "max_payload": 135266304,
+        "metadata": 208,
+        "overhead": 1828,
+        "payload": 41667,
+        "root": 48,
+        "rows": 129,
+        "sha256": "8885f478817ca595031d336f4b27d15b69fe3200084ee8ed90d558963c7f5ed1"
+      },
+      "old": {
+        "bytes": 43479,
+        "entries": 1548,
+        "header": 20,
+        "metadata": 208,
+        "overhead": 1812,
+        "payload": 41667,
+        "root": 36,
+        "rows": 129,
+        "sha256": "313e4d4973e05527edd528d915ac7bed274c6ad980dc1efd7c1d328e7ecbf2d1"
+      },
+      "ordered_keys_equal": true,
+      "repeat_reads": 129
+    },
+    "virtual": {
+      "above": {
+        "actual_prefix_bytes": 50246,
+        "logical_payload": 4294967297,
+        "max_read": 1048576,
+        "rows": 4097
+      },
+      "below": {
+        "actual_prefix_bytes": 50218,
+        "logical_payload": 4294967295,
+        "max_read": 1048576,
+        "rows": 4096
+      },
+      "exact": {
+        "actual_prefix_bytes": 50218,
+        "logical_payload": 4294967296,
+        "max_read": 1048576,
+        "rows": 4096
+      },
+      "projected_ak_shape": {
+        "actual_prefix_bytes": 2256304,
+        "logical_payload": 4845350940,
+        "max_read": 47056,
+        "rows": 184102
+      },
+      "projected_byte_scale": {
+        "actual_prefix_bytes": 56662,
+        "logical_payload": 4845350940,
+        "max_read": 1048576,
+        "rows": 4621
+      },
+      "straddle": {
+        "actual_prefix_bytes": 51030,
+        "logical_payload": 4294968396,
+        "max_read": 1048565,
+        "rows": 4161
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Build the largest real catalog member with a compatible wide reader, then test direct ZIP access, interruptions and boundary seeks.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Test directory offsets across the 4 GiB boundary",
+  "updates": [
+    "T21"
+  ]
+}

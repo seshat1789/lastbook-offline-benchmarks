@@ -1,0 +1,180 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/adapter.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/checks.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/crossover.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/crossover.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/pilot.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/t21.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/t27.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/codec/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/verified.json"
+    }
+  ],
+  "finding": "Reading a tile without its parent remained possible. Across the shared base, Rhode Island and Delaware the fitted predictor saved 1,628,160 installed bytes and 1,639,136 compressed ZIP member bytes over T21. Shuffled indexed reads restored all 2,387 LBT2 records exactly. Median JavaScript reads took 26–38% longer.",
+  "id": "T27",
+  "limits": "This is an alternative encoding to T31. Allowing these choices on top of the longer parent chain offered only 14,948 estimated additional record bytes, before layout and headers. Timings are local samples on a shared host.",
+  "metrics": {
+    "chain_estimated_record_saving": 14948,
+    "fallback_tiles": 369,
+    "sampled_reads": {
+      "generated": 8,
+      "layers": {
+        "base": {
+          "combined_process_cpu_us": {
+            "system": 109000,
+            "user": 1265000
+          },
+          "levels": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "prior": {
+            "count": 96,
+            "median_ms": 6.23,
+            "p95_ms": 11.668
+          },
+          "trial": {
+            "count": 96,
+            "median_ms": 7.873,
+            "p95_ms": 13.639
+          }
+        },
+        "de": {
+          "combined_process_cpu_us": {
+            "system": 31000,
+            "user": 1265000
+          },
+          "levels": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "prior": {
+            "count": 96,
+            "median_ms": 5.34,
+            "p95_ms": 9.084
+          },
+          "trial": {
+            "count": 96,
+            "median_ms": 6.714,
+            "p95_ms": 11.611
+          }
+        },
+        "ri": {
+          "combined_process_cpu_us": {
+            "system": 16000,
+            "user": 1110000
+          },
+          "levels": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "prior": {
+            "count": 96,
+            "median_ms": 5.154,
+            "p95_ms": 9.53
+          },
+          "trial": {
+            "count": 96,
+            "median_ms": 7.116,
+            "p95_ms": 12.038
+          }
+        }
+      },
+      "node": "v24.22.1",
+      "rejected": 34
+    },
+    "totals": {
+      "prior": {
+        "bytes": 87333888,
+        "member_bytes": 87007115,
+        "zip_bytes": 87007517
+      },
+      "trial": {
+        "bytes": 85705728,
+        "member_bytes": 85367979,
+        "zip_bytes": 85368381
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep independent decoding as a control for systems that cannot rely on parent availability. Evaluate decode costs under constrained CPU and memory.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Fit a predictor independently to each terrain tile",
+  "updates": [
+    "T21"
+  ]
+}

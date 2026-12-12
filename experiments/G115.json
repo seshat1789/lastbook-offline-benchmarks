@@ -1,0 +1,123 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G114"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/check.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/runs.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/paths.c"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/build.mjs"
+    }
+  ],
+  "finding": "The smaller PP14 decoder reduced fixed Wasm memory from 3,670,016 to 2,228,224 bytes, 65,536 above the smaller LP12 decoder. Opening PP14 requested 108,255 bytes in two reads, versus 312,444 in nine reads for PG13 and 98,374 in two for LP12.",
+  "id": "G115",
+  "limits": "Fixed Wasm allocation excludes the Node runtime, indexes, caches and rendering. The request counts describe the experimental loader.",
+  "metrics": {
+    "readers": {
+      "LP12": {
+        "openBytes": 98374,
+        "openCalls": 2,
+        "openMs": 9.793,
+        "openPlusFirst": 141.022,
+        "rounds": 3,
+        "scratch": 4194304,
+        "size": 1388026280
+      },
+      "LP12small": {
+        "openBytes": 98374,
+        "openCalls": 2,
+        "openMs": 9.934,
+        "openPlusFirst": 146.773,
+        "rounds": 3,
+        "scratch": 2162688,
+        "size": 1388026280
+      },
+      "PG13": {
+        "openBytes": 312444,
+        "openCalls": 9,
+        "openMs": 10.948,
+        "openPlusFirst": 192.579,
+        "rounds": 3,
+        "scratch": 4390912,
+        "size": 1327166744
+      },
+      "PP14": {
+        "openBytes": 108255,
+        "openCalls": 2,
+        "openMs": 14.705,
+        "openPlusFirst": 160.34,
+        "rounds": 3,
+        "scratch": 3670016,
+        "size": 1327316032
+      },
+      "PP14small": {
+        "openBytes": 108255,
+        "openCalls": 2,
+        "openMs": 12.027,
+        "openPlusFirst": 134.343,
+        "rounds": 3,
+        "scratch": 2228224,
+        "size": 1327316032
+      }
+    },
+    "verification": {
+      "extra": [
+        "afe0673bfb316d4a5a018f6a3525093d47335a5a8b3fd493e2d5d84f5eb2bd6d",
+        24,
+        326,
+        232257,
+        9396645
+      ],
+      "fresh": [
+        "9b0e35615c9aa7026a39fca29b77928109f23d7d1c303b492ea9ef770efd93ab",
+        16,
+        176,
+        165112,
+        7198767
+      ],
+      "main": [
+        "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa",
+        75,
+        995,
+        597793,
+        31809948
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Measure actual peak resident memory during dense searches and simultaneous rendering on a constrained device.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Reduce fixed decoder memory and first-open reads",
+  "updates": [
+    "G100"
+  ]
+}

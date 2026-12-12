@@ -1,0 +1,167 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/reading/610.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/reading/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/reading/reading-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/reading/reading.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/reading/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/reading/rescan.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/reading/stock.json"
+    }
+  ],
+  "finding": "The handler matched 296 responses on each snapshot. Over eight requests on 1,024 synthetic multilingual pages it read 4,281,783 bytes against 33,988,584. Later page medians fell from 16.86 to 0.57 ms. First access slowed on the 32-page and ASCII fixtures.",
+  "id": "Q21",
+  "limits": "Generated text, actual handler and two bridge modes. Excludes speech, PDF rendering, storage cache and process memory. The eight-entry offset cache has a stale-page case in Q22. No Chat behavior change.",
+  "metrics": {
+    "equivalence": {
+      "610": {
+        "compared_responses": 296,
+        "default_path": true,
+        "digest": "22ad979da321de85ceeede66d1d0d077a736c088f2197e22b64e38deefc865e5",
+        "documents": 70,
+        "file_identity_changed": true,
+        "handle_released": true,
+        "html_unchanged": true,
+        "missing_text": true,
+        "offset_cache": {
+          "currsize": 8,
+          "hits": 228,
+          "maxsize": 8,
+          "misses": 76
+        },
+        "replaced_same_mtime_and_size": true,
+        "replacement_after": {
+          "page": 2,
+          "pages": 2,
+          "text": "end"
+        },
+        "replacement_before": {
+          "page": 2,
+          "pages": 2,
+          "text": "second"
+        }
+      },
+      "stock": {
+        "compared_responses": 296,
+        "default_path": true,
+        "digest": "22ad979da321de85ceeede66d1d0d077a736c088f2197e22b64e38deefc865e5",
+        "documents": 70,
+        "file_identity_changed": true,
+        "handle_released": true,
+        "html_unchanged": true,
+        "missing_text": true,
+        "offset_cache": {
+          "currsize": 8,
+          "hits": 228,
+          "maxsize": 8,
+          "misses": 76
+        },
+        "replaced_same_mtime_and_size": true,
+        "replacement_after": {
+          "page": 2,
+          "pages": 2,
+          "text": "end"
+        },
+        "replacement_before": {
+          "page": 2,
+          "pages": 2,
+          "text": "second"
+        }
+      }
+    },
+    "measurements": {
+      "ascii": {
+        "original": {
+          "cold_peak_bytes": 2800570,
+          "median_ms": {
+            "first": 1.5412,
+            "next": 1.281
+          },
+          "total_bytes": 11096040,
+          "warm_peak_bytes": 2800538
+        },
+        "proposed": {
+          "cold_peak_bytes": 414439,
+          "median_ms": {
+            "first": 2.322,
+            "next": 0.365
+          },
+          "total_bytes": 1408695,
+          "warm_peak_bytes": 15612
+        }
+      },
+      "mixed": {
+        "original": {
+          "cold_peak_bytes": 29752084,
+          "median_ms": {
+            "first": 16.9699,
+            "next": 16.8563
+          },
+          "total_bytes": 33988584,
+          "warm_peak_bytes": 29752052
+        },
+        "proposed": {
+          "cold_peak_bytes": 423705,
+          "median_ms": {
+            "first": 6.1922,
+            "next": 0.5652
+          },
+          "total_bytes": 4281783,
+          "warm_peak_bytes": 39847
+        }
+      },
+      "small": {
+        "original": {
+          "cold_peak_bytes": 941398,
+          "median_ms": {
+            "first": 0.6372,
+            "next": 0.6075
+          },
+          "total_bytes": 1062120,
+          "warm_peak_bytes": 941396
+        },
+        "proposed": {
+          "cold_peak_bytes": 342254,
+          "median_ms": {
+            "first": 0.8054,
+            "next": 0.3968
+          },
+          "total_bytes": 165975,
+          "warm_peak_bytes": 39813
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure real extracted books on a slow drive and resolve the stale-page case before shipping.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Read a single extracted PDF page without decoding the entire book",
+  "updates": []
+}

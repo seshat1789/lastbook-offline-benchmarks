@@ -1,0 +1,36 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "superseded",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "check-results.txt"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "check.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/integrity/README.md"
+    }
+  ],
+  "finding": "A separate map with a same-size edit passed Check. A one-byte-short map was flagged.",
+  "id": "R03",
+  "limits": "Address verification leaves this case uncovered.",
+  "metrics": {
+    "same_size_damage_count": 0,
+    "truncated_damage_count": 1
+  },
+  "needs": "Known map ownership and trusted content identity.",
+  "next_test": "Test independent map receipts and legitimate upgrades.",
+  "replaces": [],
+  "round": "A",
+  "superseded_by": [
+    "R08"
+  ],
+  "title": "Separate map coverage"
+}

@@ -1,0 +1,117 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "N07"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/results.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/chat-recovery.patch"
+    }
+  ],
+  "finding": "Failed reads, malformed data and a stale second window left earlier storage intact. Interrupted replacements preserved the prior answer. With 61 open conversations the candidate retained the stored 60, blocked further whole-history saves and allowed an export of all 61.",
+  "id": "N08",
+  "limits": "The limit changes automatic eviction behavior. The user must close or remove a conversation to fit again. The stale-window check detects sequential changes. Simultaneous writers can still interleave.",
+  "metrics": {
+    "main": {
+      "broken": {
+        "calls": 1,
+        "previous_unchanged_on_failure": true,
+        "retry_saved": false
+      },
+      "interrupted_question": {
+        "prior_answer_visible": true,
+        "stored_messages": 4
+      },
+      "interrupted_retry": {
+        "prior_answer_visible": true,
+        "stored_messages": 2
+      },
+      "limit": {
+        "exported_chats": 61,
+        "stored_chats": 60
+      },
+      "opt_out": {
+        "no_automatic_writes": true,
+        "user_reenabled": true
+      },
+      "read": {
+        "calls": 1,
+        "previous_unchanged_on_failure": true,
+        "retry_saved": false
+      },
+      "stale_window": {
+        "newer_history_preserved": true,
+        "refused_writes": 2
+      },
+      "write": {
+        "calls": 1,
+        "previous_unchanged_on_failure": true,
+        "retry_saved": true
+      }
+    },
+    "pr610": {
+      "broken": {
+        "calls": 1,
+        "previous_unchanged_on_failure": true,
+        "retry_saved": false
+      },
+      "interrupted_question": {
+        "prior_answer_visible": true,
+        "stored_messages": 4
+      },
+      "interrupted_retry": {
+        "prior_answer_visible": true,
+        "stored_messages": 2
+      },
+      "limit": {
+        "exported_chats": 61,
+        "stored_chats": 60
+      },
+      "opt_out": {
+        "no_automatic_writes": true,
+        "user_reenabled": true
+      },
+      "read": {
+        "calls": 1,
+        "previous_unchanged_on_failure": true,
+        "retry_saved": false
+      },
+      "stale_window": {
+        "newer_history_preserved": true,
+        "refused_writes": 2
+      },
+      "write": {
+        "calls": 1,
+        "previous_unchanged_on_failure": true,
+        "retry_saved": true
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Review the 60-chat behavior separately and test a pair of overlapping browser writes.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Protect earlier chats after interrupted replies and stale writes",
+  "updates": []
+}

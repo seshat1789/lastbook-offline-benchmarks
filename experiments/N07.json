@@ -1,0 +1,252 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/after-compaction.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/chat-recovery.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/composer-1250.png"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/composer-390.png"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/cost.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/results.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/chat-storage.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/events.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/replay.py"
+    }
+  ],
+  "finding": "Chromium saved the 699-unit question and rejected the answer even after compaction cut the full value from 12,098 to 6,459 units. A persistent warning offered export or retry. Freeing space and retrying restored the reply in all three readers after restart with one model call in total.",
+  "id": "N07",
+  "limits": "Isolated Chromium profiles on main and #610. Both candidates passed 28 tests. Apply chat-recovery.patch alone or after-compaction.patch over the exact N05 diff. Closing a page before successful storage or export can still lose the answer. A Markdown export is a reading copy.",
+  "metrics": {
+    "checks": {
+      "main": {
+        "details": {
+          "candidate": {
+            "desktop": {
+              "buttons_inside": true,
+              "input_below": true,
+              "visible": true,
+              "warning_height": 103
+            },
+            "export_sha256": "cfe874c04514b3b3ddafa7256ad5ba07ae803ca4f9dd85bfacb6006c06108df6",
+            "manual_retry_writes": [
+              {
+                "error": "QuotaExceededError",
+                "units": 6459
+              },
+              {
+                "units": 6459
+              }
+            ],
+            "mobile": {
+              "buttons_inside": true,
+              "input_below": true,
+              "visible": true,
+              "warning_height": 127
+            },
+            "model_calls": 1,
+            "preexisting_preserved": true,
+            "readers": [
+              "candidate",
+              "r12",
+              "stock"
+            ],
+            "warning": true,
+            "writes": [
+              {
+                "units": 699
+              },
+              {
+                "error": "QuotaExceededError",
+                "units": 6459
+              }
+            ]
+          },
+          "r12": {
+            "interruption_explained_on_upgrade": true,
+            "preexisting_preserved": true,
+            "warning": false,
+            "writes": [
+              {
+                "units": 699
+              },
+              {
+                "error": "QuotaExceededError",
+                "units": 6459
+              }
+            ]
+          },
+          "stock": {
+            "interruption_explained_on_upgrade": true,
+            "preexisting_preserved": true,
+            "warning": false,
+            "writes": [
+              {
+                "units": 699
+              },
+              {
+                "error": "QuotaExceededError",
+                "units": 12098
+              }
+            ]
+          }
+        },
+        "tests": {
+          "candidate": 28,
+          "r12": 25,
+          "stock": 23
+        }
+      },
+      "pr610": {
+        "details": {
+          "candidate": {
+            "desktop": {
+              "buttons_inside": true,
+              "input_below": true,
+              "visible": true,
+              "warning_height": 103
+            },
+            "export_sha256": "cfe874c04514b3b3ddafa7256ad5ba07ae803ca4f9dd85bfacb6006c06108df6",
+            "manual_retry_writes": [
+              {
+                "error": "QuotaExceededError",
+                "units": 6459
+              },
+              {
+                "units": 6459
+              }
+            ],
+            "mobile": {
+              "buttons_inside": true,
+              "input_below": true,
+              "visible": true,
+              "warning_height": 127
+            },
+            "model_calls": 1,
+            "preexisting_preserved": true,
+            "readers": [
+              "candidate",
+              "r12",
+              "stock"
+            ],
+            "warning": true,
+            "writes": [
+              {
+                "units": 699
+              },
+              {
+                "error": "QuotaExceededError",
+                "units": 6459
+              }
+            ]
+          },
+          "r12": {
+            "interruption_explained_on_upgrade": true,
+            "preexisting_preserved": true,
+            "warning": false,
+            "writes": [
+              {
+                "units": 699
+              },
+              {
+                "error": "QuotaExceededError",
+                "units": 6459
+              }
+            ]
+          },
+          "stock": {
+            "interruption_explained_on_upgrade": true,
+            "preexisting_preserved": true,
+            "warning": false,
+            "writes": [
+              {
+                "units": 699
+              },
+              {
+                "error": "QuotaExceededError",
+                "units": 12098
+              }
+            ]
+          }
+        },
+        "tests": {
+          "candidate": 28,
+          "r12": 25,
+          "stock": 23
+        }
+      }
+    },
+    "images": {
+      "composer-1250.png": {
+        "dimensions": [
+          606,
+          265
+        ],
+        "sha256": "a04de087e02d63127e7ba79e7cd84e44dee00eb6422972287eeed254d90433a8"
+      },
+      "composer-390.png": {
+        "dimensions": [
+          358,
+          310
+        ],
+        "sha256": "da68496be675c0d72f311d09c5a753df67b4acbe772a6fe22274735ba2c209d6"
+      }
+    },
+    "patches": {
+      "after-compaction.patch": "7906cda84882e39874cf7a5e216780bddc09b73d083b767e449aa1f443d3a3cc",
+      "browser.cjs": "faed1538a7cad5462ac4a9ea04847054029afde03d5e5e683adc997339688b90",
+      "chat-recovery.patch": "ef6fc376254f976fe9d9087bf964bd33c509386624df4c4fea6a4aa3c89be1c5",
+      "cost.cjs": "7b8d2487d157a33694e067026ca93994e0d5b448e02233269295bacbd63649be",
+      "replay.py": "526f72d2d597f9c7e4a98cdddbc5c849d1c7d24f385623e98d54e5f27d3b2a24"
+    }
+  },
+  "needs": "",
+  "next_test": "Test failure and retry in a packaged webview and verify what remains visible if an export is cancelled.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Offer a save retry when even compacted chat exceeds quota",
+  "updates": [
+    "N05"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G275"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/reindex.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/direct.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/restore-stock.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/restore-ranked.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/README.md"
+    }
+  ],
+  "finding": "Compact place rows reproduced the California database and its original DEFLATE payload byte for byte. The ZIP used 5,121,832 bytes without a donor and 907,814 with an exact donor. After routing overhead, the full map saved 5,397,944 bytes or 9,611,963 with a donor. All three full map hashes matched. A page patch against the ranked donor grew by 7,485 bytes. Sending a ranked donor together with the directly readable extension cost 9,609,193 bytes.",
+  "id": "G276",
+  "limits": "The recipes require pinned donor and tool versions, verified reconstruction and local storage. The directly readable split needs an extra database connection and a custom query. These options overlap.",
+  "metrics": {
+    "costs": [
+      {
+        "kit": 907814,
+        "map_ranges": 3208236210,
+        "net_percent": 0.298623,
+        "net_saved": 9611963,
+        "route": 418,
+        "transferred": 3209144442
+      },
+      {
+        "kit": 5121832,
+        "map_ranges": 3208236210,
+        "net_percent": 0.167703,
+        "net_saved": 5397944,
+        "route": 419,
+        "transferred": 3213358461
+      }
+    ],
+    "standalone": {
+      "alternatives": {
+        "baseline": "complete CA ranked ZIP",
+        "direct_installed_savings_with_existing_ranked_donor": {
+          "bytes": 6950912,
+          "percent": 37.787
+        },
+        "installed_bytes": 18395136,
+        "with_existing_original_donor_zip_savings": {
+          "extension_rebuild_ranked_vs_ranked_zip": {
+            "bytes": 6363032,
+            "percent": 84.207
+          },
+          "original_page_patch_vs_original_zip": {
+            "bytes": 6899499,
+            "percent": 65.582
+          },
+          "restore_published_original_vs_original_zip": {
+            "bytes": 9326902,
+            "percent": 88.655
+          }
+        },
+        "with_existing_ranked_donor_zip_savings": {
+          "direct": {
+            "bytes": 4213534,
+            "percent": 55.761
+          },
+          "extension_rebuild_direct": {
+            "bytes": 6648621,
+            "percent": 87.987
+          },
+          "extension_rebuild_ranked": {
+            "bytes": 6363033,
+            "percent": 84.207
+          },
+          "ranked_page_patch": {
+            "bytes": -7485,
+            "percent": -0.099
+          }
+        },
+        "zip_bytes": 7556380
+      },
+      "rows_rebuild": {
+        "no_donor_zip": 5121832,
+        "saved_zip_no_donor_vs_ranked": {
+          "bytes": 2434548,
+          "percent": 32.218
+        },
+        "saved_zip_no_donor_vs_stock": {
+          "bytes": 5398577,
+          "percent": 51.315
+        },
+        "saved_zip_with_donor_vs_no_donor_rows": {
+          "bytes": 4214018,
+          "percent": 82.276
+        },
+        "saved_zip_with_donor_vs_ranked": {
+          "bytes": 6648566,
+          "percent": 87.986
+        },
+        "saved_zip_with_donor_vs_stock": {
+          "bytes": 9612595,
+          "percent": 91.371
+        },
+        "with_exact_donor_zip": 907814
+      },
+      "without_existing_donor": {
+        "direct_plus_ranked_donor_installed": 26898432,
+        "direct_plus_ranked_donor_zip": 9609193,
+        "local_reindex_plus_ranked_donor_zip": 7174106,
+        "ranked_ca_only_installed": 18395136,
+        "ranked_ca_only_zip": 7556380
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure end-to-end reconstruction, staged storage and fallback when a donor disappears between selection and activation.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Compare rebuilding a California place index with sending database pages",
+  "updates": [
+    "G261"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/build.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/controls.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/quarter.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/results.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/t21.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/transport.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/transport.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/reverse/workloads.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/reverse.json"
+    }
+  ],
+  "finding": "Across 570 Texas tiles, allowing up to two child reads reduced physical storage from 17,689,600 to 15,587,328 bytes and the ZIP from 17,608,043 to 15,499,746. Coarse lookups required 340 gets versus 114 direct and 566 with all children. All five layouts matched on both the original sample and a separate 1,407-key access sample.",
+  "id": "T50",
+  "limits": "Fine-tile requests stayed independent, but with eight cached grids the two-child policy needed 47.51% more payload on nearby requests and 44.85% more on scattered ones than direct tiles. A tighter budget cut physical size by only 3.29%. No statewide projection follows.",
+  "metrics": {
+    "layouts": {
+      "budget": {
+        "bytes": 17107968,
+        "converted": 80,
+        "payload": 16916430
+      },
+      "direct": {
+        "bytes": 17689600,
+        "converted": 0,
+        "payload": 17494004
+      },
+      "one": {
+        "bytes": 16617472,
+        "converted": 113,
+        "payload": 16417478
+      },
+      "reverse": {
+        "bytes": 13778944,
+        "converted": 113,
+        "payload": 13585711
+      },
+      "two": {
+        "bytes": 15587328,
+        "converted": 113,
+        "payload": 15394850
+      }
+    },
+    "traces": {
+      "nearby_8": {
+        "budget": {
+          "indexed_gets": 319,
+          "max_calls": 3,
+          "payload_returned": 11274814
+        },
+        "direct": {
+          "indexed_gets": 278,
+          "max_calls": 1,
+          "payload_returned": 10778733
+        },
+        "one": {
+          "indexed_gets": 352,
+          "max_calls": 2,
+          "payload_returned": 12513631
+        },
+        "reverse": {
+          "indexed_gets": 744,
+          "max_calls": 5,
+          "payload_returned": 21570944
+        },
+        "two": {
+          "indexed_gets": 477,
+          "max_calls": 3,
+          "payload_returned": 15899864
+        }
+      },
+      "nearby_cold": {
+        "budget": {
+          "indexed_gets": 493,
+          "max_calls": 3,
+          "payload_returned": 17074940
+        },
+        "direct": {
+          "indexed_gets": 411,
+          "max_calls": 1,
+          "payload_returned": 15935051
+        },
+        "one": {
+          "indexed_gets": 575,
+          "max_calls": 2,
+          "payload_returned": 20353686
+        },
+        "reverse": {
+          "indexed_gets": 1063,
+          "max_calls": 5,
+          "payload_returned": 31178904
+        },
+        "two": {
+          "indexed_gets": 738,
+          "max_calls": 3,
+          "payload_returned": 24333866
+        }
+      },
+      "scatter_8": {
+        "budget": {
+          "indexed_gets": 501,
+          "max_calls": 2,
+          "payload_returned": 15484043
+        },
+        "direct": {
+          "indexed_gets": 411,
+          "max_calls": 1,
+          "payload_returned": 13979028
+        },
+        "one": {
+          "indexed_gets": 541,
+          "max_calls": 2,
+          "payload_returned": 17255250
+        },
+        "reverse": {
+          "indexed_gets": 899,
+          "max_calls": 5,
+          "payload_returned": 24607779
+        },
+        "two": {
+          "indexed_gets": 673,
+          "max_calls": 3,
+          "payload_returned": 20249092
+        }
+      }
+    },
+    "zips": {
+      "budget": {
+        "archive_bytes": 17027754,
+        "archive_sha256": "3b34397b7238414362f08c5bdb968957db70a149c6393bd8f6a919ad9ebf1f04",
+        "compressed": 17027616,
+        "extracted_sha256": "abe511f1aba57c7c08a765cfa50d02416d4b30edb031c1317fe6e57d43a4f7c3",
+        "sqlite_bytes": 17107968
+      },
+      "direct": {
+        "archive_bytes": 17608043,
+        "archive_sha256": "9f4fcbd0db8d90023b4e793565c757ccb9665dba9592e060c134980b17a03bf9",
+        "compressed": 17607905,
+        "extracted_sha256": "6e06b9c69928c44ef9478a9bde30cabc712a3f1740f5ca2a46c1906b4e31104e",
+        "sqlite_bytes": 17689600
+      },
+      "one": {
+        "archive_bytes": 16527211,
+        "archive_sha256": "ddc8a2ac12689c9f956cd73a3381fe535705cbac429495c8e0b9824949905cd6",
+        "compressed": 16527073,
+        "extracted_sha256": "09ab318e61aaeee578cb1b47f46d9f70523ecc4ef046a5aa61b128370a06126f",
+        "sqlite_bytes": 16617472
+      },
+      "reverse": {
+        "archive_bytes": 13682253,
+        "archive_sha256": "c7e63c58fb30932b6d21128507058d96d10bbbcd2fa21433ec0f6ecd1f19f066",
+        "compressed": 13682115,
+        "extracted_sha256": "d462e9649552b575f4f7a38953424fc3f7a7084f76f51dca4740f8eaf7d1cb2b",
+        "sqlite_bytes": 13778944
+      },
+      "two": {
+        "archive_bytes": 15499746,
+        "archive_sha256": "f60c12ee1dd31a77eac540b36c0748f3b775924bf5892247c0376b210f19afdd",
+        "compressed": 15499608,
+        "extracted_sha256": "c6dac57de34fc0233122b2abc899c61086b236535485abeffaf99041cebe0c23",
+        "sqlite_bytes": 15587328
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the fraction of fine-only requests in realistic navigation before considering a reverse layout.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Bound a coarse tile to two child reads and keep fine tiles independent",
+  "updates": [
+    "T42"
+  ]
+}

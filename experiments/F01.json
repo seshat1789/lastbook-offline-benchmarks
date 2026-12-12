@@ -1,0 +1,406 @@
+{
+  "area": "Building and verification",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/corpus.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/formats.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/make_patch.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/mixed.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/regions.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/choose.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/choose.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/fts-page-size.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/fts-smaller.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/sensitivity.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/sensitivity.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/sweep.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/sweep.py"
+    }
+  ],
+  "finding": "32 KiB pages cut a mixed index from 32.29 to 27.85 MB, but only 2/14 other text splits improved. Choosing the smaller file preserved the tiny fixture byte for byte.",
+  "id": "F01",
+  "limits": "Adaptive and fixed patches are alternatives. Comparing both layouts costs a second file and vacuum. The adaptive mixed fixture was smaller than the fixed-layout benchmark.",
+  "metrics": {
+    "adaptive": {
+      "mixed": {
+        "directory": true,
+        "selected": {
+          "build_ms": 1606.09,
+          "deflate3": 2748588,
+          "installed": 6225920,
+          "psize": 32768,
+          "sha256": "6586bc05629786058e942f61d2b2bca09a0d39ccbd794b73577e166834836b26"
+        },
+        "stock": {
+          "build_ms": 1344.54,
+          "deflate3": 2813017,
+          "installed": 7319552,
+          "psize": 4096,
+          "sha256": "31775db1ab8a25cbe58a80b2909a00352c9bd94560f7556a1b6b0661e919bf30"
+        }
+      },
+      "regions": {
+        "directory": false,
+        "selected": {
+          "build_ms": 319.49,
+          "deflate3": 749868,
+          "installed": 1802240,
+          "psize": 32768,
+          "sha256": "c2700e89243a617086501f391676535a45c62f9c7fe5a0e3af0c97ce8d7b9256"
+        },
+        "stock": {
+          "build_ms": 324.48,
+          "deflate3": 749652,
+          "installed": 2142208,
+          "psize": 4096,
+          "sha256": "af6c302c81a01881b5377698c51ab349b3cfbcf72057935828eacd98a5a0abfd"
+        }
+      },
+      "tiny": {
+        "directory": false,
+        "selected": {
+          "build_ms": 209.16,
+          "deflate3": 16669,
+          "installed": 69632,
+          "psize": 4096,
+          "sha256": "2cc92a79e9160efb18cb69366e4b70ef0b84ecc01dbe3394a75dc2d3e6413a50"
+        },
+        "stock": {
+          "build_ms": 100.31,
+          "deflate3": 16669,
+          "installed": 69632,
+          "psize": 4096,
+          "sha256": "2cc92a79e9160efb18cb69366e4b70ef0b84ecc01dbe3394a75dc2d3e6413a50"
+        }
+      }
+    },
+    "mixed": {
+      "both": {
+        "deflate3": 12438105,
+        "installed": 27885568
+      },
+      "compressed": {
+        "deflate3": 14418555,
+        "installed": 20152320
+      },
+      "lookup": {
+        "deflate3": 12732650,
+        "installed": 32329728
+      },
+      "normalized": {
+        "deflate3": 12404738,
+        "installed": 27033600
+      },
+      "shadow": {
+        "deflate3": 12747002,
+        "installed": 32485376
+      },
+      "size": {
+        "deflate3": 12427055,
+        "installed": 27852800
+      },
+      "stock": {
+        "deflate3": 12720220,
+        "installed": 32292864
+      }
+    },
+    "regions": {
+      "both": {
+        "deflate3": 750623,
+        "installed": 1835008
+      },
+      "compressed": {
+        "deflate3": 871835,
+        "installed": 1409024
+      },
+      "lookup": {
+        "deflate3": 750179,
+        "installed": 2146304
+      },
+      "normalized": {
+        "deflate3": 752235,
+        "installed": 1835008
+      },
+      "shadow": {
+        "deflate3": 753197,
+        "installed": 2154496
+      },
+      "size": {
+        "deflate3": 749869,
+        "installed": 1802240
+      },
+      "stock": {
+        "deflate3": 749652,
+        "installed": 2142208
+      }
+    },
+    "sensitivity": [
+      {
+        "chars": 250,
+        "rows": 3406,
+        "samples": {
+          "32768": {
+            "deflate3": 858875,
+            "installed": 2293760
+          },
+          "4096": {
+            "deflate3": 824051,
+            "installed": 2191360
+          }
+        },
+        "saved_pct": -4.67
+      },
+      {
+        "chars": 500,
+        "rows": 1714,
+        "samples": {
+          "32768": {
+            "deflate3": 797836,
+            "installed": 1998848
+          },
+          "4096": {
+            "deflate3": 775869,
+            "installed": 1941504
+          }
+        },
+        "saved_pct": -2.95
+      },
+      {
+        "chars": 850,
+        "rows": 1014,
+        "samples": {
+          "32768": {
+            "deflate3": 776547,
+            "installed": 1867776
+          },
+          "4096": {
+            "deflate3": 750481,
+            "installed": 1773568
+          }
+        },
+        "saved_pct": -5.31
+      },
+      {
+        "chars": 1200,
+        "rows": 722,
+        "samples": {
+          "32768": {
+            "deflate3": 762381,
+            "installed": 1835008
+          },
+          "4096": {
+            "deflate3": 733271,
+            "installed": 1708032
+          }
+        },
+        "saved_pct": -7.43
+      },
+      {
+        "chars": 1550,
+        "rows": 563,
+        "samples": {
+          "32768": {
+            "deflate3": 757724,
+            "installed": 1835008
+          },
+          "4096": {
+            "deflate3": 740172,
+            "installed": 1818624
+          }
+        },
+        "saved_pct": -0.9
+      },
+      {
+        "chars": 1900,
+        "rows": 461,
+        "samples": {
+          "32768": {
+            "deflate3": 753211,
+            "installed": 1802240
+          },
+          "4096": {
+            "deflate3": 720348,
+            "installed": 1679360
+          }
+        },
+        "saved_pct": -7.32
+      },
+      {
+        "chars": 2250,
+        "rows": 395,
+        "samples": {
+          "32768": {
+            "deflate3": 752049,
+            "installed": 1802240
+          },
+          "4096": {
+            "deflate3": 751940,
+            "installed": 2162688
+          }
+        },
+        "saved_pct": 16.67
+      },
+      {
+        "chars": 2650,
+        "rows": 337,
+        "samples": {
+          "32768": {
+            "deflate3": 750711,
+            "installed": 1802240
+          },
+          "4096": {
+            "deflate3": 739647,
+            "installed": 1949696
+          }
+        },
+        "saved_pct": 7.56
+      },
+      {
+        "chars": 3500,
+        "rows": 260,
+        "samples": {
+          "32768": {
+            "deflate3": 744370,
+            "installed": 1769472
+          },
+          "4096": {
+            "deflate3": 711286,
+            "installed": 1679360
+          }
+        },
+        "saved_pct": -5.37
+      },
+      {
+        "chars": 4100,
+        "rows": 226,
+        "samples": {
+          "32768": {
+            "deflate3": 740632,
+            "installed": 1769472
+          },
+          "4096": {
+            "deflate3": 704436,
+            "installed": 1601536
+          }
+        },
+        "saved_pct": -10.49
+      },
+      {
+        "chars": 6000,
+        "rows": 157,
+        "samples": {
+          "32768": {
+            "deflate3": 737971,
+            "installed": 1769472
+          },
+          "4096": {
+            "deflate3": 698011,
+            "installed": 1576960
+          }
+        },
+        "saved_pct": -12.21
+      },
+      {
+        "chars": 10000,
+        "rows": 101,
+        "samples": {
+          "32768": {
+            "deflate3": 725209,
+            "installed": 1802240
+          },
+          "4096": {
+            "deflate3": 684469,
+            "installed": 1499136
+          }
+        },
+        "saved_pct": -20.22
+      },
+      {
+        "chars": 30000,
+        "rows": 43,
+        "samples": {
+          "32768": {
+            "deflate3": 713306,
+            "installed": 1835008
+          },
+          "4096": {
+            "deflate3": 665159,
+            "installed": 1396736
+          }
+        },
+        "saved_pct": -31.38
+      },
+      {
+        "chars": 0,
+        "rows": 34,
+        "samples": {
+          "32768": {
+            "deflate3": 702719,
+            "installed": 1769472
+          },
+          "4096": {
+            "deflate3": 658036,
+            "installed": 1380352
+          }
+        },
+        "saved_pct": -28.19
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Compare physical file and release ZIP sizes on real packs and measure extra build space.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Choose the smaller SQLite layout per build",
+  "updates": []
+}

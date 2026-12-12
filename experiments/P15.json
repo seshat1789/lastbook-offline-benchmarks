@@ -1,0 +1,251 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/probe.cjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/readers.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/reference.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/refresh-details.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/results.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/credit/terrain-source.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/backend.py"
+    }
+  ],
+  "finding": "The locally prepared #644 single-map work already showed German credits on first open. After 15 simulated changes, nine mismatches remained. The follow-up eliminated them, recovered from an initial failure and ignored all three late replies.",
+  "id": "P15",
+  "limits": "Prepared local files and the real research map, with source-level JavaScript checks. Public review heads were not checked. This patch targets the single-map preparation only. A complete restart already runs the initial path.",
+  "metrics": {
+    "reference": {
+      "meta": {
+        "data_as_of": "2026-11-01T21:21:36Z",
+        "region": "eu-de"
+      },
+      "source_credit": "© OpenStreetMap contributors",
+      "terrain_credit": "© GeoBasis-DE / BKG (2026) dl-de/by-2-0 · Daten verändert",
+      "zoom": 10
+    },
+    "refresh": {
+      "datasets": [
+        {
+          "label": "OpenStreetMap streets, buildings, named places and help points",
+          "status": "Germany · 2026-11-01"
+        },
+        {
+          "label": "Named lakes and reservoirs (OpenStreetMap)",
+          "status": "Records do not verify water quality or public access"
+        },
+        {
+          "label": "Mapped orchards, vineyards and selected perennial crops (OpenStreetMap)",
+          "status": "Coverage follows what contributors have mapped"
+        },
+        {
+          "label": "3D building heights (OpenStreetMap)",
+          "status": "Where a height or storey count was mapped"
+        },
+        {
+          "label": "Terrain (© GeoBasis-DE / BKG, DGM200, dl-de/by-2-0, modified)",
+          "status": "200 m source grid · gaps where no elevation was supplied"
+        }
+      ],
+      "first_mismatch": null,
+      "initial": {
+        "german_credit": true,
+        "german_panel": true,
+        "terrain_panel": true,
+        "terrain_zoom": 10,
+        "us_credit": false,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "mismatches": 0,
+      "older_open_rejected": true,
+      "older_poll_rejected": true,
+      "r10_national_wrapper_equal": true,
+      "real_loose_and_wrapped_equal": true,
+      "recovered_after_initial_error": {
+        "german_credit": true,
+        "german_panel": true,
+        "terrain_panel": true,
+        "terrain_zoom": 10,
+        "us_credit": false,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "switches": 15,
+      "unchanged_newer_poll_wins": true
+    },
+    "single": {
+      "datasets": [
+        {
+          "label": "OpenStreetMap streets, buildings, named places and help points",
+          "status": "Germany · 2026-11-01"
+        },
+        {
+          "label": "Named lakes and reservoirs (OpenStreetMap)",
+          "status": "Records do not verify water quality or public access"
+        },
+        {
+          "label": "Mapped orchards, vineyards and selected perennial crops (OpenStreetMap)",
+          "status": "Coverage follows what contributors have mapped"
+        },
+        {
+          "label": "3D building heights (OpenStreetMap)",
+          "status": "Where a height or storey count was mapped"
+        },
+        {
+          "label": "Terrain (© GeoBasis-DE / BKG, DGM200, dl-de/by-2-0, modified)",
+          "status": "200 m source grid · gaps where no elevation was supplied"
+        }
+      ],
+      "first_mismatch": {
+        "name": "delaware",
+        "observed": {
+          "german_credit": true,
+          "german_panel": true,
+          "terrain_panel": true,
+          "terrain_zoom": 10,
+          "us_credit": false,
+          "us_panel": false,
+          "version": "DE+"
+        },
+        "turn": 0
+      },
+      "initial": {
+        "german_credit": true,
+        "german_panel": true,
+        "terrain_panel": true,
+        "terrain_zoom": 10,
+        "us_credit": false,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "mismatches": 9,
+      "older_open_rejected": false,
+      "older_poll_rejected": false,
+      "r10_national_wrapper_equal": true,
+      "real_loose_and_wrapped_equal": true,
+      "recovered_after_initial_error": {
+        "german_credit": false,
+        "german_panel": false,
+        "terrain_panel": false,
+        "terrain_zoom": null,
+        "us_credit": false,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "switches": 15,
+      "unchanged_newer_poll_wins": false
+    },
+    "source": {
+      "multi": [
+        "253fd49c289cd0df39815e1ae695aeef704b0f73837fdbc1d75f1aff2dc19cbb",
+        "d20dfbe5922df8d6f383abaf2427c46eba591d17a2ebeda5fc18577b74dcf4c1"
+      ],
+      "single": [
+        "56413aae0ea057a09190f3d1dba55ab6998fa828053c16f8cf124ec05fa9af58",
+        "6c00e0aa0236677b23db86b81068d2bad93b595b0beea30f4254698ec48a56ba"
+      ],
+      "stock": [
+        "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+        "87d5b09c65d854ca483cc60896322ad4de786df674045205ce9def7b513a58e8"
+      ]
+    },
+    "stock": {
+      "datasets": [
+        {
+          "label": "Main roads, towns and water for the whole US (OpenStreetMap, USGS)",
+          "status": "Shown at every zoom level"
+        },
+        {
+          "label": "Streets, places and help points (OpenStreetMap) for the area this map details",
+          "status": "Street detail stops at the edge of this area."
+        },
+        {
+          "label": "Place names (USGS GNIS, Census 2025 ZIP codes and counties)",
+          "status": "Used by \"Find a town, ZIP or place\""
+        },
+        {
+          "label": "Elevation (USGS 3DEP)",
+          "status": "Shaded relief. Contour lines only where this map has fine detail."
+        },
+        {
+          "label": "Building outlines (Microsoft Global ML Building Footprints, ODbL; OpenStreetMap)",
+          "status": "For the area this map details, shown from street level zoom"
+        },
+        {
+          "label": "Orchards, vineyards and berry fields (USDA Cropland Data Layer)",
+          "status": "For the area this map details"
+        }
+      ],
+      "first_mismatch": {
+        "name": "germany",
+        "observed": {
+          "german_credit": false,
+          "german_panel": false,
+          "terrain_panel": false,
+          "terrain_zoom": null,
+          "us_credit": true,
+          "us_panel": true,
+          "version": "eu-de+"
+        },
+        "turn": 0
+      },
+      "initial": {
+        "german_credit": false,
+        "german_panel": false,
+        "terrain_panel": false,
+        "terrain_zoom": null,
+        "us_credit": true,
+        "us_panel": true,
+        "version": "eu-de+"
+      },
+      "mismatches": 9,
+      "recovered_after_initial_error": {
+        "german_credit": false,
+        "german_panel": false,
+        "terrain_panel": false,
+        "terrain_zoom": null,
+        "us_credit": true,
+        "us_panel": false,
+        "version": "eu-de+"
+      },
+      "switches": 15
+    }
+  },
+  "needs": "",
+  "next_test": "Check the current review base before proposing refresh changes. Exercise delayed replies with the desktop map open.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Keep region credits current after map details change",
+  "updates": [
+    "P08"
+  ]
+}

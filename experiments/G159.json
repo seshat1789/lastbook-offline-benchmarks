@@ -1,0 +1,279 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A38",
+    "G143"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/account.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/catalog.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/derive.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/exact.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/exact.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/features.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/ground.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/kit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/kit.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/matched.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/migrate.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/migrate.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/migration.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/prior.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/registry.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/report.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/restarts.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/restore.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/restored.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/stage.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/stage.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/transport.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/updates.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/updates.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/width_access.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/size.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/bindings.json"
+    }
+  ],
+  "finding": "The five archives totaled 527,447,244 download bytes and 594,523,236 logical installed bytes. These improve on G86 by 7,373,920 and 8,529,855 bytes. The two published sets had totaled 1,713,600,830 and 3,903,935,580 bytes. The new totals count the shared base once.",
+  "id": "G159",
+  "limits": "This physically combines the US17 files and A38. Do not add their separate estimates. New York and the later address packet compression in A45 are outside this pair. Existing releases cannot install this format.",
+  "metrics": {
+    "both": {
+      "bytes": {
+        "addresses": 6547321,
+        "base": 409194875,
+        "extensions": 111705048,
+        "g33": 573430538,
+        "incremental_if_base_present": 118252369,
+        "published": 1713600830,
+        "r12": 534821164,
+        "saved": 1186153586,
+        "saved_pct": 69.21995,
+        "saved_pct_vs_g33": 8.01898,
+        "saved_pct_vs_r12": 1.37876,
+        "saved_vs_g33": 45983294,
+        "saved_vs_r12": 7373920,
+        "trial": 527447244
+      },
+      "installed": {
+        "addresses": 7979008,
+        "base": 442010004,
+        "extensions": 144534224,
+        "g33": 643101970,
+        "incremental_if_base_present": 152513232,
+        "published": 3903935580,
+        "r12": 603053091,
+        "saved": 3309412344,
+        "saved_pct": 84.77118,
+        "saved_pct_vs_g33": 7.55382,
+        "saved_pct_vs_r12": 1.41445,
+        "saved_vs_g33": 48578734,
+        "saved_vs_r12": 8529855,
+        "trial": 594523236
+      }
+    },
+    "de": {
+      "bytes": {
+        "addresses": 3956869,
+        "base": 409194875,
+        "extensions": 69127659,
+        "g33": 525304209,
+        "incremental_if_base_present": 73084528,
+        "published": 877998175,
+        "r12": 488980829,
+        "saved": 395718772,
+        "saved_pct": 45.07057,
+        "saved_pct_vs_g33": 8.19046,
+        "saved_pct_vs_r12": 1.37049,
+        "saved_vs_g33": 43024806,
+        "saved_vs_r12": 6701426,
+        "trial": 482279403
+      },
+      "installed": {
+        "addresses": 4841472,
+        "base": 442010004,
+        "extensions": 87560072,
+        "g33": 579616396,
+        "incremental_if_base_present": 92401544,
+        "published": 1997287983,
+        "r12": 541872854,
+        "saved": 1462876435,
+        "saved_pct": 73.24314,
+        "saved_pct_vs_g33": 7.7991,
+        "saved_pct_vs_r12": 1.37695,
+        "saved_vs_g33": 45204848,
+        "saved_vs_r12": 7461306,
+        "trial": 534411548
+      }
+    },
+    "ri": {
+      "bytes": {
+        "addresses": 2590452,
+        "base": 409194875,
+        "extensions": 42577389,
+        "g33": 496775545,
+        "incremental_if_base_present": 45167841,
+        "published": 835602655,
+        "r12": 460685783,
+        "saved": 381239939,
+        "saved_pct": 45.62455,
+        "saved_pct_vs_g33": 8.53762,
+        "saved_pct_vs_r12": 1.37253,
+        "saved_vs_g33": 42412829,
+        "saved_vs_r12": 6323067,
+        "trial": 454362716
+      },
+      "installed": {
+        "addresses": 3137536,
+        "base": 442010004,
+        "extensions": 56974152,
+        "g33": 546271311,
+        "incremental_if_base_present": 60111688,
+        "published": 1906647597,
+        "r12": 508851084,
+        "saved": 1404525905,
+        "saved_pct": 73.66468,
+        "saved_pct_vs_g33": 8.08199,
+        "saved_pct_vs_r12": 1.32247,
+        "saved_vs_g33": 44149619,
+        "saved_vs_r12": 6729392,
+        "trial": 502121692
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the full upgrade path before offering a shared dependency to a reader with only one state.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Build the Rhode Island and Delaware package with US17 geometry and narrower address files",
+  "updates": [
+    "G33",
+    "G86",
+    "G143",
+    "A38"
+  ]
+}

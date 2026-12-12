@@ -1,0 +1,35 @@
+{
+  "area": "Terrain",
+  "confidence": "conditional",
+  "decision": "open",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/progress.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/progress.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/README.md"
+    }
+  ],
+  "finding": "The top two SQLite tree levels declared 18.09 MB of height arrays across 69 rows, leaving 70 subtrees unvisited.",
+  "id": "T08",
+  "limits": "A lower bound on bytes declared by sampled records. Net recoverable storage is unknown.",
+  "metrics": {
+    "declared_payload": 18087936,
+    "observed_records": 69,
+    "unvisited_subtrees": 70
+  },
+  "needs": "Closed national terrain.sqlite snapshot.",
+  "next_test": "Run the table census on a full publisher copy before quoting savings.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Builder data in All"
+}

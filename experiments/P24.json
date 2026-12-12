@@ -1,0 +1,64 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "P22"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/compat.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/menu.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/receipt.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/results.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/map-service-classes.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/poi-view-overlap-pr610.patch"
+    }
+  ],
+  "finding": "On 72 requests in both source orders, the prepared combined reader produced 12 errors. Enabling all four labels exposed 36 errors. Adding the separate POI view identity change brought errors to zero and matched ordered two-table controls.",
+  "id": "P24",
+  "limits": "Two generated maps, one using a view. Ordinary tables and the single-map source do not exercise this failure path.",
+  "metrics": {
+    "prepared": 12,
+    "with_identity_fix": 0,
+    "without_identity_fix": 36
+  },
+  "needs": "",
+  "next_test": "Retain the separate identity change for multi-map readers and cover overlapping live maps.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Check multi-map view identity alongside the label fix",
+  "updates": [
+    "P18"
+  ]
+}

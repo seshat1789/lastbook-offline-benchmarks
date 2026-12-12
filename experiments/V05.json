@@ -1,0 +1,139 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "moderate",
+  "decision": "investigate",
+  "depends_on": [
+    "V04"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/encyclopedia/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/encyclopedia/follow.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/encyclopedia/follow.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/encyclopedia/committed-vectors.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/query.patch"
+    }
+  ],
+  "finding": "A removed passage stayed visible through direct semantic lookup when vector length did not change. V04 left this behavior in place. The earlier query experiment filtered the passage out.",
+  "id": "V05",
+  "limits": "Direct lookup with two index instances. A later catalog filter can remove this stale hit.",
+  "metrics": {
+    "variants": [
+      {
+        "active_rows": "a",
+        "after_full_reload": {
+          "orchard": [
+            "a"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "after_refresh": {
+          "orchard": [
+            "a",
+            "b"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "before": {
+          "orchard": [
+            "a",
+            "b"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "bytes_unchanged": 1536,
+        "variant": "stock"
+      },
+      {
+        "active_rows": "a",
+        "after_full_reload": {
+          "orchard": [
+            "a"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "after_refresh": {
+          "orchard": [
+            "a",
+            "b"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "before": {
+          "orchard": [
+            "a",
+            "b"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "bytes_unchanged": 1536,
+        "variant": "bounded"
+      },
+      {
+        "active_rows": "a",
+        "after_full_reload": {
+          "orchard": [
+            "a"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "after_refresh": {
+          "orchard": [
+            "a"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "before": {
+          "orchard": [
+            "a",
+            "b"
+          ],
+          "river": [
+            "a"
+          ]
+        },
+        "bytes_unchanged": 1536,
+        "variant": "bounded-query"
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Test a visible search response after pruning and time an activity check on a large index.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Prune a passage without changing vector length",
+  "updates": [
+    "V03"
+  ]
+}

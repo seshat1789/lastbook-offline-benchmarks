@@ -1,0 +1,357 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G254",
+    "G256",
+    "G258",
+    "G266"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/predictions.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/scenario.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/terrain.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/extra.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/across/result.json"
+    }
+  ],
+  "finding": "Across 52 US map ZIPs, keeping the geometry layer unchanged in CA, HI and PR gives projected savings of 24.801 GB on three layers with a base per state. The same scenario using one compatible base would save 39.908 GB in total. Counting only the tested layer conversions gives 2.956 GB of measured member differences with individual bases.",
+  "id": "G267",
+  "limits": "These are replacements of ZIP payloads holding other files and overhead unchanged. Five geometry, eight building and five water controls are purposive and overlapping. No confidence interval, typical install or compatibility across unmeasured regions is implied. Terrain remains separate.",
+  "metrics": {
+    "guarded": {
+      "layers": {
+        "buildings": {
+          "additional_reuse": [
+            0,
+            0
+          ],
+          "converted": 51,
+          "independent_saved": [
+            4801590053,
+            3002705072
+          ],
+          "measured_regions": 8,
+          "original": [
+            8491536384,
+            6635288976
+          ]
+        },
+        "national": {
+          "additional_reuse": [
+            11464990032,
+            11468451312
+          ],
+          "converted": 49,
+          "independent_saved": [
+            74667559613,
+            19331477723
+          ],
+          "measured_regions": 5,
+          "original": [
+            94692781104,
+            35793036908
+          ]
+        },
+        "water": {
+          "additional_reuse": [
+            3680853600,
+            3638166447
+          ],
+          "converted": 52,
+          "independent_saved": [
+            10877347871,
+            2466909557
+          ],
+          "measured_regions": 5,
+          "original": [
+            16097292288,
+            7022713208
+          ]
+        }
+      },
+      "map_remaining": [
+        65980767183,
+        60023278866
+      ],
+      "map_remaining_shared": [
+        50834923551,
+        44916661107
+      ],
+      "median_standalone_saved": [
+        1760793938.0,
+        467904428.0
+      ],
+      "standalone_saved": [
+        90346497537,
+        24801092352
+      ],
+      "with_sharing_saved": [
+        105492341169,
+        39907710111
+      ]
+    },
+    "maps": [
+      156327264720,
+      84824371218
+    ],
+    "measured": {
+      "layers": {
+        "buildings": {
+          "additional_reuse": [
+            0,
+            0
+          ],
+          "converted": 7,
+          "independent_saved": [
+            570363846,
+            394014850
+          ],
+          "measured_regions": 8,
+          "original": [
+            8491536384,
+            6635288976
+          ]
+        },
+        "national": {
+          "additional_reuse": [
+            955415836,
+            955704276
+          ],
+          "converted": 5,
+          "independent_saved": [
+            8724239177,
+            2269137281
+          ],
+          "measured_regions": 5,
+          "original": [
+            94692781104,
+            35793036908
+          ]
+        },
+        "water": {
+          "additional_reuse": [
+            288694400,
+            285346388
+          ],
+          "converted": 5,
+          "independent_saved": [
+            1286687331,
+            293040386
+          ],
+          "measured_regions": 5,
+          "original": [
+            16097292288,
+            7022713208
+          ]
+        }
+      },
+      "map_remaining": [
+        145745974366,
+        81868178701
+      ],
+      "map_remaining_shared": [
+        144501864130,
+        80627128037
+      ],
+      "median_standalone_saved": [
+        0.0,
+        0.0
+      ],
+      "standalone_saved": [
+        10581290354,
+        2956192517
+      ],
+      "with_sharing_saved": [
+        11825400590,
+        4197243181
+      ]
+    },
+    "state_errors": {
+      "all": {
+        "absolute_errors": [
+          11324283,
+          5797588
+        ],
+        "error": [
+          -3560445,
+          3658922
+        ],
+        "observed": [
+          623584697,
+          602194451
+        ],
+        "predicted": [
+          627145142,
+          598535529
+        ]
+      },
+      "buildings": {
+        "error": [
+          -367038,
+          415539
+        ],
+        "observed": [
+          143781397,
+          142356649
+        ],
+        "predicted": [
+          144148435,
+          141941110
+        ]
+      },
+      "national": {
+        "error": [
+          3881919,
+          4312716
+        ],
+        "observed": [
+          115216203,
+          112883302
+        ],
+        "predicted": [
+          111334284,
+          108570586
+        ]
+      },
+      "packaging_change": [
+        -2621,
+        -1961
+      ],
+      "water": {
+        "error": [
+          -7075326,
+          -1069333
+        ],
+        "observed": [
+          53559538,
+          36691834
+        ],
+        "predicted": [
+          60634864,
+          37761167
+        ]
+      }
+    },
+    "stress": {
+      "layers": {
+        "buildings": {
+          "additional_reuse": [
+            0,
+            0
+          ],
+          "converted": 48,
+          "independent_saved": [
+            3764477588,
+            2025142155
+          ],
+          "measured_regions": 8,
+          "original": [
+            8491536384,
+            6635288976
+          ]
+        },
+        "national": {
+          "additional_reuse": [
+            11464990032,
+            11468451312
+          ],
+          "converted": 49,
+          "independent_saved": [
+            74104714755,
+            18784712826
+          ],
+          "measured_regions": 5,
+          "original": [
+            94692781104,
+            35793036908
+          ]
+        },
+        "water": {
+          "additional_reuse": [
+            3464332800,
+            3424156656
+          ],
+          "converted": 49,
+          "independent_saved": [
+            10075322732,
+            2181043727
+          ],
+          "measured_regions": 5,
+          "original": [
+            16097292288,
+            7022713208
+          ]
+        }
+      },
+      "map_remaining": [
+        68382749645,
+        61833472510
+      ],
+      "map_remaining_shared": [
+        53453426813,
+        46940864542
+      ],
+      "median_standalone_saved": [
+        1720909582.0,
+        440231840.5
+      ],
+      "standalone_saved": [
+        87944515075,
+        22990898708
+      ],
+      "with_sharing_saved": [
+        102873837907,
+        37883506676
+      ]
+    },
+    "terrain": {
+      "chain_all": 20746402570,
+      "one_all": 19301603243
+    }
+  },
+  "needs": "",
+  "next_test": "Test a region with a different spatial distribution and a complete map outside the training range before adopting the model.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Separate nationwide layer savings from cross-state reuse",
+  "updates": [
+    "G235",
+    "G236",
+    "T60",
+    "T61"
+  ]
+}

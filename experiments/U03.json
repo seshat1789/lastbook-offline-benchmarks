@@ -1,0 +1,63 @@
+{
+  "area": "Upgrades",
+  "confidence": "high",
+  "decision": "alternative",
+  "depends_on": [
+    "U02"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/groups.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/test_groups.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/README.md"
+    }
+  ],
+  "finding": "Grouping 320 adjacent files cut 324 requests to six for 181 extra bytes. A bad header stream cost 20,713 bytes beyond a full fetch.",
+  "id": "U03",
+  "limits": "A new trusted header stream would need publisher support.",
+  "metrics": {
+    "archive_bytes": 33631118,
+    "cases": {
+      "all_files": {
+        "requests": 324,
+        "saved": 20971520,
+        "total": 12659598
+      },
+      "file_cutoff": {
+        "requests": 9,
+        "saved": 0,
+        "total": 33631118
+      },
+      "group_cutoff": {
+        "requests": 6,
+        "saved": 20971339,
+        "total": 12659779
+      },
+      "one_damaged_file": {
+        "requests": 7,
+        "saved": 16777035,
+        "total": 16854083
+      },
+      "wrong_headers": {
+        "requests": 10,
+        "saved": -20713,
+        "total": 33651831
+      }
+    },
+    "header_bytes": 20713
+  },
+  "needs": "",
+  "next_test": "Prefer testing U06 on the existing public layout first.",
+  "replaces": [],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Additional header file"
+}

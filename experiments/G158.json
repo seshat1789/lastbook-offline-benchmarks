@@ -1,0 +1,203 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G155",
+    "G157"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/replay.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/cache.json"
+    }
+  ],
+  "finding": "Across 168 views and 1,512 tile queries the two readers matched PG13 on 967,901 ordered hits and 42,239,484 words. Country requests fell from 49,029,149 to 48,326,049 bytes. The 43 saved-street and address queries matched all four frame digests while reads fell from 802,802 to 773,968 bytes.",
+  "id": "G158",
+  "limits": "Reader queries used earlier browser bounds and include repeated hits. These are requested bytes. They do not measure screen latency, physical reads or a complete opening on a device.",
+  "metrics": {
+    "checks": {
+      "node": "v24.22.1",
+      "routes": [
+        {
+          "checked": {
+            "queries": 648,
+            "rows": 368454,
+            "sha256": "7a0a525238770141bd25d38e704ce8493db453701cc312a178499da9ec21846c",
+            "views": 72,
+            "words": 16288876
+          },
+          "io": {
+            "og18": {
+              "bytes": 16658123,
+              "reads": 8066,
+              "sections": 8916
+            },
+            "pg13": {
+              "bytes": 16918166,
+              "reads": 8076,
+              "sections": 8916
+            }
+          },
+          "trace": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8"
+        },
+        {
+          "checked": {
+            "queries": 864,
+            "rows": 599447,
+            "sha256": "4f899919859a54d305e2ce791b4046f5b216703de31a1050758816d423db73b4",
+            "views": 96,
+            "words": 25950608
+          },
+          "io": {
+            "og18": {
+              "bytes": 31667926,
+              "reads": 16032,
+              "sections": 16062
+            },
+            "pg13": {
+              "bytes": 32110983,
+              "reads": 16047,
+              "sections": 16062
+            }
+          },
+          "trace": "2b936415834fe96980d838f9a79b00d789df846057eb41fa079c2ea0ac68693c"
+        }
+      ],
+      "streets": {
+        "saved": {
+          "checks": [
+            {
+              "hits": 7533,
+              "label": "saved",
+              "sha256": "c415fa3acc9ade5bf0239201049cc64a7db42ca28dbea30f74c54c6b91c6dd26",
+              "tiles": 12,
+              "words": 132892
+            }
+          ],
+          "io": {
+            "og18": {
+              "bytes": 162252,
+              "reads": 95,
+              "sections": 134
+            },
+            "pg13": {
+              "bytes": 168306,
+              "reads": 95,
+              "sections": 134
+            }
+          }
+        },
+        "smallDesktop": {
+          "checks": [
+            {
+              "hits": 24777,
+              "label": "address",
+              "sha256": "37f183a1d65e784ed33d015568a19fe225968811fd93378532eb50638e826901",
+              "tiles": 16,
+              "words": 467177
+            },
+            {
+              "hits": 30406,
+              "label": "zoom",
+              "sha256": "a1208e50d81cd4951b9f1f3f54f5f98d78b7d7eb42107f757329b689baa6d088",
+              "tiles": 25,
+              "words": 570738
+            },
+            {
+              "hits": 33001,
+              "label": "pan streets",
+              "sha256": "0079a2b23e41e47aa1dc0cd52e5f0d0367cbd8d8c585becc8274a8436f402e75",
+              "tiles": 31,
+              "words": 623000
+            }
+          ],
+          "io": {
+            "og18": {
+              "bytes": 611716,
+              "reads": 391,
+              "sections": 522
+            },
+            "pg13": {
+              "bytes": 634496,
+              "reads": 391,
+              "sections": 522
+            }
+          }
+        }
+      },
+      "tables": {
+        "compact": {
+          "base": 532480,
+          "block": 32,
+          "contexts": 520,
+          "fit": 0,
+          "head": 266240,
+          "lut": 719936,
+          "retained": 1518656
+        },
+        "flat": {
+          "base": 532480,
+          "block": 0,
+          "contexts": 520,
+          "fit": 0,
+          "head": 0,
+          "lut": 4259840,
+          "retained": 4792320
+        }
+      }
+    },
+    "country": {
+      "og18": {
+        "bytes": 48326049,
+        "reads": 24098,
+        "sections": 24978
+      },
+      "pg13": {
+        "bytes": 49029149,
+        "reads": 24123,
+        "sections": 24978
+      }
+    },
+    "streets": {
+      "og18": {
+        "bytes": 773968,
+        "reads": 486,
+        "sections": 656
+      },
+      "pg13": {
+        "bytes": 802802,
+        "reads": 486,
+        "sections": 656
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare first visible and completed frames after binding the standalone geometry into a real package.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Replay country routes and street frames with both OG18 decoders",
+  "updates": [
+    "G125",
+    "G127",
+    "G141"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T36"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/check.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/de-bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/de-original.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/join.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/limits.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/limits.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/png_stream.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/probe.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/ri-bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/ri-original.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/tx-bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/tx-joined.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/tx-original.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    }
+  ],
+  "finding": "All 29,909 Texas keys and 1,960,116,224 RGB pixels had the same digest in the independent PNG reader, the build and the reopened T21 data. On 335 sampled Texas tiles the reader reproduced 21,954,560 Float32 heights and 2,339 map point queries. It distinguished 301 known missing tiles from unknown tiles with a loaded coarser parent. Samples of 223 Rhode Island and 231 Delaware tiles passed separately.",
+  "id": "T38",
+  "limits": "All-pixel equality covers the Texas files. Application-level height checks used samples with shared low zoom. The intermediate Texas LBT2 carrier was reconstructed, while the two smaller states used actual earlier carriers. No browser rendering or device performance measured.",
+  "metrics": {
+    "checks": {
+      "de": {
+        "absences": 93,
+        "carrier": "stored",
+        "edge_mutations_detected": 231,
+        "pixels": 15138816,
+        "point_queries": 1611,
+        "rows": 2110,
+        "sampled": 231
+      },
+      "ri": {
+        "absences": 94,
+        "carrier": "stored",
+        "edge_mutations_detected": 223,
+        "pixels": 14614528,
+        "point_queries": 1555,
+        "rows": 1977,
+        "sampled": 223
+      },
+      "tx": {
+        "absences": 98,
+        "carrier": "reconstructed",
+        "edge_mutations_detected": 335,
+        "pixels": 21954560,
+        "point_queries": 2339,
+        "rows": 29909,
+        "sampled": 335
+      }
+    },
+    "texas": {
+      "decoded_rgb8_pixels": 1960116224,
+      "integrated_reopened_xyz_rgb_sha256": "994f7607c300b75c8dc5db6427bf29b5b2f6ffc862ced94aee6d9d8cf1ea575b",
+      "integrated_source_xyz_rgb_sha256": "994f7607c300b75c8dc5db6427bf29b5b2f6ffc862ced94aee6d9d8cf1ea575b",
+      "rows": 29909,
+      "selected_tiles": 335,
+      "source_bytes": 1683738624,
+      "source_pillow_xyz_rgb_sha256": "994f7607c300b75c8dc5db6427bf29b5b2f6ffc862ced94aee6d9d8cf1ea575b",
+      "source_sha256": "29c18064b723d1c88c2a7d3901ad5113c2f598e0903bba4242a6c5c27ead9870",
+      "stored_bytes": 916524032,
+      "stored_sha256": "92339be3901ccfdb44e7ca99caf0cd451b3f9ec025647e5ab5537a958e73bb05",
+      "xyz_sha256": "19e1aaaf66d985adb24b554e034e3d80d135b3ec5b7963ce662e410f85b0f902"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the independent pixel digest and point probes for each selected storage layout, including cross-zoom dependency failures.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Verify the Texas terrain against independent PNG decoding and map height queries",
+  "updates": [
+    "T21",
+    "G222"
+  ]
+}

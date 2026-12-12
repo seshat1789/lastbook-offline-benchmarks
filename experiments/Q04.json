@@ -1,0 +1,172 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/canonical-titles.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/check.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/check.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/combined.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/combining-marks.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/unicode/unicode-search.patch"
+    }
+  ],
+  "finding": "Eight accented Latin query pairs split into fragments on the original reader. Correcting word boundaries restored identical ordered IDs in desktop, library and Chat lookups. Each path retained all 31 control responses.",
+  "id": "Q04",
+  "limits": "Generated records and Latin forms. Matching the same letters in different encodings is not guaranteed for every script.",
+  "metrics": {
+    "controls_per_function": 31,
+    "full_response_changes": {
+      "chat": 0,
+      "desktop": 0,
+      "library": 0
+    },
+    "results": {
+      "fixed": {
+        "dotted_i": {
+          "chat": true,
+          "desktop": true,
+          "library": true
+        },
+        "latin": {
+          "chat": {
+            "both_intended": 8,
+            "identical_id_order": 8,
+            "split_fragments_returned": 0,
+            "tested": 8
+          },
+          "desktop": {
+            "both_intended": 8,
+            "identical_id_order": 8,
+            "split_fragments_returned": 0,
+            "tested": 8
+          },
+          "library": {
+            "both_intended": 8,
+            "identical_id_order": 8,
+            "split_fragments_returned": 0,
+            "tested": 8
+          }
+        },
+        "other_encoding": {
+          "chat": 0,
+          "desktop": 0,
+          "library": 0
+        },
+        "same_encoding": {
+          "chat": 5,
+          "desktop": 5,
+          "library": 5
+        }
+      },
+      "marks": {
+        "dotted_i": {
+          "chat": true,
+          "desktop": true,
+          "library": true
+        },
+        "latin": {
+          "chat": {
+            "both_intended": 8,
+            "identical_id_order": 8,
+            "split_fragments_returned": 0,
+            "tested": 8
+          },
+          "desktop": {
+            "both_intended": 8,
+            "identical_id_order": 8,
+            "split_fragments_returned": 0,
+            "tested": 8
+          },
+          "library": {
+            "both_intended": 8,
+            "identical_id_order": 8,
+            "split_fragments_returned": 0,
+            "tested": 8
+          }
+        },
+        "other_encoding": {
+          "chat": 0,
+          "desktop": 0,
+          "library": 0
+        },
+        "same_encoding": {
+          "chat": 5,
+          "desktop": 5,
+          "library": 5
+        }
+      },
+      "stock": {
+        "dotted_i": {
+          "chat": false,
+          "desktop": false,
+          "library": true
+        },
+        "latin": {
+          "chat": {
+            "both_intended": 0,
+            "identical_id_order": 0,
+            "split_fragments_returned": 8,
+            "tested": 8
+          },
+          "desktop": {
+            "both_intended": 0,
+            "identical_id_order": 0,
+            "split_fragments_returned": 8,
+            "tested": 8
+          },
+          "library": {
+            "both_intended": 0,
+            "identical_id_order": 0,
+            "split_fragments_returned": 8,
+            "tested": 8
+          }
+        },
+        "other_encoding": {
+          "chat": 0,
+          "desktop": 0,
+          "library": 0
+        },
+        "same_encoding": {
+          "chat": 2,
+          "desktop": 2,
+          "library": 2
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check real multilingual titles and preserve the behavior of punctuation, apostrophes and exact phrases.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Keep combining marks attached to search words",
+  "updates": []
+}

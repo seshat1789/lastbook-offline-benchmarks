@@ -1,0 +1,71 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/measurements.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/query.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/reader.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/source-sha256.txt"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/vectors.patch"
+    }
+  ],
+  "finding": "A second reader truncated an in-flight append. Two rows committed but only one remained searchable. Reading the committed prefix kept both, and the next writer still cleaned abandoned bytes.",
+  "id": "V01",
+  "limits": "Real SQLite WAL and writer lock, two connections in one process. Deterministic generated vectors.",
+  "metrics": {
+    "combined": {
+      "committed_rows": 2,
+      "searchable_rows_after_refresh": 2,
+      "vector_bytes_after_reader_started": 1536,
+      "writer_removed_orphan": true
+    },
+    "reader": {
+      "committed_rows": 2,
+      "searchable_rows_after_refresh": 2,
+      "vector_bytes_after_reader_started": 1536,
+      "writer_removed_orphan": true
+    },
+    "stock": {
+      "committed_rows": 2,
+      "searchable_rows_after_refresh": 1,
+      "vector_bytes_after_reader_started": 768,
+      "writer_removed_orphan": true
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise reader and writer in separate processes across a forced stop.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Preserve vectors during commit",
+  "updates": []
+}

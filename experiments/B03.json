@@ -1,0 +1,144 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/current-files.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/current-files.patch"
+    }
+  ],
+  "finding": "All ten repeat builds matched clean builds byte for byte. The patch passed three tests that stock failed, including a missing thumbnail after selection.",
+  "id": "B03",
+  "limits": "Generated pack with placeholder media. Missing optional fields are dropped. As in a clean build, some text can remain unreferenced. B04 and B05 are separate issues.",
+  "metrics": {
+    "case_count": 10,
+    "cases": {
+      "page": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "page_and_sidecars": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "rejected_page": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "settling_video": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "text_and_vtt": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "thumbnail_absent_before_selection": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "thumbnail_lost_after_selection": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "unchanged": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "video": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      },
+      "wrong_video_size": {
+        "candidate_matches_clean_stock": true,
+        "restored_packs_match_initial": true
+      }
+    },
+    "missing_thumbnail": {
+      "candidate": {
+        "bad_manifest": [],
+        "code": 1,
+        "dangling": [],
+        "ids": [
+          "bed",
+          "film",
+          "words"
+        ],
+        "incomplete": 1,
+        "indexed": [
+          "bed",
+          "film",
+          "words"
+        ],
+        "problems": 1,
+        "unreferenced": []
+      },
+      "candidate_matches_clean_stock": true,
+      "inputs_unchanged": true,
+      "restored_packs_match_initial": true,
+      "stock": {
+        "bad_manifest": [],
+        "code": 0,
+        "dangling": [
+          "metadata/still.jpg"
+        ],
+        "ids": [
+          "bed",
+          "film",
+          "still",
+          "words"
+        ],
+        "incomplete": 0,
+        "indexed": [
+          "bed",
+          "film",
+          "words"
+        ],
+        "problems": 1,
+        "unreferenced": []
+      }
+    },
+    "tests": {
+      "candidate": {
+        "failures": [],
+        "ran": 4
+      },
+      "stock": {
+        "failures": [
+          "test_missing_page_and_recovery",
+          "test_optional_files_keep_their_records",
+          "test_thumbnail_disappears_after_selection"
+        ],
+        "ran": 4
+      }
+    }
+  },
+  "needs": "Use Lastbook-current-files.patch on its own for this change.",
+  "next_test": "Test the full publisher on a representative release, including a failed update and recovery.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Check current outputs including thumbnails",
+  "updates": [
+    "B01"
+  ]
+}

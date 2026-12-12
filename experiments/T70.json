@@ -1,0 +1,327 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T67",
+    "T69"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/cross.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/ca-build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/ca-verify.json"
+    }
+  ],
+  "finding": "Pillow and the independent SQLite and Wasm readback agreed across 4,126,801,920 RGB bytes representing 1,375,600,640 samples in 20,990 grids. The source and reconstructed keyed digests matched the producer. Of the 19,290 regional tiles, 13,377 used one parent and 5,913 were independent. All 56 negative cases were detected.",
+  "id": "T70",
+  "limits": "The comparison covers raster samples. Original PNG byte stream identity was outside its scope. It does not evaluate geographic accuracy, visible rendering, performance or deployment. The physical files are counted in T67.",
+  "metrics": {
+    "check": {
+      "Pillow": "13.0.0",
+      "capacity": 160,
+      "files": [
+        {
+          "limit": 4,
+          "rows": 1700,
+          "scratch": 917504
+        },
+        {
+          "limit": 1,
+          "rows": 19290,
+          "scratch": 917504
+        }
+      ],
+      "key_sha256": "d939e1189dccda404c71d7fabf5282bb8dc0f10325a2a3963e83a1dcf60fcec2",
+      "layers": {
+        "base": {
+          "bytes": 54725632,
+          "format_source": "fc37808b4ee0ec0da074d9f2b2145c8307c4b2be9907cfb14047500ce999a797",
+          "levels": {
+            "4": {
+              "depth": {
+                "0": 41
+              },
+              "payload": 1067457,
+              "rows": 41
+            },
+            "5": {
+              "depth": {
+                "0": 13,
+                "1": 99
+              },
+              "payload": 2994069,
+              "rows": 112
+            },
+            "6": {
+              "depth": {
+                "0": 30,
+                "1": 4,
+                "2": 310
+              },
+              "payload": 10911074,
+              "rows": 344
+            },
+            "7": {
+              "depth": {
+                "0": 103,
+                "1": 7,
+                "2": 5,
+                "3": 1088
+              },
+              "payload": 39187090,
+              "rows": 1203
+            }
+          },
+          "meta_sha256": "c643d4547556c38668215a47e23f59191bfe280ee601dec6716f5eb7a3142ae3",
+          "payload": 54159690,
+          "predictor_modes": {
+            "10": 91,
+            "11": 1380,
+            "2": 8,
+            "3": 34
+          },
+          "role": "base",
+          "rows": 1700,
+          "scheme": "experimental-t22p-chain",
+          "tags": {
+            "T21A": 187,
+            "T22P": 1513
+          }
+        },
+        "ca": {
+          "bytes": 534768640,
+          "format_source": "68e6819a10ff6bd2d01bc0f113297717cb0c38af1fd2301061d549e82b3e88e7",
+          "levels": {
+            "10": {
+              "depth": {
+                "0": 85,
+                "1": 861
+              },
+              "payload": 34074606,
+              "rows": 946
+            },
+            "11": {
+              "depth": {
+                "0": 3652
+              },
+              "payload": 149158790,
+              "rows": 3652
+            },
+            "12": {
+              "depth": {
+                "0": 1848,
+                "1": 12516
+              },
+              "payload": 327746033,
+              "rows": 14364
+            },
+            "8": {
+              "depth": {
+                "0": 73
+              },
+              "payload": 4078981,
+              "rows": 73
+            },
+            "9": {
+              "depth": {
+                "0": 255
+              },
+              "payload": 13717786,
+              "rows": 255
+            }
+          },
+          "meta_sha256": "e82da0d984959ed6fc3d01b7afb66791d172173aa5654260daee949af4490e9c",
+          "payload": 528776196,
+          "predictor_modes": {
+            "12": 861,
+            "13": 12516
+          },
+          "role": "ca",
+          "rows": 19290,
+          "scheme": "experimental-t22p-one",
+          "tags": {
+            "T21A": 5913,
+            "T22P": 13377
+          }
+        }
+      },
+      "levels": {
+        "10": {
+          "depth": {
+            "0": 85,
+            "1": 861
+          },
+          "rgb_sha256": "e3b783c462d8d4e98141d6f47b0726ea71dcf941adca21fba00bb57ca5aec988",
+          "rows": 946
+        },
+        "11": {
+          "depth": {
+            "0": 3652
+          },
+          "rgb_sha256": "e4a7fb8285f0556e9fe6bd6fe8fafd856ed7f94f0f2e3df1fdd7f50a4aa06077",
+          "rows": 3652
+        },
+        "12": {
+          "depth": {
+            "0": 1848,
+            "1": 12516
+          },
+          "rgb_sha256": "f1e6603cfe5fe0c4db9749b72add3bac43a6fcfcb1287b4afa87214b71fbc8c8",
+          "rows": 14364
+        },
+        "4": {
+          "depth": {
+            "0": 41
+          },
+          "rgb_sha256": "e8138dc2209f97072abf10b0a557bedc8de80cb9475ad54c3d5da2551e46a439",
+          "rows": 41
+        },
+        "5": {
+          "depth": {
+            "0": 13,
+            "1": 99
+          },
+          "rgb_sha256": "8247b4d2b9ce5af911e589782ee5de93dcd53626d96edda69b4edc7a09917112",
+          "rows": 112
+        },
+        "6": {
+          "depth": {
+            "0": 30,
+            "1": 4,
+            "2": 310
+          },
+          "rgb_sha256": "1f4ba3e05186537e448a34e4bce80bc0fcc302c8f48a073db730a461a8cd370a",
+          "rows": 344
+        },
+        "7": {
+          "depth": {
+            "0": 103,
+            "1": 7,
+            "2": 5,
+            "3": 1088
+          },
+          "rgb_sha256": "94f0316f443d06a513399fe570f708b7eaa6a46716e4c18af654a76620ba50a9",
+          "rows": 1203
+        },
+        "8": {
+          "depth": {
+            "0": 73
+          },
+          "rgb_sha256": "7f5e4b5f8043c7551e312894b3a4197dd4c4cc42ff57b0b894f3e1b5acd315ee",
+          "rows": 73
+        },
+        "9": {
+          "depth": {
+            "0": 255
+          },
+          "rgb_sha256": "b5e2f20c94e20b684c664692c5450be4dab1e6665d7a772012165b3678a6ba94",
+          "rows": 255
+        }
+      },
+      "node": "v24.22.1",
+      "python": "3.12.14",
+      "rgb_bytes_compared": 4126801920,
+      "rgb_sha256": "d77853c03264ebc342806b1526e873c17ab286df14a0f93f0ebaefbad8c77a98",
+      "rows": 20990,
+      "samples": 1375600640,
+      "sha256": {
+        "base": "2da115d3a77e638b84c070329b48bd635e4040a65db0538ea9c0c52a40963b04",
+        "ca": "bb8ac2ea511cbf34bdc96f0ebfc7b3696163babfb98d99f1338c9d8313572386",
+        "source": "68e6819a10ff6bd2d01bc0f113297717cb0c38af1fd2301061d549e82b3e88e7",
+        "wasm": "89ccb51c8f6222b0cb51ced8339031386b96e2dc43625c82506201b28918e7e6"
+      },
+      "source": {
+        "bytes": 1373298688,
+        "meta_sha256": "e82da0d984959ed6fc3d01b7afb66791d172173aa5654260daee949af4490e9c",
+        "png_bytes": 1341444392
+      },
+      "split_id": "a1c7815e7a3a355d5ff849a1198770a19e5904af1ddcc98fa0eb6f5f64948e91",
+      "sqlite": "3.53.1"
+    },
+    "controls": {
+      "cache_sizes": [
+        0,
+        8
+      ],
+      "decoded_sha256": "077526921825dfd73c976e6e5fffc114bc5e053d5e9652e21969cbe78fa63416",
+      "negative_decoder_cases": 40,
+      "recovered": true,
+      "rejected": [
+        "extra key",
+        "missing required parent",
+        "misplaced level",
+        "predictive row on wrong zoom",
+        "wrong split role",
+        "wrong linked base",
+        "wrong marker",
+        "different source",
+        "different metadata",
+        "wrong key in stream",
+        "wrong reported depth",
+        "truncated stream",
+        "changed RGB byte 0",
+        "changed RGB byte 98304",
+        "changed RGB byte 196607",
+        "valid changed PNG"
+      ],
+      "rows": 6,
+      "synthetic": true
+    },
+    "cross": {
+      "keys": [
+        "source",
+        "base",
+        "candidate",
+        "file and payload bytes",
+        "row and sample counts",
+        "keyed RGB SHA-256",
+        "per zoom counts and depth",
+        "per zoom keyed RGB SHA-256 from build only"
+      ],
+      "sha256": {
+        "ca-build": "ff5e9e9f055976cab33aff0d0ef3aa6dae8c07838bbbd8814db8d3c743fa2eb1",
+        "ca-verify": "bf35eb24cdeb978a3617bf2de40794ccefe6679a72a0378dc8f59aff07cf383d",
+        "proof": "d63cd0c05eddbb3be3ec4e964740e807989be23d438bc8dc0ec31591c69a1351"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the independent pixel comparison through a real application adapter with interrupted reads and an unavailable shared base.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Independently recover California RGB codes from the physical terrain pair",
+  "updates": [
+    "T38",
+    "T46"
+  ]
+}

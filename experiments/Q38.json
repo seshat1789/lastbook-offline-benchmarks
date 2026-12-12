@@ -1,0 +1,170 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/late.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/late.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/late.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/host.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/detached-transcript.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cues.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/profile.py"
+    }
+  ],
+  "finding": "A final time update ran after the transcript had left the page. Both departures triggered an error on the original reader and again with the cue-index change. The one-line connection check avoided all four errors in the corresponding patched runs. Each observed progress value still matched playback.",
+  "id": "Q38",
+  "limits": "This targeted Chromium test used two departure positions per variant. The correction handles a detached player. It does not settle competing writes by two active tabs or change the resume policy.",
+  "metrics": {
+    "cases": {
+      "cues": [
+        {
+          "errors": 1,
+          "events": [
+            {
+              "hasSearch": false,
+              "position": 0
+            }
+          ],
+          "played": 36.140533,
+          "progress": 36.140533,
+          "stamp": 34
+        },
+        {
+          "errors": 1,
+          "events": [
+            {
+              "hasSearch": false,
+              "position": 0
+            }
+          ],
+          "played": 57.118,
+          "progress": 57.118,
+          "stamp": 52
+        }
+      ],
+      "cues-guard": [
+        {
+          "errors": 0,
+          "events": [
+            {
+              "hasSearch": false,
+              "position": 0
+            }
+          ],
+          "played": 36.135797,
+          "progress": 36.135797,
+          "stamp": 34
+        },
+        {
+          "errors": 0,
+          "events": [
+            {
+              "hasSearch": false,
+              "position": 0
+            }
+          ],
+          "played": 57.063673,
+          "progress": 57.063673,
+          "stamp": 52
+        }
+      ],
+      "guard": [
+        {
+          "errors": 0,
+          "events": [
+            {
+              "hasSearch": false,
+              "position": 0
+            }
+          ],
+          "played": 36.151471,
+          "progress": 36.151471,
+          "stamp": 34
+        },
+        {
+          "errors": 0,
+          "events": [
+            {
+              "hasSearch": false,
+              "position": 0
+            }
+          ],
+          "played": 57.052587,
+          "progress": 57.052587,
+          "stamp": 52
+        }
+      ],
+      "plain": [
+        {
+          "errors": 1,
+          "events": [
+            {
+              "hasSearch": false,
+              "position": 0
+            }
+          ],
+          "played": 36.139411,
+          "progress": 36.139411,
+          "stamp": 34
+        },
+        {
+          "errors": 1,
+          "events": [
+            {
+              "hasSearch": false,
+              "position": 0
+            }
+          ],
+          "played": 57.05955,
+          "progress": 57.05955,
+          "stamp": 52
+        }
+      ]
+    },
+    "patch": "f87ff480ac5f5227a062eb09e350d09a826449a5da7637dfcfe8039d1492aeae"
+  },
+  "needs": "",
+  "next_test": "Test rapid navigation between players and a late native media event during a real desktop shutdown.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Ignore a final playback event after leaving the transcript",
+  "updates": [
+    "Q32"
+  ]
+}

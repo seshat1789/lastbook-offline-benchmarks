@@ -1,0 +1,111 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-after-p41.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-after-p41.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-retry.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-retry.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/610-stock.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/candidates.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/candidates.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-after-p41.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-after-p41.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-retry.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-retry.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/main-stock.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/pngs.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/pngs.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/browser/register.json"
+    }
+  ],
+  "finding": "Original PNG, T21 and T22P rendered identical terrain canvases throughout 12 views using 51 keys per route. Eight views showed contour effects. The route reached four parent links and a delayed response after a map reset left the new view intact. The comparison covered both desktop snapshots and four retry variants.",
+  "id": "T56",
+  "limits": "The research adapter generated temporary PNG responses in memory. The browser exercised the map’s own image, shading and elevation behavior. This is a selected terrain route, with no total response-time or native-device claim.",
+  "metrics": {
+    "compared": [
+      "original PNG",
+      "independent T21",
+      "chained T22P"
+    ],
+    "highest_parent_depth": 4,
+    "late_response_discarded": true,
+    "requests_per_route": 51,
+    "response_counts": {
+      "200": 51
+    },
+    "source_keys": 51,
+    "views": 12,
+    "views_with_contour_effect": 8
+  },
+  "needs": "",
+  "next_test": "Test boundary keys, partial downloads and rapid switching in the full package lifecycle.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Compare visible Texas terrain in Chromium through a pan, zoom and jump",
+  "updates": [
+    "T38",
+    "T35",
+    "P41"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/FL/build.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/FL/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/FL/decoded.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/FL/rings.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/FL/source.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/NC/build.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/NC/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/NC/decoded.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/NC/rings.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/NC/source.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/forecast.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/forecast.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/results.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/rings.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/state.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    }
+  ],
+  "finding": "For water alone, the three-region calibration predicted 5,220,458,355 installed bytes and 4,556,343,774 compressed member bytes across 52 separate copies. Reusing the same low-zoom layer once reduced the predictions to 1,539,604,755 and 918,177,327 bytes. The frozen Florida increment was 60,634,864 installed and 37,761,167 compressed.",
+  "id": "G258",
+  "limits": "Two anchors combine Rhode Island and Delaware at one end and Texas at the other. The low and high scenarios vary the increment by 25 percent. These are sensitivity tests. Sharing depends on each region carrying the same compatible features.",
+  "metrics": {
+    "common": [
+      72173600,
+      71336597
+    ],
+    "florida": {
+      "alternative": [
+        67937281,
+        33799295
+      ],
+      "central": [
+        60634864,
+        37761167
+      ],
+      "crc": 3560962659,
+      "high": [
+        74749061,
+        46409188
+      ],
+      "low": [
+        46520667,
+        29113146
+      ],
+      "published": [
+        406749184,
+        173984175
+      ]
+    },
+    "forecast_sha256": "921fcf85b0e8c3aa3b3d1feae22993dba9a77b87530771b1c22541a17061f83e",
+    "order": [
+      "installedBytes",
+      "memberBytes"
+    ],
+    "published": [
+      16097292288,
+      7022713208
+    ],
+    "scenarios": {
+      "alternative": {
+        "nonshared": {
+          "new": [
+            5227420640,
+            4552566439
+          ],
+          "saved": [
+            10869871648,
+            2470146769
+          ]
+        },
+        "regional": [
+          1474393440,
+          843063395
+        ],
+        "shared": {
+          "new": [
+            1546567040,
+            914399992
+          ],
+          "saved": [
+            14550725248,
+            6108313216
+          ]
+        }
+      },
+      "central": {
+        "nonshared": {
+          "new": [
+            5220458355,
+            4556343774
+          ],
+          "saved": [
+            10876833933,
+            2466369434
+          ]
+        },
+        "regional": [
+          1467431155,
+          846840730
+        ],
+        "shared": {
+          "new": [
+            1539604755,
+            918177327
+          ],
+          "saved": [
+            14557687533,
+            6104535881
+          ]
+        }
+      },
+      "high": {
+        "nonshared": {
+          "new": [
+            5496231492,
+            4707117806
+          ],
+          "saved": [
+            10601060796,
+            2315595402
+          ]
+        },
+        "regional": [
+          1743204292,
+          997614762
+        ],
+        "shared": {
+          "new": [
+            1815377892,
+            1068951359
+          ],
+          "saved": [
+            14281914396,
+            5953761849
+          ]
+        }
+      },
+      "low": {
+        "nonshared": {
+          "new": [
+            4944685221,
+            4405569738
+          ],
+          "saved": [
+            11152607067,
+            2617143470
+          ]
+        },
+        "regional": [
+          1191658021,
+          696066694
+        ],
+        "shared": {
+          "new": [
+            1263831621,
+            767403291
+          ],
+          "saved": [
+            14833460667,
+            6255309917
+          ]
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check the Florida prediction against a physical WO21 conversion and compare the errors on further regions before using a national total.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Separate forecast water layer sizes from the effect of sharing a base",
+  "updates": [
+    "T24",
+    "G243"
+  ]
+}

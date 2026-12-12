@@ -1,0 +1,51 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "alternative",
+  "depends_on": [
+    "T03"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/de-exact.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/de-restore.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/de-receipt.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/restore_legacy.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/exact_replay.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/README.md"
+    }
+  ],
+  "finding": "Germany’s 637 original PNGs matched exactly. Rebuilding the original SQLite hash required a 138-byte receipt and a matching toolchain.",
+  "id": "T07",
+  "limits": "Keeps the original installed size. Four SQLite header bytes differed without the receipt.",
+  "metrics": {
+    "png_tiles": 637,
+    "rebuild_seconds": 46.41,
+    "receipt_bytes": 138,
+    "restored_bytes": 49225728,
+    "sha256": "162fdf198b17b2f19bf81f71035003f550519b67d8a56b353f195c72430419aa"
+  },
+  "needs": "Publisher receipt and independently trusted output digest.",
+  "next_test": "Check byte reproducibility across SQLite and compressor versions.",
+  "replaces": [],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Re-expand at installation"
+}

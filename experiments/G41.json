@@ -1,0 +1,337 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/exposure.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/exposure.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/groups.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/sections.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/sizes-rg04.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/sizes-tg07.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/sizes.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/timing-rg04.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/germany/timing-tg07.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/codec.mjs"
+    }
+  ],
+  "finding": "Decoding only the zoom groups each view used reduced p95 by 27–33% across two routes and two codecs. All 967,901 returned rows matched. Sampled payloads grew 0.33% for RG04 and 0.71% for TG07.",
+  "id": "G41",
+  "limits": "In-memory compressed pages, empty reader caches, three RG04 rounds and two TG07 rounds. Each format has a 1,025-page sample and 16 large-page checks. No full map or disk latency measurement.",
+  "metrics": {
+    "split_sizes": {
+      "rg04": {
+        "largest": {
+          "bytes": 1257300,
+          "growth_pct": 0.0114,
+          "smaller": 0,
+          "streams": 32
+        },
+        "sample": {
+          "bytes": 2434771,
+          "growth_pct": 0.3331,
+          "smaller": 0,
+          "streams": 2049
+        }
+      },
+      "tg07": {
+        "largest": {
+          "bytes": 946271,
+          "growth_pct": 0.0509,
+          "smaller": 0,
+          "streams": 32
+        },
+        "sample": {
+          "bytes": 1932446,
+          "growth_pct": 0.7112,
+          "smaller": 0,
+          "streams": 2049
+        }
+      }
+    },
+    "traces": {
+      "rg04": {
+        "basis": "RG04",
+        "node": "v24.22.1",
+        "results": [
+          {
+            "metrics": {
+              "bands": {
+                "compressed_payload_bytes_requested": 33984378,
+                "cpu_ms": 2409,
+                "geometry_pages": 19266,
+                "index_pages": 19269,
+                "median_ms": 6.744,
+                "p95_ms": 25.075,
+                "round_ms": [
+                  767.623,
+                  754.394,
+                  573.665
+                ],
+                "streams": 40617,
+                "total_ms": 2095.681,
+                "views": 216
+              },
+              "control": {
+                "compressed_payload_bytes_requested": 49360062,
+                "cpu_ms": 3230,
+                "geometry_pages": 19266,
+                "index_pages": 19269,
+                "median_ms": 8.13,
+                "p95_ms": 35.156,
+                "round_ms": [
+                  1010.901,
+                  1032.381,
+                  705.889
+                ],
+                "streams": 19266,
+                "total_ms": 2749.171,
+                "views": 216
+              },
+              "z15": {
+                "compressed_payload_bytes_requested": 36043512,
+                "cpu_ms": 2346,
+                "geometry_pages": 19266,
+                "index_pages": 19269,
+                "median_ms": 6.716,
+                "p95_ms": 23.604,
+                "round_ms": [
+                  740.464,
+                  766.049,
+                  564.089
+                ],
+                "streams": 26799,
+                "total_ms": 2070.603,
+                "views": 216
+              }
+            },
+            "queries": 648,
+            "rows": 368454,
+            "trace_sha256": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8",
+            "views": 72,
+            "words": 16288876
+          },
+          {
+            "metrics": {
+              "bands": {
+                "compressed_payload_bytes_requested": 62653689,
+                "cpu_ms": 4231,
+                "geometry_pages": 37917,
+                "index_pages": 37065,
+                "median_ms": 10.311,
+                "p95_ms": 36.929,
+                "round_ms": [
+                  1291.015,
+                  1259.853,
+                  1263.861
+                ],
+                "streams": 73764,
+                "total_ms": 3814.729,
+                "views": 288
+              },
+              "control": {
+                "compressed_payload_bytes_requested": 98270358,
+                "cpu_ms": 5817,
+                "geometry_pages": 37917,
+                "index_pages": 37065,
+                "median_ms": 12.717,
+                "p95_ms": 49.61,
+                "round_ms": [
+                  1722.061,
+                  1756.124,
+                  1793.891
+                ],
+                "streams": 37917,
+                "total_ms": 5272.076,
+                "views": 288
+              },
+              "z15": {
+                "compressed_payload_bytes_requested": 69432831,
+                "cpu_ms": 4749,
+                "geometry_pages": 37917,
+                "index_pages": 37065,
+                "median_ms": 10.341,
+                "p95_ms": 33.419,
+                "round_ms": [
+                  1312.216,
+                  1278.99,
+                  1266.031
+                ],
+                "streams": 48231,
+                "total_ms": 3857.237,
+                "views": 288
+              }
+            },
+            "queries": 864,
+            "rows": 599447,
+            "trace_sha256": "2b936415834fe96980d838f9a79b00d789df846057eb41fa079c2ea0ac68693c",
+            "views": 96,
+            "words": 25950608
+          }
+        ],
+        "rounds": 3
+      },
+      "tg07": {
+        "basis": "TG07",
+        "node": "v24.22.1",
+        "results": [
+          {
+            "metrics": {
+              "control": {
+                "compressed_payload_bytes_requested": 26245482,
+                "cpu_ms": 4331,
+                "geometry_pages": 12844,
+                "index_pages": 12846,
+                "median_ms": 18.154,
+                "p95_ms": 64.784,
+                "round_ms": [
+                  2071.208,
+                  1765.285
+                ],
+                "streams": 12844,
+                "total_ms": 3836.493,
+                "views": 144
+              },
+              "z15": {
+                "compressed_payload_bytes_requested": 19052946,
+                "cpu_ms": 3546,
+                "geometry_pages": 12844,
+                "index_pages": 12846,
+                "median_ms": 15.633,
+                "p95_ms": 47.566,
+                "round_ms": [
+                  1520.467,
+                  1433.23
+                ],
+                "streams": 17866,
+                "total_ms": 2953.697,
+                "views": 144
+              }
+            },
+            "queries": 648,
+            "rows": 368454,
+            "trace_sha256": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8",
+            "views": 72,
+            "words": 16288876
+          },
+          {
+            "metrics": {
+              "control": {
+                "compressed_payload_bytes_requested": 51864938,
+                "cpu_ms": 6676,
+                "geometry_pages": 25278,
+                "index_pages": 24710,
+                "median_ms": 22.924,
+                "p95_ms": 85.47,
+                "round_ms": [
+                  3554.215,
+                  2786.369
+                ],
+                "streams": 25278,
+                "total_ms": 6340.584,
+                "views": 192
+              },
+              "z15": {
+                "compressed_payload_bytes_requested": 36538814,
+                "cpu_ms": 4934,
+                "geometry_pages": 25278,
+                "index_pages": 24710,
+                "median_ms": 19.925,
+                "p95_ms": 58.337,
+                "round_ms": [
+                  2565.155,
+                  2047.502
+                ],
+                "streams": 32154,
+                "total_ms": 4612.656,
+                "views": 192
+              }
+            },
+            "queries": 864,
+            "rows": 599447,
+            "trace_sha256": "2b936415834fe96980d838f9a79b00d789df846057eb41fa079c2ea0ac68693c",
+            "views": 96,
+            "words": 25950608
+          }
+        ],
+        "rounds": 2
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Build an integrated file and compare p95, total bytes and cache pressure using grouped WebAssembly readers.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Separate geometry streams at minimum zoom 15",
+  "updates": [
+    "G31"
+  ]
+}

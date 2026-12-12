@@ -1,0 +1,169 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons-610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/buttons.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/deferred-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/deferred-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/results-main.json"
+    }
+  ],
+  "finding": "Setup moved the verified model into the upgrade. A busy Windows handle blocked the first restart. Choosing another library then erased the only matching model before Finish, without a Delete request. An address file left in staging after a blocked rollback also disappeared. Both failures reproduced on main and #610.",
+  "id": "S50",
+  "limits": "Real Windows file locks, Setup workers and startup code ran on disposable files. The picker, available space and path-depth check were controlled. A separate JavaScript replay checked button requests.",
+  "metrics": {
+    "610": {
+      "fixtures": {
+        "address": {
+          "kept_bytes": 0,
+          "matching_files": 0,
+          "staging_before": 30031
+        },
+        "background": {
+          "choice": "done",
+          "explicit_removal": true,
+          "finish_ok": true,
+          "selected_gone_at_finish": true
+        },
+        "busy": {
+          "choice": "done",
+          "copies": 0,
+          "retried": false
+        },
+        "change": {
+          "kept_bytes": 0,
+          "matching_files": 0,
+          "staging_before": 74063
+        },
+        "no_model": "staging cleared",
+        "pending_busy": {
+          "choice": "done",
+          "copies": 1,
+          "retried": true
+        },
+        "retry": "activated",
+        "same": "activated",
+        "staging": {
+          "accepted": true,
+          "selected_catalog_survived": false
+        },
+        "success": "activated"
+      },
+      "patches": {
+        "deferred-610.patch (tests only)": "3060f7cd662726361973e4ffc34536d0c91cdf0fd397c92a8d9e908db08cc9e4"
+      },
+      "tests": {
+        "failed": [
+          "test_cannot_select_the_folder_about_to_be_removed",
+          "test_file_still_in_use_leaves_the_switch_retryable",
+          "test_selecting_another_library_keeps_the_only_model"
+        ],
+        "passed": 0
+      }
+    },
+    "main": {
+      "fixtures": {
+        "address": {
+          "kept_bytes": 0,
+          "matching_files": 0,
+          "staging_before": 30031
+        },
+        "background": {
+          "choice": "done",
+          "explicit_removal": true,
+          "finish_ok": true,
+          "selected_gone_at_finish": true
+        },
+        "busy": {
+          "choice": "done",
+          "copies": 0,
+          "retried": false
+        },
+        "change": {
+          "kept_bytes": 0,
+          "matching_files": 0,
+          "staging_before": 74063
+        },
+        "no_model": "staging cleared",
+        "pending_busy": {
+          "choice": "done",
+          "copies": 1,
+          "retried": true
+        },
+        "retry": "activated",
+        "same": "activated",
+        "staging": {
+          "accepted": true,
+          "selected_catalog_survived": false
+        },
+        "success": "activated"
+      },
+      "patches": {
+        "deferred-main.patch (tests only)": "0836ca12d9f7d1bc1e304a4fccbccf9f220f8dff1d135104b4f2733a54b5e4f2"
+      },
+      "tests": {
+        "failed": [
+          "test_cannot_select_the_folder_about_to_be_removed",
+          "test_file_still_in_use_leaves_the_switch_retryable",
+          "test_selecting_another_library_keeps_the_only_model"
+        ],
+        "passed": 0
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an older library on removable storage and verify how the picker describes a queued upgrade before activation.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Follow the only local model through a failed restart and a library change",
+  "updates": [
+    "S11",
+    "S23",
+    "S24",
+    "S35",
+    "S36"
+  ]
+}

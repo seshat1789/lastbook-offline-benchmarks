@@ -1,0 +1,262 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "A16"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/compare_us.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/ordered-lazy.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/us_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/us_fast.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/us_reader.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/pages.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/pages.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/pages-final.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/pages-fast.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/centered-us.patch"
+    }
+  ],
+  "finding": "Both adapters matched 624 ordered responses per mode. Deferring lookups reduced the median from 10.608 to 9.605 ms under #640 ordering. Compact SQL remained faster at 7.396 ms and also had a lower p95.",
+  "id": "A17",
+  "limits": "Windows, selected queries, mixed workload. The independent 258-case run used positive limits. Its earlier reference omitted a zero-limit guard.",
+  "metrics": {
+    "comparisons": {
+      "candidates": 20743,
+      "centered": 624,
+      "nonempty": 383,
+      "order_640": 624,
+      "queries": 394
+    },
+    "independent_adapter_trials": {
+      "fast": {
+        "DE": {
+          "counts": {
+            "center_comparisons": 88,
+            "center_empty": 0,
+            "center_mismatches": 0,
+            "rowid_comparisons": 88,
+            "rowid_empty": 0,
+            "rowid_mismatches": 0
+          },
+          "ms": {
+            "center": {
+              "max": 12.336,
+              "median": 2.81,
+              "n": 88
+            },
+            "rowid": {
+              "max": 10.108,
+              "median": 2.775,
+              "n": 88
+            }
+          }
+        },
+        "NY": {
+          "counts": {
+            "center_comparisons": 89,
+            "center_empty": 0,
+            "center_mismatches": 0,
+            "rowid_comparisons": 89,
+            "rowid_empty": 0,
+            "rowid_mismatches": 0
+          },
+          "ms": {
+            "center": {
+              "max": 13.454,
+              "median": 4.173,
+              "n": 89
+            },
+            "rowid": {
+              "max": 10.256,
+              "median": 3.73,
+              "n": 89
+            }
+          }
+        },
+        "RI": {
+          "counts": {
+            "center_comparisons": 81,
+            "center_empty": 0,
+            "center_mismatches": 0,
+            "rowid_comparisons": 81,
+            "rowid_empty": 0,
+            "rowid_mismatches": 0
+          },
+          "ms": {
+            "center": {
+              "max": 11.324,
+              "median": 2.826,
+              "n": 81
+            },
+            "rowid": {
+              "max": 13.803,
+              "median": 3.019,
+              "n": 81
+            }
+          }
+        }
+      },
+      "initial": {
+        "DE": {
+          "counts": {
+            "center_comparisons": 88,
+            "center_empty": 0,
+            "center_mismatches": 0,
+            "rowid_comparisons": 88,
+            "rowid_empty": 0,
+            "rowid_mismatches": 0
+          },
+          "ms": {
+            "center": {
+              "max": 19.836,
+              "median": 5.809,
+              "n": 88
+            },
+            "rowid": {
+              "max": 14.607,
+              "median": 5.498,
+              "n": 88
+            }
+          }
+        },
+        "NY": {
+          "counts": {
+            "center_comparisons": 89,
+            "center_empty": 0,
+            "center_mismatches": 0,
+            "rowid_comparisons": 89,
+            "rowid_empty": 0,
+            "rowid_mismatches": 0
+          },
+          "ms": {
+            "center": {
+              "max": 68.113,
+              "median": 26.608,
+              "n": 89
+            },
+            "rowid": {
+              "max": 62.836,
+              "median": 26.79,
+              "n": 89
+            }
+          }
+        },
+        "RI": {
+          "counts": {
+            "center_comparisons": 81,
+            "center_empty": 0,
+            "center_mismatches": 0,
+            "rowid_comparisons": 81,
+            "rowid_empty": 0,
+            "rowid_mismatches": 0
+          },
+          "ms": {
+            "center": {
+              "max": 21.533,
+              "median": 5.557,
+              "n": 81
+            },
+            "rowid": {
+              "max": 35.532,
+              "median": 5.367,
+              "n": 81
+            }
+          }
+        }
+      }
+    },
+    "timings": {
+      "centered": {
+        "compact": {
+          "median_ms": 7.086,
+          "p95_ms": 23.224
+        },
+        "flat": {
+          "median_ms": 5.074,
+          "p95_ms": 11.786
+        },
+        "lazy": {
+          "median_ms": 9.158,
+          "p95_ms": 39.581
+        },
+        "pages": {
+          "median_ms": 10.621,
+          "p95_ms": 42.949
+        }
+      },
+      "order_640": {
+        "compact": {
+          "median_ms": 7.396,
+          "p95_ms": 23.377
+        },
+        "flat": {
+          "median_ms": 5.343,
+          "p95_ms": 12.117
+        },
+        "lazy": {
+          "median_ms": 9.605,
+          "p95_ms": 36.174
+        },
+        "pages": {
+          "median_ms": 10.608,
+          "p95_ms": 41.758
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Profile uncached statewide searches on constrained hardware and test integration with duplicate handling.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Read US address pages with deferred locality lookups",
+  "updates": []
+}

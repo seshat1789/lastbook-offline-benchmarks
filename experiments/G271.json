@@ -1,0 +1,362 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G270"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/prefix.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/control-prices.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/plan.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/views.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/README.md"
+    }
+  ],
+  "finding": "The sparse California directory produced an installed size of 306,431,181 bytes and a compressed size of 304,301,945. It saved 1,444,640 installed bytes against the dense option but added 44,845 compressed bytes. The frozen rule retained dense. Comparing the headers, indexes and first 65,536 payload bytes picked the smaller compressed layout in 6 of six regions. Both layouts matched seven desktop replies and seven overlays.",
+  "id": "G271",
+  "limits": "Alaska and Wyoming informed the pricing exercise. A favorable prefix does not guarantee a smaller complete file. The older reader could not open the sparse version. Across 96 scattered queries, sparse cut calls from 194 to 100 but increased requested bytes from 994,617 to 1,644,509. These results are alternatives to the dense build.",
+  "metrics": {
+    "california": {
+      "compressed_choice": "dense",
+      "compressed_difference": 44845,
+      "dense": {
+        "crc32": 1279381609,
+        "deflate_bytes": 304257100,
+        "deflate_sha256": "07ee8f460403bfdbd6a1b668885f16688f8a179faa5e2eca2c30ed187fb6e0a7",
+        "raw_bytes": 307875821,
+        "restored_sha256": "248d8a1009bbd3664365079cef21b8f6ac6e8a45f8a9994710bb7b49a8d42c68"
+      },
+      "density_correct": true,
+      "installed_difference": -1444640,
+      "older_reader_rejected": true,
+      "policy_choice": "dense",
+      "prefix_correct": true,
+      "prefix_error": -4086,
+      "prefix_sha256": "e543cac5b46698b20d9249a147008ada39c03a770b95155ddfdca326fe93e866",
+      "published": {
+        "bytes": 609193984,
+        "crc32": 4226247749,
+        "sha256": "b4c0fba4dc88e80676ec0d742cf6f11fa6a473d8d3b58eeb12c8d561f8e45917",
+        "zip_payload": 559876174
+      },
+      "sources": {
+        "b21.py": "8d93dc4d37044c6ee70d9785d54abc4a54ac946bffdb802738ef462ce26dec37",
+        "challenge.py": "4086c70ac479b0a05f80c39dae222f729efa0f0f145826e17dee9742bfc91d58",
+        "check.py": "f6c8f15e442b1c14df6e39afa8b4641030a7a51ac08fdee5434e2b1ce9071e91",
+        "deflate.py": "0c6521a311a5f8a12ab375bec68bc0ab57464b520acd936d9aaf742a1b81c9cf",
+        "sparse.py": "169e62be43688cddde772018a5bc41dcce8ec47f88283c6a96e585e89d1f25a6",
+        "vector.py": "3f5fd58c9a298b62dbf0e56f68b20a447896a3fb812de95c2d2ecc80eb229dbc"
+      },
+      "sparse": {
+        "crc32": 1504411738,
+        "deflate_bytes": 304301945,
+        "deflate_sha256": "d72b5a2f0e46b8b9659692008f9efb193829c8b5e431cd3862d7fd401d1e06e6",
+        "raw_bytes": 306431181,
+        "restored_sha256": "0e4b98d145c898fbb6a51779499bc3c7a5569124d44dab6019ba72649dafe6d7"
+      },
+      "verified": {
+        "all_expanded_rows_sha256": "682c888270e9eb3acea1bb475bb1e12b745379e8686f3fb9c11367dcc4132cbe",
+        "body_sha256": "6a6032449872c78f58247fb08a9a1e7d2dd8772a4edeaa57007d73bddfd8fac2",
+        "expanded": 1193841344,
+        "header_metadata_equal": true,
+        "largest_per_stream_mask": {
+          "1": [
+            64760,
+            2944,
+            6416
+          ],
+          "2": [
+            60870,
+            2855,
+            6609
+          ],
+          "3": [
+            60290,
+            2865,
+            6615
+          ],
+          "4": [
+            23850,
+            2806,
+            6580
+          ],
+          "5": [
+            295020,
+            2620,
+            6334
+          ],
+          "6": [
+            284303,
+            2805,
+            6542
+          ],
+          "7": [
+            128554,
+            2833,
+            6542
+          ]
+        },
+        "occupied": 54253,
+        "rows": 63872,
+        "slots": 261960,
+        "stream_counts": {
+          "1": 42432,
+          "2": 3599,
+          "3": 798,
+          "4": 203,
+          "5": 4049,
+          "6": 2928,
+          "7": 244
+        },
+        "traces": {
+          "dense_cell": {
+            "calls": 1,
+            "io": {
+              "dense": {
+                "bytes": 295429,
+                "open_bytes": 397,
+                "open_reads": 2,
+                "reads": 4
+              },
+              "sparse": {
+                "bytes": 946461,
+                "open_bytes": 651441,
+                "open_reads": 4,
+                "reads": 5
+              }
+            },
+            "matched_2d": true,
+            "matched_3d_sha256": "b458feb8404845abfe9ce359d9ac1cfd2e28a9c18af8f05cd0a3b048df9fdf25"
+          },
+          "neighbors": {
+            "calls": 49,
+            "io": {
+              "dense": {
+                "bytes": 5085680,
+                "open_bytes": 397,
+                "open_reads": 2,
+                "reads": 96
+              },
+              "sparse": {
+                "bytes": 5736136,
+                "open_bytes": 651441,
+                "open_reads": 4,
+                "reads": 49
+              }
+            },
+            "matched_2d": true,
+            "matched_3d_sha256": "ca9b3c51bc55df338848870dfd1e5c5c220a65740518141060f2d1e39f2ca8b5"
+          },
+          "scattered": {
+            "calls": 96,
+            "io": {
+              "dense": {
+                "bytes": 994617,
+                "open_bytes": 397,
+                "open_reads": 2,
+                "reads": 194
+              },
+              "sparse": {
+                "bytes": 1644509,
+                "open_bytes": 651441,
+                "open_reads": 4,
+                "reads": 100
+              }
+            },
+            "matched_2d": true,
+            "matched_3d_sha256": "6575677a41a4fe40c90d6b9e304cca5d4bcd222f417839038e8557e7a334e732"
+          },
+          "stream_types": {
+            "calls": 7,
+            "io": {
+              "dense": {
+                "bytes": 918128,
+                "open_bytes": 397,
+                "open_reads": 2,
+                "reads": 16
+              },
+              "sparse": {
+                "bytes": 1569088,
+                "open_bytes": 651441,
+                "open_reads": 4,
+                "reads": 11
+              }
+            },
+            "matched_2d": true,
+            "matched_3d_sha256": "c6d69612dbe76d5f987127d944cae371fc4308305543e5cf4c404ff9628e8476"
+          }
+        }
+      },
+      "writer": "original R24 sparse writer"
+    },
+    "desktop": {
+      "dense": {
+        "matching_bodies": 7,
+        "matching_overlays": 7
+      },
+      "sparse": {
+        "matching_bodies": 7,
+        "matching_overlays": 7
+      }
+    },
+    "earlier": {
+      "AK": {
+        "delta": -160139,
+        "dense": {
+          "crc32": 974873148,
+          "deflate_bytes": 2226851,
+          "deflate_sha256": "00c2ce8296859d4a7a59f14da5cffee032d2d9c39aa73697ccca2aa187102118",
+          "raw_bytes": 35124183,
+          "restored_sha256": "ceede815f4e3a9fa7e9640c5e166c012254754113f57816be9091f2bd5c800a0"
+        },
+        "density_correct": true,
+        "matched_prior_file": true,
+        "prefix_correct": true,
+        "prefix_error": 228,
+        "sparse": {
+          "deflate_bytes": 2066712,
+          "deflate_sha256": "6ff437db1755c98a6ba4ce7a8cc26d6aa0acad518dbfb1fa11b50002bad36f72",
+          "raw_bytes": 2097727,
+          "restored_sha256": "2c8ea7e9852afaf1948c6664506c063bb6da97ed67754abc376ae28e2332ecd0"
+        }
+      },
+      "DC": {
+        "delta": 921,
+        "dense": {
+          "crc32": 1312288753,
+          "deflate_bytes": 15740555,
+          "deflate_sha256": "c4d32f0aa3347dc7c762b00f15029e2892dc3a87e4d57dd6416c204cad1b04e3",
+          "raw_bytes": 15796711,
+          "restored_sha256": "ef9af27f890e62ba6f3308c671832c684c8ef4e829afc4c67d1de9bb40238797"
+        },
+        "density_correct": true,
+        "matched_prior_file": false,
+        "prefix_correct": true,
+        "prefix_error": 197,
+        "sparse": {
+          "deflate_bytes": 15741476,
+          "deflate_sha256": "4e9a93a29d4eed26f573127e0924481c250a47728d8113dba855f9913e78f16a",
+          "raw_bytes": 15799091,
+          "restored_sha256": "8f8b314f839a60af21f36bc2d4f66024ae6ae97b1c22a84333c3b9208b3a4671"
+        }
+      },
+      "FL": {
+        "delta": 25971,
+        "dense": {
+          "crc32": 2855727883,
+          "deflate_bytes": 142356649,
+          "deflate_sha256": "aea0cbe6d4507d9824d4b1f9e65a36d608799dc236066a92e5113b7973ee249f",
+          "raw_bytes": 143781397,
+          "restored_sha256": "f67ee7373c90ab6d31a9cf733a09432e9e4c903207a39e995291844205feb770"
+        },
+        "density_correct": true,
+        "matched_prior_file": false,
+        "prefix_correct": true,
+        "prefix_error": -603,
+        "sparse": {
+          "deflate_bytes": 142382620,
+          "deflate_sha256": "0d89ac860cecb6a9d29fe9c5cfac18b4c22dd7a9bb308800c73329f9a7da819d",
+          "raw_bytes": 143158509,
+          "restored_sha256": "83c3c5effbc5013e8114b9c241e342032d7df4efa3601b21c7415266ce8aa7bf"
+        }
+      },
+      "VT": {
+        "delta": 17969,
+        "dense": {
+          "crc32": 1362091814,
+          "deflate_bytes": 16466048,
+          "deflate_sha256": "839901d58e68c9fb94dfb7e1c2e3cc08ed8c424efcd9941fc4cf77d2e9835c1d",
+          "raw_bytes": 16659558,
+          "restored_sha256": "92cd028140d055f06827ab89e4891b73857fa428fb5725ab1ef2f47ea2c4d7cd"
+        },
+        "density_correct": true,
+        "matched_prior_file": false,
+        "prefix_correct": true,
+        "prefix_error": -160,
+        "sparse": {
+          "deflate_bytes": 16484017,
+          "deflate_sha256": "9a6552b25a274c6b89aad0c8a1c6f8981f30750836dfce5c35797a9c9bff2529",
+          "raw_bytes": 16686562,
+          "restored_sha256": "4543cddc22600c56a2208d12c77a870bce0258942eabc14c7c5aa33d50feb24a"
+        }
+      },
+      "WY": {
+        "delta": 12027,
+        "dense": {
+          "crc32": 2093402245,
+          "deflate_bytes": 7377868,
+          "deflate_sha256": "3827e99177c04a0e9c660b899df701dff2865310ab5af022769f95ae4f796d27",
+          "raw_bytes": 8315476,
+          "restored_sha256": "d9ffea7c2f90dfce477dd964268ab26e7b1ff10e582179cd052fe4e021a46f8b"
+        },
+        "density_correct": true,
+        "matched_prior_file": true,
+        "prefix_correct": true,
+        "prefix_error": 190,
+        "sparse": {
+          "deflate_bytes": 7389895,
+          "deflate_sha256": "b8b24fd1247bc91147a6be0f7be41e2f943509efe756d9f2c15882960c394d94",
+          "raw_bytes": 7869596,
+          "restored_sha256": "eee12b2e16691770606d9ecac6abc2359559209dfab6ebcf9f35102a3c6b22e4"
+        }
+      }
+    },
+    "price": {
+      "compressed_delta_estimate": 40759,
+      "dense_header": 397,
+      "dense_index": 2095684,
+      "dense_prefix": 275988,
+      "density_prediction": "dense",
+      "installed_delta": -1444640,
+      "installed_prediction": "sparse",
+      "measurement": "55ec9a5f65b3b78d5d4be09bb3de5de41c2cbd495ea6dfaa0328d231ec6d6690",
+      "n": 54253,
+      "occupancy_pct": 20.710413803634143,
+      "plan": "62f65fa06e16a4d6f1febe73d901442805bb8906881cdb5a3da91832a513409c",
+      "prefix_prediction": "dense",
+      "sample_bytes": 65536,
+      "script": "e27f873ee21b501a26c0baf7501b51d961bb57834c6b8b7cdf771156ce90dfcd",
+      "slots": 261960,
+      "sparse_index": 651044,
+      "sparse_prefix": 316747,
+      "zlib": "1.3.2"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the frozen rule in other sparse regions, including cases with very small compressed differences, and measure random-access cost.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Check sparse building choices against full compression",
+  "updates": [
+    "G268"
+  ]
+}

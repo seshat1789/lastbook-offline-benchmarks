@@ -1,0 +1,172 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/ca.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/difference.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/direct.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/direct.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/input.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/overlay.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/pages.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/pages.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/publish.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/publish.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/raw.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/raw.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/reindex.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/reindex.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/report.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/restore-ranked.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/restore-stock.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/search.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/search.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/stream.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/stream.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/places/summary.json"
+    }
+  ],
+  "finding": "The California place database retained 258,257 records including 35,924 beyond the common set. Fallback to binary64 where required protected 17,285 rows outside the earlier coordinate rule. The ranked layout reduced installed bytes from 36,065,280 to 18,395,136 and compressed member bytes from 10,520,195 to 7,556,166. The 264 ordered desktop responses matched. Serving the common database alone changed 234 responses.",
+  "id": "G275",
+  "limits": "This tests the place component separately with addresses and other ranking signals disabled. The compact database changes the schema and cannot serve as a general editable replacement.",
+  "metrics": {
+    "checked_records": 258257,
+    "checked_tokens": 1373185,
+    "rows": {
+      "extra": 35924,
+      "shared": 222333
+    },
+    "search": {
+      "calls": 264,
+      "common_differs": 234,
+      "common_only_first": 21,
+      "common_only_key": 39,
+      "common_only_nonempty": 161,
+      "common_only_target": 21,
+      "direct_first": 202,
+      "direct_key": 236,
+      "direct_mismatch": 0,
+      "direct_nonempty": 259,
+      "direct_target": 229,
+      "key_gained_from_common": 0,
+      "key_lost_to_common": 197,
+      "ranked_first": 202,
+      "ranked_key": 236,
+      "ranked_mismatch": 0,
+      "ranked_nonempty": 259,
+      "ranked_target": 229,
+      "stock_first": 202,
+      "stock_key": 236,
+      "stock_nonempty": 259,
+      "stock_target": 229
+    },
+    "standalone_ca": {
+      "official_member": 10520195,
+      "ranked_member": 7556166,
+      "repacked_original_member": 10520195,
+      "saved_installed": {
+        "bytes": 17670144,
+        "percent": 48.995
+      },
+      "saved_member_vs_published": {
+        "bytes": 2964029,
+        "percent": 28.175
+      },
+      "saved_zip_matched_deflate6": {
+        "bytes": 2964029,
+        "percent": 28.174
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check a map with active national importance, address and water ranking and test client compatibility before integrating.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Preserve California-specific place names in the ranked layout",
+  "updates": [
+    "G224",
+    "G225",
+    "G260"
+  ]
+}

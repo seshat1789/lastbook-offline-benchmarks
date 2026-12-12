@@ -1,0 +1,211 @@
+{
+  "area": "Personal data",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "N07"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/results.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/cost.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/history/chat-recovery.patch"
+    }
+  ],
+  "finding": "On 450 synthetic turns the main first-save median rose from 18.54 to 38.38 ms. A later appended turn fell from 18.59 to 11.29 ms. Comparing an unchanged history still took about 10 ms and the candidate retained another serialized history string.",
+  "id": "N09",
+  "limits": "Nine warm Node samples using an in-memory sink. No browser I/O or device latency measurement.",
+  "metrics": {
+    "main": {
+      "candidate": {
+        "final_units": 2654825,
+        "first": {
+          "max_ms": 49.303,
+          "median_ms": 38.381,
+          "min_ms": 32.026
+        },
+        "first_units": 2648941,
+        "new_turn": {
+          "max_ms": 13.87,
+          "median_ms": 11.287,
+          "min_ms": 8.57
+        },
+        "reads": 5,
+        "unchanged": {
+          "max_ms": 15.203,
+          "median_ms": 10.072,
+          "min_ms": 9.63
+        },
+        "unchanged_again": {
+          "max_ms": 14.805,
+          "median_ms": 10.311,
+          "min_ms": 8.81
+        },
+        "writes": 2
+      },
+      "original_units": 5186491,
+      "r12": {
+        "final_units": 2654825,
+        "first": {
+          "max_ms": 63.789,
+          "median_ms": 40.395,
+          "min_ms": 32.979
+        },
+        "first_units": 2648941,
+        "new_turn": {
+          "max_ms": 16.761,
+          "median_ms": 9.611,
+          "min_ms": 7.099
+        },
+        "reads": 1,
+        "unchanged": {
+          "max_ms": 27.915,
+          "median_ms": 10.352,
+          "min_ms": 7.656
+        },
+        "unchanged_again": {
+          "max_ms": 16.053,
+          "median_ms": 9.808,
+          "min_ms": 7.926
+        },
+        "writes": 4
+      },
+      "sample_rounds": 9,
+      "stock": {
+        "final_units": 5198014,
+        "first": {
+          "max_ms": 29.976,
+          "median_ms": 18.538,
+          "min_ms": 14.663
+        },
+        "first_units": 5186491,
+        "new_turn": {
+          "max_ms": 22.404,
+          "median_ms": 18.585,
+          "min_ms": 15.048
+        },
+        "reads": 1,
+        "unchanged": {
+          "max_ms": 27.808,
+          "median_ms": 18.66,
+          "min_ms": 15.86
+        },
+        "unchanged_again": {
+          "max_ms": 26.505,
+          "median_ms": 18.643,
+          "min_ms": 14.183
+        },
+        "writes": 4
+      },
+      "turns": 450
+    },
+    "pr610": {
+      "candidate": {
+        "final_units": 2654825,
+        "first": {
+          "max_ms": 45.214,
+          "median_ms": 37.174,
+          "min_ms": 28.251
+        },
+        "first_units": 2648941,
+        "new_turn": {
+          "max_ms": 14.635,
+          "median_ms": 10.382,
+          "min_ms": 8.885
+        },
+        "reads": 5,
+        "unchanged": {
+          "max_ms": 12.481,
+          "median_ms": 9.362,
+          "min_ms": 7.706
+        },
+        "unchanged_again": {
+          "max_ms": 13.968,
+          "median_ms": 10.858,
+          "min_ms": 8.034
+        },
+        "writes": 2
+      },
+      "original_units": 5186491,
+      "r12": {
+        "final_units": 2654825,
+        "first": {
+          "max_ms": 43.027,
+          "median_ms": 34.886,
+          "min_ms": 30.943
+        },
+        "first_units": 2648941,
+        "new_turn": {
+          "max_ms": 12.291,
+          "median_ms": 9.51,
+          "min_ms": 8.695
+        },
+        "reads": 1,
+        "unchanged": {
+          "max_ms": 19.758,
+          "median_ms": 10.294,
+          "min_ms": 8.31
+        },
+        "unchanged_again": {
+          "max_ms": 15.032,
+          "median_ms": 10.006,
+          "min_ms": 7.218
+        },
+        "writes": 4
+      },
+      "sample_rounds": 9,
+      "stock": {
+        "final_units": 5198014,
+        "first": {
+          "max_ms": 24.112,
+          "median_ms": 17.483,
+          "min_ms": 12.21
+        },
+        "first_units": 5186491,
+        "new_turn": {
+          "max_ms": 30.345,
+          "median_ms": 17.32,
+          "min_ms": 12.716
+        },
+        "reads": 1,
+        "unchanged": {
+          "max_ms": 27.955,
+          "median_ms": 17.384,
+          "min_ms": 14.544
+        },
+        "unchanged_again": {
+          "max_ms": 18.788,
+          "median_ms": 17.314,
+          "min_ms": 13.324
+        },
+        "writes": 4
+      },
+      "turns": 450
+    }
+  },
+  "needs": "",
+  "next_test": "Measure browser peak memory and visible typing delays during the first large save.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Time chat saves with change detection and recovery enabled",
+  "updates": [
+    "N06"
+  ]
+}

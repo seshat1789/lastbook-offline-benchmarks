@@ -1,0 +1,124 @@
+{
+  "area": "Startup and guide loading",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [
+    "L03"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/measurements.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/launch.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/optional-index.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/no-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/topics.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/video-order.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/separate.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/reader.patch"
+    }
+  ],
+  "finding": "In 32 launches all responses matched. The four changes reduced median guide and video requests to 22.48 and 17.17 ms. At 2,000 unique sources repeats slowed 47.34 → 49.31 ms.",
+  "id": "L04",
+  "limits": "Launch times varied widely. Adding the two experiments to the prior changes raised elapsed median from 1,418 to 1,485 ms. No web view or first frame was timed.",
+  "metrics": {
+    "catalog_bytes": 511088,
+    "medians": {
+      "both": {
+        "/": 10.339,
+        "/api/topics": 22.482,
+        "/api/videos": 17.166,
+        "/ui/app.js": 1.996,
+        "cpu_ms": 593.75,
+        "peak_working_set": 43014144.0,
+        "private": 31045632.0,
+        "ready_ms": 1400.046,
+        "total_ms": 1485.073,
+        "working_set": 43014144.0
+      },
+      "prior": {
+        "/": 10.27,
+        "/api/topics": 25.487,
+        "/api/videos": 32.727,
+        "/ui/app.js": 2.301,
+        "cpu_ms": 578.125,
+        "peak_working_set": 43106304.0,
+        "private": 29935616.0,
+        "ready_ms": 1228.398,
+        "total_ms": 1417.851,
+        "working_set": 42555392.0
+      },
+      "skip": {
+        "/": 11.372,
+        "/api/topics": 23.122,
+        "/api/videos": 39.666,
+        "/ui/app.js": 2.163,
+        "cpu_ms": 546.875,
+        "peak_working_set": 43317248.0,
+        "private": 29898752.0,
+        "ready_ms": 1024.024,
+        "total_ms": 1201.5,
+        "working_set": 41891840.0
+      },
+      "stock": {
+        "/": 14.704,
+        "/api/topics": 257.425,
+        "/api/videos": 35.239,
+        "/ui/app.js": 3.28,
+        "cpu_ms": 890.625,
+        "peak_working_set": 52008960.0,
+        "private": 306200576.0,
+        "ready_ms": 1766.115,
+        "total_ms": 2079.234,
+        "working_set": 51361792.0
+      }
+    },
+    "records": 2311,
+    "runs_per_arm": 8,
+    "videos": 2000
+  },
+  "needs": "",
+  "next_test": "Profile representative source counts and measure first paint.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Fresh processes and video ordering",
+  "updates": [
+    "L01",
+    "L02"
+  ]
+}

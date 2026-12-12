@@ -1,0 +1,222 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G244"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/account.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/account.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/joined.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/transport.json"
+    }
+  ],
+  "finding": "Rhode Island, Delaware and Texas together measured 1,701,675,746 download bytes and 1,823,953,463 uncompressed bytes, against 5,681,015,307 and 11,240,670,863 originally. The seven physical archives support all seven nonempty selections. Rhode Island and Delaware alone moved from 470,123,290 ZIP bytes in the earlier joined build to 449,584,255.",
+  "id": "G245",
+  "limits": "The matrix recombines measured files with the base charged once per selection. Results overlap G244 and all constituent studies. These sizes say nothing about how many people install multiple regions or the cost of panning between them.",
+  "metrics": {
+    "all_layers": {
+      "published": {
+        "address": [
+          535914781,
+          1672904704
+        ],
+        "buildings": [
+          541887540,
+          667541504
+        ],
+        "national": [
+          2139899690,
+          5652574388
+        ],
+        "places": [
+          27293820,
+          94470144
+        ],
+        "support": [
+          8461646,
+          25605595
+        ],
+        "terrain": [
+          1936830464,
+          1936830464
+        ],
+        "total": [
+          5681015307,
+          11240670863
+        ],
+        "water": [
+          490727366,
+          1190744064
+        ]
+      },
+      "research": {
+        "address": [
+          87328137,
+          96985088
+        ],
+        "buildings": [
+          296067989,
+          301060484
+        ],
+        "national": [
+          428639358,
+          433158922
+        ],
+        "places": [
+          6266133,
+          15454208
+        ],
+        "support": [
+          8465189,
+          25543715
+        ],
+        "terrain": [
+          707513344,
+          707513344
+        ],
+        "total": [
+          1701675746,
+          1823953463
+        ],
+        "water": [
+          167395596,
+          244237702
+        ]
+      },
+      "saved": {
+        "address": [
+          448586644,
+          1575919616
+        ],
+        "buildings": [
+          245819551,
+          366481020
+        ],
+        "national": [
+          1711260332,
+          5219415466
+        ],
+        "places": [
+          21027687,
+          79015936
+        ],
+        "support": [
+          -3543,
+          61880
+        ],
+        "terrain": [
+          1229317120,
+          1229317120
+        ],
+        "total": [
+          3979339561,
+          9416717400
+        ],
+        "water": [
+          323331770,
+          946506362
+        ]
+      }
+    },
+    "previous_pair": {
+      "archives": 5,
+      "download": 470123290,
+      "entries": 29,
+      "installed": 486317257
+    },
+    "selections": {
+      "DE": {
+        "archives": 3,
+        "installed": 432988734,
+        "members": 18,
+        "original_installed": 1997287983,
+        "original_zip": 877998175,
+        "zip": 419318077
+      },
+      "DE+TX": {
+        "archives": 5,
+        "installed": 1791504746,
+        "members": 29,
+        "original_installed": 9334023266,
+        "original_zip": 4845412652,
+        "zip": 1671409568
+      },
+      "RI": {
+        "archives": 3,
+        "installed": 413694649,
+        "members": 18,
+        "original_installed": 1906647597,
+        "original_zip": 835602655,
+        "zip": 401522886
+      },
+      "RI+DE": {
+        "archives": 5,
+        "installed": 465437451,
+        "members": 29,
+        "original_installed": 3903935580,
+        "original_zip": 1713600830,
+        "zip": 449584255
+      },
+      "RI+DE+TX": {
+        "archives": 7,
+        "installed": 1823953463,
+        "members": 40,
+        "original_installed": 11240670863,
+        "original_zip": 5681015307,
+        "zip": 1701675746
+      },
+      "RI+TX": {
+        "archives": 5,
+        "installed": 1772210661,
+        "members": 29,
+        "original_installed": 9243382880,
+        "original_zip": 4803017132,
+        "zip": 1653614377
+      },
+      "TX": {
+        "archives": 3,
+        "installed": 1739761944,
+        "members": 18,
+        "original_installed": 7336735283,
+        "original_zip": 3967414477,
+        "zip": 1623348199
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the local storage and transfer consequences of adding, updating or removing one state while another shares the same base.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Count one shared base across every selection of three states",
+  "updates": [
+    "G220",
+    "G227"
+  ]
+}

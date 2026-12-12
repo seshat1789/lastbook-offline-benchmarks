@@ -1,0 +1,122 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/identical-us.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/check.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/real.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/tie_case.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/tie.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/units.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/units.json"
+    }
+  ],
+  "finding": "A NY query with 461 rows and 13 distinct records returned three of eight requested results under #640 and all eight after grouping. Seven of 72 other lists grew. Four changed lower ranks. Median time rose from 3.175 to 3.466 ms.",
+  "id": "A19",
+  "limits": "The archived NY case has no center. Grouping assumes the #640 row order. Existing full lists stayed unchanged in this sample.",
+  "metrics": {
+    "controls": {
+      "added_results": 7,
+      "changed": 7,
+      "changed_first": 0,
+      "comparisons": 72,
+      "full_changed": 0,
+      "lost_results": 0,
+      "prior_prefix_changed": 4,
+      "rowid_group_layout_mismatch": 0,
+      "rowid_layout_mismatch": 0
+    },
+    "ms": {
+      "rowid": {
+        "max": 18.608,
+        "median": 3.175,
+        "n": 144
+      },
+      "rowid_group": {
+        "max": 31.083,
+        "median": 3.466,
+        "n": 144
+      }
+    },
+    "ny_archived": {
+      "hits": {
+        "1": {
+          "grouped": 1,
+          "prior_results_prefix": true,
+          "rowid": 1,
+          "uncapped": 1
+        },
+        "2": {
+          "grouped": 2,
+          "prior_results_prefix": true,
+          "rowid": 2,
+          "uncapped": 2
+        },
+        "200": {
+          "grouped": 13,
+          "prior_results_prefix": true,
+          "rowid": 13,
+          "uncapped": 13
+        },
+        "24": {
+          "grouped": 13,
+          "prior_results_prefix": true,
+          "rowid": 4,
+          "uncapped": 13
+        },
+        "8": {
+          "grouped": 8,
+          "prior_results_prefix": true,
+          "rowid": 3,
+          "uncapped": 8
+        }
+      },
+      "raw_rows": 461,
+      "unique_rows": 13
+    }
+  },
+  "needs": "",
+  "next_test": "Review the four ranking changes and cost on broad, duplicate-heavy queries before combining fixes.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Collapse identical US rows before filling the requested list",
+  "updates": [
+    "A13"
+  ]
+}

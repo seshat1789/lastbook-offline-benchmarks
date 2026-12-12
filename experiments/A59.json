@@ -1,0 +1,139 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/find-no-vfs.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/find.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/input.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/partition.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/smoke.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/triangle.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_build.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_find.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_guard.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_inputs.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_repack.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_smoke.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_summary.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_triangle.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_verify.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/components.json"
+    }
+  ],
+  "finding": "The unmodified origin layout reduced the Texas address database from 1,557,028,864 to 89,653,248 bytes and its complete ZIP from 498,058,820 to 81,160,329. Decoding 354,606 packets recovered all 12,089,884 original rows, including their order, spelling and 24,179,768 binary64 coordinate values. The physical statewide package uses this version.",
+  "id": "A59",
+  "limits": "This is a research reader, with separate physical address ZIPs. The packet body accounts for 75,440,578 bytes. Dictionaries, indexes and SQLite overhead are included in the measured database. The result is already part of G244.",
+  "metrics": {
+    "coordinates": "4ead0108cbb85c85830887a3c08e6c9faed272acd0dff9aa2932e66aeb8f746f",
+    "counts": {
+      "binary64_axes": 24179768,
+      "block": 8137,
+      "locality": 6317,
+      "no_zip": 2681747,
+      "nonupper": 54,
+      "number": 77823,
+      "original_rows": 12089884,
+      "packets": 354606,
+      "rows": 12089884,
+      "slab": 9283,
+      "street": 346469
+    },
+    "largest_batch": 1364,
+    "origin": {
+      "installed": 89653248,
+      "zip": 81160329
+    },
+    "partition": {
+      "localities": 6317,
+      "max_rowid": 12089884,
+      "numbers": 77823,
+      "rows": 12089884,
+      "spool_bytes": 400754188,
+      "streets": 346469
+    },
+    "published": {
+      "installed": 1557028864,
+      "zip": 498058820
+    }
+  },
+  "needs": "",
+  "next_test": "Test full multi-state lookup and removal with the matching map, then benchmark first query and repeated use on constrained hardware.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Build the earlier compact address layout for Texas",
+  "updates": [
+    "A45",
+    "G223"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T67",
+    "T71"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/DIAGNOSTIC.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/observed.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/tests.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/forecast/update.py"
+    }
+  ],
+  "finding": "Measured payload was 582,935,886 bytes against the forecast 625,146,119. The physical SQLite saving was 783,804,416 bytes against 747,802,729 modeled, despite 6,235,698 additional bytes of file overhead compared with a directory priced at the observed tile count. Substituting California into the national mixed-policy estimate raises projected savings by 42,237,385 to 19,454,574,893 bytes.",
+  "id": "T72",
+  "limits": "This is one deliberately selected state. The national figures with four fully observed regions and 48 sampled regions remain conditional. The full-chain estimate of 20,742,936,726 bytes in savings is an alternative.",
+  "metrics": {
+    "actual": {
+      "actual_saved": 783804416,
+      "combined": 589494272,
+      "files": {
+        "common": 54725632,
+        "regional": 534768640
+      },
+      "modeled_overhead": 322688,
+      "physical_minus_modeled": 6235698,
+      "physical_overhead": 6558386,
+      "policy": "hybrid",
+      "record_bytes": 582935886,
+      "source": 1373298688
+    },
+    "coverage": {
+      "census_regions": 4,
+      "sampled_regions": 48,
+      "windows_drawn": 190
+    },
+    "policies": {
+      "chain": {
+        "delta": -20786712,
+        "updated": 19946717669
+      },
+      "chain_all": {
+        "delta": -3465843,
+        "updated": 20742936726
+      },
+      "hybrid": {
+        "delta": 42237385,
+        "updated": 19454574893
+      },
+      "one": {
+        "delta": 24916516,
+        "updated": 18658355836
+      },
+      "one_all": {
+        "delta": 38736986,
+        "updated": 19340340229
+      },
+      "t21": {
+        "delta": -7079933,
+        "updated": 15794360777
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat on a region selected in advance for terrain variation and retain the distinctions between record lengths, file sizes and member sizes.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Compare the original seven windows with the complete California terrain build",
+  "updates": [
+    "G235",
+    "T60",
+    "T61"
+  ]
+}

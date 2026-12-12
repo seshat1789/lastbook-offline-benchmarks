@@ -1,0 +1,109 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/confirmation.mjs"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/confirmed-after-r7.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/conflict.png"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/notes-confirmed.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/results.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/notes-safe-edits.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/replay.py"
+    }
+  ],
+  "finding": "The N03 lock released when a worker exited immediately before or after replacing the notes JSON. Fresh processes could edit again, and committed deletions stayed deleted. The surviving lock marker did not prevent progress.",
+  "id": "N10",
+  "limits": "Actual worker exits and generated notes on Windows. The interrupted request received no acknowledgement. A stale confirmation in a different window can still cause loss under N03.",
+  "metrics": {
+    "candidate": {
+      "deleted_notes_returned": 0,
+      "edits_succeeded_after_both_exits": true,
+      "legacy_clear_still_unconditional": true,
+      "marker_bytes": 0,
+      "marker_present": true,
+      "no_acknowledgement": true,
+      "pending_clear_uncommitted": true,
+      "pending_draft_consumed": true,
+      "post_replace_exit": 74,
+      "pre_replace_exit": 73,
+      "prior_bytes_unchanged": true,
+      "stale_guarded_status": 409
+    },
+    "r7": {
+      "deleted_notes_returned": 0,
+      "edits_succeeded_after_both_exits": true,
+      "legacy_clear_still_unconditional": true,
+      "marker_bytes": 0,
+      "marker_present": true,
+      "no_acknowledgement": true,
+      "pending_clear_uncommitted": true,
+      "pending_draft_consumed": true,
+      "post_replace_exit": 74,
+      "pre_replace_exit": 73,
+      "prior_bytes_unchanged": true,
+      "stale_guarded_status": 404
+    },
+    "stock": {
+      "deleted_notes_returned": 0,
+      "edits_succeeded_after_both_exits": true,
+      "legacy_clear_still_unconditional": true,
+      "marker_bytes": null,
+      "marker_present": false,
+      "no_acknowledgement": true,
+      "pending_clear_uncommitted": true,
+      "pending_draft_consumed": true,
+      "post_replace_exit": 74,
+      "pre_replace_exit": 73,
+      "prior_bytes_unchanged": true,
+      "stale_guarded_status": 404
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the exit and restart sequence with a removable-drive interruption and concurrent edits.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Restart notes workers on either side of the file replacement",
+  "updates": [
+    "N03"
+  ]
+}

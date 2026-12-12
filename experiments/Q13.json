@@ -1,0 +1,459 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "Q12"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/610.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/diversity/chat-extra.patch"
+    }
+  ],
+  "finding": "The optional keyword change expanded the crowded query from two passages to eight. Combined with the book fix, 24 of 92 responses grew, 68 were unchanged and all nine tests passed on the Q10 base. Both new regressions failed without their corresponding fixes.",
+  "id": "Q13",
+  "limits": "The additional query applies to general and manual keyword retrieval when there are no semantic hits. It changes retrieval order and does not address document-restricted or video-only searches.",
+  "metrics": {
+    "610": {
+      "after_read_filter_with_chat": {
+        "after_sha256": "17f1945bfbe98481fbb7fd15ffbdddd6f88da445f07b198b4e9668c3dbed67bd",
+        "extended": {
+          "find/all/lavender": [
+            1,
+            30
+          ],
+          "find/all/lavender notebook": [
+            1,
+            30
+          ],
+          "find/all/ribbon600": [
+            1,
+            2
+          ],
+          "find/read/lavender": [
+            1,
+            30
+          ],
+          "find/read/lavender notebook": [
+            1,
+            30
+          ],
+          "find/read/ribbon600": [
+            1,
+            2
+          ],
+          "find_limit/100": [
+            1,
+            44
+          ],
+          "find_limit/2": [
+            1,
+            2
+          ],
+          "find_limit/30": [
+            1,
+            30
+          ],
+          "find_limit/50": [
+            1,
+            44
+          ],
+          "find_limit/7": [
+            1,
+            7
+          ],
+          "retrieve/any/lavender": [
+            2,
+            8
+          ],
+          "retrieve/any/lavender notebook": [
+            2,
+            8
+          ],
+          "retrieve/any/ribbon120": [
+            2,
+            3
+          ],
+          "retrieve/any/ribbon599": [
+            2,
+            3
+          ],
+          "retrieve/any/ribbon600": [
+            2,
+            3
+          ],
+          "retrieve/manual/lavender": [
+            2,
+            8
+          ],
+          "retrieve/manual/lavender notebook": [
+            2,
+            8
+          ],
+          "retrieve/manual/ribbon120": [
+            2,
+            3
+          ],
+          "retrieve/manual/ribbon599": [
+            2,
+            3
+          ],
+          "retrieve/manual/ribbon600": [
+            2,
+            3
+          ],
+          "retrieve_limit/20": [
+            2,
+            20
+          ],
+          "retrieve_limit/3": [
+            2,
+            3
+          ],
+          "retrieve_limit/7": [
+            2,
+            7
+          ]
+        },
+        "responses": 92,
+        "unchanged": 68
+      },
+      "with_chat": {
+        "after_sha256": "89ee1e4cb88987169718bd43dc80413ffe359f7933766911dca5d5d5a4e4398d",
+        "extended": {
+          "find/all/lavender": [
+            1,
+            30
+          ],
+          "find/all/lavender notebook": [
+            1,
+            30
+          ],
+          "find/all/ribbon600": [
+            1,
+            2
+          ],
+          "find/read/lavender": [
+            1,
+            30
+          ],
+          "find/read/lavender notebook": [
+            1,
+            30
+          ],
+          "find/read/ribbon600": [
+            1,
+            2
+          ],
+          "find_limit/100": [
+            1,
+            44
+          ],
+          "find_limit/2": [
+            1,
+            2
+          ],
+          "find_limit/30": [
+            1,
+            30
+          ],
+          "find_limit/50": [
+            1,
+            44
+          ],
+          "find_limit/7": [
+            1,
+            7
+          ],
+          "retrieve/any/lavender": [
+            2,
+            8
+          ],
+          "retrieve/any/lavender notebook": [
+            2,
+            8
+          ],
+          "retrieve/any/ribbon120": [
+            2,
+            3
+          ],
+          "retrieve/any/ribbon599": [
+            2,
+            3
+          ],
+          "retrieve/any/ribbon600": [
+            2,
+            3
+          ],
+          "retrieve/manual/lavender": [
+            2,
+            8
+          ],
+          "retrieve/manual/lavender notebook": [
+            2,
+            8
+          ],
+          "retrieve/manual/ribbon120": [
+            2,
+            3
+          ],
+          "retrieve/manual/ribbon599": [
+            2,
+            3
+          ],
+          "retrieve/manual/ribbon600": [
+            2,
+            3
+          ],
+          "retrieve_limit/20": [
+            2,
+            20
+          ],
+          "retrieve_limit/3": [
+            2,
+            3
+          ],
+          "retrieve_limit/7": [
+            2,
+            7
+          ]
+        },
+        "responses": 92,
+        "unchanged": 68
+      }
+    },
+    "stock": {
+      "after_read_filter_with_chat": {
+        "after_sha256": "17f1945bfbe98481fbb7fd15ffbdddd6f88da445f07b198b4e9668c3dbed67bd",
+        "extended": {
+          "find/all/lavender": [
+            1,
+            30
+          ],
+          "find/all/lavender notebook": [
+            1,
+            30
+          ],
+          "find/all/ribbon600": [
+            1,
+            2
+          ],
+          "find/read/lavender": [
+            1,
+            30
+          ],
+          "find/read/lavender notebook": [
+            1,
+            30
+          ],
+          "find/read/ribbon600": [
+            1,
+            2
+          ],
+          "find_limit/100": [
+            1,
+            44
+          ],
+          "find_limit/2": [
+            1,
+            2
+          ],
+          "find_limit/30": [
+            1,
+            30
+          ],
+          "find_limit/50": [
+            1,
+            44
+          ],
+          "find_limit/7": [
+            1,
+            7
+          ],
+          "retrieve/any/lavender": [
+            2,
+            8
+          ],
+          "retrieve/any/lavender notebook": [
+            2,
+            8
+          ],
+          "retrieve/any/ribbon120": [
+            2,
+            3
+          ],
+          "retrieve/any/ribbon599": [
+            2,
+            3
+          ],
+          "retrieve/any/ribbon600": [
+            2,
+            3
+          ],
+          "retrieve/manual/lavender": [
+            2,
+            8
+          ],
+          "retrieve/manual/lavender notebook": [
+            2,
+            8
+          ],
+          "retrieve/manual/ribbon120": [
+            2,
+            3
+          ],
+          "retrieve/manual/ribbon599": [
+            2,
+            3
+          ],
+          "retrieve/manual/ribbon600": [
+            2,
+            3
+          ],
+          "retrieve_limit/20": [
+            2,
+            20
+          ],
+          "retrieve_limit/3": [
+            2,
+            3
+          ],
+          "retrieve_limit/7": [
+            2,
+            7
+          ]
+        },
+        "responses": 92,
+        "unchanged": 68
+      },
+      "with_chat": {
+        "after_sha256": "89ee1e4cb88987169718bd43dc80413ffe359f7933766911dca5d5d5a4e4398d",
+        "extended": {
+          "find/all/lavender": [
+            1,
+            30
+          ],
+          "find/all/lavender notebook": [
+            1,
+            30
+          ],
+          "find/all/ribbon600": [
+            1,
+            2
+          ],
+          "find/read/lavender": [
+            1,
+            30
+          ],
+          "find/read/lavender notebook": [
+            1,
+            30
+          ],
+          "find/read/ribbon600": [
+            1,
+            2
+          ],
+          "find_limit/100": [
+            1,
+            44
+          ],
+          "find_limit/2": [
+            1,
+            2
+          ],
+          "find_limit/30": [
+            1,
+            30
+          ],
+          "find_limit/50": [
+            1,
+            44
+          ],
+          "find_limit/7": [
+            1,
+            7
+          ],
+          "retrieve/any/lavender": [
+            2,
+            8
+          ],
+          "retrieve/any/lavender notebook": [
+            2,
+            8
+          ],
+          "retrieve/any/ribbon120": [
+            2,
+            3
+          ],
+          "retrieve/any/ribbon599": [
+            2,
+            3
+          ],
+          "retrieve/any/ribbon600": [
+            2,
+            3
+          ],
+          "retrieve/manual/lavender": [
+            2,
+            8
+          ],
+          "retrieve/manual/lavender notebook": [
+            2,
+            8
+          ],
+          "retrieve/manual/ribbon120": [
+            2,
+            3
+          ],
+          "retrieve/manual/ribbon599": [
+            2,
+            3
+          ],
+          "retrieve/manual/ribbon600": [
+            2,
+            3
+          ],
+          "retrieve_limit/20": [
+            2,
+            20
+          ],
+          "retrieve_limit/3": [
+            2,
+            3
+          ],
+          "retrieve_limit/7": [
+            2,
+            7
+          ]
+        },
+        "responses": 92,
+        "unchanged": 68
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test mixed keyword and semantic retrieval, source order and time to first answer on large offline libraries.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Offer additional Chat sources when keyword retrieval is crowded",
+  "updates": []
+}

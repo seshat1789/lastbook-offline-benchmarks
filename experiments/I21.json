@@ -1,0 +1,520 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A56",
+    "P39",
+    "P40",
+    "P41",
+    "S55",
+    "S56",
+    "U10",
+    "U11"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/combined/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/combined/main.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/combined/pending.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/combined/repaired.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/combined/review.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/recover-complete.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/check-final.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/deferred-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/map-space.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/resume-map.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/combined-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/switching/deferred-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/combined-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/coverage.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/history.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/locks/close-test-maps.patch"
+    }
+  ],
+  "finding": "The nine-patch main combination passed 30 focused tests. Eleven patches on #610 passed 31. The 57-test address module completed on main. On #610 two tests errored on stock and after the changes. Adding the I22 test repair as a twelfth change passed the 31 focused checks and finished all 57 address tests with 11 expected failures and no errors.",
+  "id": "I21",
+  "limits": "Two test classes inserted at the same line. Sorting those additions by filename let both patch orders produce identical files. No production edit needed reconciliation. The tests exclude unrelated contributor modules and custom map readers.",
+  "metrics": {
+    "main": {
+      "address": {
+        "modules": [
+          "app.tests.test_address_search"
+        ],
+        "problems": [],
+        "status": 0,
+        "summary": "OK (expected failures=11)",
+        "tested": 57
+      },
+      "files": 7,
+      "focused_passed": 30,
+      "original": null,
+      "patches": [
+        {
+          "changes": [
+            {
+              "hunks": 5,
+              "name": "engine/setup/download.py",
+              "sha256": "e4d7da03fdc37c3b248408e20be37fb797151ba60c2805ec2e093abaf3a6e6a7",
+              "shifted": []
+            },
+            {
+              "hunks": 2,
+              "name": "app/tests/test_download_writes.py",
+              "sha256": "4ecf0aef46191d394bc3f050b9228e36cec101749e14eebdbe83c5031fb8100d",
+              "shifted": []
+            }
+          ],
+          "file": "recover-complete.patch",
+          "sha256": "5bbd6b796b3227486d33c58446da555b3908a26584fa3f1aba94c2f70342561c"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "engine/setup/api.py",
+              "sha256": "f75887431bc70b3cf9562193b2ce7096b2c3ec09c7100c597e802b3196fdac6d",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "05a738f224c9d27bbca63ac619e6254be598797d29a65756c8eddace319af004",
+              "shifted": []
+            }
+          ],
+          "file": "check-final.patch",
+          "sha256": "325e6d4b21edbcc3df7de33482e8fa723c720cb850075bde3437f3bc5fb34f0e"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 3,
+              "name": "engine/setup/api.py",
+              "sha256": "f75887431bc70b3cf9562193b2ce7096b2c3ec09c7100c597e802b3196fdac6d",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "05a738f224c9d27bbca63ac619e6254be598797d29a65756c8eddace319af004",
+              "shifted": []
+            }
+          ],
+          "file": "deferred-main.patch",
+          "sha256": "0836ca12d9f7d1bc1e304a4fccbccf9f220f8dff1d135104b4f2733a54b5e4f2"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "web/map.js",
+              "sha256": "87d5b09c65d854ca483cc60896322ad4de786df674045205ce9def7b513a58e8",
+              "shifted": []
+            }
+          ],
+          "file": "main.patch",
+          "sha256": "c917d57a684a0d176d6c5ff2a0a364b503fd50092177c84925971c50b947693f"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "engine/setup/api.py",
+              "sha256": "f75887431bc70b3cf9562193b2ce7096b2c3ec09c7100c597e802b3196fdac6d",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "05a738f224c9d27bbca63ac619e6254be598797d29a65756c8eddace319af004",
+              "shifted": []
+            }
+          ],
+          "file": "map-space.patch",
+          "sha256": "86a489508851fbf7ac5df431381b59de0e7f2c8ff8925a0c518d0896d34f9c92"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "engine/setup/api.py",
+              "sha256": "f75887431bc70b3cf9562193b2ce7096b2c3ec09c7100c597e802b3196fdac6d",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "05a738f224c9d27bbca63ac619e6254be598797d29a65756c8eddace319af004",
+              "shifted": []
+            }
+          ],
+          "file": "resume-map.patch",
+          "sha256": "dfaf38f2a48f617ea9f29a9679f9153ef4fd68747f63dde27b78f48b30cd48d3"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 2,
+              "name": "engine/address_search.py",
+              "sha256": "84b8e560e5683f70466e23d835799ceacd82d4a21741ca607d9409aabd6ac2d1",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_address_search.py",
+              "sha256": "7f7ec0a59b969a19cc8f086772801fca81ab12f6104cdc59eb57749831dd3136",
+              "shifted": []
+            }
+          ],
+          "file": "whole-street.patch",
+          "sha256": "d32666836dd832f1c81381816fda8ce9354dc45a3c64f45dac301661dc76e161"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 2,
+              "name": "web/map.js",
+              "sha256": "87d5b09c65d854ca483cc60896322ad4de786df674045205ce9def7b513a58e8",
+              "shifted": []
+            }
+          ],
+          "file": "combined-main.patch",
+          "sha256": "280a10624f1ab93e3a8134c0f22925179eb259fb172a945a6e978b24340bd746"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 2,
+              "name": "web/map.js",
+              "sha256": "87d5b09c65d854ca483cc60896322ad4de786df674045205ce9def7b513a58e8",
+              "shifted": []
+            }
+          ],
+          "file": "terrain-main.patch",
+          "sha256": "b2b50c9926391ae73a1667957a9ad0a61c7751c2d4b51369cbcad10e94071a34"
+        }
+      ],
+      "reverse_identical": true
+    },
+    "pending": {
+      "address": {
+        "modules": [
+          "app.tests.test_address_search"
+        ],
+        "problems": [
+          "test_app_route_falls_back_to_places_for_route_66 (app.tests.test_address_search.GermanAddressSearchTests.test_app_route_falls_back_to_places_for_route_66)",
+          "test_notfalltreffpunkt_spelling_variants_find_the_same_places (app.tests.test_address_search.GermanAddressSearchTests.test_notfalltreffpunkt_spelling_variants_find_the_same_places)"
+        ],
+        "status": 1,
+        "summary": "FAILED (errors=2, expected failures=11)",
+        "tested": 57
+      },
+      "files": 9,
+      "focused_passed": 31,
+      "original": {
+        "modules": [
+          "app.tests.test_address_search"
+        ],
+        "problems": [
+          "test_app_route_falls_back_to_places_for_route_66 (app.tests.test_address_search.GermanAddressSearchTests.test_app_route_falls_back_to_places_for_route_66)",
+          "test_notfalltreffpunkt_spelling_variants_find_the_same_places (app.tests.test_address_search.GermanAddressSearchTests.test_notfalltreffpunkt_spelling_variants_find_the_same_places)"
+        ],
+        "status": 1,
+        "summary": "FAILED (errors=2, expected failures=11)",
+        "tested": 56
+      },
+      "patches": [
+        {
+          "changes": [
+            {
+              "hunks": 5,
+              "name": "engine/setup/download.py",
+              "sha256": "e4d7da03fdc37c3b248408e20be37fb797151ba60c2805ec2e093abaf3a6e6a7",
+              "shifted": []
+            },
+            {
+              "hunks": 2,
+              "name": "app/tests/test_download_writes.py",
+              "sha256": "4ecf0aef46191d394bc3f050b9228e36cec101749e14eebdbe83c5031fb8100d",
+              "shifted": []
+            }
+          ],
+          "file": "recover-complete.patch",
+          "sha256": "5bbd6b796b3227486d33c58446da555b3908a26584fa3f1aba94c2f70342561c"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "engine/setup/api.py",
+              "sha256": "36c3a5ecff54be2662611e2c69069ec9c0a30056de75b6def546958e569c9cc5",
+              "shifted": [
+                [
+                  1468,
+                  1687
+                ]
+              ]
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "1dcb5a7b53f7f4525f28fbad4aa7b50e4ea1c1a4d9ac205a2ee6eabc42bd82f3",
+              "shifted": []
+            }
+          ],
+          "file": "check-final.patch",
+          "sha256": "325e6d4b21edbcc3df7de33482e8fa723c720cb850075bde3437f3bc5fb34f0e"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 3,
+              "name": "engine/setup/api.py",
+              "sha256": "36c3a5ecff54be2662611e2c69069ec9c0a30056de75b6def546958e569c9cc5",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "1dcb5a7b53f7f4525f28fbad4aa7b50e4ea1c1a4d9ac205a2ee6eabc42bd82f3",
+              "shifted": []
+            }
+          ],
+          "file": "deferred-610.patch",
+          "sha256": "3060f7cd662726361973e4ffc34536d0c91cdf0fd397c92a8d9e908db08cc9e4"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "web/map.js",
+              "sha256": "538ad703646225985037df432aae0de00feaa560b7fa90a3cd043f7d5243d1dd",
+              "shifted": []
+            }
+          ],
+          "file": "610.patch",
+          "sha256": "63745287a5bbfbbf04244e120c0b536293cbb8712b481e789b82568fe3f7512d"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "engine/setup/api.py",
+              "sha256": "36c3a5ecff54be2662611e2c69069ec9c0a30056de75b6def546958e569c9cc5",
+              "shifted": [
+                [
+                  728,
+                  804
+                ]
+              ]
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "1dcb5a7b53f7f4525f28fbad4aa7b50e4ea1c1a4d9ac205a2ee6eabc42bd82f3",
+              "shifted": [
+                [
+                  4464,
+                  4606
+                ]
+              ]
+            }
+          ],
+          "file": "map-space.patch",
+          "sha256": "86a489508851fbf7ac5df431381b59de0e7f2c8ff8925a0c518d0896d34f9c92"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "engine/setup/api.py",
+              "sha256": "36c3a5ecff54be2662611e2c69069ec9c0a30056de75b6def546958e569c9cc5",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "1dcb5a7b53f7f4525f28fbad4aa7b50e4ea1c1a4d9ac205a2ee6eabc42bd82f3",
+              "shifted": []
+            }
+          ],
+          "file": "resume-map.patch",
+          "sha256": "dfaf38f2a48f617ea9f29a9679f9153ef4fd68747f63dde27b78f48b30cd48d3"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 2,
+              "name": "engine/address_search.py",
+              "sha256": "d6dbd8c43061cd8648de26df8405a1704638ce4c1f980e9fa068cba624e90140",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_address_search.py",
+              "sha256": "62325b6cfb23f6ef8f3ff3cec5d132e97b3cbbf340a115232d9ef2c8e80116d7",
+              "shifted": []
+            }
+          ],
+          "file": "whole-street-610.patch",
+          "sha256": "91289cb4533a1c8c3d91ac15eda7e107f6f44b463950ff70ce5599fe5b95b932"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 3,
+              "name": "web/map.js",
+              "sha256": "538ad703646225985037df432aae0de00feaa560b7fa90a3cd043f7d5243d1dd",
+              "shifted": []
+            }
+          ],
+          "file": "combined-610.patch",
+          "sha256": "deb919a24e65c8d13acbf812c88e551428bb4bd03c62628708e0bd1a31d4b7ef"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 2,
+              "name": "web/map.js",
+              "sha256": "538ad703646225985037df432aae0de00feaa560b7fa90a3cd043f7d5243d1dd",
+              "shifted": []
+            }
+          ],
+          "file": "terrain-610.patch",
+          "sha256": "216bfff11af544f7a27f254a96e809e2c5f320c98420471592ef8fbab904c982"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "web/setup.js",
+              "sha256": "d3537d7c42453b217c142a53de3c9434707f52e632b4f61f5f1a5d3e9ebe7cb5",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/test_setup.py",
+              "sha256": "1dcb5a7b53f7f4525f28fbad4aa7b50e4ea1c1a4d9ac205a2ee6eabc42bd82f3",
+              "shifted": []
+            }
+          ],
+          "file": "coverage.patch",
+          "sha256": "eb78dbcfda451fcd4042b7b2d37bbd5a33d2340d1cc564219fb399824370890f"
+        },
+        {
+          "changes": [
+            {
+              "hunks": 1,
+              "name": "web/setup.js",
+              "sha256": "d3537d7c42453b217c142a53de3c9434707f52e632b4f61f5f1a5d3e9ebe7cb5",
+              "shifted": []
+            },
+            {
+              "hunks": 1,
+              "name": "app/tests/setup_js_test.mjs",
+              "sha256": "fe12166152e27b4ddadccd3dff6313b4cd33176f4c1594a83e3bc127ade250bf",
+              "shifted": []
+            }
+          ],
+          "file": "history.patch",
+          "sha256": "3e1687c8cccbb0e614d91ff44c630206cd443b0ff4ec4d8e594f1e98e64e4286"
+        }
+      ],
+      "reverse_identical": true
+    },
+    "repaired": {
+      "address": {
+        "modules": [
+          "app.tests.test_address_search"
+        ],
+        "problems": [],
+        "status": 0,
+        "summary": "OK (expected failures=11)",
+        "tested": 57
+      },
+      "focused_passed": 31,
+      "patches": 12
+    }
+  },
+  "needs": "",
+  "next_test": "Review changes independently and rerun the complete contributor suites against the intended source versions.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Check the focused US changes together against both desktop snapshots",
+  "updates": [
+    "I17"
+  ]
+}

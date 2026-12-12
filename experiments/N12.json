@@ -1,0 +1,246 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/preserve-saved.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/recovery/results.json"
+    }
+  ],
+  "finding": "One interrupted read let a new bookmark overwrite all three earlier entries, including a named video moment. The fix preserved the three through restart, added the fourth on retry and reopened the same list and moment with the old reader. It also kept damaged text intact and reported a failed write when Chromium reached its actual quota.",
+  "id": "N12",
+  "limits": "Generated library in offline Chromium on main. The interrupted read and truncated list were injected. Both main and #610 passed 19 Saved checks and 21 video moment checks after the change. It cannot recover an already overwritten list.",
+  "metrics": {
+    "browser": {
+      "patched": {
+        "afterRestart": {
+          "count": 3,
+          "hash": "47435809e525d207004bcb2ff27c3bf10e388191f6cb711655d6df10b659f0b0",
+          "manual": true,
+          "moment": true,
+          "page": false,
+          "video": true
+        },
+        "after_retry": {
+          "count": 4,
+          "hash": "81156ee52aff108bd0e09a62574426ad54989bccf056e37fb5c1d6936413f5c2",
+          "manual": true,
+          "moment": true,
+          "page": true,
+          "video": true
+        },
+        "browser": "151.0.7922.34",
+        "externalRequests": 0,
+        "from_stock": {
+          "count": 3,
+          "hash": "47435809e525d207004bcb2ff27c3bf10e388191f6cb711655d6df10b659f0b0",
+          "manual": true,
+          "moment": true,
+          "page": false,
+          "video": true
+        },
+        "interruption": {
+          "action": {
+            "feedback": "Saved items could not be read. Nothing was changed.",
+            "label": "Save",
+            "pressed": false
+          },
+          "after": {
+            "count": 3,
+            "hash": "47435809e525d207004bcb2ff27c3bf10e388191f6cb711655d6df10b659f0b0",
+            "manual": true,
+            "moment": true,
+            "page": false,
+            "video": true
+          },
+          "before": {
+            "count": 3,
+            "hash": "47435809e525d207004bcb2ff27c3bf10e388191f6cb711655d6df10b659f0b0",
+            "manual": true,
+            "moment": true,
+            "page": false,
+            "video": true
+          },
+          "unchanged": true
+        },
+        "launches": 2,
+        "quota": {
+          "action": {
+            "feedback": "Could not update Saved. Your saved items were left unchanged.",
+            "label": "Save",
+            "pressed": false
+          },
+          "filler": 4778672,
+          "realQuotaErrors": 13,
+          "retryCount": 4,
+          "unchanged": true
+        },
+        "scriptErrors": [],
+        "secondRemove": {
+          "displayed": "Saved",
+          "feedback": "Removed from Saved",
+          "label": "Save",
+          "pressed": false,
+          "stillAbsent": true
+        },
+        "secondSave": {
+          "displayed": "Save",
+          "feedback": "Saved on this device",
+          "identical": true,
+          "label": "Saved",
+          "pressed": true
+        },
+        "truncated": {
+          "feedback": "Saved items could not be read. Nothing was changed.",
+          "label": "Save",
+          "preserved": true,
+          "pressed": false
+        }
+      },
+      "reopen_stock": {
+        "browser": "151.0.7922.34",
+        "externalRequests": 0,
+        "from_candidate": {
+          "count": 4,
+          "hash": "81156ee52aff108bd0e09a62574426ad54989bccf056e37fb5c1d6936413f5c2",
+          "manual": true,
+          "moment": true,
+          "page": true,
+          "video": true
+        },
+        "launches": 1,
+        "momentOpened": true,
+        "scriptErrors": []
+      },
+      "stock": {
+        "afterRestart": {
+          "count": 1,
+          "hash": "90b1c04c0152d74cb208843f20c82174bec789bd536fcf3349ed58904cfd5059",
+          "manual": false,
+          "moment": false,
+          "page": true,
+          "video": false
+        },
+        "browser": "151.0.7922.34",
+        "externalRequests": 0,
+        "for_upgrade": {
+          "count": 3,
+          "hash": "47435809e525d207004bcb2ff27c3bf10e388191f6cb711655d6df10b659f0b0",
+          "manual": true,
+          "moment": true,
+          "page": false,
+          "video": true
+        },
+        "interruption": {
+          "action": {
+            "feedback": "Saved on this device",
+            "label": "Saved",
+            "pressed": true
+          },
+          "after": {
+            "count": 1,
+            "hash": "90b1c04c0152d74cb208843f20c82174bec789bd536fcf3349ed58904cfd5059",
+            "manual": false,
+            "moment": false,
+            "page": true,
+            "video": false
+          },
+          "before": {
+            "count": 3,
+            "hash": "41e30805b75a10324946c57e7594cdec53c28df679420e9b466eefb0bbf6550a",
+            "manual": true,
+            "moment": true,
+            "page": false,
+            "video": true
+          },
+          "unchanged": false
+        },
+        "launches": 3,
+        "quota": {
+          "action": {
+            "feedback": "Saved on this device",
+            "label": "Save",
+            "pressed": false
+          },
+          "filler": 4778672,
+          "realQuotaErrors": 13,
+          "retryCount": 4,
+          "unchanged": true
+        },
+        "scriptErrors": [],
+        "secondRemove": {
+          "displayed": "Saved",
+          "feedback": "Saved on this device",
+          "label": "Saved",
+          "pressed": true,
+          "stillAbsent": false
+        },
+        "secondSave": {
+          "displayed": "Save",
+          "feedback": "Removed from Saved",
+          "identical": false,
+          "label": "Save",
+          "pressed": false
+        },
+        "truncated": {
+          "feedback": "Saved on this device",
+          "label": "Saved",
+          "preserved": false,
+          "pressed": true
+        }
+      }
+    },
+    "checks": {
+      "e245f2a": {
+        "new_test_failed_on_stock": true,
+        "patched": {
+          "saved_page_test.mjs": 19,
+          "video_moments_test.mjs": 21
+        },
+        "stock": {
+          "saved_page_test.mjs": 12,
+          "video_moments_test.mjs": 21
+        },
+        "stock_passed_before_new_failure": 12
+      },
+      "fd72652": {
+        "new_test_failed_on_stock": true,
+        "patched": {
+          "saved_page_test.mjs": 19,
+          "video_moments_test.mjs": 21
+        },
+        "stock": {
+          "saved_page_test.mjs": 12,
+          "video_moments_test.mjs": 21
+        },
+        "stock_passed_before_new_failure": 12
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the quota and retry cases in native webviews and verify a mixed-version restart before rollout.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Preserve bookmarks and video moments when an ordinary Save cannot read the list",
+  "updates": []
+}

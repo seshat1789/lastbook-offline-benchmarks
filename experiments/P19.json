@@ -1,0 +1,85 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "P17"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/attributes.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/attributes.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/receipt.json"
+    }
+  ],
+  "finding": "Neither snapshot returned the stored attributes in 18 exact point checks per revision across pins, members and nearby results. The database still contained 1,941 access entries, 490 seasonal entries and 354 opening-hours values.",
+  "id": "P19",
+  "limits": "The label fix addresses record filtering. These probes only test the fields supplied by three desktop routes.",
+  "metrics": {
+    "e245f2a": {
+      "exact_attribute_cases": {
+        "members": 6,
+        "near": 6,
+        "pins": 6
+      },
+      "fields_seen_at_top_or_in_detail": {
+        "members": 0,
+        "near": 0,
+        "pins": 0
+      },
+      "stored": {
+        "access": 1941,
+        "drinking_water": 1339,
+        "drinking_water:legal": 336,
+        "opening_hours": 354,
+        "seasonal": 490,
+        "water_source": 11
+      }
+    },
+    "fd72652": {
+      "exact_attribute_cases": {
+        "members": 6,
+        "near": 6,
+        "pins": 6
+      },
+      "fields_seen_at_top_or_in_detail": {
+        "members": 0,
+        "near": 0,
+        "pins": 0
+      },
+      "stored": {
+        "access": 1941,
+        "drinking_water": 1339,
+        "drinking_water:legal": 336,
+        "opening_hours": 354,
+        "seasonal": 490,
+        "water_source": 11
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Review a selected-point detail response independently and preserve the source text and uncertainty of each field.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Check whether class labels also restore stored point attributes",
+  "updates": [
+    "P11"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G155"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/layout.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/layout.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/lookup.json"
+    }
+  ],
+  "finding": "All 1,014,899 sections and 65,182,057 rows retained their order. A fresh reader reconstructed the original IX03 and compressed GX03 hashes from OG18. The compact decoder checked all 4,259,840 entries using 1,518,656 retained table bytes against 4,792,320 flat. Every compressed index leaf, flag and binding matched in a separate layout scan.",
+  "id": "G157",
+  "limits": "The independent run used the same compact decoder plus the earlier row assembler. The table counts exclude the model bytes, tree, code, index decoder, runtime and working memory. G142 already reports the table sizes.",
+  "metrics": {
+    "index_sha256": "4061de156039cba8c602db2ef44d21d33f92fecb59030c07c85a9e6a637ccd49",
+    "tables": {
+      "compact": {
+        "base": 532480,
+        "block": 32,
+        "contexts": 520,
+        "fit": 0,
+        "head": 266240,
+        "lut": 719936,
+        "retained": 1518656
+      },
+      "flat": {
+        "base": 532480,
+        "block": 0,
+        "contexts": 520,
+        "fit": 0,
+        "head": 0,
+        "lut": 4259840,
+        "retained": 4792320
+      }
+    },
+    "verification": {
+      "all_page_bindings_passed": true,
+      "geometry": {
+        "bytes": 879700052,
+        "header": 9159104,
+        "max_high": 5241,
+        "max_low": 97832,
+        "max_page": 98542,
+        "max_uncompressed_page": 147367,
+        "max_unsplit": 65976,
+        "sha256": "00d73fc1193d1a5db06bafda436e21851308a93a4bcbd378bbf8372eee3ad73f",
+        "split_high": 355076740,
+        "split_low": 505239982,
+        "split_pages": 505664,
+        "unsplit": 10224226,
+        "wide_headers": 4
+      },
+      "node": "v24.22.1",
+      "og18_sha256": "c95b8759daf6ec7a8c453b8cd965fdf59042918718392551427fa82a0ff1c97d",
+      "pages": 509235,
+      "restored_gx03": {
+        "bytes": 1753143808,
+        "sha256": "c53fb4586b791a4b9fe91958155932e8064e9308fc2be0af23b96a439708a060"
+      },
+      "restored_ix03": {
+        "bytes": 988643674,
+        "sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03"
+      },
+      "rows": 65182057,
+      "seconds": 468.381,
+      "slotsChecked": 4259840,
+      "table": {
+        "base": 532480,
+        "block": 32,
+        "contexts": 520,
+        "fit": 0,
+        "head": 266240,
+        "lut": 719936,
+        "retained": 1518656
+      },
+      "zlib": "1.3.2.1-motley-285e94b"
+    }
+  },
+  "needs": "",
+  "next_test": "Check the same file with an independently implemented decoder and measure complete memory use in a constrained client.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Recover the original German streams in a fresh process with compact tables",
+  "updates": [
+    "G99",
+    "G142"
+  ]
+}

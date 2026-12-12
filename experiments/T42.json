@@ -1,0 +1,139 @@
+{
+  "area": "Terrain",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "T32"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/TX.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/reverse.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/reverse.json"
+    }
+  ],
+  "finding": "For 114 complete Texas groups, physical files used 17,689,600 bytes with independent tiles, 14,402,560 with one parent and 13,778,944 predicting the parent from its children. The 570 tiles preserved all 37,355,520 samples. Every fine tile needed one lookup. The 114 coarser requests together required 566.",
+  "id": "T42",
+  "limits": "The controls cover selected complete groups at zooms 9–12. They exclude partial groups, and the alternative moves read cost to the less detailed zooms. No statewide saving is inferred.",
+  "metrics": {
+    "baseline": "92339be3901ccfdb44e7ca99caf0cd451b3f9ec025647e5ab5537a958e73bb05",
+    "chain": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e",
+    "decoded_keyed_sha256": "d5f727163d815f504b0a8e54a4f81d1a3765ab27c4f2b5f68ae10c3e65c26ac9",
+    "keys": 570,
+    "samples": 37355520,
+    "selection": {
+      "11": {
+        "complete": 5100,
+        "parents": 5379,
+        "sampled": 100,
+        "selection_sha256": "57c7a3269bcbb6c87f3b1cff05ac29a91cd71141015f091a223cdbbe69790b9a"
+      },
+      "9": {
+        "complete": 322,
+        "parents": 376,
+        "sampled": 14,
+        "selection_sha256": "7a23ab1247ce227f18cc8f05357dcccaf6a44f2dd1bacd0a2b2ab2c8657021ea"
+      }
+    },
+    "variants": {
+      "control": {
+        "bytes": 17689600,
+        "coarser": {
+          "indexed_gets": 114,
+          "max_calls": 1,
+          "payload_returned": 4290907,
+          "requests": 114
+        },
+        "finer": {
+          "indexed_gets": 456,
+          "max_calls": 1,
+          "payload_returned": 13203097,
+          "requests": 456
+        },
+        "levels": {
+          "11": {
+            "child": 10623670,
+            "converted": 0,
+            "parent": 3527946
+          },
+          "9": {
+            "child": 2579427,
+            "converted": 0,
+            "parent": 762961
+          }
+        }
+      },
+      "forward": {
+        "bytes": 14402560,
+        "coarser": {
+          "indexed_gets": 114,
+          "max_calls": 1,
+          "payload_returned": 4290907,
+          "requests": 114
+        },
+        "finer": {
+          "indexed_gets": 893,
+          "max_calls": 2,
+          "payload_returned": 26934398,
+          "requests": 456
+        },
+        "levels": {
+          "11": {
+            "child": 7986911,
+            "converted": 381,
+            "parent": 3527946
+          },
+          "9": {
+            "child": 1930622,
+            "converted": 56,
+            "parent": 762961
+          }
+        }
+      },
+      "reverse": {
+        "bytes": 13778944,
+        "coarser": {
+          "indexed_gets": 566,
+          "max_calls": 5,
+          "payload_returned": 13585663,
+          "requests": 114
+        },
+        "finer": {
+          "indexed_gets": 456,
+          "max_calls": 1,
+          "payload_returned": 13203097,
+          "requests": 456
+        },
+        "levels": {
+          "11": {
+            "child": 10623670,
+            "converted": 99,
+            "parent": 330921
+          },
+          "9": {
+            "child": 2579427,
+            "converted": 14,
+            "parent": 51693
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test whether a mixed direction helps common zoom sequences while limiting dependency depth and preserving the fastest overview.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Try predicting the coarse tile from four finer neighbors",
+  "updates": [
+    "T21"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "area": "Building and verification",
+  "confidence": "moderate",
+  "decision": "parked",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/corpus.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/formats.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/make_patch.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/mixed.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/regions.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/edges.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/edges.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/recovery/experimental-shadow-index.patch"
+    }
+  ],
+  "finding": "Compressing page bodies shrank the mixed file to 20.15 MB but raised raw DEFLATE size from 12.72 to 14.42 MB. A fast secondary index depended on private FTS tables.",
+  "id": "F03",
+  "limits": "The compressed variant needs custom functions on every connection and slows sampled searches. Raw DEFLATE sizes are separate from archive totals.",
+  "metrics": {
+    "bytes": {
+      "both": {
+        "deflate3": 12438105,
+        "installed": 27885568
+      },
+      "compressed": {
+        "deflate3": 14418555,
+        "installed": 20152320
+      },
+      "lookup": {
+        "deflate3": 12732650,
+        "installed": 32329728
+      },
+      "normalized": {
+        "deflate3": 12404738,
+        "installed": 27033600
+      },
+      "shadow": {
+        "deflate3": 12747002,
+        "installed": 32485376
+      },
+      "size": {
+        "deflate3": 12427055,
+        "installed": 27852800
+      },
+      "stock": {
+        "deflate3": 12720220,
+        "installed": 32292864
+      }
+    },
+    "extract": {
+      "both": {
+        "median_ms": 4.2184,
+        "n": 93,
+        "p95_ms": 61.4535
+      },
+      "fallback": {
+        "median_ms": 86.6401,
+        "n": 93,
+        "p95_ms": 182.2314
+      },
+      "lookup": {
+        "median_ms": 5.6505,
+        "n": 93,
+        "p95_ms": 67.7239
+      },
+      "shadow": {
+        "median_ms": 4.4308,
+        "n": 93,
+        "p95_ms": 77.1234
+      },
+      "size": {
+        "median_ms": 30.6706,
+        "n": 93,
+        "p95_ms": 103.7772
+      },
+      "stock": {
+        "median_ms": 86.6134,
+        "n": 93,
+        "p95_ms": 211.8303
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Revisit only with compatible readers and evidence of a net benefit over F01 or F02.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Secondary index and compressed content",
+  "updates": []
+}

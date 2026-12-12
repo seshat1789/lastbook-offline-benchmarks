@@ -1,0 +1,83 @@
+{
+  "area": "Installation",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [
+    "S06"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/retry.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/byte_locator.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/test_retry.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/masks.json"
+    }
+  ],
+  "finding": "After deleting the source, the 67.18 MB ZIP recovered offline. Testing six candidate offsets cost 327.11 MB of local hashing and no network requests.",
+  "id": "S07",
+  "limits": "Alternative to the four probes in S06. Tested on a single substituted byte. A large candidate set or several changed bytes can exceed the hashing budget.",
+  "metrics": {
+    "fallback_stops": {
+      "bytes_written_at_kill": [
+        2097152,
+        2097152
+      ],
+      "orphan_count": 0,
+      "unrelated_untouched": true
+    },
+    "offline": {
+      "bad_members": 1,
+      "branch_budget_needed": 327114357,
+      "branch_cpu_seconds": 0.15625,
+      "branch_local_bytes": 67174830,
+      "branch_sha256_bytes": 327114357,
+      "branch_wall_seconds": 0.22523,
+      "branches": 6,
+      "cpu_seconds": 0.5938,
+      "elapsed_seconds": 0.999,
+      "headers": 0,
+      "member_refetch_bytes": 0,
+      "one_byte_fixes": 1,
+      "output_hashes_match": true,
+      "possible_offsets": [
+        6
+      ],
+      "probes": 0,
+      "published_bytes_emitted": 0,
+      "refreshed_tail": false,
+      "requested_bytes": 0,
+      "requests": 0,
+      "scratch_payload_bytes": 0,
+      "source_deleted": true,
+      "verified": true,
+      "whole_digest_matched": true,
+      "zip_bytes": 67175413
+    },
+    "tests": 26
+  },
+  "needs": "",
+  "next_test": "Compare hashing with a fresh member download on low-power hardware.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Offline retry from a small candidate set"
+}

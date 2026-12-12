@@ -1,0 +1,63 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "model",
+  "depends_on": [
+    "G07",
+    "A06"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/tight.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/tight-transfer.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/transfer.json"
+    }
+  ],
+  "finding": "Using A06 in G07 projects 3.052 GB zipped and 3.492 GB extracted. This reuses the measured pair’s remaining files and archive overhead.",
+  "id": "G08",
+  "limits": "Uses the delta between two unmarked single-file ZIPs, preserving the existing 66-byte warning. No combined build of this layout yet.",
+  "metrics": {
+    "address_unmarked_zip_bytes": [
+      383869206,
+      323953549
+    ],
+    "address_unpacked_bytes": [
+      440896512,
+      347267072
+    ],
+    "measured_pair_unpacked_bytes": 3585895648,
+    "measured_pair_zip_bytes": 3111791456,
+    "projected_unpacked_bytes": 3492266208,
+    "projected_zip_bytes": 3051875799
+  },
+  "needs": "",
+  "next_test": "Rebuild and retest the two archives with the new reader, markers and proximity ranking.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Germany with tighter address blocks"
+}

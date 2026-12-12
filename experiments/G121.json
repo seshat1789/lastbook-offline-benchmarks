@@ -1,0 +1,470 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/capture.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/check.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/guards.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/guards.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/observe.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/pins.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/review.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/browser.json"
+    }
+  ],
+  "finding": "A 9,049-byte optional file and 209-byte descriptor let five reference layouts skip both queries. Selected opening reads fell from 8,277,396 to 718,321 bytes for the smaller views and from 8,348,812 to 789,737 for the larger ones. SQLite calls fell from 1,871 to 17. All five retained 126,242 places and 14 Nearby entries.",
+  "id": "G121",
+  "limits": "This uses the LP12 pair with overviews. Counts include verification and observed SQLite requests. Caching pins alone increased Nearby reads from 360,648 to 504,108 bytes. Building either file is additional work. Logical read counts do not measure launch time, physical storage or phone performance.",
+  "metrics": {
+    "capture": {
+      "binding": {
+        "bytes": 7672,
+        "generation": "3296f1c35666c2d3990e87d1ed19dc375f8ccc3998b84e498a6280089ff392d8",
+        "sha256": "6b0935b74331877301667d3234c374e144572fd70f6d3fa2daa6b1d3016d9ce8"
+      },
+      "bindingBytes": 170,
+      "bodies": 2,
+      "buildSQL": {
+        "map": {
+          "bytes": 100,
+          "calls": 1,
+          "opens": 1
+        },
+        "national": {
+          "bytes": 28991588,
+          "calls": 7079,
+          "opens": 1
+        },
+        "water": {
+          "bytes": 7045620,
+          "calls": 1725,
+          "opens": 5
+        }
+      },
+      "distinctKeys": 5,
+      "extended": {
+        "bytes": 9049,
+        "center": [
+          51.3263645940425,
+          10.4575162
+        ],
+        "generation": "3296f1c35666c2d3990e87d1ed19dc375f8ccc3998b84e498a6280089ff392d8",
+        "sha256": "b8154be73a4aa54722f54b599a255cc6f6cd3911c4661baf94cdefe4f8df5ebf"
+      },
+      "extendedBytes": 209,
+      "extraSQL": {
+        "map": {
+          "bytes": 8192,
+          "calls": 2,
+          "opens": 0
+        },
+        "national": {
+          "bytes": 126976,
+          "calls": 31,
+          "opens": 0
+        },
+        "water": {
+          "bytes": 229576,
+          "calls": 58,
+          "opens": 2
+        }
+      },
+      "near": {
+        "bytes": 4409,
+        "key": [
+          51.3263645940425,
+          10.4575162,
+          [
+            "hospital",
+            "clinic",
+            "doctors",
+            "pharmacy",
+            "chemist",
+            "fire_station",
+            "police",
+            "shelter",
+            "drinking_water",
+            "reservoir",
+            "lake"
+          ],
+          3
+        ],
+        "rows": 30,
+        "sha256": "734805c3c7d5696c312ce08cefdb65068aec3e31a9c889246e60019e838454fc"
+      },
+      "queries": {
+        "desktop": {
+          "bytes": 24840,
+          "cells": 70,
+          "key": [
+            2.2412109375,
+            43.8134765625,
+            18.80859375,
+            57.3541259765625,
+            1.2744140625,
+            0.7965087890625,
+            [
+              "chemist",
+              "clinic",
+              "doctors",
+              "drinking_water",
+              "fire_station",
+              "hospital",
+              "lake",
+              "pharmacy",
+              "police",
+              "reservoir",
+              "shelter"
+            ]
+          ],
+          "sha256": "8b1da6e81c7c97a25dbc0b727bc8b4d7b8431847aa0707ce06b81971155b24f4",
+          "sites": 126242
+        },
+        "phone360": {
+          "bytes": 6611,
+          "cells": 18,
+          "key": [
+            0.3515625,
+            42.4951171875,
+            19.3359375,
+            60.29296875,
+            3.1640625,
+            1.9775390625,
+            [
+              "chemist",
+              "clinic",
+              "doctors",
+              "drinking_water",
+              "fire_station",
+              "hospital",
+              "lake",
+              "pharmacy",
+              "police",
+              "reservoir",
+              "shelter"
+            ]
+          ],
+          "sha256": "dd8176a1108c70631db436a609a022f62b25655ef3f4b90009f299012be0288b",
+          "sites": 126242
+        },
+        "phone390": {
+          "bytes": 6611,
+          "cells": 18,
+          "key": [
+            0.3515625,
+            40.517578125,
+            19.3359375,
+            60.29296875,
+            3.1640625,
+            1.9775390625,
+            [
+              "chemist",
+              "clinic",
+              "doctors",
+              "drinking_water",
+              "fire_station",
+              "hospital",
+              "lake",
+              "pharmacy",
+              "police",
+              "reservoir",
+              "shelter"
+            ]
+          ],
+          "sha256": "dd8176a1108c70631db436a609a022f62b25655ef3f4b90009f299012be0288b",
+          "sites": 126242
+        },
+        "smallDesktop": {
+          "bytes": 6611,
+          "cells": 18,
+          "key": [
+            -2.8125,
+            44.47265625,
+            22.5,
+            58.3154296875,
+            3.1640625,
+            1.9775390625,
+            [
+              "chemist",
+              "clinic",
+              "doctors",
+              "drinking_water",
+              "fire_station",
+              "hospital",
+              "lake",
+              "pharmacy",
+              "police",
+              "reservoir",
+              "shelter"
+            ]
+          ],
+          "sha256": "dd8176a1108c70631db436a609a022f62b25655ef3f4b90009f299012be0288b",
+          "sites": 126242
+        },
+        "tablet": {
+          "bytes": 24840,
+          "cells": 70,
+          "key": [
+            -0.3076171875,
+            43.8134765625,
+            21.357421875,
+            57.3541259765625,
+            1.2744140625,
+            0.7965087890625,
+            [
+              "chemist",
+              "clinic",
+              "doctors",
+              "drinking_water",
+              "fire_station",
+              "hospital",
+              "lake",
+              "pharmacy",
+              "police",
+              "reservoir",
+              "shelter"
+            ]
+          ],
+          "sha256": "8b1da6e81c7c97a25dbc0b727bc8b4d7b8431847aa0707ce06b81971155b24f4",
+          "sites": 126242
+        }
+      }
+    },
+    "reference": {
+      "desktop": {
+        "bundle": {
+          "selectedReadBytes": 789737,
+          "sqlCalls": 17,
+          "sqlite": {
+            "info": 57844
+          }
+        },
+        "cached": {
+          "selectedReadBytes": 1292429,
+          "sqlCalls": 143,
+          "sqlite": {
+            "info": 57844,
+            "near": 504108
+          }
+        },
+        "control": {
+          "selectedReadBytes": 8348812,
+          "sqlCalls": 1871,
+          "sqlite": {
+            "info": 57844,
+            "near": 360648,
+            "pins": 7217352
+          }
+        }
+      },
+      "phone360": {
+        "bundle": {
+          "selectedReadBytes": 718321,
+          "sqlCalls": 17,
+          "sqlite": {
+            "info": 57844
+          }
+        },
+        "cached": {
+          "selectedReadBytes": 1221013,
+          "sqlCalls": 143,
+          "sqlite": {
+            "info": 57844,
+            "near": 504108
+          }
+        },
+        "control": {
+          "selectedReadBytes": 8277396,
+          "sqlCalls": 1871,
+          "sqlite": {
+            "info": 57844,
+            "near": 360648,
+            "pins": 7217352
+          }
+        }
+      },
+      "phone390": {
+        "bundle": {
+          "selectedReadBytes": 718321,
+          "sqlCalls": 17,
+          "sqlite": {
+            "info": 57844
+          }
+        },
+        "cached": {
+          "selectedReadBytes": 1221013,
+          "sqlCalls": 143,
+          "sqlite": {
+            "info": 57844,
+            "near": 504108
+          }
+        },
+        "control": {
+          "selectedReadBytes": 8277396,
+          "sqlCalls": 1871,
+          "sqlite": {
+            "info": 57844,
+            "near": 360648,
+            "pins": 7217352
+          }
+        }
+      },
+      "smallDesktop": {
+        "bundle": {
+          "selectedReadBytes": 718321,
+          "sqlCalls": 17,
+          "sqlite": {
+            "info": 57844
+          }
+        },
+        "cached": {
+          "selectedReadBytes": 1221013,
+          "sqlCalls": 143,
+          "sqlite": {
+            "info": 57844,
+            "near": 504108
+          }
+        },
+        "control": {
+          "selectedReadBytes": 8277396,
+          "sqlCalls": 1871,
+          "sqlite": {
+            "info": 57844,
+            "near": 360648,
+            "pins": 7217352
+          }
+        },
+        "late": {
+          "selectedReadBytes": 1286749,
+          "sqlCalls": 161,
+          "sqlite": {
+            "info": 57844,
+            "near": 471240,
+            "pins": 98604
+          }
+        },
+        "lateplus": {
+          "selectedReadBytes": 816925,
+          "sqlCalls": 44,
+          "sqlite": {
+            "info": 57844,
+            "pins": 98604
+          }
+        },
+        "stale": {
+          "selectedReadBytes": 8287233,
+          "sqlCalls": 1871,
+          "sqlite": {
+            "info": 57844,
+            "near": 360648,
+            "pins": 7217352
+          }
+        }
+      },
+      "tablet": {
+        "bundle": {
+          "selectedReadBytes": 789737,
+          "sqlCalls": 17,
+          "sqlite": {
+            "info": 57844
+          }
+        },
+        "cached": {
+          "selectedReadBytes": 1292429,
+          "sqlCalls": 143,
+          "sqlite": {
+            "info": 57844,
+            "near": 504108
+          }
+        },
+        "control": {
+          "selectedReadBytes": 8348812,
+          "sqlCalls": 1871,
+          "sqlite": {
+            "info": 57844,
+            "near": 360648,
+            "pins": 7217352
+          }
+        },
+        "late": {
+          "selectedReadBytes": 1358165,
+          "sqlCalls": 161,
+          "sqlite": {
+            "info": 57844,
+            "near": 471240,
+            "pins": 98604
+          }
+        },
+        "lateplus": {
+          "selectedReadBytes": 888341,
+          "sqlCalls": 44,
+          "sqlite": {
+            "info": 57844,
+            "pins": 98604
+          }
+        },
+        "stale": {
+          "selectedReadBytes": 8358649,
+          "sqlCalls": 1871,
+          "sqlite": {
+            "info": 57844,
+            "near": 360648,
+            "pins": 7217352
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the full opening, including receipt verification, in a fresh process on constrained hardware.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Cache the first German pin clusters and Nearby responses",
+  "updates": [
+    "G105",
+    "G106"
+  ]
+}

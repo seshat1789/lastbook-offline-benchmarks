@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "area": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "string"
+    },
+    "decision": {
+      "type": "string"
+    },
+    "depends_on": {
+      "items": {
+        "pattern": "^[A-Z]+[0-9]+$",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "evidence": {
+      "type": "string"
+    },
+    "files": {
+      "items": {
+        "properties": {
+          "archive": {
+            "type": "string"
+          },
+          "member": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "archive",
+          "member"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "finding": {
+      "type": "string"
+    },
+    "id": {
+      "pattern": "^[A-Z]+[0-9]+$",
+      "type": "string"
+    },
+    "limits": {
+      "type": "string"
+    },
+    "metrics": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "needs": {
+      "type": "string"
+    },
+    "next_test": {
+      "type": "string"
+    },
+    "replaces": {
+      "items": {
+        "pattern": "^[A-Z]+[0-9]+$",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "round": {
+      "type": "string"
+    },
+    "superseded_by": {
+      "items": {
+        "pattern": "^[A-Z]+[0-9]+$",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "title": {
+      "type": "string"
+    },
+    "updates": {
+      "items": {
+        "pattern": "^[A-Z]+[0-9]+$",
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "area",
+    "confidence",
+    "decision",
+    "depends_on",
+    "evidence",
+    "files",
+    "finding",
+    "id",
+    "limits",
+    "metrics",
+    "needs",
+    "next_test",
+    "replaces",
+    "round",
+    "superseded_by",
+    "title"
+  ],
+  "title": "Lastbook observation v1",
+  "type": "object"
+}

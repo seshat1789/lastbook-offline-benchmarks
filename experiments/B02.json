@@ -1,0 +1,55 @@
+{
+  "area": "Building and verification",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/search-rebuild.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/check_rebuild.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/buildcost/recheck.json"
+    }
+  ],
+  "finding": "Unchanged pack builds fell from 1,015 to 104 ms median. All 21 shipped files matched. Twelve input or output changes forced rebuilding.",
+  "id": "B02",
+  "limits": "Two sets of five alternating Windows repeats on a search-heavy snapshot. No maps, videos or macOS clones. First-build gains are unproven.",
+  "metrics": {
+    "identical_ship_files": true,
+    "input_rows": 12000,
+    "invalidation_cases": 12,
+    "medians_ms": [
+      1015.468,
+      103.958
+    ],
+    "output_index_bytes": 13799424,
+    "reference_pack_files": 21,
+    "repeat_run_medians_ms": [
+      1170.393,
+      102.799
+    ],
+    "search_rows": 11077,
+    "snapshot_bytes": 14950400
+  },
+  "needs": "Exclusively owned output, a frozen source and a trusted private publisher cache.",
+  "next_test": "Check a production-size snapshot, first-build hashing cost and any additional index inputs.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Reuse frozen search index"
+}

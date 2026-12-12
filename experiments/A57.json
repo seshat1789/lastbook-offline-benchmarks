@@ -1,0 +1,356 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "A56"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/core.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/main-checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/main.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/staging-checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street.patch"
+    }
+  ],
+  "finding": "Of 13 contradictory probes, allowing prefixes returned eight matches and requiring only the complete normalized key returned five. Requiring literal name and type agreement returned none and found all eight positives. On each snapshot, 72 additional contradictions stayed empty and 45 unrelated responses matched. Both passed 22 focused tests, with 23 passing on main alongside #640.",
+  "id": "A57",
+  "limits": "The parser still has to distinguish a direction from a letter and a type from part of the name. The synthetic answers cover selected spellings. The regional controls reuse A56.",
+  "metrics": {
+    "610": {
+      "patch": "91289cb4533a1c8c3d91ac15eda7e107f6f44b463950ff70ce5599fe5b95b932",
+      "source": "e245f2a",
+      "synthetic": {
+        "allow_prefix": {
+          "contradictions_with_hits": [
+            "street_prefix",
+            "longer_name",
+            "letter_is_not_direction",
+            "wrong_north",
+            "direction_is_not_letter",
+            "implied_direction",
+            "saint_is_not_street",
+            "wrong_south"
+          ],
+          "mixed_null_city": "TypeError",
+          "negative_count": 13,
+          "policy": {
+            "city_prefix": [
+              "44 East Avenue"
+            ],
+            "direction_abbrev": [
+              "48 East Avenue"
+            ],
+            "direction_name": [
+              "45 Avenue E"
+            ],
+            "incomplete_suffix": [
+              "48 East Avenue"
+            ],
+            "single_word": []
+          },
+          "positive_count": 8,
+          "positive_found": [
+            "suffix",
+            "letter",
+            "literal_end",
+            "suffix_period",
+            "partial_city",
+            "state_name",
+            "extra_zip_digits",
+            "exact_city"
+          ]
+        },
+        "candidate": {
+          "contradictions_with_hits": [],
+          "mixed_null_city": [
+            "53 South Avenue",
+            "53 South Avenue"
+          ],
+          "negative_count": 13,
+          "policy": {
+            "city_prefix": [
+              "44 East Avenue"
+            ],
+            "direction_abbrev": [],
+            "direction_name": [],
+            "incomplete_suffix": [
+              "48 East Avenue"
+            ],
+            "single_word": []
+          },
+          "positive_count": 8,
+          "positive_found": [
+            "suffix",
+            "letter",
+            "literal_end",
+            "suffix_period",
+            "partial_city",
+            "state_name",
+            "extra_zip_digits",
+            "exact_city"
+          ]
+        },
+        "exact_norm": {
+          "contradictions_with_hits": [
+            "letter_is_not_direction",
+            "wrong_north",
+            "direction_is_not_letter",
+            "saint_is_not_street",
+            "wrong_south"
+          ],
+          "mixed_null_city": "TypeError",
+          "negative_count": 13,
+          "policy": {
+            "city_prefix": [
+              "44 East Avenue"
+            ],
+            "direction_abbrev": [
+              "48 East Avenue"
+            ],
+            "direction_name": [
+              "45 Avenue E"
+            ],
+            "incomplete_suffix": [
+              "48 East Avenue"
+            ],
+            "single_word": []
+          },
+          "positive_count": 8,
+          "positive_found": [
+            "suffix",
+            "letter",
+            "literal_end",
+            "suffix_period",
+            "partial_city",
+            "state_name",
+            "extra_zip_digits",
+            "exact_city"
+          ]
+        },
+        "original": {
+          "contradictions_with_hits": [],
+          "mixed_null_city": [],
+          "negative_count": 13,
+          "policy": {
+            "city_prefix": [],
+            "direction_abbrev": [],
+            "direction_name": [],
+            "incomplete_suffix": [],
+            "single_word": []
+          },
+          "positive_count": 8,
+          "positive_found": []
+        }
+      },
+      "unit": {
+        "candidate": {
+          "expected_failures": 0,
+          "failed_assertions": 0,
+          "failed_methods": [],
+          "tests": 22
+        },
+        "stock": {
+          "expected_failures": 0,
+          "failed_assertions": 1,
+          "failed_methods": [
+            "test_complete_street_names_made_of_directions_and_street_types"
+          ],
+          "tests": 22
+        }
+      }
+    },
+    "main": {
+      "both_orders_equal": true,
+      "patch": "d32666836dd832f1c81381816fda8ce9354dc45a3c64f45dac301661dc76e161",
+      "source": "fd72652",
+      "synthetic": {
+        "allow_prefix": {
+          "contradictions_with_hits": [
+            "street_prefix",
+            "longer_name",
+            "letter_is_not_direction",
+            "wrong_north",
+            "direction_is_not_letter",
+            "implied_direction",
+            "saint_is_not_street",
+            "wrong_south"
+          ],
+          "mixed_null_city": "TypeError",
+          "negative_count": 13,
+          "policy": {
+            "city_prefix": [
+              "44 East Avenue"
+            ],
+            "direction_abbrev": [
+              "48 East Avenue"
+            ],
+            "direction_name": [
+              "45 Avenue E"
+            ],
+            "incomplete_suffix": [
+              "48 East Avenue"
+            ],
+            "single_word": []
+          },
+          "positive_count": 8,
+          "positive_found": [
+            "suffix",
+            "letter",
+            "literal_end",
+            "suffix_period",
+            "partial_city",
+            "state_name",
+            "extra_zip_digits",
+            "exact_city"
+          ]
+        },
+        "candidate": {
+          "contradictions_with_hits": [],
+          "mixed_null_city": [
+            "53 South Avenue",
+            "53 South Avenue"
+          ],
+          "negative_count": 13,
+          "policy": {
+            "city_prefix": [
+              "44 East Avenue"
+            ],
+            "direction_abbrev": [],
+            "direction_name": [],
+            "incomplete_suffix": [
+              "48 East Avenue"
+            ],
+            "single_word": []
+          },
+          "positive_count": 8,
+          "positive_found": [
+            "suffix",
+            "letter",
+            "literal_end",
+            "suffix_period",
+            "partial_city",
+            "state_name",
+            "extra_zip_digits",
+            "exact_city"
+          ]
+        },
+        "exact_norm": {
+          "contradictions_with_hits": [
+            "letter_is_not_direction",
+            "wrong_north",
+            "direction_is_not_letter",
+            "saint_is_not_street",
+            "wrong_south"
+          ],
+          "mixed_null_city": "TypeError",
+          "negative_count": 13,
+          "policy": {
+            "city_prefix": [
+              "44 East Avenue"
+            ],
+            "direction_abbrev": [
+              "48 East Avenue"
+            ],
+            "direction_name": [
+              "45 Avenue E"
+            ],
+            "incomplete_suffix": [
+              "48 East Avenue"
+            ],
+            "single_word": []
+          },
+          "positive_count": 8,
+          "positive_found": [
+            "suffix",
+            "letter",
+            "literal_end",
+            "suffix_period",
+            "partial_city",
+            "state_name",
+            "extra_zip_digits",
+            "exact_city"
+          ]
+        },
+        "original": {
+          "contradictions_with_hits": [],
+          "mixed_null_city": [],
+          "negative_count": 13,
+          "policy": {
+            "city_prefix": [],
+            "direction_abbrev": [],
+            "direction_name": [],
+            "incomplete_suffix": [],
+            "single_word": []
+          },
+          "positive_count": 8,
+          "positive_found": []
+        }
+      },
+      "unit": {
+        "candidate": {
+          "expected_failures": 0,
+          "failed_assertions": 0,
+          "failed_methods": [],
+          "tests": 22
+        },
+        "stock": {
+          "expected_failures": 0,
+          "failed_assertions": 1,
+          "failed_methods": [
+            "test_complete_street_names_made_of_directions_and_street_types"
+          ],
+          "tests": 22
+        },
+        "with_640": {
+          "expected_failures": 0,
+          "failed_assertions": 0,
+          "failed_methods": [],
+          "tests": 23
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Collect more examples with ambiguous names and missing localities before extending matching to partial input.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Challenge complete-name matching with conflicting directions and abbreviations",
+  "updates": []
+}

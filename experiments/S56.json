@@ -1,0 +1,221 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/clicks.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/coverage.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/first.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/history.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/second.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/verify.py"
+    }
+  ],
+  "finding": "On #610 the completed list blocked adding a removed address index again in three scenarios. Reloading let the original page finish. Clearing the completed queue let each retry finish without reloading and left the same final state. The independent JavaScript check failed with only the coverage change. Both changes together passed 12 Python and 28 JavaScript checks.",
+  "id": "S56",
+  "limits": "These are three of the same ten paired scenarios as S55. The candidate clears only a completed list after removal. Unfinished and failing lists still need separate recovery checks.",
+  "metrics": {
+    "checks": {
+      "both_checks": {
+        "node_count": 28,
+        "node_failing": [],
+        "python_count": 12,
+        "python_failing": [],
+        "sha256": "b8e5839e59cddcedb5f48e19d0f45b18203f0e13dd8a1b1ddd71b1871d6b0b08"
+      },
+      "coverage": "eb78dbcfda451fcd4042b7b2d37bbd5a33d2340d1cc564219fb399824370890f",
+      "coverage_checks": {
+        "node_count": 28,
+        "node_failing": [
+          "a removed address search can be queued again"
+        ],
+        "python_count": 12,
+        "python_failing": [],
+        "sha256": "e0d227f0378b926cd8a0df6f783289375f0ae8ea1a35115867cc8fcd18c556b0"
+      },
+      "history": "3e1687c8cccbb0e614d91ff44c630206cd443b0ff4ec4d8e594f1e98e64e4286",
+      "history_checks": {
+        "node_count": 28,
+        "node_failing": [],
+        "python_count": 12,
+        "python_failing": [
+          "test_us_addresses_after_adding_another_country"
+        ],
+        "sha256": "21aca51c1b82d38c33a4ef041f2b2cd74626c06559c33d18611d9dfcdbb164ef"
+      },
+      "original_checks": {
+        "node_count": 28,
+        "node_failing": [
+          "a removed address search can be queued again"
+        ],
+        "python_count": 12,
+        "python_failing": [
+          "test_us_addresses_after_adding_another_country"
+        ],
+        "sha256": "d3537d7c42453b217c142a53de3c9434707f52e632b4f61f5f1a5d3e9ebe7cb5"
+      }
+    },
+    "states": {
+      "multiple": {
+        "address_requests": [
+          [
+            "NY",
+            "CA",
+            "NY"
+          ],
+          [
+            "NY",
+            "CA",
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            "NY",
+            "CA",
+            null
+          ],
+          [
+            "NY",
+            "CA",
+            null
+          ]
+        ],
+        "name": "multiple",
+        "needed_reload": [
+          true,
+          false
+        ],
+        "payload": [
+          2951296,
+          2951296
+        ]
+      },
+      "readd": {
+        "address_requests": [
+          [
+            "NY",
+            "NY"
+          ],
+          [
+            "NY",
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            "NY",
+            null
+          ],
+          [
+            "NY",
+            null
+          ]
+        ],
+        "name": "readd",
+        "needed_reload": [
+          true,
+          false
+        ],
+        "payload": [
+          1600741,
+          1600741
+        ]
+      },
+      "states": {
+        "address_requests": [
+          [
+            "NY",
+            "DE",
+            "DE"
+          ],
+          [
+            "NY",
+            "DE",
+            "DE"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ]
+        ],
+        "name": "states",
+        "needed_reload": [
+          true,
+          false
+        ],
+        "payload": [
+          750558,
+          750558
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat removal during an interrupted queue and confirm a waiting action survives the next launch.",
+  "replaces": [],
+  "round": "U",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Allow a removed address search to rejoin a finished queue",
+  "updates": []
+}

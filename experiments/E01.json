@@ -1,0 +1,124 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/same-edition.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/source-sha256.txt"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/build_books.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/results.json"
+    }
+  ],
+  "finding": "Switching library folders left the page on edition A while search and Chat read B. A shared archive opener returned B to all three.",
+  "id": "E01",
+  "limits": "Actual libzim archives with generated articles. The harness switches roots in one running process. Client lifecycle and Windows file locks matter.",
+  "metrics": {
+    "baseline": {
+      "archive_opens_two_roots": 3,
+      "bs4": "4.15.0",
+      "libzim": "3.13.0",
+      "root_switch": {
+        "agrees": false,
+        "api": "B",
+        "chat": "B",
+        "page": "A"
+      },
+      "stock_tests": [
+        "Ran 31 tests in 0.542s",
+        "OK"
+      ],
+      "zim_bytes": [
+        77743,
+        77743
+      ]
+    },
+    "combined": {
+      "archive_opens_two_roots": 2,
+      "bs4": "4.15.0",
+      "libzim": "3.13.0",
+      "root_switch": {
+        "agrees": true,
+        "api": "B",
+        "chat": "B",
+        "page": "B"
+      },
+      "stock_tests": [
+        "Ran 31 tests in 0.475s",
+        "OK"
+      ],
+      "zim_bytes": [
+        77743,
+        77743
+      ]
+    },
+    "edition": {
+      "archive_opens_two_roots": 2,
+      "bs4": "4.15.0",
+      "libzim": "3.13.0",
+      "root_switch": {
+        "agrees": true,
+        "api": "B",
+        "chat": "B",
+        "page": "B"
+      },
+      "stock_tests": [
+        "Ran 31 tests in 0.464s",
+        "OK"
+      ],
+      "zim_bytes": [
+        77743,
+        77743
+      ]
+    },
+    "reuse": {
+      "archive_opens_two_roots": 3,
+      "bs4": "4.15.0",
+      "libzim": "3.13.0",
+      "root_switch": {
+        "agrees": false,
+        "api": "B",
+        "chat": "B",
+        "page": "A"
+      },
+      "stock_tests": [
+        "Ran 31 tests in 0.635s",
+        "OK"
+      ],
+      "zim_bytes": [
+        77743,
+        77743
+      ]
+    }
+  },
+  "needs": "libzim and BeautifulSoup.",
+  "next_test": "Check the packaged client’s switch path and open archive handles.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Encyclopedia edition switch"
+}

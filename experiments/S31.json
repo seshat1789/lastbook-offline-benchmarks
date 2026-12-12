@@ -1,0 +1,218 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "S29",
+    "S30"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/restart-safe.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/compat.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/ready-maps.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/normal-safe.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/same-size-safe.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/focused-safe.json"
+    }
+  ],
+  "finding": "Keeping the staged catalogue aside until maps were ready made all six older-client retries stop before activation. A subsequent retry with the revised client recovered all six. Six pre-existing jobs and six interrupted copies also recovered. Setup refused edits during partial copies. Focused tests passed 69 alone and 109 in combination.",
+  "id": "S31",
+  "limits": "An older client cannot complete the unfinished job. A reader needs the revised Setup client for this recovery path. Earlier jobs or partial copies can still block edits. No physical power cut was tested.",
+  "metrics": {
+    "compatibility": {
+      "downgrade": {
+        "agreed": 6,
+        "cases": 6,
+        "refusals": 6
+      },
+      "mid-copy": {
+        "agreed": 6,
+        "cases": 6,
+        "refusals": 0
+      },
+      "previous": {
+        "agreed": 6,
+        "cases": 6,
+        "refusals": 0
+      }
+    },
+    "example": {
+      "agrees": true,
+      "case": "none",
+      "change": {
+        "ok": true
+      },
+      "current": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "expected": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "held": null,
+      "interrupted": [],
+      "original": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "refused": "activate",
+      "requests": [
+        "Lastbook-Small.zip",
+        "model.gguf",
+        "model.gguf"
+      ],
+      "restart": true,
+      "retained_old": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "variant": "downgrade"
+    },
+    "focused": {
+      "defer": {
+        "api_sha256": "740af67b87e6c4476884d500a666e936062fdd8726cedd4ecaeebb469710a25b",
+        "collected": 69,
+        "diffs": [
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_setup.py"
+            ],
+            "name": "ready-maps.patch",
+            "sha256": "33e8edc3e469b0d0b7ae8809a7a188cc1c6d76fa50a7bf3d8f01e29abd5dd282"
+          }
+        ],
+        "exit": 0,
+        "failures": [],
+        "reproduced": false,
+        "tests": [
+          "app.tests.test_setup.Switching",
+          "app.tests.test_setup.Maps",
+          "app.tests.test_setup.ContentRevisions"
+        ]
+      },
+      "stock": {
+        "api_sha256": "36c3a5ecff54be2662611e2c69069ec9c0a30056de75b6def546958e569c9cc5",
+        "collected": 2,
+        "diffs": [
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_setup.py"
+            ],
+            "name": "ready-maps.patch",
+            "sha256": "33e8edc3e469b0d0b7ae8809a7a188cc1c6d76fa50a7bf3d8f01e29abd5dd282"
+          }
+        ],
+        "exit": 1,
+        "failures": [
+          "test_map_edits_after_library_download_cannot_be_undone_by_retry (app.tests.test_setup.Switching.test_map_edits_after_library_download_cannot_be_undone_by_retry)"
+        ],
+        "reproduced": true,
+        "tests": [
+          "app.tests.test_setup.Switching.test_map_edits_after_library_download_cannot_be_undone_by_retry",
+          "app.tests.test_setup.Switching.test_cancelled_upgrade_allows_map_edits"
+        ]
+      },
+      "together": {
+        "api_sha256": "740af67b87e6c4476884d500a666e936062fdd8726cedd4ecaeebb469710a25b",
+        "collected": 109,
+        "diffs": [
+          {
+            "files": [
+              "app/tests/test_map_sets.py",
+              "app/tests/test_address_search.py",
+              "app/tests/test_multi_map.py"
+            ],
+            "name": "windows-fixtures.patch",
+            "sha256": "c0f3b95ebc949f9e52fe2670cd3769c19994d73269cf5314f1956ef2124d32b1"
+          },
+          {
+            "files": [
+              "engine/map_sets.py",
+              "app/tests/test_map_sets.py"
+            ],
+            "name": "launch.patch",
+            "sha256": "3ff06bf57377199a6943cf389a64b2eeb646356716c0ce4e5cad9c53b0f2a371"
+          },
+          {
+            "files": [
+              "engine/setup/geometry_pair.py",
+              "engine/setup/install.py",
+              "packaging/linux/stage_linux.py",
+              "app/tests/geo_fixture.py",
+              "app/tests/test_geometry_pair.py",
+              "CONTRIBUTING.md"
+            ],
+            "name": "Lastbook-627-setup.patch",
+            "sha256": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac"
+          },
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_setup.py"
+            ],
+            "name": "ready-maps.patch",
+            "sha256": "33e8edc3e469b0d0b7ae8809a7a188cc1c6d76fa50a7bf3d8f01e29abd5dd282"
+          }
+        ],
+        "exit": 0,
+        "failures": [],
+        "reproduced": false,
+        "tests": [
+          "app.tests.test_setup.Switching",
+          "app.tests.test_setup.Maps",
+          "app.tests.test_setup.ContentRevisions",
+          "app.tests.test_geometry_pair",
+          "app.tests.test_multi_map"
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Interrupt the catalogue moves themselves and test a change made from an older client while the revised copy is pending.",
+  "replaces": [],
+  "round": "R",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Keep an incomplete library out of the older activation path",
+  "updates": [
+    "S25",
+    "S26"
+  ]
+}

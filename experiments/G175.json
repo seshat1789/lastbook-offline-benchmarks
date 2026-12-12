@@ -1,0 +1,189 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G159",
+    "G162"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/stage.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/stage.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/registry.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/catalog.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/restarts.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/summary.json"
+    }
+  ],
+  "finding": "Each state ran 284 calls with the other state absent. A Delaware installation missing its addresses failed before activation and the earlier Rhode Island selection reopened. After completing Delaware, both worked. Retiring the Rhode Island folder left Delaware active. The shared base stayed in place.",
+  "id": "G175",
+  "limits": "The fixture retired a test folder without deleting files. A missing dependency still produced a file error. The separate seven-process restart replay checked logical selection and held readers.",
+  "metrics": {
+    "installed_member_bytes": {
+      "base": 442010004,
+      "de": 87560072,
+      "de-addresses": 4841472,
+      "ri": 56974152,
+      "ri-addresses": 3137536
+    },
+    "missing_address": "FileNotFoundError on absent address member",
+    "no_copy_of_base_during_transition": true,
+    "physical_deletions": 0,
+    "standalone": {
+      "de": {
+        "ordered_response_sha256": "d45572fab7a0b511607e516ced512fdc4cae632681b3dce36ef205341c6a10ee",
+        "provider": {
+          "geo_calls": 54,
+          "geo_features": 47903,
+          "water_calls": 54,
+          "water_features": 1710
+        },
+        "requests": 284,
+        "standalone": true,
+        "state": "de"
+      },
+      "ri": {
+        "ordered_response_sha256": "56e88bcbb08a004e55bd14991650c3bab670d370fc3863f172e7e3ed6c0955e7",
+        "provider": {
+          "geo_calls": 51,
+          "geo_features": 46194,
+          "water_calls": 51,
+          "water_features": 2225
+        },
+        "requests": 284,
+        "standalone": true,
+        "state": "ri"
+      }
+    },
+    "trace": [
+      {
+        "active": {
+          "probes": {
+            "ri": {
+              "high_zoom_read": true,
+              "low_zoom_cache": false,
+              "ordered_sha256": "09affe9ae3dd735391d31ae84aff0c7fac76c23928bee6e3252caa4b43c8c27b",
+              "requests": 4
+            }
+          },
+          "selected": [
+            "ri"
+          ],
+          "verified_files": 15
+        },
+        "event": "RI only",
+        "installed_folder_bytes": {
+          "base": 442010004,
+          "ri": 60111688
+        }
+      },
+      {
+        "active": {
+          "probes": {
+            "ri": {
+              "high_zoom_read": true,
+              "low_zoom_cache": true,
+              "ordered_sha256": "09affe9ae3dd735391d31ae84aff0c7fac76c23928bee6e3252caa4b43c8c27b",
+              "requests": 4
+            }
+          },
+          "selected": [
+            "ri"
+          ],
+          "verified_files": 15
+        },
+        "event": "DE map extracted without its required addresses",
+        "installed_folder_bytes": {
+          "base": 442010004,
+          "de": 87560072,
+          "ri": 60111688
+        }
+      },
+      {
+        "active": {
+          "probes": {
+            "de": {
+              "high_zoom_read": true,
+              "low_zoom_cache": false,
+              "ordered_sha256": "a9e360cad452b0f19b26f8d5466d4af61f6d8d568fcfc7a2a8cd39452c108b13",
+              "requests": 4
+            },
+            "ri": {
+              "high_zoom_read": true,
+              "low_zoom_cache": true,
+              "ordered_sha256": "09affe9ae3dd735391d31ae84aff0c7fac76c23928bee6e3252caa4b43c8c27b",
+              "requests": 4
+            }
+          },
+          "selected": [
+            "de",
+            "ri"
+          ],
+          "verified_files": 24
+        },
+        "event": "Both complete",
+        "installed_folder_bytes": {
+          "base": 442010004,
+          "de": 92401544,
+          "ri": 60111688
+        }
+      },
+      {
+        "active": {
+          "probes": {
+            "de": {
+              "high_zoom_read": true,
+              "low_zoom_cache": true,
+              "ordered_sha256": "a9e360cad452b0f19b26f8d5466d4af61f6d8d568fcfc7a2a8cd39452c108b13",
+              "requests": 4
+            }
+          },
+          "selected": [
+            "de"
+          ],
+          "verified_files": 15
+        },
+        "event": "DE only",
+        "installed_folder_bytes": {
+          "base": 442010004,
+          "de": 92401544
+        }
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Translate the dependency error for users and verify the full installation transaction with live readers before reclaiming old files.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Keep Rhode Island usable during a partial Delaware installation",
+  "updates": [
+    "G88"
+  ]
+}

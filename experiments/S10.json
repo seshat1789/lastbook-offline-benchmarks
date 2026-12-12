@@ -1,0 +1,202 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/pending-io.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/entry.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/switching.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/entry.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/switching.json"
+    }
+  ],
+  "finding": "One failed read discarded a staged update. After an interrupted move, a Windows file lock also led to loss of both test assets. The patch preserved the model and address index and activated the update on retry in all ten scenarios.",
+  "id": "S10",
+  "limits": "Small fixtures. Real Windows lock, injected write failures and interruption. The entry test bypassed the native shell. PRs #354 and #504 tested separately on affected Python code.",
+  "metrics": {
+    "map_retry": [
+      {
+        "map": "old",
+        "payload": "old",
+        "pending": false,
+        "retained": false
+      },
+      {
+        "map": "new",
+        "payload": "new",
+        "pending": false,
+        "retained": true
+      }
+    ],
+    "pr_checks": {
+      "pr354": {
+        "all_scenarios_match_upstream_before_and_after": true,
+        "applied_hunks": {
+          "optional_cancel": {
+            "engine/setup/api.py": 1
+          },
+          "reference": {
+            "engine/setup/api.py": 8,
+            "engine/setup/install.py": 4
+          },
+          "trial": {
+            "app/tests/test_pending_io.py": 1,
+            "engine/setup/api.py": 3
+          }
+        },
+        "diff_sha256": "557b6680a3127b9a148ba58a779a7a717102fc54687b9c31b917200b35fb72c2",
+        "unit": {
+          "failed": [],
+          "passed": 6,
+          "skipped": 0
+        }
+      },
+      "pr504": {
+        "all_scenarios_match_upstream_before_and_after": true,
+        "applied_hunks": {
+          "optional_cancel": {
+            "engine/setup/api.py": 1
+          },
+          "reference": {
+            "engine/setup/api.py": 20,
+            "engine/setup/install.py": 1
+          },
+          "trial": {
+            "app/tests/test_pending_io.py": 1,
+            "engine/setup/api.py": 3
+          }
+        },
+        "diff_sha256": "18998a94f38e28cec58051b1a74bc496b48979febaa84755b0bf2d1e7ba4feab",
+        "unit": {
+          "failed": [],
+          "passed": 6,
+          "skipped": 0
+        }
+      }
+    },
+    "remembered_library": {
+      "after": {
+        "first": {
+          "catalog": "old",
+          "in_library": 0,
+          "in_staging": 2,
+          "in_tree": 2,
+          "job": true,
+          "old_listed": 0,
+          "pending": true,
+          "prior_checks": true,
+          "staged": true
+        },
+        "retry": {
+          "catalog": "new",
+          "in_library": 2,
+          "in_staging": 0,
+          "in_tree": 2,
+          "job": false,
+          "old_listed": 1,
+          "pending": false,
+          "prior_checks": true,
+          "staged": false
+        }
+      },
+      "before": {
+        "first": {
+          "catalog": "old",
+          "in_library": 0,
+          "in_staging": 0,
+          "in_tree": 0,
+          "job": false,
+          "old_listed": 0,
+          "pending": false,
+          "prior_checks": true,
+          "staged": false
+        },
+        "retry": {
+          "catalog": "old",
+          "in_library": 0,
+          "in_staging": 0,
+          "in_tree": 0,
+          "job": false,
+          "old_listed": 0,
+          "pending": false,
+          "prior_checks": true,
+          "staged": false
+        }
+      },
+      "fault": "native-byte-lock"
+    },
+    "scenarios": [
+      "pending_read",
+      "settings_read",
+      "disk_full",
+      "late_disk_full",
+      "settings_opened_read",
+      "settings_opened_disk_full",
+      "native",
+      "interrupted_then_pending_read",
+      "interrupted_then_disk_full",
+      "interrupted_then_native"
+    ],
+    "switching": {
+      "passed": 27,
+      "skipped": 0
+    },
+    "tests": [
+      {
+        "failed": [
+          "test_before_recording_old",
+          "test_interrupted_after_carry_then_pending_read_fails",
+          "test_after_renaming",
+          "test_full_disk_recording_previous_library",
+          "test_unreadable_setup_when_opening"
+        ],
+        "passed": 1,
+        "skipped": 0
+      },
+      {
+        "failed": [],
+        "passed": 6,
+        "skipped": 0
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Test a persistent pending-record error and a first installation with no previous library on separate drives.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Keep a completed update through a transient switch failure",
+  "updates": []
+}

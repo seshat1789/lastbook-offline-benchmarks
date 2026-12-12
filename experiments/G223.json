@@ -1,0 +1,414 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G207",
+    "G220",
+    "G221"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/de.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/ny.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/result.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/ri.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/search.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/trio.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/origin/verify_trio.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/combined_find.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/RI-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-pack.json"
+    }
+  ],
+  "finding": "Reopening the seven G221 archives preserved 7,425,116 address rows and both coordinate axes. The two ranking policies matched the 1,248 G207 comparisons, 88 boundary cases and 576 registration-order cases. All 192 address calls and 96 linked service calls matched. The companion files retained 87,121 points of interest and 26,402 ranking rows.",
+  "id": "G223",
+  "limits": "All three regional markers omit the address control-table hash and SQLite page size. The verifier checked both independently against installed files and earlier bindings and rejected 21 altered marker cases. New York place-name data remains unverified. These checks use A45 addresses.",
+  "metrics": {
+    "negatives": [
+      "ri/layout",
+      "ri/state",
+      "ri/bytes",
+      "ri/rows",
+      "ri/sha256",
+      "ri/members",
+      "ri/archive",
+      "de/layout",
+      "de/state",
+      "de/bytes",
+      "de/rows",
+      "de/sha256",
+      "de/members",
+      "de/archive",
+      "ny/layout",
+      "ny/state",
+      "ny/bytes",
+      "ny/rows",
+      "ny/sha256",
+      "ny/members",
+      "ny/archive"
+    ],
+    "search": {
+      "centered": {
+        "edges": {
+          "high_code": 8,
+          "hits": 73,
+          "leading_postcode": 16,
+          "no_postcode": 20,
+          "nonempty": 43,
+          "queries": 44,
+          "sha256": "264e83db216ce1529f14ea12c92e4abc5b7c748351e5940dd62422d0d5029642"
+        },
+        "primary": {
+          "groups": {
+            "de": {
+              "hits": 548,
+              "nonempty": 184,
+              "queries": 208
+            },
+            "ny": {
+              "hits": 544,
+              "nonempty": 182,
+              "queries": 208
+            },
+            "ri": {
+              "hits": 617,
+              "nonempty": 184,
+              "queries": 208
+            }
+          },
+          "hits": 1709,
+          "nonempty": 550,
+          "ordered_sha256": "8ca2a92b88549ec70ba822be34154663150bc8db53b88068c91cf6f4792899a8",
+          "queries": 624
+        },
+        "registrations": {
+          "groups": 48,
+          "hits": 1008,
+          "nonempty": 252,
+          "order_sensitive": 0,
+          "queries": 288,
+          "sha256": "252ff108609255fde51836bd3a065eca2387fb5c559d73c28c2677a0f4e779bd",
+          "top_sensitive": 0
+        }
+      },
+      "stable": {
+        "edges": {
+          "high_code": 8,
+          "hits": 73,
+          "leading_postcode": 16,
+          "no_postcode": 20,
+          "nonempty": 43,
+          "queries": 44,
+          "sha256": "f9c82bd850c721fda94e381ae2498525a8c31af3c7f49de2397830291534bc79"
+        },
+        "primary": {
+          "groups": {
+            "de": {
+              "hits": 548,
+              "nonempty": 184,
+              "queries": 208
+            },
+            "ny": {
+              "hits": 544,
+              "nonempty": 182,
+              "queries": 208
+            },
+            "ri": {
+              "hits": 617,
+              "nonempty": 184,
+              "queries": 208
+            }
+          },
+          "hits": 1709,
+          "nonempty": 550,
+          "ordered_sha256": "b550bb1a1cb9818da48d1ce078cd2b23e42b8611a673053a759589e5527814ef",
+          "queries": 624
+        },
+        "registrations": {
+          "groups": 48,
+          "hits": 1008,
+          "nonempty": 252,
+          "order_sensitive": 0,
+          "queries": 288,
+          "sha256": "ed7f450e6fde768656bfeeb3026e1bbd45182f3d9e0b9967ea9781420682a954",
+          "top_sensitive": 0
+        }
+      }
+    },
+    "verification": {
+      "de": {
+        "all_rows": {
+          "binary64_axes": 1124576,
+          "blocks": 19333,
+          "flat": {
+            "bytes": 71106560,
+            "sha256": "e235baf4590cf3c9d954af735fac56138c8b27d4761aa4be8d069c82887681e0"
+          },
+          "high_number_codes": 0,
+          "modes": {
+            "B": 487,
+            "C": 47365,
+            "Q": 149964,
+            "R": 676,
+            "T": 363796
+          },
+          "ordered_sha256": "78c6f5efb8ea9010f277352c23dca9d9544b8c2f4162e213d4c015651b1ee3c1",
+          "rows": 562288
+        },
+        "handlers": {
+          "address_queries": 64,
+          "hits": 50,
+          "nonempty": 48,
+          "service_queries": 32,
+          "services": 480,
+          "targets": 16,
+          "wire_sha256": "1554579bd04c0b0eaf477f3849ecd354f9ba59a2cce75a28e5f6870171303f6b"
+        },
+        "inputs": {
+          "address_layout": "address-origin-us-1",
+          "archive": {
+            "archive": "RESEARCH-ONLY-DE-origin-addresses.zip",
+            "bytes": 3722613,
+            "members": {
+              "derived/geo/addresses/DE.sqlite": {
+                "bytes": 4456448,
+                "sha256": "6e639e724da2f7a21e9f1003f32b9e2cc7706829fa3691cb2a7f6695c8491536"
+              }
+            },
+            "sha256": "7365b08e68d3a32b1e8de121b19a300b5f7701f4ae325f8d08b1826459ff2b7f"
+          },
+          "control_sha256": "ba352fd79237dcf4854e3c25f88916fd951e1136e37b7508068e0471909a1d53",
+          "marker": {
+            "bytes": 3598,
+            "sha256": "156450278677ad200db4ca57212294b0e15771da529cd6d101c1f1873b613760"
+          },
+          "metadata_checked": true,
+          "omitted": [
+            "control_sha256",
+            "sqlite_page_bytes"
+          ],
+          "page_size": 8192,
+          "projection": {
+            "bytes": 1179648,
+            "sha256": "5b59407a466ef34e1007b9fe02f3afe5525929c3813dc67e4593818ffcd3f4e6"
+          },
+          "status": {
+            "bytes": 60,
+            "sha256": "1705fc0168f2ca6ce3a37455399e9381a0504b9f8928f50ba5bd28121203c6db"
+          }
+        },
+        "points": {
+          "feat": 7942,
+          "feat_idx": 7942,
+          "meta": 1,
+          "poi": 6603,
+          "rankplace": 7942
+        }
+      },
+      "ny": {
+        "all_rows": {
+          "binary64_axes": 12942774,
+          "blocks": 114461,
+          "flat": {
+            "bytes": 783671296,
+            "sha256": "3f8a960f717621cd3f6b1efbc2dfac510556afefb77b3bd58f19f48f3d7b0b46"
+          },
+          "high_number_codes": 390799,
+          "modes": {
+            "B": 105,
+            "C": 290128,
+            "D": 79577,
+            "Q": 1033540,
+            "R": 2679,
+            "T": 5065358
+          },
+          "ordered_sha256": "cb5cff7150d74ae090fc47176fa2307a550c1d9634fc839d5418deae02298b33",
+          "rows": 6471387
+        },
+        "handlers": {
+          "address_queries": 64,
+          "hits": 56,
+          "name_only_unavailable": 3,
+          "nonempty": 48,
+          "service_queries": 32,
+          "services": 480,
+          "targets": 16,
+          "wire_sha256": "dce80a61869f18a516d2e9679f37938fa747fcd9d00085e48008c0c1a253187f"
+        },
+        "inputs": {
+          "address_layout": "address-origin-us-1",
+          "archive": {
+            "archive": "RESEARCH-ONLY-NY-origin-addresses.zip",
+            "bytes": 35880846,
+            "members": {
+              "derived/geo/addresses/NY.sqlite": {
+                "bytes": 38813696,
+                "sha256": "cb08c9fff0134df7a5b72a1cdf7bd8f1c822b7b9452531fd7ea5deca65e935d4"
+              }
+            },
+            "sha256": "72eb95c96252293965d33354fea416ece1172d7e564e4b3ee6298690ec603cd9"
+          },
+          "control_sha256": "ba352fd79237dcf4854e3c25f88916fd951e1136e37b7508068e0471909a1d53",
+          "marker": {
+            "bytes": 3187,
+            "sha256": "1e540c1deacd0ee7b6e67950f1ce2783ae1c8e3824e82f15b246fd7e70b98667"
+          },
+          "metadata_checked": true,
+          "omitted": [
+            "control_sha256",
+            "sqlite_page_bytes"
+          ],
+          "page_size": 8192,
+          "projection": {
+            "bytes": 8101888,
+            "sha256": "d3bfa1ca1ce425354044b0618779f81aed337d3fd5f1db89c953ae297b222a5b"
+          },
+          "status": {
+            "bytes": 60,
+            "sha256": "229cd5f761e7717b4e907cf6c96abf7aaed9ff1277455e1e6efb0c0c32796e30"
+          }
+        },
+        "points": {
+          "feat": 10550,
+          "feat_idx": 10550,
+          "meta": 1,
+          "poi": 77047,
+          "rankplace": 10550
+        }
+      },
+      "ri": {
+        "all_rows": {
+          "binary64_axes": 782882,
+          "blocks": 14202,
+          "flat": {
+            "bytes": 44769280,
+            "sha256": "7ef1facb61fe280509a397aed5b4616d3be4dc45b67c655ed87b1ddbbf1a38e4"
+          },
+          "high_number_codes": 0,
+          "modes": {
+            "B": 266,
+            "C": 734,
+            "Q": 140349,
+            "R": 82,
+            "T": 250010
+          },
+          "ordered_sha256": "8262d1b7f5ccecb66fe977be063d559dd4ef8a5d3a57072bfdad56efb31d8c1c",
+          "rows": 391441
+        },
+        "handlers": {
+          "address_queries": 64,
+          "hits": 54,
+          "nonempty": 48,
+          "service_queries": 32,
+          "services": 480,
+          "targets": 16,
+          "wire_sha256": "48758c4638376cafdad3fb6f0dd303e04340fc12a7e4c13e6017fa1a391196be"
+        },
+        "inputs": {
+          "address_layout": "address-origin-us-1",
+          "archive": {
+            "archive": "RESEARCH-ONLY-RI-origin-addresses.zip",
+            "bytes": 2445195,
+            "members": {
+              "derived/geo/addresses/RI.sqlite": {
+                "bytes": 2875392,
+                "sha256": "6acd8697417ba5257161cf15f4e4bfc8d1e01e73159fcda8f98bb0a38f537394"
+              }
+            },
+            "sha256": "2e32e80e82425983b23c2c4b3bc77a6b2df87cbd7ed9dd70d15f6f2959d60f93"
+          },
+          "control_sha256": "ba352fd79237dcf4854e3c25f88916fd951e1136e37b7508068e0471909a1d53",
+          "marker": {
+            "bytes": 3593,
+            "sha256": "0c2d668543adf78769034c160f9f9d064dcbadff1edb4846eef2987d0e9f067a"
+          },
+          "metadata_checked": true,
+          "omitted": [
+            "control_sha256",
+            "sqlite_page_bytes"
+          ],
+          "page_size": 8192,
+          "projection": {
+            "bytes": 876544,
+            "sha256": "ada5711fdca4494710fd974d7f468d9e8762aaa47ae6e36ef93b2e9a2df06ba7"
+          },
+          "status": {
+            "bytes": 60,
+            "sha256": "7782be2bf45219706681cde2422f9504867236d73cd5f0c02fa609e05b6ad539"
+          }
+        },
+        "points": {
+          "feat": 7910,
+          "feat_idx": 7910,
+          "meta": 1,
+          "poi": 3471,
+          "rankplace": 7910
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Bind the missing address metadata explicitly before a release reader selects these files. Test a mixed old and new region set and reject incompatible control tables.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Verify all origin-coded addresses in the new three-region selection",
+  "updates": [
+    "A45",
+    "G162"
+  ]
+}

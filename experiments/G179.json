@@ -1,0 +1,89 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G176"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/increment.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/increment.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/zip_tail.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/archives.json"
+    }
+  ],
+  "finding": "With the exact G163 map archive already present, a 166,333-byte update reconstructed the new map ZIP digest. Sending that update and the new address file totals 216,409,198 bytes, saving 1,473,192,203 bytes over the full new pair. Three negative controls failed as expected.",
+  "id": "G179",
+  "limits": "This measured one specific ZIP layout and the same map edition. It requires an exact copy of the previous ZIP. The recipient still needs reader support and a way to assemble and verify the replacement. No installer or transfer timing was tested.",
+  "metrics": {
+    "address_zip_bytes": 216242865,
+    "artifact": {
+      "bytes": 166333,
+      "sha256": "df35fa2babcd8db17687148bb06489c64940c82357c20b0b8189a450c0ee5ffe"
+    },
+    "deflate_dictionary_diagnostic": {
+      "16384": 164750,
+      "2048": 165824,
+      "24576": 164715,
+      "32768": 164830,
+      "49152": 164784,
+      "512": 169382,
+      "65536": 165273,
+      "8192": 164910
+    },
+    "difference_from_full_pair": 1473192203,
+    "full_zip_bytes": 1689601401,
+    "header_bytes": 551,
+    "incremental_bytes": 216409198,
+    "manifest": {
+      "prefix": {
+        "bytes": 1473192754,
+        "sha256": "d1acaf59da668f128b26482f440f8630dfc9029dc3b73cf0f9a47eaac2596b29"
+      },
+      "release": false,
+      "schema": "experimental-op18-tail-1",
+      "source": {
+        "bytes": 1473358456,
+        "sha256": "f509b9b12f955ff3e771ade3015ed9d00b5f7163df5388adedff2fdb2281ebeb"
+      },
+      "tail": {
+        "bytes": 165782,
+        "sha256": "f00022bbd65e9f59a27b364f394de9684c765a6873a271735a2945d676e7a67f"
+      },
+      "target": {
+        "bytes": 1473358536,
+        "sha256": "8711cfb1d7216f570c51e8ba0ac68e654d9c441d1167cd50ee5dcecf129ca3dc"
+      },
+      "warning": "RESEARCH ONLY. Incompatible with released Lastbook. Never install."
+    },
+    "reconstructed_map_sha256": "8711cfb1d7216f570c51e8ba0ac68e654d9c441d1167cd50ee5dcecf129ca3dc",
+    "rejected": 3
+  },
+  "needs": "",
+  "next_test": "Price temporary space and interrupted recovery on media that still hold the old ZIP. Compare separately with upgrading only the extracted data.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Reuse the matching prefix of the previous German map ZIP",
+  "updates": [
+    "G163",
+    "G168",
+    "G174"
+  ]
+}

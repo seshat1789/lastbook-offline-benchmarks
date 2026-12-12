@@ -1,0 +1,292 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "P39"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/check.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/combined-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/combined-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/de.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/guard-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/guard-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ordering.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ordering.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ri.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/stale.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/timed.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/transport.py"
+    }
+  ],
+  "finding": "In eight paired openings over the concurrent desktop bridge, the combined change reduced pin requests from 16 to 8 and pin response bytes from 122,092 to 61,046. The canvases and all 52 vector responses matched. The first useful view arrived earlier in four pairs and the complete view in three.",
+  "id": "P40",
+  "limits": "The median paired changes were 45.65 ms later for useful content and 108.95 ms later for completion. In a separate serialized replay pin bytes halved from 370,824 to 185,412. A failed first response could retry. A stalled request can still hold up a second identical demand.",
+  "metrics": {
+    "concurrent": {
+      "combined": {
+        "bodyBytes": 61046,
+        "calls": 8,
+        "exactRepeats": 0,
+        "handlerUs": 2491363,
+        "vectorBytes": 24281620,
+        "vectorCalls": 52
+      },
+      "elapsed": {
+        "centre": {
+          "candidateMedianMs": 3074.7,
+          "earlier": 4,
+          "pairedMs": [
+            -781.8,
+            45.65,
+            572.9
+          ],
+          "pairs": 8,
+          "stockMedianMs": 3477.75
+        },
+        "complete": {
+          "candidateMedianMs": 6059.3,
+          "earlier": 3,
+          "pairedMs": [
+            -960.1,
+            108.95,
+            507.3
+          ],
+          "pairs": 8,
+          "stockMedianMs": 6430.15
+        },
+        "help": {
+          "candidateMedianMs": 3074.7,
+          "earlier": 4,
+          "pairedMs": [
+            -781.8,
+            45.65,
+            572.9
+          ],
+          "pairs": 8,
+          "stockMedianMs": 3477.75
+        },
+        "tileComplete": {
+          "candidateMedianMs": 6059.3,
+          "earlier": 3,
+          "pairedMs": [
+            -960.1,
+            108.95,
+            507.3
+          ],
+          "pairs": 8,
+          "stockMedianMs": 6430.15
+        },
+        "visiblePins": {
+          "candidateMedianMs": 636.3,
+          "earlier": 5,
+          "pairedMs": [
+            -103.8,
+            -17.6,
+            85.1
+          ],
+          "pairs": 8,
+          "stockMedianMs": 664.25
+        }
+      },
+      "hostBusyPercent": [
+        36,
+        47.25,
+        53.3
+      ],
+      "pairs": 8,
+      "stock": {
+        "bodyBytes": 122092,
+        "calls": 16,
+        "exactRepeats": 8,
+        "handlerUs": 5519447,
+        "vectorBytes": 24281620,
+        "vectorCalls": 52
+      }
+    },
+    "ordering": {
+      "duplicate": {
+        "failed": false,
+        "output": [
+          "A"
+        ],
+        "requests": 1
+      },
+      "generation": {
+        "failed": false,
+        "output": [
+          "B"
+        ],
+        "requests": 2
+      },
+      "lateCleanup": {
+        "failed": false,
+        "output": [
+          "B"
+        ],
+        "requests": 2
+      },
+      "lateError": {
+        "failed": false,
+        "output": [
+          "A"
+        ],
+        "requests": 2
+      },
+      "leave": {
+        "failed": false,
+        "output": [],
+        "requests": 1
+      },
+      "none": {
+        "failed": false,
+        "output": [],
+        "requests": 2
+      },
+      "otherBox": {
+        "failed": false,
+        "output": [
+          "B"
+        ],
+        "requests": 2
+      },
+      "otherKind": {
+        "failed": false,
+        "output": [
+          "B"
+        ],
+        "requests": 2
+      },
+      "rejectTwice": {
+        "failed": true,
+        "output": [],
+        "requests": 2
+      },
+      "retry": {
+        "failed": false,
+        "output": [
+          "A"
+        ],
+        "requests": 2
+      },
+      "return": {
+        "failed": false,
+        "output": [
+          "A"
+        ],
+        "requests": 2
+      },
+      "singleReject": {
+        "failed": true,
+        "output": [],
+        "requests": 1
+      }
+    },
+    "serialized": {
+      "combined": {
+        "bodyBytes": 185412,
+        "calls": 8,
+        "exactRepeats": 0,
+        "sessions": 8
+      },
+      "stock": {
+        "bodyBytes": 370824,
+        "calls": 16,
+        "exactRepeats": 8,
+        "sessions": 8
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare against the narrow guard under sustained load, including an unresponsive request.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Share overlapping pin requests only for the current view",
+  "updates": []
+}

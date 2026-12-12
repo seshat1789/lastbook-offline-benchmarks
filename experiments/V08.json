@@ -1,0 +1,131 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/check.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/check.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/edges.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/edges.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/prefetch.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/read_cost.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/read_cost.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/search/support.py"
+    }
+  ],
+  "finding": "Batching input for 96 changed documents reduced full-text scans from 96 to four. Median instrumented index updates fell from 1,198 to 1,005 ms. All 942 chunks and 21 ordered responses agreed.",
+  "id": "V08",
+  "limits": "Generated FTS library, simulated embeddings, three pairs of runs. A file-stat-only shortcut missed edits. The larger pressure test retained 8,192,000 bytes of text and left seven documents unbuffered.",
+  "metrics": {
+    "isolated": {
+      "prefetch": {
+        "body_count": 942,
+        "calls": {
+          "_page_batch": 3,
+          "_page_stamp": 95,
+          "_texts": 96
+        },
+        "median_ms": 36.585,
+        "ms": [
+          37.746,
+          32.75,
+          36.585
+        ]
+      },
+      "stock": {
+        "body_count": 942,
+        "calls": {
+          "_texts": 96
+        },
+        "median_ms": 149.736,
+        "ms": [
+          149.736,
+          138.762,
+          150.744
+        ]
+      }
+    },
+    "medians": {
+      "prefetch": {
+        "first_embed_ms": 14.307,
+        "load_ms": 1005.102,
+        "open_ms": 39.529,
+        "peak_traced_bytes": 1582045
+      },
+      "stock": {
+        "first_embed_ms": 14.844,
+        "load_ms": 1197.735,
+        "open_ms": 37.007,
+        "peak_traced_bytes": 1548445
+      }
+    },
+    "pressure": {
+      "cached_body_bytes": 8192000,
+      "complete_cached_documents": 25,
+      "python_peak_traced": 8405796,
+      "supplied_bytes": 10485760,
+      "unbuffered_documents": 7
+    },
+    "stat_only_matched": false,
+    "tests": {
+      "combined": {
+        "failed": [],
+        "tests": 20
+      },
+      "prefetch": {
+        "failed": [],
+        "tests": 9
+      },
+      "stock": {
+        "failed": [
+          "test_interleaved_pages_are_read_in_groups_and_in_numeric_order"
+        ],
+        "tests": 9
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat on real content, including a busy index and expired time budgets. Compare memory and scan costs against F02.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Fetch search pages in bounded groups before semantic indexing",
+  "updates": []
+}

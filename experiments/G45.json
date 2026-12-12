@@ -1,0 +1,123 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "F06"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/measure.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/pair.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/source.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/pages.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/results.json"
+    }
+  ],
+  "finding": "The two actual archives total 1,961,592,512 bytes and extract to 1,992,227,537 bytes. The four P9 databases decoded byte for byte. Compared with P04, extraction saves 127,043,314 bytes but the download grows by 1,574,766.",
+  "id": "G45",
+  "limits": "This pair needs experimental readers. It retains a stripped national database with a known Find problem under ordinary SQL. Keeping the ZIPs during extraction takes over 3.95 GB in logical files. F05 measures the read penalty.",
+  "metrics": {
+    "pair": {
+      "headroom_below_two_billion": {
+        "logical": 7772463,
+        "zip": 38407488
+      },
+      "original": {
+        "logical": 2119270851,
+        "members": 13,
+        "zip": 1960017746
+      },
+      "output": {
+        "logical": 1992227537,
+        "members": 13,
+        "zip": 1961592512
+      },
+      "saved": {
+        "logical": 127043314,
+        "zip": -1574766
+      }
+    },
+    "rejected": [
+      "release flag",
+      "address binding",
+      "source attribution",
+      "changed layer credit",
+      "crossed SQLite receipts",
+      "wrong encoded digest",
+      "wrong physical layer",
+      "truncated water block",
+      "damaged water block"
+    ],
+    "storage": {
+      "extracted_allocated": 1992241240,
+      "four_members": {
+        "logical": 83809378,
+        "zip": 83809378
+      },
+      "logical": 1992227537,
+      "marker": {
+        "logical": 6695,
+        "zip": 2748
+      },
+      "members": 13,
+      "model_extracted_rounded_kib": {
+        "128": 1993080832,
+        "16": 1992359936,
+        "32": 1992458240,
+        "4": 1992249344,
+        "64": 1992622080
+      },
+      "simultaneous_logical": 3953820049,
+      "zip": 1961592512,
+      "zip_allocated": 1961598976
+    }
+  },
+  "needs": "",
+  "next_test": "Try the compact ordinary-SQL alternatives with the missing ranking data restored. Repeat real user routes before recommending any format.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Rebuild and reopen the German pair below two billion bytes",
+  "updates": [
+    "P04"
+  ]
+}

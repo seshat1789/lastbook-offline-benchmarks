@@ -1,0 +1,173 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G264"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/run.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/report.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/wins.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/README.md"
+    }
+  ],
+  "finding": "In the independent retained-only comparison, 32-slot markers cut median route CPU from 695 to 617.5 ms and p95 from 208.06 to 199.05 ms. Median process peak rose from 98,544 to 102,196 KiB. The eight-slot alternative improved CPU against its own control but p95 rose slightly from 188.85 to 189.31 ms.",
+  "id": "G265",
+  "limits": "Eight paired runs per alternative included repeated measurements in the same process. Host activity differed between pairs. The retained routes cannot inherit the fresh-opening memory result.",
+  "metrics": {
+    "coarse_coarse": {
+      "afterP95": 68.8542,
+      "afterSum": 424.647,
+      "allMajor": 8.0,
+      "firstMedian": 0.45502,
+      "firstP95": 51.4294,
+      "ny0": 199.04895,
+      "ny6": 87.4989,
+      "openTotal": 10.74495,
+      "other": 52.9095,
+      "p95": 199.04895,
+      "pan": 21.6833,
+      "peakKiB": 102196.0,
+      "secondMajor": 0.0,
+      "sixMajor": 0.0,
+      "threadMs": 617.5,
+      "wallMs": 1018.3847,
+      "zeroMajor": 8.0,
+      "zoom": 5.058
+    },
+    "coarse_reuse": {
+      "afterP95": 82.4806,
+      "afterSum": 491.834,
+      "allMajor": 8.0,
+      "firstMedian": 0.4081,
+      "firstP95": 67.9949,
+      "ny0": 208.0611,
+      "ny6": 85.0085,
+      "openTotal": 15.46715,
+      "other": 49.63644,
+      "p95": 208.0611,
+      "pan": 20.4978,
+      "peakKiB": 98544.0,
+      "secondMajor": 0.0,
+      "sixMajor": 0.0,
+      "threadMs": 695.0,
+      "wallMs": 1148.0615,
+      "zeroMajor": 8.0,
+      "zoom": 5.16085
+    },
+    "dense_dense": {
+      "afterP95": 69.9885,
+      "afterSum": 397.75505,
+      "allMajor": 8.0,
+      "firstMedian": 0.39413,
+      "firstP95": 52.15365,
+      "ny0": 189.3082,
+      "ny6": 78.16255,
+      "openTotal": 14.71265,
+      "other": 49.08314,
+      "p95": 189.3082,
+      "pan": 20.01755,
+      "peakKiB": 99280.0,
+      "secondMajor": 0.0,
+      "sixMajor": 0.0,
+      "threadMs": 632.5,
+      "wallMs": 992.16475,
+      "zeroMajor": 8.0,
+      "zoom": 5.40125
+    },
+    "dense_reuse": {
+      "afterP95": 75.5866,
+      "afterSum": 449.28355,
+      "allMajor": 8.0,
+      "firstMedian": 0.36405,
+      "firstP95": 64.86555,
+      "ny0": 188.84875,
+      "ny6": 75.7463,
+      "openTotal": 12.27925,
+      "other": 51.06851,
+      "p95": 188.84875,
+      "pan": 18.7873,
+      "peakKiB": 100448.0,
+      "secondMajor": 0.0,
+      "sixMajor": 0.0,
+      "threadMs": 656.5,
+      "wallMs": 1098.41895,
+      "zeroMajor": 8.0,
+      "zoom": 4.92275
+    },
+    "rank_rank": {
+      "afterP95": 87.13205,
+      "afterSum": 488.29735,
+      "allMajor": 8.0,
+      "firstMedian": 0.42905,
+      "firstP95": 53.24765,
+      "ny0": 208.4838,
+      "ny6": 93.32845,
+      "openTotal": 14.6644,
+      "other": 51.88906,
+      "p95": 208.4838,
+      "pan": 22.2534,
+      "peakKiB": 101276.0,
+      "secondMajor": 0.0,
+      "sixMajor": 0.0,
+      "threadMs": 632.5,
+      "wallMs": 1139.6327,
+      "zeroMajor": 8.0,
+      "zoom": 4.6491
+    },
+    "rank_reuse": {
+      "afterP95": 79.49795,
+      "afterSum": 465.3054,
+      "allMajor": 8.0,
+      "firstMedian": 0.43063,
+      "firstP95": 63.54515,
+      "ny0": 215.78045,
+      "ny6": 83.7084,
+      "openTotal": 13.65095,
+      "other": 57.04637,
+      "p95": 215.78045,
+      "pan": 24.04985,
+      "peakKiB": 100506.0,
+      "secondMajor": 0.0,
+      "sixMajor": 0.0,
+      "threadMs": 672.0,
+      "wallMs": 1114.84005,
+      "zeroMajor": 8.0,
+      "zoom": 6.1247
+    }
+  },
+  "needs": "",
+  "next_test": "Check longer sessions, first view costs and retained memory under real device pressure.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Check whether compact markers still help when geometry readers stay open",
+  "updates": [
+    "G252"
+  ]
+}

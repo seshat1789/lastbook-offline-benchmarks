@@ -1,0 +1,98 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T13",
+    "G47",
+    "Q09"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/payload.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/personal/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/build.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/slim.json"
+    }
+  ],
+  "finding": "Replacing crops, places and the ranked national database in P04 projects 2,009,690,563 extracted bytes and 1,933,252,889 ZIP bytes. Omitting token counts still leaves 3,255,747 bytes above 2 GB extracted.",
+  "id": "G48",
+  "limits": "The three original members match by size, compressed length and hash. Estimates hold ZIP headers, marker, TG07 geometry and v2 addresses fixed. No combined build here. G45 replaces the same databases and Q08 shows a cost to omitting token counts.",
+  "metrics": {
+    "before": {
+      "logical": 2119270851,
+      "members": 13,
+      "zip": 1960017746
+    },
+    "options": {
+      "build": {
+        "projected_pair": {
+          "logical": 2009690563,
+          "zip": 1933252889
+        },
+        "reductions": {
+          "crops": {
+            "logical": 43139072,
+            "zip": 3197083
+          },
+          "national": {
+            "logical": 29941760,
+            "zip": 16247721
+          },
+          "places": {
+            "logical": 36499456,
+            "zip": 7320053
+          }
+        }
+      },
+      "slim": {
+        "projected_pair": {
+          "logical": 2003255747,
+          "zip": 1931500331
+        },
+        "reductions": {
+          "crops": {
+            "logical": 43139072,
+            "zip": 3197083
+          },
+          "national": {
+            "logical": 29941760,
+            "zip": 16247721
+          },
+          "places": {
+            "logical": 42934272,
+            "zip": 9072611
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test the version with token counts and a smaller address file. Include revised marker bytes and reopen both archives.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Estimate a German pair with compact read-only SQL views",
+  "updates": [
+    "P04"
+  ]
+}

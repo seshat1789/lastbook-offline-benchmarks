@@ -1,0 +1,152 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/mapscope/separate-map.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/mapscope/check_ri.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/mapscope/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/mapscope/test_separate_map.py"
+    }
+  ],
+  "finding": "A damaged Rhode Island tile passed SQLite checks. A 1,003-byte receipt caught it. Local repair restored the map without replacing the pack. Clean scan time rose from 0.19 to 3.91 s.",
+  "id": "R08",
+  "limits": "A real map with deliberate damage. CRC detects accidental changes. Recovery used a matching local archive. Scan costs scale with coverage.",
+  "metrics": {
+    "generated": {
+      "baseline": {
+        "after_restart": "54565a",
+        "before": 0,
+        "check": null,
+        "check_read_only": true,
+        "damaged": "54565a",
+        "file_bytes": 12288,
+        "final_damage": 0,
+        "found": 0,
+        "integrity_check": "ok",
+        "map_ok": null,
+        "map_sources": [],
+        "original": "74565a",
+        "pack_replaced": false,
+        "repair_items": [
+          "pack"
+        ],
+        "repaired": false,
+        "restored": false
+      },
+      "candidate": {
+        "after_restart": "74565a",
+        "before": 0,
+        "check": "crc32",
+        "check_read_only": true,
+        "damaged": "54565a",
+        "file_bytes": 12288,
+        "final_damage": 0,
+        "found": 1,
+        "integrity_check": "ok",
+        "map_ok": false,
+        "map_sources": [
+          "found"
+        ],
+        "original": "74565a",
+        "pack_replaced": false,
+        "repair_items": [
+          "pack",
+          "map"
+        ],
+        "repaired": true,
+        "restored": true
+      }
+    },
+    "rhode_island": {
+      "baseline": {
+        "archive_bytes": 819785797,
+        "archive_sha256": "4f3a85ba87874a011950082bf5340bc4b70a825237ca23ed0597bd62b67e4cf6",
+        "changed_check_found": 0,
+        "changed_check_seconds": 0.278,
+        "changed_offset": 80940,
+        "clean_check_seconds": 0.192,
+        "coverage": null,
+        "files": 10,
+        "final_check_seconds": 0.127,
+        "final_damage": 0,
+        "fully_restored": false,
+        "invalid_pngs": 1,
+        "listed_map_bytes": 1861877822,
+        "map_ok": null,
+        "map_same_size": true,
+        "outbound_connections": 0,
+        "pack_replaced": false,
+        "personal_file_preserved": true,
+        "receipt_bytes": 495,
+        "repair_seconds": 0.561,
+        "repair_sources": [],
+        "setup_seconds": 28.523,
+        "sqlite_integrity": "ok",
+        "unchanged_until_restart": true
+      },
+      "candidate": {
+        "archive_bytes": 819785797,
+        "archive_sha256": "4f3a85ba87874a011950082bf5340bc4b70a825237ca23ed0597bd62b67e4cf6",
+        "changed_check_found": 1,
+        "changed_check_seconds": 3.176,
+        "changed_offset": 80940,
+        "clean_check_seconds": 3.905,
+        "coverage": "crc32",
+        "files": 10,
+        "final_check_seconds": 3.918,
+        "final_damage": 0,
+        "fully_restored": true,
+        "invalid_pngs": 1,
+        "listed_map_bytes": 1861877822,
+        "map_ok": false,
+        "map_same_size": true,
+        "outbound_connections": 0,
+        "pack_replaced": false,
+        "personal_file_preserved": true,
+        "receipt_bytes": 1003,
+        "repair_seconds": 26.943,
+        "repair_sources": [
+          "found"
+        ],
+        "setup_seconds": 26.14,
+        "sqlite_integrity": "ok",
+        "unchanged_until_restart": true
+      }
+    },
+    "tests": {
+      "combined_with_managed_address_check": 11,
+      "separate_map": 7,
+      "upstream_maps": 20
+    }
+  },
+  "needs": "Rhode Island archive and the prior managed-address patch for the combined checks.",
+  "next_test": "Check legacy installations, legitimate map replacement and scan time on slow storage.",
+  "replaces": [
+    "R03"
+  ],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Separate map receipt and repair"
+}

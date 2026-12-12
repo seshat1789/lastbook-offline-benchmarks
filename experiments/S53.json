@@ -1,0 +1,412 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "S47",
+    "S49"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/check-final.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/combined.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/preserve.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/preserved.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/finalfile/worker.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/boundary.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/recover-complete.patch"
+    }
+  ],
+  "finding": "After the worker exited before unpacking, both original versions installed the previous ZIP offline despite a new digest. The candidate rejected it, left no pending switch and installed the current file after retry. All five focused tests passed on each branch. Four failed on stock. With S47 as well, a complete current partial without a sidecar survived beside a stale final ZIP and installed offline.",
+  "id": "S53",
+  "limits": "An intact cache hit cost 2,097,618 additional local hash bytes. An invalid cache entry was discarded even if the replacement was unavailable. The change is in the Setup caller, which assumes a private downloads directory. The lower-level downloader remains unchanged. The worker used generated files and simulated transport.",
+  "metrics": {
+    "combined": {
+      "610": {
+        "both": {
+          "partialAccess": {
+            "localReads": 2097618,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [],
+            "truncations": []
+          },
+          "state": "done"
+        },
+        "finalOnly": {
+          "partialAccess": {
+            "localReads": 0,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [
+              [
+                0,
+                2097618
+              ]
+            ],
+            "truncations": [
+              0
+            ]
+          },
+          "state": "failed"
+        },
+        "wrongPartial": {
+          "partialAccess": {
+            "localReads": 2097618,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [
+              [
+                0,
+                2097618
+              ]
+            ],
+            "truncations": [
+              0
+            ]
+          },
+          "state": "failed"
+        }
+      },
+      "main": {
+        "both": {
+          "partialAccess": {
+            "localReads": 2097618,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [],
+            "truncations": []
+          },
+          "state": "done"
+        },
+        "finalOnly": {
+          "partialAccess": {
+            "localReads": 0,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [
+              [
+                0,
+                2097618
+              ]
+            ],
+            "truncations": [
+              0
+            ]
+          },
+          "state": "failed"
+        },
+        "wrongPartial": {
+          "partialAccess": {
+            "localReads": 2097618,
+            "payloadWrites": 0,
+            "received": 0,
+            "requests": [
+              [
+                0,
+                2097618
+              ]
+            ],
+            "truncations": [
+              0
+            ]
+          },
+          "state": "failed"
+        }
+      }
+    },
+    "controls": {
+      "fault": {
+        "installed": "current",
+        "member": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "steps": [
+          {
+            "access": {
+              "archiveBytes": 0,
+              "archiveCalls": 0,
+              "checkBytes": 0,
+              "checkCalls": 0
+            },
+            "error": "network",
+            "finalPresent": true,
+            "free": 5000000000,
+            "network": {
+              "localReads": 0,
+              "payloadWrites": 0,
+              "received": 0,
+              "requests": [],
+              "truncations": []
+            },
+            "online": false,
+            "partial": null,
+            "pending": false,
+            "state": "failed"
+          },
+          {
+            "access": {
+              "archiveBytes": 2098192,
+              "archiveCalls": 18,
+              "checkBytes": 2097618,
+              "checkCalls": 2
+            },
+            "error": null,
+            "finalPresent": false,
+            "free": 5000000000,
+            "network": {
+              "localReads": 0,
+              "payloadWrites": 0,
+              "received": 0,
+              "requests": [],
+              "truncations": []
+            },
+            "online": false,
+            "partial": null,
+            "pending": true,
+            "state": "done"
+          }
+        ]
+      },
+      "fresh": {
+        "installed": "current",
+        "member": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "steps": [
+          {
+            "access": {
+              "archiveBytes": 2098192,
+              "archiveCalls": 18,
+              "checkBytes": 0,
+              "checkCalls": 0
+            },
+            "error": null,
+            "finalPresent": false,
+            "free": 5000000000,
+            "network": {
+              "localReads": 0,
+              "payloadWrites": 2097618,
+              "received": 2097618,
+              "requests": [
+                [
+                  0,
+                  2097618
+                ]
+              ],
+              "truncations": [
+                0
+              ]
+            },
+            "online": true,
+            "partial": null,
+            "pending": true,
+            "state": "done"
+          }
+        ]
+      },
+      "pause": {
+        "installed": "current",
+        "member": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "steps": [
+          {
+            "access": {
+              "archiveBytes": 0,
+              "archiveCalls": 0,
+              "checkBytes": 2097618,
+              "checkCalls": 1
+            },
+            "error": null,
+            "finalPresent": true,
+            "free": 5000000000,
+            "network": {
+              "localReads": 0,
+              "payloadWrites": 0,
+              "received": 0,
+              "requests": [],
+              "truncations": []
+            },
+            "online": false,
+            "partial": null,
+            "pending": false,
+            "state": "paused"
+          },
+          {
+            "access": {
+              "archiveBytes": 2098192,
+              "archiveCalls": 18,
+              "checkBytes": 2097618,
+              "checkCalls": 2
+            },
+            "error": null,
+            "finalPresent": false,
+            "free": 5000000000,
+            "network": {
+              "localReads": 0,
+              "payloadWrites": 0,
+              "received": 0,
+              "requests": [],
+              "truncations": []
+            },
+            "online": false,
+            "partial": null,
+            "pending": true,
+            "state": "done"
+          }
+        ]
+      },
+      "restart": {
+        "cut": {
+          "bytes": 2097618,
+          "displayed": 2097618,
+          "hash": "a192929b7a49651874957d61f095f4151fd9916174354d7010110f438f1f9847",
+          "received": 2097618
+        },
+        "installed": "current",
+        "member": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "steps": [
+          {
+            "access": {
+              "archiveBytes": 0,
+              "archiveCalls": 0,
+              "checkBytes": 2097618,
+              "checkCalls": 2
+            },
+            "error": "unreachable",
+            "finalPresent": false,
+            "free": 5000000000,
+            "network": {
+              "localReads": 0,
+              "payloadWrites": 0,
+              "received": 0,
+              "requests": [
+                [
+                  0,
+                  2097618
+                ]
+              ],
+              "truncations": [
+                0
+              ]
+            },
+            "online": false,
+            "partial": 0,
+            "pending": false,
+            "state": "failed"
+          },
+          {
+            "access": {
+              "archiveBytes": 2098192,
+              "archiveCalls": 18,
+              "checkBytes": 0,
+              "checkCalls": 0
+            },
+            "error": null,
+            "finalPresent": false,
+            "free": 5000000000,
+            "network": {
+              "localReads": 0,
+              "payloadWrites": 2097618,
+              "received": 2097618,
+              "requests": [
+                [
+                  0,
+                  2097618
+                ]
+              ],
+              "truncations": [
+                0
+              ]
+            },
+            "online": true,
+            "partial": null,
+            "pending": true,
+            "state": "done"
+          }
+        ]
+      },
+      "valid": {
+        "installed": "current",
+        "member": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "steps": [
+          {
+            "access": {
+              "archiveBytes": 2098192,
+              "archiveCalls": 18,
+              "checkBytes": 2097618,
+              "checkCalls": 2
+            },
+            "error": null,
+            "finalPresent": false,
+            "free": 5000000000,
+            "network": {
+              "localReads": 0,
+              "payloadWrites": 0,
+              "received": 0,
+              "requests": [],
+              "truncations": []
+            },
+            "online": false,
+            "partial": null,
+            "pending": true,
+            "state": "done"
+          }
+        ]
+      }
+    },
+    "patch": "325e6d4b21edbcc3df7de33482e8fa723c720cb850075bde3437f3bc5fb34f0e",
+    "tests": {
+      "count": 5,
+      "errors": [],
+      "failed": [],
+      "testList": 3
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the full reread on slow storage, fix the misleading network label on local read errors and review this separately from completed partial recovery.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check a completed Setup download against the current release before installing it",
+  "updates": [
+    "S04",
+    "S06",
+    "S08"
+  ]
+}

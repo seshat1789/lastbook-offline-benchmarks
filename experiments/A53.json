@@ -1,0 +1,197 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/checks_lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/counts.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/counts.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/report.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/runs.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/setup_lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/tails.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/tails.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/recommended.json"
+    }
+  ],
+  "finding": "The reader used the existing address packets. It matched 3,069 earlier ordered calls and 552 extra fixture comparisons. All 64 German desktop responses were byte-identical. Logical database reads fell from 7,203 calls and 58,480,996 bytes to 6,907 calls and 56,056,164 bytes. Both readers opened 65 handles. The normalization guard preserved 14,936 positive combinations.",
+  "id": "A53",
+  "limits": "This reader assumes previously verified, immutable inputs. It skips work for selected number and locality patterns. The renderer change still requires a generation update. SQLite read counts cannot establish device traffic. There is no new archive saving.",
+  "metrics": {
+    "controls": {
+      "fixtures": {
+        "de": {
+          "conversion": {
+            "D_rows": 502,
+            "Q_rows": 14,
+            "T_rows": 12,
+            "blocks": 9,
+            "origins": 3,
+            "packet_bytes": 254,
+            "prior_packet_bytes": 299,
+            "rejected_table_mismatch": 1,
+            "rows": 528,
+            "slabs": 1
+          },
+          "results": {
+            "nonempty": 192,
+            "ordered": 192
+          }
+        },
+        "us": {
+          "conversion": {
+            "B_rows": 30,
+            "D_rows": 300,
+            "T_rows": 75,
+            "blocks": 42,
+            "origins": 0,
+            "packet_bytes": 990,
+            "prior_packet_bytes": 993,
+            "rejected_table_mismatch": 3,
+            "rows": 405,
+            "slabs": 3
+          },
+          "results": {
+            "nonempty": 303,
+            "ordered": 360
+          }
+        }
+      },
+      "guard_positive": 14936,
+      "reset": {
+        "front": 900,
+        "hits": {
+          "am": 387,
+          "berlin": 6,
+          "birke am": 0,
+          "dorf": 384,
+          "maerk": 129,
+          "neu": 0,
+          "ort": 128,
+          "str": 129,
+          "wies": 125,
+          "x": 126
+        },
+        "selected": 771
+      }
+    },
+    "ordered": 3069,
+    "public": 2421,
+    "routes": {
+      "archives_sha256": "f418345a202072a658cec3967b426298c1ddf802e7d316c29ce2eb041cb98aa3",
+      "bodies_sha256": "447340594478ad781efb734ebca04352767cc0686dcf6cdf85506becc3d69742",
+      "byte_exact": 64,
+      "original": 8,
+      "results": {
+        "origin": {
+          "addresses": {
+            "bytes": 58480996,
+            "calls": 7203,
+            "opens": 65
+          },
+          "generation": "5249157954ed5bdb3ed61d664366313ebecbcfb28ddef4e7400ec76a22af7d37"
+        },
+        "trial": {
+          "addresses": {
+            "bytes": 56056164,
+            "calls": 6907,
+            "opens": 65
+          },
+          "generation": "743775d1014bbc5e9b6ea18b1984547ccfef155de0a3b5840031e467b2ccffb2"
+        }
+      },
+      "stress": 56
+    }
+  },
+  "needs": "",
+  "next_test": "Check the German path with a rebound renderer, mixed scripts and on-device storage.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Filter crowded address results before converting their coordinates",
+  "updates": [
+    "A46",
+    "A48",
+    "A50",
+    "A51",
+    "A52",
+    "G177",
+    "G178"
+  ]
+}

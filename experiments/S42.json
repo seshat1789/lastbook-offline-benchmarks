@@ -1,0 +1,135 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "S41"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/active-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/worker.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/buttons.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/backups/buttons.mjs"
+    }
+  ],
+  "finding": "The narrow fixes hide the open backup and its ancestors, then check eligibility again on a direct removal request. Both snapshots refused that request, kept all four files and reopened the backup. The focused regression failed on the original code and passed on both candidates.",
+  "id": "S42",
+  "limits": "Choose the active-backup patch matching main or #610. These alternatives address the current library. They do not prove ownership of every other listed backup or restore a missing listing.",
+  "metrics": {
+    "610": {
+      "active": {
+        "action": {
+          "accepted": false,
+          "catalog": [
+            "portable-old"
+          ],
+          "directory_left": true,
+          "offered": [],
+          "present": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "request": "A",
+          "worker_reached_removal": false
+        },
+        "profile_in_current": false,
+        "restart": {
+          "catalog": [
+            "portable-old"
+          ],
+          "offered": []
+        }
+      },
+      "diffs": {
+        "active-610.patch": "be64f8f9993fcf576c816452c8f4effc1875cdaa714b60e9d90eed331f94919e"
+      },
+      "tests": {
+        "failed": [],
+        "modules": [
+          "test_setup.ActiveBackupTest"
+        ],
+        "passed": 1
+      }
+    },
+    "main": {
+      "active": {
+        "action": {
+          "accepted": false,
+          "catalog": [
+            "portable-old"
+          ],
+          "directory_left": true,
+          "offered": [],
+          "present": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "request": "A",
+          "worker_reached_removal": false
+        },
+        "profile_in_current": false,
+        "restart": {
+          "catalog": [
+            "portable-old"
+          ],
+          "offered": []
+        }
+      },
+      "diffs": {
+        "active-main.patch": "9c35d4aabcdc2a9d2ba2b954c6d138c85776a418fecb3b5eaf56eb57af23f07c"
+      },
+      "tests": {
+        "failed": [],
+        "modules": [
+          "test_setup.ActiveBackupTest"
+        ],
+        "passed": 1
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Review the narrow fix first and run the matching contributor command before combining it with other changes.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Protect the current library and its parent folders in the backup action",
+  "updates": [
+    "S37"
+  ]
+}

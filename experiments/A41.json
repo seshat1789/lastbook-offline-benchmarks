@@ -1,0 +1,236 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A37",
+    "A38"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/bridge_check.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/build.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/directory.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/mixed.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ri.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/size.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/summary.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/width.py"
+    }
+  ],
+  "finding": "Of 524,698 streets, 512,158 needed only one packet. Inlining the first pointer and reconstructing display labels where exact cut directory bytes from 45,334,528 to 21,479,424. Checks covered 417 New York routes beyond the 16-bit boundary, 552 generated calls and 69 boundary cases.",
+  "id": "A41",
+  "limits": "The reductions in A37 and A38 total 23,855,104 installed bytes and 12,076,384 ZIP bytes across the four files. The checks complement the sampled Find replay. They do not constitute an independent decode of every address packet.",
+  "metrics": {
+    "checks": {
+      "boundaries": 69,
+      "fixtures": {
+        "de": {
+          "nonempty": 192,
+          "ordered": 192
+        },
+        "us": {
+          "nonempty": 303,
+          "ordered": 360
+        }
+      },
+      "results": {
+        "DE": {
+          "new_directory_bytes": 1138688,
+          "prior_directory_bytes": 2531328,
+          "route_queries": {
+            "first": 530,
+            "miss": 531,
+            "over_16bit": 0,
+            "overflow": 243
+          },
+          "same_slab_allocation": true,
+          "sample": {
+            "BD_blocks": 98,
+            "body_bytes": 10973,
+            "bytes": 20330,
+            "control_entropy_bits": 3.762,
+            "extended_x": 0,
+            "legacy_blocks_skipped": 6,
+            "mean_pad_bits": 3.371,
+            "padding_bits": 11783,
+            "rows": 3495,
+            "token_bytes": 7810
+          },
+          "slab_unused_bytes": 33277
+        },
+        "DE-ALL": {
+          "new_directory_bytes": 15106048,
+          "prior_directory_bytes": 31219712,
+          "route_queries": {
+            "first": 576,
+            "miss": 192,
+            "over_16bit": 0,
+            "overflow": 277
+          },
+          "same_slab_allocation": true,
+          "sample": {
+            "BD_blocks": 2315,
+            "body_bytes": 1185992,
+            "bytes": 1427721,
+            "control_entropy_bits": 5.053,
+            "extended_x": 83160,
+            "legacy_blocks_skipped": 109,
+            "mean_pad_bits": 3.747,
+            "padding_bits": 454347,
+            "rows": 121241,
+            "token_bytes": 148604
+          },
+          "slab_unused_bytes": 1308923
+        },
+        "NY": {
+          "new_directory_bytes": 4636672,
+          "prior_directory_bytes": 10215424,
+          "route_queries": {
+            "first": 689,
+            "miss": 331,
+            "over_16bit": 417,
+            "overflow": 414
+          },
+          "same_slab_allocation": true,
+          "sample": {
+            "BD_blocks": 652,
+            "body_bytes": 126024,
+            "bytes": 208038,
+            "control_entropy_bits": 4.34,
+            "extended_x": 0,
+            "legacy_blocks_skipped": 26,
+            "mean_pad_bits": 3.729,
+            "padding_bits": 135756,
+            "rows": 36407,
+            "token_bytes": 64427
+          },
+          "slab_unused_bytes": 229341
+        },
+        "RI": {
+          "new_directory_bytes": 598016,
+          "prior_directory_bytes": 1368064,
+          "route_queries": {
+            "first": 531,
+            "miss": 531,
+            "over_16bit": 0,
+            "overflow": 252
+          },
+          "same_slab_allocation": true,
+          "sample": {
+            "BD_blocks": 84,
+            "body_bytes": 7725,
+            "bytes": 13104,
+            "control_entropy_bits": 3.621,
+            "extended_x": 0,
+            "legacy_blocks_skipped": 1,
+            "mean_pad_bits": 3.761,
+            "padding_bits": 7800,
+            "rows": 2074,
+            "token_bytes": 2980
+          },
+          "slab_unused_bytes": 20707
+        }
+      }
+    },
+    "summary": {
+      "blocks": 563844,
+      "bridge_calls": 1486,
+      "directory": {
+        "candidate": 21479424,
+        "prior": 45334528,
+        "reduction_pct": 52.62
+      },
+      "inherited_rows": 27822688,
+      "labels_computed": 442183,
+      "ordered_calls": 3069,
+      "prior_public_calls": 2421,
+      "route_checks": 5097,
+      "single": 512158,
+      "slab_bytes": 286194806,
+      "slab_unused": 1592248,
+      "slabs": 32348,
+      "sqlite": {
+        "candidate": 313556992,
+        "prior": 337412096,
+        "reduction_pct": 7.07
+      },
+      "streets": 524698,
+      "synthetic_calls": 552,
+      "zip": {
+        "candidate": 294577070,
+        "prior": 306653454,
+        "reduction_pct": 3.94
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise writer upgrades and mixed-version readers around the first oversized directory and overflow blocks.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Check the address directory at overflow and width boundaries",
+  "updates": [
+    "A26",
+    "A35"
+  ]
+}

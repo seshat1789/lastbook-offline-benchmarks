@@ -1,0 +1,179 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/audit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/classes.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/compact.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/experiments.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/hist.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/holdout.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/lookup.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/read.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/speed.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/speed.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/trial.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/build.json"
+    }
+  ],
+  "finding": "All 4,372 held-out geometry pages shrank. The 3,072 ordinary pages fell from 5,465,278 to 5,332,170 bytes, or 2.44%. The 20 largest reserved pages saved 0.90%. Independent compact lookup reproduced 559,616 rows and 11,884,487 words. Extra single-edge references cost more than they saved.",
+  "id": "G140",
+  "limits": "Geometry pages only, excluding the larger one-time model and unchanged index. The development, training and holdout sets are distinct. No full German file or ZIP was built for this encoding.",
+  "metrics": {
+    "cohorts": {
+      "test": {
+        "checked": {
+          "decoded": "561fbbb59ee961980d64a4a3d5ed3ab1d0500017c9e5ec61ed25921e8f98033e",
+          "directWords": 7503524,
+          "pages": 3072,
+          "rows": 393216,
+          "sections": 6126,
+          "segmentHash": "7f3d671a02c69cb0a32dc9ac29b1f9d2562b02d75b4bbcb21ef34767f9243528"
+        },
+        "result": {
+          "bytes": 5332170,
+          "equal": 0,
+          "high": 2136076,
+          "larger": 0,
+          "low": 3089137,
+          "maxGrowth": 0,
+          "meanPct": 2.8678,
+          "old": 5465278,
+          "pct": 2.4355,
+          "saved": 133108,
+          "segmentHash": "7f3d671a02c69cb0a32dc9ac29b1f9d2562b02d75b4bbcb21ef34767f9243528",
+          "smaller": 3072,
+          "unsplit": 51697
+        }
+      },
+      "test_large": {
+        "checked": {
+          "decoded": "898aecd5a8b060aa072ac9cef0f26a5572074e517e5a4d7f3bfd180e8177406b",
+          "directWords": 509485,
+          "pages": 20,
+          "rows": 2560,
+          "sections": 39,
+          "segmentHash": "8b37a55714a39702d6344d746af25ae05ca488debbcf1a27455a18e4b4c6763e"
+        },
+        "result": {
+          "bytes": 509149,
+          "equal": 0,
+          "high": 9065,
+          "larger": 0,
+          "low": 473447,
+          "maxGrowth": 0,
+          "meanPct": 0.8897,
+          "old": 513753,
+          "pct": 0.8962,
+          "saved": 4604,
+          "segmentHash": "8b37a55714a39702d6344d746af25ae05ca488debbcf1a27455a18e4b4c6763e",
+          "smaller": 20,
+          "unsplit": 26279
+        }
+      },
+      "test_mass": {
+        "checked": {
+          "decoded": "7534459c71c7874dd122bbf0e807a1ef53ae053de97990a0d2eb7243876d1c48",
+          "directWords": 3871478,
+          "pages": 1280,
+          "rows": 163840,
+          "sections": 2544,
+          "segmentHash": "043cb582414a5a5190827e79406c567fa7486326737ead6bd8b5178fc4c29537"
+        },
+        "result": {
+          "bytes": 3082835,
+          "equal": 0,
+          "high": 800933,
+          "larger": 0,
+          "low": 2180679,
+          "maxGrowth": 0,
+          "meanPct": 2.4239,
+          "old": 3143388,
+          "pct": 1.9264,
+          "saved": 60553,
+          "segmentHash": "043cb582414a5a5190827e79406c567fa7486326737ead6bd8b5178fc4c29537",
+          "smaller": 1280,
+          "unsplit": 78215
+        }
+      }
+    },
+    "model": {
+      "bytes": 266240,
+      "extra": 159744,
+      "sha256": "bff18de0b2066489cc8d2de928fd55ce72a3c03a449d5da2868cb1d2f0c0026d"
+    }
+  },
+  "needs": "",
+  "next_test": "Test whether fewer new contexts retain most of the savings before a complete build and independent readback.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Predict more of each path using the existing index and local geometry",
+  "updates": [
+    "G99",
+    "G100",
+    "G114"
+  ]
+}

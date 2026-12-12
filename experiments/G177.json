@@ -1,0 +1,158 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G176"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/catalog.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ordered.json"
+    }
+  ],
+  "finding": "The audit verified 16 files, including eleven unchanged files. All 25 altered inputs failed, including an older address file with refreshed descriptors. The 20,397,572-row address database passed integrity checks and reproduced both earlier digests across 1,032 standard and 141 centered searches.",
+  "id": "G177",
+  "limits": "The OP18 member matched the previous bytes. Full geometry decoding and packet reconstruction are the earlier G157 and A46 checks. These searches are samples.",
+  "metrics": {
+    "audit": {
+      "archive_sha256": "f418345a202072a658cec3967b426298c1ddf802e7d316c29ce2eb041cb98aa3",
+      "catalog": {
+        "bytes": 1240,
+        "sha256": "4bbdcb65f93d1433bf19a5dd0d045ad8fc1c4d0fcc37ebb7d8b566f0404ba655"
+      },
+      "current": {
+        "extracted_bytes": 1749442964,
+        "zip_bytes": 1689601401
+      },
+      "geometry": {
+        "directory_entries": 509236,
+        "logical": "babd25a6dbd0528a2d8a221e63f62defece3885ab0f28426ebbf89f9a04e6e99",
+        "opening_bytes": 125043,
+        "physical": "ef69908ff3e640425a3ee8756256af25b1efb9e596976094c6c86d92619a591b",
+        "source": "c95b8759daf6ec7a8c453b8cd965fdf59042918718392551427fa82a0ff1c97d",
+        "source_header_bytes": 15749834
+      },
+      "previous": {
+        "extracted_bytes": 1785168140,
+        "zip_bytes": 1722357708
+      },
+      "prior_catalog_sha256": "853928a8adbbb40edb872a85fd3983d72d3f076b0afbf892425868e23dc95fb2",
+      "prior_geometry_readback": {
+        "gx03": {
+          "bytes": 1753143808,
+          "sha256": "c53fb4586b791a4b9fe91958155932e8064e9308fc2be0af23b96a439708a060"
+        },
+        "ix03": {
+          "bytes": 988643674,
+          "sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03"
+        },
+        "og18": {
+          "bytes": 1305178700,
+          "sha256": "c95b8759daf6ec7a8c453b8cd965fdf59042918718392551427fa82a0ff1c97d"
+        },
+        "pages": 509235,
+        "rows": 65182057,
+        "sections": 1014899,
+        "treeRecords": 2102650
+      },
+      "rejected": [
+        "marker/schema",
+        "marker/release",
+        "marker/warning",
+        "marker/precomputed.generation",
+        "marker/precomputed.renderer",
+        "marker/precomputed.paths.5",
+        "marker/addresses.layout",
+        "marker/addresses.control_sha256",
+        "marker/addresses.origin_vector",
+        "marker/addresses.sha256",
+        "marker/addresses.rows",
+        "marker/addresses.sqlite_page_bytes",
+        "marker/addresses.archive",
+        "marker/addresses.members",
+        "marker/geometry.layout",
+        "marker/source.attribution",
+        "marker/layer_receipts|derived/geo/terrain.sqlite|credit",
+        "catalog/release",
+        "catalog/expected_members",
+        "catalog/generation",
+        "catalog/files",
+        "catalog/total",
+        "overview/5",
+        "overview/6",
+        "stale R17 file and refreshed descriptors"
+      ],
+      "saved": {
+        "extracted_bytes": 35725176,
+        "zip_bytes": 32756307
+      },
+      "staged_members": [
+        "EXPERIMENTAL-map.json",
+        "derived/geo/addresses/DE-ALL.sqlite",
+        "derived/geo/contents.json",
+        "derived/geo/z5.ov12",
+        "derived/geo/z6.ov12"
+      ],
+      "verified_members": 16,
+      "verified_unchanged": 11
+    },
+    "queries": {
+      "integrity": "ok",
+      "orderedControlSHA": "511ec545407c49585842474560a8ab05ebf73588d7393b93ecf09b064675c42c",
+      "overflow": 28548,
+      "policies": {
+        "centered": {
+          "nonempty": 136,
+          "ordered": 141,
+          "ordered_sha256": "92437393ab8c366bcc27b11f38a227be0d1b510e25425e9fc2b54c67e39ce37d"
+        },
+        "stock_order": {
+          "nonempty": 902,
+          "ordered": 1032,
+          "ordered_sha256": "8ba16e4056a34c15b90ac2655995dde67baf8275f02d7f8be8955765ea8157bc"
+        }
+      },
+      "rows": 20397572,
+      "sqlite": "3.53.1",
+      "streets": 387300
+    }
+  },
+  "needs": "",
+  "next_test": "Test the recovery message and fallback when an address component belongs to an earlier revision.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Check binding errors against the reopened German archives",
+  "updates": [
+    "G164",
+    "A46",
+    "A48",
+    "A50"
+  ]
+}

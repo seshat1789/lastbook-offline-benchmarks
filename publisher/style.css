@@ -1,0 +1,75 @@
+:root{--ink:#172453;--blue:#204ec9;--muted:#4b5c77;--ice:#edf4ff;--line:#cbd9ef;--sea:#00685b}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fcfdff;font:18px/1.53 "Segoe UI",Candara,Arial,sans-serif}
+header,footer,main{max-width:1230px;padding-inline:clamp(18px,5vw,70px);margin:auto}
+header,nav,footer,.brand,.fast,ul.topics li,.chart{display:flex;align-items:center}
+header,footer,nav,.fast{flex-wrap:wrap;gap:12px 24px}
+header{padding-block:24px;justify-content:space-between}
+.brand{font:bold 20px "Trebuchet MS",sans-serif;gap:10px;color:var(--ink)}
+svg{color:var(--blue)}
+nav{font-size:16px}
+.skip{position:absolute;top:-100px}
+.skip:focus{top:0;background:white;z-index:5}
+a{color:var(--blue);text-decoration:underline;text-decoration-color:#adc2ef;text-underline-offset:.19em;overflow-wrap:anywhere}
+a:hover,a:focus-visible{color:var(--sea);text-decoration-color:currentColor}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
+.brand,nav a,.entries a,.topics a,.chart a{text-decoration:none}
+.entries a:hover,.topics a:hover,nav a:hover{text-decoration:underline}
+main{padding-top:38px;min-height:75vh}
+article{max-width:820px}
+h1,h2,.code,figcaption{font-family:"Trebuchet MS","Segoe UI",sans-serif}
+h1{font-size:clamp(32px,4.2vw,59px);letter-spacing:-.043em;line-height:1.07;max-width:26ch;margin:12px 0 24px;overflow-wrap:anywhere}
+h2{font-size:1.48em;letter-spacing:-.028em;line-height:1.18;margin:40px 0 16px}
+p{max-width:74ch;margin:12px 0 20px;overflow-wrap:anywhere}
+.intro{font-size:clamp(19px,1.58vw,22px);line-height:1.5;max-width:64ch}
+.front,.columns{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(32px,5vw,76px)}
+.front{align-items:center;padding:18px 0 32px}
+.front h1{font-size:clamp(44px,5vw,72px);max-width:16ch}
+.fast{gap:10px 20px;font-size:16px;margin-block:18px}
+figure{margin:0;background:var(--ice);padding:24px 20px 20px;border-radius:20px;min-width:0}
+figcaption{font-size:20px;font-weight:bold;letter-spacing:-.02em}
+.chart{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));align-items:end;gap:18px 2px;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;margin:22px 0 0}
+.chart a{min-width:0;color:var(--muted);text-align:center;line-height:1}
+.chart i{display:block;background:var(--blue);margin:7px auto;width:90%;border-radius:4px 4px 0 0}
+.chart b{font-weight:500}
+.chart span{color:var(--ink);font-weight:bold;font-size:11px}
+.chart .added i{background:var(--sea)}
+.delta{color:var(--sea);display:inline-block;margin-top:16px;font-size:16px;font-weight:600}
+.chart a:hover i,.chart a:focus-visible i{background:var(--ink)}
+.columns{border-top:2px solid var(--ink)}
+aside{font-size:17px}
+ul{padding-inline-start:24px}
+.entries,.topics{list-style:none;padding:0;margin:0 0 20px}
+.entries li{display:grid;grid-template-columns:3.1em 1fr minmax(70px,auto);align-items:baseline;gap:5px 12px;padding:14px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.entries a{font-weight:600}
+.entries p{font-size:16px}
+.code{color:var(--sea);font-weight:bold;font-size:.94em}
+.note,footer{font-size:15px;color:var(--muted)}
+.topics li{justify-content:space-between;gap:12px;padding:10px 0}
+.topics span{color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+.limit{background:var(--ice);border-inline-start:5px solid var(--blue);padding:18px 24px;margin:26px 0 18px}
+.limit h2,.limit p{margin:0}
+.limit h2{font-size:20px;margin-bottom:6px}
+summary{cursor:pointer;color:var(--blue)}
+details{overflow-wrap:anywhere;font-size:16px}
+code{font-size:.92em;overflow-wrap:anywhere;background:var(--ice)}
+footer{margin-top:60px;padding-block:26px 40px;border-top:1px solid var(--line)}
+footer span{margin-right:auto}
+@media(max-width:1080px){
+.front,.columns{grid-template-columns:minmax(0,1fr);gap:8px}
+.front h1{max-width:28ch}
+main{padding-top:8px}
+
+}
+@media(max-width:560px){
+body{font-size:17px}
+header{padding:18px;gap:18px}nav{gap:10px 16px;font-size:15px}
+.entries li{grid-template-columns:2.75em 1fr;gap:4px 8px}
+.entries .note{grid-column:2}
+figure{padding:16px 10px}
+figcaption{font-size:17px}
+.chart{gap:14px 3px;grid-template-columns:repeat(var(--narrow),minmax(0,1fr))}
+.chart span{font-size:11px}
+.topics li{padding-block:8px}
+footer{display:block}footer a{display:block;margin-top:8px}
+}

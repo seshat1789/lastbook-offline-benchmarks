@@ -1,0 +1,136 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "N11",
+    "Q24"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/contributor/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/contributor/both.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/contributor/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/contributor/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/contributor/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/notes-confirmed.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slides-and-links.patch"
+    }
+  ],
+  "finding": "The pinned main control ran 1,144 tests across 52 modules. The combined notes and slide changes ran 1,156, preserving every existing test identifier. All 12 added tests passed. Each run had 19 skips, 11 expected failures and the same test_roots_only failure. Both exited 1.",
+  "id": "I12",
+  "limits": "Windows contributor command on main against the archived I08 control. The common root count was 12 instead of the expected 11. The separate extractor-order change is outside this test run.",
+  "metrics": {
+    "comparison": {
+      "additional_identifiers": [
+        "test_a_failed_edit_releases_the_lock (app.tests.test_notes.Notes.test_a_failed_edit_releases_the_lock)",
+        "test_another_writer_in_the_settings_folder (app.tests.test_notes.Notes.test_another_writer_in_the_settings_folder)",
+        "test_confirmed_delete_after_a_lost_reply (app.tests.test_notes.Notes.test_confirmed_delete_after_a_lost_reply)",
+        "test_confirmed_delete_at_the_retention_limit (app.tests.test_notes.Notes.test_confirmed_delete_at_the_retention_limit)",
+        "test_confirmed_list_cannot_clear_a_different_note (app.tests.test_notes.Notes.test_confirmed_list_cannot_clear_a_different_note)",
+        "test_failed_read_does_not_replace_notes (app.tests.test_notes.Notes.test_failed_read_does_not_replace_notes)",
+        "test_failure_to_replace_is_reported (app.tests.test_notes.Notes.test_failure_to_replace_is_reported)",
+        "test_notes_client (app.tests.test_notes.Notes.test_notes_client)",
+        "test_partial_or_unrecognized_file_is_preserved (app.tests.test_notes.Notes.test_partial_or_unrecognized_file_is_preserved)",
+        "test_slide_search_keeps_the_number_past_a_blank_slide (app.tests.test_video_transcripts.VideoSearch.test_slide_search_keeps_the_number_past_a_blank_slide)",
+        "test_unavailable_is_not_an_empty_list (app.tests.test_notes.Notes.test_unavailable_is_not_an_empty_list)",
+        "test_unversioned_list_remains_writable (app.tests.test_notes.Notes.test_unversioned_list_remains_writable)"
+      ],
+      "additional_passes": [
+        "test_a_failed_edit_releases_the_lock (app.tests.test_notes.Notes.test_a_failed_edit_releases_the_lock)",
+        "test_another_writer_in_the_settings_folder (app.tests.test_notes.Notes.test_another_writer_in_the_settings_folder)",
+        "test_confirmed_delete_after_a_lost_reply (app.tests.test_notes.Notes.test_confirmed_delete_after_a_lost_reply)",
+        "test_confirmed_delete_at_the_retention_limit (app.tests.test_notes.Notes.test_confirmed_delete_at_the_retention_limit)",
+        "test_confirmed_list_cannot_clear_a_different_note (app.tests.test_notes.Notes.test_confirmed_list_cannot_clear_a_different_note)",
+        "test_failed_read_does_not_replace_notes (app.tests.test_notes.Notes.test_failed_read_does_not_replace_notes)",
+        "test_failure_to_replace_is_reported (app.tests.test_notes.Notes.test_failure_to_replace_is_reported)",
+        "test_notes_client (app.tests.test_notes.Notes.test_notes_client)",
+        "test_partial_or_unrecognized_file_is_preserved (app.tests.test_notes.Notes.test_partial_or_unrecognized_file_is_preserved)",
+        "test_slide_search_keeps_the_number_past_a_blank_slide (app.tests.test_video_transcripts.VideoSearch.test_slide_search_keeps_the_number_past_a_blank_slide)",
+        "test_unavailable_is_not_an_empty_list (app.tests.test_notes.Notes.test_unavailable_is_not_an_empty_list)",
+        "test_unversioned_list_remains_writable (app.tests.test_notes.Notes.test_unversioned_list_remains_writable)"
+      ],
+      "both": {
+        "errors": 0,
+        "expected_failures": 11,
+        "failures": 1,
+        "skips": 19,
+        "total": 1156,
+        "unexpected_successes": 0
+      },
+      "existing_identifiers_missing": [],
+      "matched_problem_lists": true,
+      "new_failures": [],
+      "same_root_count_message": true,
+      "source": "fd72652e15613b083bf63d1e96d0c347435d93e8",
+      "stock": {
+        "errors": 0,
+        "expected_failures": 11,
+        "failures": 1,
+        "skips": 19,
+        "total": 1144,
+        "unexpected_successes": 0
+      }
+    },
+    "patches": [
+      {
+        "files": [
+          "engine/notes.py",
+          "web/app.js",
+          "app/tests/test_notes.py",
+          "app/tests/notes_test.mjs",
+          "web/index.html"
+        ],
+        "name": "notes-confirmed.patch",
+        "sha256": "fc665a6b8235cae8698d0bfa8c123b39a6c7055c5608b3b3719277526ec776e7"
+      },
+      {
+        "files": [
+          "web/app.js",
+          "app/tests/reader_browser.py",
+          "server.py",
+          "assistant.py",
+          "app/tests/test_video_transcripts.py"
+        ],
+        "name": "slides-and-links.patch",
+        "sha256": "a755f882ebaeac0f13816f94a7b0f1a77a24601b1bfa816665bf32bab0fa0707"
+      }
+    ],
+    "problems": [
+      "test_roots_only (app.tests.test_setup.Downloads.test_roots_only)"
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat the two changes separately on a second platform and isolate the baseline root-count failure.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Check the combined notes and slide changes on the full main test list",
+  "updates": [
+    "I08"
+  ]
+}

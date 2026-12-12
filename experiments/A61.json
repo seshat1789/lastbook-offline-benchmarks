@@ -1,0 +1,171 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "A59"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/holdout.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/holdout.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/window-main.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/window-stage.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/window.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txfind/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street-610.patch"
+    }
+  ],
+  "finding": "Both unmodified snapshots missed all 196 selected Texas searches involving two-word street names made of common aliases. A56 returned a result on every search, including the sampled point on 194 main and 195 #610 calls. It ranked the sampled point first 188 times per snapshot. Twelve Windows bridge requests per snapshot went from empty to the intended first hit. Twenty-four contradictory requests stayed empty and 16 unrelated controls stayed unchanged.",
+  "id": "A61",
+  "limits": "These targeted cases were drawn from 25,172 indexed rows with the pattern. They do not measure prevalence among ordinary searches. Duplicate display labels sometimes identified another point. All sampled points appeared at the higher result limit.",
+  "metrics": {
+    "census": {
+      "ambiguous_labels": 4,
+      "eligible": 20767,
+      "full_postal_keys": 23345,
+      "literal_ending": 5883,
+      "missing_city": 3354,
+      "missing_zip": 4268,
+      "rows": 25172,
+      "two_word_keys": 106,
+      "unreadable_number": 138
+    },
+    "counts": {
+      "centered": {
+        "attempts": 196,
+        "before_nonempty": 0,
+        "changed_unrelated": 0,
+        "city_conflicts": 0,
+        "contradictions": 24,
+        "corrected_contains_target": 194,
+        "corrected_nonempty": 196,
+        "corrected_target_first": 189,
+        "diagnostic": 2,
+        "number_or_zip_conflicts": 0,
+        "same_label_elsewhere": 2,
+        "target_at_256": 2,
+        "unexpected_hit": 0,
+        "unrelated": 16
+      },
+      "main": {
+        "attempts": 196,
+        "before_nonempty": 0,
+        "changed_unrelated": 0,
+        "city_conflicts": 0,
+        "contradictions": 24,
+        "corrected_contains_target": 194,
+        "corrected_nonempty": 196,
+        "corrected_target_first": 188,
+        "diagnostic": 2,
+        "number_or_zip_conflicts": 0,
+        "same_label_elsewhere": 2,
+        "target_at_256": 2,
+        "unexpected_hit": 0,
+        "unrelated": 16
+      },
+      "rowid": {
+        "attempts": 196,
+        "before_nonempty": 0,
+        "changed_unrelated": 0,
+        "city_conflicts": 0,
+        "contradictions": 24,
+        "corrected_contains_target": 194,
+        "corrected_nonempty": 196,
+        "corrected_target_first": 188,
+        "diagnostic": 2,
+        "number_or_zip_conflicts": 0,
+        "same_label_elsewhere": 2,
+        "target_at_256": 2,
+        "unexpected_hit": 0,
+        "unrelated": 16
+      },
+      "stage": {
+        "attempts": 196,
+        "before_nonempty": 0,
+        "changed_unrelated": 0,
+        "city_conflicts": 0,
+        "contradictions": 24,
+        "corrected_contains_target": 195,
+        "corrected_nonempty": 196,
+        "corrected_target_first": 188,
+        "diagnostic": 1,
+        "number_or_zip_conflicts": 0,
+        "same_label_elsewhere": 1,
+        "target_at_256": 1,
+        "unexpected_hit": 0,
+        "unrelated": 16
+      }
+    },
+    "queries": {
+      "abbrev": 18,
+      "first": 32,
+      "fresh": 48,
+      "holdout": 80,
+      "locality": 18
+    },
+    "supplement": {
+      "main": {
+        "counts": {
+          "after": 12,
+          "before": 0,
+          "compact_matches": 12,
+          "contains": 12,
+          "first": 12,
+          "queries": 12
+        },
+        "ordered_sha256": "ff9ec5d038a312c85ab0a4ee5450358ced1e479bbb560e3c88b2b85e6b17914c",
+        "patch_sha256": "d32666836dd832f1c81381816fda8ce9354dc45a3c64f45dac301661dc76e161",
+        "revision": "fd72652"
+      },
+      "stage": {
+        "counts": {
+          "after": 12,
+          "before": 0,
+          "compact_matches": 12,
+          "contains": 12,
+          "first": 12,
+          "queries": 12
+        },
+        "ordered_sha256": "ff9ec5d038a312c85ab0a4ee5450358ced1e479bbb560e3c88b2b85e6b17914c",
+        "patch_sha256": "91289cb4533a1c8c3d91ac15eda7e107f6f44b463950ff70ce5599fe5b95b932",
+        "revision": "e245f2a"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep the earlier patches small and separately review duplicate-address ordering. Use Texas as a holdout for future compact reader changes.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Challenge the complete-street fix on Texas addresses",
+  "updates": [
+    "A56",
+    "A57",
+    "A58"
+  ]
+}

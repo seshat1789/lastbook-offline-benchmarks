@@ -1,0 +1,157 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G53",
+    "G54"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/layers.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/ranks.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/ranks.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/coverage/results.json"
+    }
+  ],
+  "finding": "All 950 responses matched the earlier compact control with zero HTTP errors. The comparison covered 548 places calls and 402 inventory and service calls. All 182 direct importance checks agreed. Separate SQL comparisons matched all five public tables.",
+  "id": "G57",
+  "limits": "In-memory desktop requests with a simulated pack. Only the inventory timestamp version was normalized. The direct rank checks include all 85 city points and sampled towns. Shared omissions can still pass a comparison.",
+  "metrics": {
+    "method": {
+      "by_route": {
+        "map/info": 1,
+        "map/members": 134,
+        "map/near": 133,
+        "map/pins": 134,
+        "places": 548
+      },
+      "control_digest": "fe9541cf22aef17372504b56fc337279e75b8f33102c71a772cd7d4d51483307",
+      "original_importance_calls": {
+        "1": 2,
+        "None": 3424
+      },
+      "raw": {
+        "crops.resource": {
+          "columns": [
+            "id",
+            "source_id",
+            "kind",
+            "name",
+            "lat",
+            "lon",
+            "detail",
+            "source"
+          ],
+          "nulls": 0,
+          "rows": 165039,
+          "sha256": "7b2bd748c2bda50adf269aa610f9b67f9ada2845a19e80e9047486aeab692cae"
+        },
+        "national.poi": {
+          "columns": [
+            "id",
+            "cls",
+            "name",
+            "lon",
+            "lat"
+          ],
+          "nulls": 218054,
+          "rows": 611565,
+          "sha256": "81b6653d5fb040cbc86ff815058825ec3504231635a9f18ecbcf4204e2755b2f"
+        },
+        "national.poi_detail": {
+          "columns": [
+            "poi_id",
+            "detail"
+          ],
+          "nulls": 0,
+          "rows": 3239,
+          "sha256": "e82cf549dd2a164ee22625a17a6e5f1b17c8da5f86d8e182d48c61fdbadc8f26"
+        },
+        "places.place": {
+          "columns": [
+            "id",
+            "name",
+            "kind",
+            "detail",
+            "lat",
+            "lon",
+            "rank",
+            "source"
+          ],
+          "nulls": 0,
+          "rows": 582465,
+          "sha256": "8df0c2d2f939369c4b00a789556a5a09227a5732fc647705d493d4ef8a8ad254"
+        },
+        "water.resource": {
+          "columns": [
+            "id",
+            "source_id",
+            "kind",
+            "name",
+            "lat",
+            "lon",
+            "detail",
+            "source",
+            "origin"
+          ],
+          "nulls": 0,
+          "rows": 5575,
+          "sha256": "7748f51f7ff7ec8318ffa76b98d8da5014252cdd4fcd4579fff286de4b27659d"
+        }
+      },
+      "simulated_pack": true
+    },
+    "ranks": {
+      "counts": {
+        "city.edge": 13,
+        "city.normal": 85,
+        "city.off_edge": 13,
+        "mismatches": 0,
+        "rank.0": 98,
+        "rank.1": 63,
+        "rank.None": 21,
+        "town.edge": 8,
+        "town.normal": 55,
+        "town.off_edge": 8
+      },
+      "population": {
+        "city": 85,
+        "town": 2235
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the same service classes and names with actual installed packs and the native client.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Replay 950 desktop requests against German maps",
+  "updates": [
+    "Q09",
+    "G46"
+  ]
+}

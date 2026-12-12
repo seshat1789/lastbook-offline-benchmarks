@@ -1,0 +1,487 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G31"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/review/choices.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/review/choices.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    }
+  ],
+  "finding": "A 25 MB allowance could keep 53,539 pages in RG04 and retain 90.73% of TG07’s saving. On an independent route these pages covered 1,512 of 12,639 decoder misses and 19.84% of their TG07 bytes.",
+  "id": "G34",
+  "limits": "Projected layout from actual page lengths including a 63,655-byte selector table. Pages ranked by RG04 bytes per additional stored byte. Miss order comes from the existing reader. No hybrid file was built.",
+  "metrics": {
+    "census": {
+      "extraMap": 63655,
+      "maxIndexSize": 3106,
+      "pages": 509235,
+      "remainingDifference": 23162806,
+      "rg04": 1715446910,
+      "rg04Payload": 1202382707,
+      "tg07": 1445620731,
+      "tg07Payload": 955719334
+    },
+    "control": {
+      "events": 6422,
+      "hash": "266b03dad701c691b8c07bda43833cd737ba4e06affc23c5ba1c6d127ba2f348",
+      "hits": 368454,
+      "rg04Bytes": 16453354,
+      "routeSha": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8",
+      "stats": {
+        "arbitrary10": {
+          "bytePercent": 3.28,
+          "eventPercent": 3.597,
+          "events": 231,
+          "tgBytePercent": 3.241
+        },
+        "arbitrary100": {
+          "bytePercent": 40.005,
+          "eventPercent": 40.315,
+          "events": 2589,
+          "tgBytePercent": 40.119
+        },
+        "arbitrary25": {
+          "bytePercent": 8.553,
+          "eventPercent": 9.421,
+          "events": 605,
+          "tgBytePercent": 8.509
+        },
+        "arbitrary50": {
+          "bytePercent": 17.955,
+          "eventPercent": 19.729,
+          "events": 1267,
+          "tgBytePercent": 17.911
+        },
+        "broad10": {
+          "bytePercent": 17.063,
+          "eventPercent": 5.061,
+          "events": 325,
+          "tgBytePercent": 17.676
+        },
+        "broad100": {
+          "bytePercent": 36.329,
+          "eventPercent": 18.359,
+          "events": 1179,
+          "tgBytePercent": 37.197
+        },
+        "broad25": {
+          "bytePercent": 23.734,
+          "eventPercent": 8.704,
+          "events": 559,
+          "tgBytePercent": 24.474
+        },
+        "broad50": {
+          "bytePercent": 28.819,
+          "eventPercent": 12.161,
+          "events": 781,
+          "tgBytePercent": 29.671
+        },
+        "cheap10": {
+          "bytePercent": 9.692,
+          "eventPercent": 5.263,
+          "events": 338,
+          "tgBytePercent": 10.599
+        },
+        "cheap100": {
+          "bytePercent": 52.3,
+          "eventPercent": 43.258,
+          "events": 2778,
+          "tgBytePercent": 54.563
+        },
+        "cheap25": {
+          "bytePercent": 20.327,
+          "eventPercent": 13.018,
+          "events": 836,
+          "tgBytePercent": 21.843
+        },
+        "cheap50": {
+          "bytePercent": 33.259,
+          "eventPercent": 23.139,
+          "events": 1486,
+          "tgBytePercent": 35.248
+        },
+        "large10": {
+          "bytePercent": 11.791,
+          "eventPercent": 1.464,
+          "events": 94,
+          "tgBytePercent": 12.348
+        },
+        "large100": {
+          "bytePercent": 36.974,
+          "eventPercent": 17.409,
+          "events": 1118,
+          "tgBytePercent": 37.856
+        },
+        "large25": {
+          "bytePercent": 16.727,
+          "eventPercent": 3.41,
+          "events": 219,
+          "tgBytePercent": 17.328
+        },
+        "large50": {
+          "bytePercent": 24.308,
+          "eventPercent": 7.459,
+          "events": 479,
+          "tgBytePercent": 25.059
+        },
+        "visibility10": {
+          "bytePercent": 17.693,
+          "eventPercent": 5.294,
+          "events": 340,
+          "tgBytePercent": 18.407
+        },
+        "visibility100": {
+          "bytePercent": 37.856,
+          "eventPercent": 20.367,
+          "events": 1308,
+          "tgBytePercent": 38.959
+        },
+        "visibility25": {
+          "bytePercent": 23.973,
+          "eventPercent": 8.891,
+          "events": 571,
+          "tgBytePercent": 24.844
+        },
+        "visibility50": {
+          "bytePercent": 30.04,
+          "eventPercent": 13.127,
+          "events": 843,
+          "tgBytePercent": 30.992
+        },
+        "zoom10": {
+          "bytePercent": 6.304,
+          "eventPercent": 3.441,
+          "events": 221,
+          "tgBytePercent": 6.215
+        },
+        "zoom100": {
+          "bytePercent": 54.52,
+          "eventPercent": 42.79,
+          "events": 2748,
+          "tgBytePercent": 54.919
+        },
+        "zoom25": {
+          "bytePercent": 18.315,
+          "eventPercent": 8.829,
+          "events": 567,
+          "tgBytePercent": 18.846
+        },
+        "zoom50": {
+          "bytePercent": 30.112,
+          "eventPercent": 20.99,
+          "events": 1348,
+          "tgBytePercent": 30.594
+        }
+      },
+      "tg07Bytes": 13122741,
+      "tiles": 648,
+      "views": 72
+    },
+    "independent": {
+      "events": 12639,
+      "hash": "eb854a3d2ac13724f44a564463e6a4460667c59e8df89b92c8cad9d13c43103f",
+      "hits": 599447,
+      "rg04Bytes": 32756786,
+      "routeSha": "2b936415834fe96980d838f9a79b00d789df846057eb41fa079c2ea0ac68693c",
+      "stats": {
+        "arbitrary10": {
+          "bytePercent": 3.699,
+          "eventPercent": 3.822,
+          "events": 483,
+          "tgBytePercent": 3.665
+        },
+        "arbitrary100": {
+          "bytePercent": 40.729,
+          "eventPercent": 40.019,
+          "events": 5058,
+          "tgBytePercent": 40.847
+        },
+        "arbitrary25": {
+          "bytePercent": 9.74,
+          "eventPercent": 9.835,
+          "events": 1243,
+          "tgBytePercent": 9.731
+        },
+        "arbitrary50": {
+          "bytePercent": 19.116,
+          "eventPercent": 19.646,
+          "events": 2483,
+          "tgBytePercent": 19.034
+        },
+        "broad10": {
+          "bytePercent": 10.694,
+          "eventPercent": 2.983,
+          "events": 377,
+          "tgBytePercent": 11.227
+        },
+        "broad100": {
+          "bytePercent": 34.724,
+          "eventPercent": 14.218,
+          "events": 1797,
+          "tgBytePercent": 35.192
+        },
+        "broad25": {
+          "bytePercent": 15.014,
+          "eventPercent": 4.644,
+          "events": 587,
+          "tgBytePercent": 15.634
+        },
+        "broad50": {
+          "bytePercent": 21.276,
+          "eventPercent": 7.58,
+          "events": 958,
+          "tgBytePercent": 21.908
+        },
+        "cheap10": {
+          "bytePercent": 10.665,
+          "eventPercent": 5.491,
+          "events": 694,
+          "tgBytePercent": 11.86
+        },
+        "cheap100": {
+          "bytePercent": 46.532,
+          "eventPercent": 41.388,
+          "events": 5231,
+          "tgBytePercent": 49.017
+        },
+        "cheap25": {
+          "bytePercent": 18.159,
+          "eventPercent": 11.963,
+          "events": 1512,
+          "tgBytePercent": 19.839
+        },
+        "cheap50": {
+          "bytePercent": 26.839,
+          "eventPercent": 21.449,
+          "events": 2711,
+          "tgBytePercent": 28.893
+        },
+        "large10": {
+          "bytePercent": 15.782,
+          "eventPercent": 2.975,
+          "events": 376,
+          "tgBytePercent": 15.896
+        },
+        "large100": {
+          "bytePercent": 41.88,
+          "eventPercent": 17.462,
+          "events": 2207,
+          "tgBytePercent": 42.171
+        },
+        "large25": {
+          "bytePercent": 25.842,
+          "eventPercent": 6.717,
+          "events": 849,
+          "tgBytePercent": 25.966
+        },
+        "large50": {
+          "bytePercent": 33.104,
+          "eventPercent": 10.618,
+          "events": 1342,
+          "tgBytePercent": 33.229
+        },
+        "visibility10": {
+          "bytePercent": 11.284,
+          "eventPercent": 3.323,
+          "events": 420,
+          "tgBytePercent": 12.061
+        },
+        "visibility100": {
+          "bytePercent": 34.792,
+          "eventPercent": 16.362,
+          "events": 2068,
+          "tgBytePercent": 35.833
+        },
+        "visibility25": {
+          "bytePercent": 15.338,
+          "eventPercent": 5.151,
+          "events": 651,
+          "tgBytePercent": 16.289
+        },
+        "visibility50": {
+          "bytePercent": 20.73,
+          "eventPercent": 7.825,
+          "events": 989,
+          "tgBytePercent": 21.694
+        },
+        "zoom10": {
+          "bytePercent": 6.585,
+          "eventPercent": 3.727,
+          "events": 471,
+          "tgBytePercent": 6.571
+        },
+        "zoom100": {
+          "bytePercent": 50.929,
+          "eventPercent": 38.001,
+          "events": 4803,
+          "tgBytePercent": 51.381
+        },
+        "zoom25": {
+          "bytePercent": 20.333,
+          "eventPercent": 11.821,
+          "events": 1494,
+          "tgBytePercent": 20.763
+        },
+        "zoom50": {
+          "bytePercent": 30.7,
+          "eventPercent": 22.328,
+          "events": 2822,
+          "tgBytePercent": 31.155
+        }
+      },
+      "tg07Bytes": 25932469,
+      "tiles": 864,
+      "views": 96
+    },
+    "policies": {
+      "arbitrary10": {
+        "pages": 20457,
+        "projectedBytes": 1455620726,
+        "retainPercent": 96.29
+      },
+      "arbitrary100": {
+        "pages": 206038,
+        "projectedBytes": 1545620629,
+        "retainPercent": 62.94
+      },
+      "arbitrary25": {
+        "pages": 51427,
+        "projectedBytes": 1470620721,
+        "retainPercent": 90.73
+      },
+      "arbitrary50": {
+        "pages": 103161,
+        "projectedBytes": 1495620679,
+        "retainPercent": 81.47
+      },
+      "broad10": {
+        "pages": 7946,
+        "projectedBytes": 1455620727,
+        "retainPercent": 96.29
+      },
+      "broad100": {
+        "pages": 136065,
+        "projectedBytes": 1545620722,
+        "retainPercent": 62.94
+      },
+      "broad25": {
+        "pages": 25129,
+        "projectedBytes": 1470620726,
+        "retainPercent": 90.73
+      },
+      "broad50": {
+        "pages": 58208,
+        "projectedBytes": 1495620713,
+        "retainPercent": 81.47
+      },
+      "cheap10": {
+        "pages": 21171,
+        "projectedBytes": 1455620672,
+        "retainPercent": 96.29
+      },
+      "cheap100": {
+        "pages": 219663,
+        "projectedBytes": 1545620705,
+        "retainPercent": 62.94
+      },
+      "cheap25": {
+        "pages": 53539,
+        "projectedBytes": 1470620636,
+        "retainPercent": 90.73
+      },
+      "cheap50": {
+        "pages": 108446,
+        "projectedBytes": 1495620725,
+        "retainPercent": 81.47
+      },
+      "large10": {
+        "pages": 3337,
+        "projectedBytes": 1455620712,
+        "retainPercent": 96.29
+      },
+      "large100": {
+        "pages": 117843,
+        "projectedBytes": 1545620721,
+        "retainPercent": 62.94
+      },
+      "large25": {
+        "pages": 14422,
+        "projectedBytes": 1470620685,
+        "retainPercent": 90.73
+      },
+      "large50": {
+        "pages": 41058,
+        "projectedBytes": 1495620724,
+        "retainPercent": 81.47
+      },
+      "visibility10": {
+        "pages": 8792,
+        "projectedBytes": 1455620730,
+        "retainPercent": 96.29
+      },
+      "visibility100": {
+        "pages": 148621,
+        "projectedBytes": 1545620658,
+        "retainPercent": 62.94
+      },
+      "visibility25": {
+        "pages": 27975,
+        "projectedBytes": 1470620721,
+        "retainPercent": 90.73
+      },
+      "visibility50": {
+        "pages": 64777,
+        "projectedBytes": 1495620730,
+        "retainPercent": 81.47
+      },
+      "zoom10": {
+        "pages": 14803,
+        "projectedBytes": 1455620683,
+        "retainPercent": 96.29
+      },
+      "zoom100": {
+        "pages": 165370,
+        "projectedBytes": 1545620719,
+        "retainPercent": 62.94
+      },
+      "zoom25": {
+        "pages": 38327,
+        "projectedBytes": 1470620722,
+        "retainPercent": 90.73
+      },
+      "zoom50": {
+        "pages": 84676,
+        "projectedBytes": 1495620708,
+        "retainPercent": 81.47
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure actual decode time and cache behavior before selecting a policy.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Keep selected pages in the faster geometry format",
+  "updates": []
+}

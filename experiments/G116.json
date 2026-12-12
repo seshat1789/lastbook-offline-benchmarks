@@ -1,0 +1,249 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G115"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/summary.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/runs.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/worker.mjs"
+    }
+  ],
+  "finding": "All five readers agreed on 1,497 tiles, 995,162 rows and 48,405,360 words. Compared with small LP12, small PP14 needed fewer bytes on every route. The main route fell from 1,834 to 1,763 ms in total while p95 rose from 80.0 to 92.7 ms. The extra route rose from 615 to 743 ms. Process CPU and p95 were higher on all three routes.",
+  "id": "G116",
+  "limits": "Three runs per reader on a busy Windows host. Timings are descriptive, with no universal latency or energy claim. The PP14 layout was exposed as a virtual file.",
+  "metrics": {
+    "busy": [
+      57.9,
+      89.7
+    ],
+    "digests": {
+      "extra": [
+        "afe0673bfb316d4a5a018f6a3525093d47335a5a8b3fd493e2d5d84f5eb2bd6d",
+        24,
+        326,
+        232257,
+        9396645
+      ],
+      "fresh": [
+        "9b0e35615c9aa7026a39fca29b77928109f23d7d1c303b492ea9ef770efd93ab",
+        16,
+        176,
+        165112,
+        7198767
+      ],
+      "main": [
+        "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa",
+        75,
+        995,
+        597793,
+        31809948
+      ]
+    },
+    "routes": {
+      "LP12": {
+        "extra": {
+          "bytes": 19777784,
+          "calls": 1602,
+          "elapsed": {
+            "p50": 21.746,
+            "p95": 93.653,
+            "total": 748.656,
+            "worst": 115.528
+          },
+          "processMs": 1033
+        },
+        "fresh": {
+          "bytes": 12484848,
+          "calls": 1135,
+          "elapsed": {
+            "p50": 26.448,
+            "p95": 95.199,
+            "total": 522.609,
+            "worst": 111.668
+          },
+          "processMs": 858
+        },
+        "main": {
+          "bytes": 55305360,
+          "calls": 4832,
+          "elapsed": {
+            "p50": 16.292,
+            "p95": 110.06,
+            "total": 2317.54,
+            "worst": 187.495
+          },
+          "processMs": 3221
+        }
+      },
+      "LP12small": {
+        "extra": {
+          "bytes": 19777784,
+          "calls": 1602,
+          "elapsed": {
+            "p50": 17.013,
+            "p95": 79.116,
+            "total": 615.157,
+            "worst": 104.368
+          },
+          "processMs": 888
+        },
+        "fresh": {
+          "bytes": 12484848,
+          "calls": 1135,
+          "elapsed": {
+            "p50": 28.006,
+            "p95": 85.043,
+            "total": 521.814,
+            "worst": 111.75
+          },
+          "processMs": 809
+        },
+        "main": {
+          "bytes": 55305360,
+          "calls": 4832,
+          "elapsed": {
+            "p50": 16.02,
+            "p95": 79.99,
+            "total": 1834.254,
+            "worst": 195.364
+          },
+          "processMs": 2588
+        }
+      },
+      "PG13": {
+        "extra": {
+          "bytes": 25901588,
+          "calls": 1561,
+          "elapsed": {
+            "p50": 24.763,
+            "p95": 103.071,
+            "total": 795.894,
+            "worst": 114.053
+          },
+          "processMs": 987
+        },
+        "fresh": {
+          "bytes": 15988848,
+          "calls": 1050,
+          "elapsed": {
+            "p50": 30.316,
+            "p95": 114.302,
+            "total": 592.519,
+            "worst": 126.193
+          },
+          "processMs": 890
+        },
+        "main": {
+          "bytes": 66744088,
+          "calls": 4449,
+          "elapsed": {
+            "p50": 16.962,
+            "p95": 119.452,
+            "total": 2605.727,
+            "worst": 198.3
+          },
+          "processMs": 3437
+        }
+      },
+      "PP14": {
+        "extra": {
+          "bytes": 19096678,
+          "calls": 1604,
+          "elapsed": {
+            "p50": 19.604,
+            "p95": 86.847,
+            "total": 702.81,
+            "worst": 99.013
+          },
+          "processMs": 984
+        },
+        "fresh": {
+          "bytes": 12012681,
+          "calls": 1116,
+          "elapsed": {
+            "p50": 27.161,
+            "p95": 97.384,
+            "total": 521.963,
+            "worst": 110.955
+          },
+          "processMs": 751
+        },
+        "main": {
+          "bytes": 53141134,
+          "calls": 4771,
+          "elapsed": {
+            "p50": 18.984,
+            "p95": 97.118,
+            "total": 2207.481,
+            "worst": 161.836
+          },
+          "processMs": 3203
+        }
+      },
+      "PP14small": {
+        "extra": {
+          "bytes": 19096678,
+          "calls": 1604,
+          "elapsed": {
+            "p50": 20.652,
+            "p95": 85.95,
+            "total": 743.457,
+            "worst": 122.355
+          },
+          "processMs": 952
+        },
+        "fresh": {
+          "bytes": 12012681,
+          "calls": 1116,
+          "elapsed": {
+            "p50": 26.236,
+            "p95": 89.218,
+            "total": 510.078,
+            "worst": 169.293
+          },
+          "processMs": 829
+        },
+        "main": {
+          "bytes": 53141134,
+          "calls": 4771,
+          "elapsed": {
+            "p50": 13.484,
+            "p95": 92.669,
+            "total": 1762.946,
+            "worst": 131.035
+          },
+          "processMs": 2596
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat counterbalanced runs on physical PP14 and LP12 files with controlled storage and thermal conditions.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Compare small decoders on three routes including the slower tails",
+  "updates": [
+    "G100"
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/florida.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/pair.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/physical.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/store.py"
+    }
+  ],
+  "finding": "Across 24 abrupt process exits, 15 retained the previous selection, six exposed a reversible pending change and three had committed. Eleven malformed candidates were refused. Each tested repair rewrote only the affected object. A simulated space error left 44,800 partial bytes and retry restored both users of the common layer.",
+  "id": "G280",
+  "limits": "These tests use generated files and a local research store. Removing logical ownership does not reclaim disk space. A missing common marker after staging blocked both acceptance and rollback until repaired. Process termination does not reproduce physical power loss.",
+  "metrics": {
+    "damage": {
+      "accept_and_undo_paused": true,
+      "damaged_common_blocked_add": true,
+      "missing_common": {
+        "CA": "missing or damaged member",
+        "FL": "missing or damaged member"
+      },
+      "missing_proof_repaired": {
+        "archive_bytes": 838,
+        "verified_object_bytes": 45571,
+        "written_object_bytes": 387,
+        "written_objects": 1
+      },
+      "other_region_unchanged": true,
+      "regional_error": "missing or damaged member",
+      "regional_reinstall": {
+        "archive_bytes": 3416,
+        "verified_object_bytes": 147885,
+        "written_object_bytes": 544,
+        "written_objects": 1
+      },
+      "repair_geometry": {
+        "archive_bytes": 838,
+        "verified_object_bytes": 45763,
+        "written_object_bytes": 192,
+        "written_objects": 1
+      },
+      "repair_water": {
+        "archive_bytes": 838,
+        "verified_object_bytes": 45571,
+        "written_object_bytes": 44800,
+        "written_objects": 1
+      },
+      "retained": {
+        "bytes": 193072,
+        "files": 34,
+        "partial_bytes": 0
+      },
+      "unreadable_survivor_blocks_removal": true,
+      "wrong_outer": "wrong archive"
+    },
+    "dependency_controls": {
+      "alias": "wrong common dependency",
+      "damaged_payload": "wrong member",
+      "extra": "wrong directory",
+      "format": "wrong role, format or origin",
+      "hash": "wrong common dependency",
+      "incomplete": "wrong coverage",
+      "length": "wrong common dependency",
+      "missing": "wrong directory",
+      "release": "wrong role, format or origin",
+      "role": "wrong role, format or origin",
+      "source": "wrong role, format or origin"
+    },
+    "interruptions": {
+      "outcomes": {
+        "accepted": 3,
+        "pending": 6,
+        "previous": 15
+      },
+      "trials": [
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 16384,
+          "point": "common_chunk",
+          "retry_written_bytes": 96424
+        },
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 44800,
+          "point": "common_flushed",
+          "retry_written_bytes": 96424
+        },
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "common_member",
+          "retry_written_bytes": 51624
+        },
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "common_proof",
+          "retry_written_bytes": 51045
+        },
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 16384,
+          "point": "FL_chunk",
+          "retry_written_bytes": 51045
+        },
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 44800,
+          "point": "FL_flushed",
+          "retry_written_bytes": 51045
+        },
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "FL_member",
+          "retry_written_bytes": 6245
+        },
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "FL_proof",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "first",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "change_before_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "first",
+          "observed": "pending",
+          "partial_bytes": 0,
+          "point": "change_after_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "first",
+          "observed": "pending",
+          "partial_bytes": 0,
+          "point": "decision_before_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "first",
+          "observed": "accepted",
+          "partial_bytes": 0,
+          "point": "decision_after_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "second",
+          "observed": "previous",
+          "partial_bytes": 16384,
+          "point": "CA_chunk",
+          "retry_written_bytes": 50725
+        },
+        {
+          "action": "second",
+          "observed": "previous",
+          "partial_bytes": 44800,
+          "point": "CA_flushed",
+          "retry_written_bytes": 50725
+        },
+        {
+          "action": "second",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "CA_member",
+          "retry_written_bytes": 5925
+        },
+        {
+          "action": "second",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "CA_proof",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "second",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "change_before_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "second",
+          "observed": "pending",
+          "partial_bytes": 0,
+          "point": "change_after_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "second",
+          "observed": "pending",
+          "partial_bytes": 0,
+          "point": "decision_before_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "second",
+          "observed": "accepted",
+          "partial_bytes": 0,
+          "point": "decision_after_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "remove",
+          "observed": "previous",
+          "partial_bytes": 0,
+          "point": "change_before_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "remove",
+          "observed": "pending",
+          "partial_bytes": 0,
+          "point": "change_after_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "remove",
+          "observed": "pending",
+          "partial_bytes": 0,
+          "point": "decision_before_commit",
+          "retry_written_bytes": 0
+        },
+        {
+          "action": "remove",
+          "observed": "accepted",
+          "partial_bytes": 0,
+          "point": "decision_after_commit",
+          "retry_written_bytes": 0
+        }
+      ]
+    },
+    "space": {
+      "partial_remaining": 44800,
+      "retry": {
+        "active": "CA",
+        "common_owners": [
+          "CA",
+          "FL"
+        ],
+        "pending": false,
+        "rollback": [],
+        "users": [
+          "CA",
+          "FL"
+        ]
+      },
+      "simulated": true
+    }
+  },
+  "needs": "",
+  "next_test": "Measure repair work and restart time on a full pair, then test a client reading a retained map during the switch.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Interrupt a shared map change and repair a damaged dependency",
+  "updates": [
+    "G37",
+    "G266"
+  ]
+}

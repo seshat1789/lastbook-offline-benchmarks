@@ -1,0 +1,205 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "S29"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/restarts.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/compat.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/defer-maps.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/focused.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/carry/replay.py"
+    }
+  ],
+  "finding": "The first delayed-copy proposal passed 69 focused tests alone and 109 in combination, then failed all six downgrade trials. Unmodified #610 retried the unfinished job and opened a new library with no added maps. The retained library still contained the expected maps. Six legacy-job checks and six interrupted-copy checks passed.",
+  "id": "S30",
+  "limits": "These compatibility checks load the earlier Setup API in the same interpreter. The model failure and the copy interruption were injected. The results show a lost active map set while the earlier copy is still recoverable.",
+  "metrics": {
+    "compatibility": {
+      "downgrade": {
+        "agreed": 0,
+        "cases": 6,
+        "refusals": 0
+      },
+      "mid-copy": {
+        "agreed": 6,
+        "cases": 6,
+        "refusals": 0
+      },
+      "previous": {
+        "agreed": 6,
+        "cases": 6,
+        "refusals": 0
+      }
+    },
+    "example": {
+      "agrees": false,
+      "case": "none",
+      "change": {
+        "ok": true
+      },
+      "current": {
+        "active": "base",
+        "maps": {}
+      },
+      "expected": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "held": null,
+      "interrupted": [],
+      "original": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "requests": [
+        "Lastbook-Small.zip",
+        "model.gguf",
+        "model.gguf"
+      ],
+      "restart": true,
+      "retained_old": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "variant": "downgrade"
+    },
+    "focused": {
+      "defer": {
+        "api_sha256": "48367676920da61ed84e873f786cad17b2f728900e0606304d3fc125a3e8a773",
+        "collected": 69,
+        "diffs": [
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_setup.py"
+            ],
+            "name": "defer-maps.patch",
+            "sha256": "b9a7fb9675829ad445e1710991a747a2411eff58ddaa3953089652948d1df396"
+          }
+        ],
+        "exit": 0,
+        "failures": [],
+        "reproduced": false,
+        "tests": [
+          "app.tests.test_setup.Switching",
+          "app.tests.test_setup.Maps",
+          "app.tests.test_setup.ContentRevisions"
+        ]
+      },
+      "stock": {
+        "api_sha256": "36c3a5ecff54be2662611e2c69069ec9c0a30056de75b6def546958e569c9cc5",
+        "collected": 2,
+        "diffs": [
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_setup.py"
+            ],
+            "name": "defer-maps.patch",
+            "sha256": "b9a7fb9675829ad445e1710991a747a2411eff58ddaa3953089652948d1df396"
+          }
+        ],
+        "exit": 1,
+        "failures": [
+          "test_map_edits_after_library_download_cannot_be_undone_by_retry (app.tests.test_setup.Switching.test_map_edits_after_library_download_cannot_be_undone_by_retry)"
+        ],
+        "reproduced": true,
+        "tests": [
+          "app.tests.test_setup.Switching.test_map_edits_after_library_download_cannot_be_undone_by_retry",
+          "app.tests.test_setup.Switching.test_cancelled_upgrade_allows_map_edits"
+        ]
+      },
+      "together": {
+        "api_sha256": "48367676920da61ed84e873f786cad17b2f728900e0606304d3fc125a3e8a773",
+        "collected": 109,
+        "diffs": [
+          {
+            "files": [
+              "app/tests/test_map_sets.py",
+              "app/tests/test_address_search.py",
+              "app/tests/test_multi_map.py"
+            ],
+            "name": "windows-fixtures.patch",
+            "sha256": "c0f3b95ebc949f9e52fe2670cd3769c19994d73269cf5314f1956ef2124d32b1"
+          },
+          {
+            "files": [
+              "engine/map_sets.py",
+              "app/tests/test_map_sets.py"
+            ],
+            "name": "launch.patch",
+            "sha256": "3ff06bf57377199a6943cf389a64b2eeb646356716c0ce4e5cad9c53b0f2a371"
+          },
+          {
+            "files": [
+              "engine/setup/geometry_pair.py",
+              "engine/setup/install.py",
+              "packaging/linux/stage_linux.py",
+              "app/tests/geo_fixture.py",
+              "app/tests/test_geometry_pair.py",
+              "CONTRIBUTING.md"
+            ],
+            "name": "Lastbook-627-setup.patch",
+            "sha256": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac"
+          },
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_setup.py"
+            ],
+            "name": "defer-maps.patch",
+            "sha256": "b9a7fb9675829ad445e1710991a747a2411eff58ddaa3953089652948d1df396"
+          }
+        ],
+        "exit": 0,
+        "failures": [],
+        "reproduced": false,
+        "tests": [
+          "app.tests.test_setup.Switching",
+          "app.tests.test_setup.Maps",
+          "app.tests.test_setup.ContentRevisions",
+          "app.tests.test_geometry_pair",
+          "app.tests.test_multi_map"
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep this proposal as a regression case for any design that postpones copying.",
+  "replaces": [],
+  "round": "R",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Reopen the delayed map copy in an earlier Setup client",
+  "updates": [
+    "S25",
+    "S26"
+  ]
+}

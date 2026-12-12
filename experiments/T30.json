@@ -1,0 +1,178 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T29"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/results.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/t21-reads.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/cycle.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/cycle.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/reads.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/tilepack.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/container/README.md"
+    }
+  ],
+  "finding": "Across 144 fresh T21 hits, SQLite requested 5,019,712 bytes in 5,032 calls. The compact directory requested 4,377,250 bytes in 576 calls, or 4,398,850 in 1,296 calls inside the ZIP. Alternating two keys forced the one-record cache to request 2,992,607 bytes against SQLite’s 143,660. Holding both records under the same 128 KiB payload cap reduced this to 129,153.",
+  "id": "T30",
+  "limits": "The SQLite VFS counts and unbuffered Python reads are logical requests at different interfaces. Caches include up to 24 KiB of directory blocks. The two-record version was measured only on the alternating schedule. Codec-dependent parent fetches, physical storage and device latency were outside the test.",
+  "metrics": {
+    "alternating": {
+      "calls": 144,
+      "in_zip": {
+        "bytes": 2993057,
+        "reads": 168,
+        "requested_per_returned": 1.00171
+      },
+      "index": {
+        "bytes": 2992607,
+        "reads": 153,
+        "requested_per_returned": 1.00156
+      },
+      "minimal": {
+        "bytes": 2992607,
+        "reads": 153,
+        "requested_per_returned": 1.00156
+      },
+      "opens": 3,
+      "returned": 2987952,
+      "sqlite": {
+        "bytes": 143660,
+        "reads": 143,
+        "requested_per_returned": 0.04808
+      }
+    },
+    "first": {
+      "calls": 144,
+      "in_zip": {
+        "bytes": 4398850,
+        "reads": 1296,
+        "requested_per_returned": 1.05809
+      },
+      "index": {
+        "bytes": 4377250,
+        "reads": 576,
+        "requested_per_returned": 1.0529
+      },
+      "minimal": {
+        "bytes": 4377250,
+        "reads": 576,
+        "requested_per_returned": 1.0529
+      },
+      "opens": 144,
+      "returned": 4157338,
+      "sqlite": {
+        "bytes": 5019712,
+        "reads": 5032,
+        "requested_per_returned": 1.20743
+      }
+    },
+    "repeat": {
+      "calls": 144,
+      "in_zip": {
+        "bytes": 618020,
+        "reads": 59,
+        "requested_per_returned": 0.1704
+      },
+      "index": {
+        "bytes": 617570,
+        "reads": 44,
+        "requested_per_returned": 0.17028
+      },
+      "minimal": {
+        "bytes": 3646817,
+        "reads": 173,
+        "requested_per_returned": 1.00552
+      },
+      "opens": 3,
+      "returned": 3626802,
+      "sqlite": {
+        "bytes": 658732,
+        "reads": 646,
+        "requested_per_returned": 0.18163
+      }
+    },
+    "shuffled": {
+      "calls": 2387,
+      "in_zip": {
+        "bytes": 86536881,
+        "reads": 2447,
+        "requested_per_returned": 1.00036
+      },
+      "index": {
+        "bytes": 86536431,
+        "reads": 2432,
+        "requested_per_returned": 1.00036
+      },
+      "minimal": {
+        "bytes": 88163907,
+        "reads": 4593,
+        "requested_per_returned": 1.01917
+      },
+      "opens": 3,
+      "returned": 86505436,
+      "sqlite": {
+        "bytes": 88399148,
+        "reads": 86330,
+        "requested_per_returned": 1.02189
+      }
+    },
+    "two_records": {
+      "calls": 144,
+      "in_zip": {
+        "bytes": 129603,
+        "reads": 30,
+        "requested_per_returned": 0.04338
+      },
+      "index": {
+        "bytes": 129153,
+        "reads": 15,
+        "requested_per_returned": 0.04322
+      },
+      "minimal": {
+        "bytes": 2992607,
+        "reads": 153,
+        "requested_per_returned": 1.00156
+      },
+      "opens": 3,
+      "returned": 2987952,
+      "sqlite": {
+        "bytes": 143660,
+        "reads": 143,
+        "requested_per_returned": 0.04808
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with panning, larger working sets, bounded memory and actual dependent decodes. Include ZIP member discovery and page-cache state.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Read one indexed record directly from a stored ZIP member",
+  "updates": [
+    "T21"
+  ]
+}

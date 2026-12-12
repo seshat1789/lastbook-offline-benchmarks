@@ -1,0 +1,62 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "A09"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/DISTINCT.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/check_distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/near_distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/near_fast.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/test_distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/distinct-real.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/distinct-synthetic.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/read_v2.py"
+    }
+  ],
+  "finding": "The v2 shortlist missed 20/27 adversarial comparisons with repeated coordinates. Retrying for distinct hits matched all 27.",
+  "id": "A14",
+  "limits": "Synthetic regression check. This wrapper may load a full name-length group and do extra work on retries.",
+  "metrics": {
+    "current_mismatches": 0,
+    "fixture_count": 27,
+    "previous_mismatches": 20
+  },
+  "needs": "",
+  "next_test": "Check memory and latency of the retry path.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Distinct results in packed v2",
+  "updates": []
+}

@@ -1,0 +1,75 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "N26"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/trail/resume.patch"
+    }
+  ],
+  "finding": "After an injected history read failure the original player replaced another clip’s progress. The candidate left it intact. When sixty newer entries had displaced the old one, leaving the idle tab retained all sixty with the candidate and 59 on stock. Both versions recorded 61 seconds after an injected failed write and a second pause.",
+  "id": "N27",
+  "limits": "The eviction fixture seeded all sixty entries in one operation. Read and write failures and the retry event were injected. A failed save can still be lost if the page closes before another attempt.",
+  "metrics": {
+    "after": {
+      "failed": {
+        "blocked": 1,
+        "otherKept": true
+      },
+      "retained": 60,
+      "retry": {
+        "after": 61,
+        "before": null,
+        "blocked": true
+      }
+    },
+    "before": {
+      "failed": {
+        "blocked": 1,
+        "otherKept": false
+      },
+      "retained": 59,
+      "retry": {
+        "after": 61,
+        "before": 85,
+        "blocked": true
+      }
+    },
+    "patch": "84e24221b0ca1da5df22f84bff7159c91e9febefb51e6996111e4ee0221d55bf"
+  },
+  "needs": "",
+  "next_test": "Test a browser profile near quota with a real eviction, fallback navigation and restart.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Preserve other video history after a failed read or an eviction",
+  "updates": [
+    "N21",
+    "N22"
+  ]
+}

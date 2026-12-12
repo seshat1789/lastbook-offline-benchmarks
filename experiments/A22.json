@@ -1,0 +1,75 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "A21"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/prefix.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/prefix_probe.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_session.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_fast.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_reader.py"
+    }
+  ],
+  "finding": "On 18 broad searches the page reader still took 13.415 ms at the median against 8.892 ms for compact SQL with a transaction. Memory mapping improved the page result to 10.314 ms.",
+  "id": "A22",
+  "limits": "Selected prefixes only. Mapping can affect file replacement and virtual memory use.",
+  "metrics": {
+    "compact_tx": {
+      "block_calls": 0,
+      "median_ms": 8.892,
+      "ordered_matches": 18,
+      "sum_ms": 209.482
+    },
+    "exists_filter": {
+      "block_calls": 2687,
+      "median_ms": 12.301,
+      "ordered_matches": 18,
+      "sum_ms": 264.312
+    },
+    "mapped_session": {
+      "block_calls": 3727,
+      "median_ms": 10.314,
+      "ordered_matches": 18,
+      "sum_ms": 243.02
+    },
+    "session": {
+      "block_calls": 3727,
+      "median_ms": 13.415,
+      "ordered_matches": 18,
+      "sum_ms": 279.976
+    }
+  },
+  "needs": "",
+  "next_test": "Retest broad searches at peak installed state count and during map replacement.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Probe broad address prefix searches",
+  "updates": []
+}

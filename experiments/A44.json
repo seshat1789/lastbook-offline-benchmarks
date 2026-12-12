@@ -1,0 +1,296 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A43"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/BINDING.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-ALL-audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-ALL-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/REPLAY.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/RI-audit.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/RI-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/assemble.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/atoms.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/augment.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/bindings.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/digest.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/experiment.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/locality.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/ordered_digest.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/origin_binding.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/pilot.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/profile.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/projection.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/projection.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/receipt.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/recommended.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/recommended.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/street_codec.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/street_find.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/study.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/tables.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/test_projection.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/tests.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/train.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector-check.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector_find.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector_test.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/width_binding.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/size.json"
+    }
+  ],
+  "finding": "The experimental German address database fell from 263,012,352 to 227,131,392 bytes. Its ZIP fell from 248,999,252 to 216,090,889. The build used 60,296 locality origins, a 256-entry coding table and the earlier layout wherever repacking would have enlarged a packet.",
+  "id": "A44",
+  "limits": "This replaces the entire experimental address file. The base already includes A37. The map descriptor, dependencies and reader for any pair using the earlier file would have to change. These figures exclude reader code and the control table.",
+  "metrics": {
+    "build": {
+      "control_sha256": "b9b290c9117af5334a09a73a49c1d8111b261dd2663050300fc43ff0b6febca4",
+      "counts": {
+        "B_rows": 11820,
+        "C_rows": 14623,
+        "D_rows": 7681,
+        "Q_rows": 9028062,
+        "R_rows": 18814,
+        "T_rows": 11316572,
+        "blocks": 415848,
+        "origins": 60296,
+        "packet_bytes": 206812092,
+        "prior_packet_bytes": 242682975,
+        "rows": 20397572,
+        "slabs": 23649
+      },
+      "layout": "address-origin-de-1",
+      "prior": {
+        "archive": "RESEARCH-ONLY-DE-ALL-width-addresses.zip",
+        "bytes": 248999252,
+        "layout": "address-width-de-1",
+        "members": {
+          "derived/geo/addresses/DE-ALL.sqlite": {
+            "bytes": 263012352,
+            "sha256": "ee2dc972ff907f2fd6bb995f77d6ceaffb65b6a5bbc57bbf74a5e0152cb084a8"
+          }
+        },
+        "rows": 20397572,
+        "sha256": "07fcd42447d58f7af4eeb14f4e573a2219dc2619e79823d78686245c7bdb46a8",
+        "sqlite_page_bytes": 8192
+      },
+      "sqlite": "3.53.1",
+      "state": "DE-ALL",
+      "storage": {
+        "block": 507904,
+        "locality": 2547712,
+        "locality_zip": 778240,
+        "meta": 8192,
+        "number": 131072,
+        "ordinal": 114688,
+        "slab": 208576512,
+        "sqlite_autoindex_meta_1": 8192,
+        "sqlite_schema": 8192,
+        "sqlite_stat1": 8192,
+        "street": 14442496
+      },
+      "trial": {
+        "archive": "RESEARCH-ONLY-DE-ALL-origin-addresses.zip",
+        "bytes": 216090889,
+        "crc32": "a911efea",
+        "level": 3,
+        "members": {
+          "derived/geo/addresses/DE-ALL.sqlite": {
+            "bytes": 227131392,
+            "sha256": "e03faf43f6dfbdeaf1d8a56a945d559c8109e6f966661e47d14f03c5f47fd7e1"
+          }
+        },
+        "sha256": "d887d9218ed0f8362b34d4e1f79bf13300e6908259aa8e0d9a2a77ce80605b0f"
+      },
+      "zlib": "1.3.2"
+    },
+    "sizes": {
+      "order": [
+        "sqlite",
+        "zip"
+      ],
+      "prior": [
+        263012352,
+        248999252
+      ],
+      "saved": [
+        35880960,
+        32908363
+      ],
+      "trial": [
+        227131392,
+        216090889
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Measure end-to-end map selection and cold search with the new file and a matching descriptor.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Repack German address records after narrowing the directory",
+  "updates": [
+    "A23",
+    "A24",
+    "A37",
+    "A41",
+    "A42"
+  ]
+}

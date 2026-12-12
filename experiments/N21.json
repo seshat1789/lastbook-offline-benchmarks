@@ -1,0 +1,426 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "N20"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/results.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/portable-history.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/portability/continue-watching.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/resume.patch"
+    }
+  ],
+  "finding": "After pausing 12 videos in one library and 20 in another, returning to the first showed no resume items in Guides or Videos. Saved still showed 12. Continuing availability checks restored six in Guides and twelve in Videos. Cold Videos probes rose from 20 to 32, reaching 60 with 48 newer absent clips. Immediate repeats made no further probes.",
+  "id": "N21",
+  "limits": "This extends Q30 to a switch and pause-event fixture. The proposal is an alternative to the earlier resume change. It used the real page functions with simulated media and DOM objects. The additional probe batches run in sequence.",
+  "metrics": {
+    "both": {
+      "0": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2976,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2976,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2976,
+          "shown": 12
+        }
+      },
+      "1": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2780,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 13,
+          "probes": 13,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3028,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 13,
+          "probes": 13,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3028,
+          "shown": 12
+        }
+      },
+      "12": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 24,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3600,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 24,
+          "probes": 24,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3600,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 24,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3600,
+          "shown": 12
+        }
+      },
+      "20": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 32,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 12
+        }
+      },
+      "48": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 60,
+          "repeat_probes": 0,
+          "reply_body_bytes": 5472,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 60,
+          "probes": 60,
+          "repeat_probes": 0,
+          "reply_body_bytes": 5472,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 60,
+          "repeat_probes": 0,
+          "reply_body_bytes": 5472,
+          "shown": 12
+        }
+      },
+      "filtered": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 29,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3272,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 29,
+          "probes": 29,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3272,
+          "shown": 9
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 29,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3272,
+          "shown": 9
+        }
+      },
+      "player20": {
+        "home": {
+          "largest_batch": 32,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 32,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 12
+        }
+      },
+      "player48": {
+        "home": {
+          "largest_batch": 40,
+          "probes": 60,
+          "repeat_probes": 0,
+          "reply_body_bytes": 5472,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 40,
+          "probes": 60,
+          "repeat_probes": 0,
+          "reply_body_bytes": 5472,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 60,
+          "repeat_probes": 0,
+          "reply_body_bytes": 5472,
+          "shown": 12
+        }
+      }
+    },
+    "stock": {
+      "0": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2976,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2976,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2976,
+          "shown": 12
+        }
+      },
+      "1": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2780,
+          "shown": 6
+        },
+        "saved": {
+          "largest_batch": 13,
+          "probes": 13,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3028,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 13,
+          "probes": 13,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3028,
+          "shown": 12
+        }
+      },
+      "12": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 624,
+          "shown": 0
+        },
+        "saved": {
+          "largest_batch": 24,
+          "probes": 24,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3600,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 20,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2608,
+          "shown": 8
+        }
+      },
+      "20": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 624,
+          "shown": 0
+        },
+        "saved": {
+          "largest_batch": 32,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 20,
+          "repeat_probes": 0,
+          "reply_body_bytes": 1040,
+          "shown": 0
+        }
+      },
+      "48": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 624,
+          "shown": 0
+        },
+        "saved": {
+          "largest_batch": 60,
+          "probes": 60,
+          "repeat_probes": 0,
+          "reply_body_bytes": 5472,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 20,
+          "repeat_probes": 0,
+          "reply_body_bytes": 1040,
+          "shown": 0
+        }
+      },
+      "filtered": {
+        "home": {
+          "largest_batch": 12,
+          "probes": 12,
+          "repeat_probes": 0,
+          "reply_body_bytes": 624,
+          "shown": 0
+        },
+        "saved": {
+          "largest_batch": 29,
+          "probes": 29,
+          "repeat_probes": 0,
+          "reply_body_bytes": 3272,
+          "shown": 9
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 20,
+          "repeat_probes": 0,
+          "reply_body_bytes": 1040,
+          "shown": 0
+        }
+      },
+      "player20": {
+        "home": {
+          "largest_batch": 32,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 0
+        },
+        "saved": {
+          "largest_batch": 32,
+          "probes": 32,
+          "repeat_probes": 0,
+          "reply_body_bytes": 4016,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 20,
+          "repeat_probes": 0,
+          "reply_body_bytes": 1040,
+          "shown": 0
+        }
+      },
+      "player48": {
+        "home": {
+          "largest_batch": 40,
+          "probes": 40,
+          "repeat_probes": 0,
+          "reply_body_bytes": 2080,
+          "shown": 0
+        },
+        "saved": {
+          "largest_batch": 40,
+          "probes": 60,
+          "repeat_probes": 0,
+          "reply_body_bytes": 5472,
+          "shown": 12
+        },
+        "videos": {
+          "largest_batch": 20,
+          "probes": 20,
+          "repeat_probes": 0,
+          "reply_body_bytes": 1040,
+          "shown": 0
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the two proposals on the same cold library-switch trace and measure first paint on older devices.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Follow actual pause events through a shared-profile library change",
+  "updates": [
+    "Q30",
+    "Q31"
+  ]
+}

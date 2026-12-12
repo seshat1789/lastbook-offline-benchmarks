@@ -1,0 +1,47 @@
+{
+  "area": "Upgrades",
+  "confidence": "high",
+  "decision": "alternative",
+  "depends_on": [
+    "S02",
+    "U01"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/reuse/reuse.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/reuse/test_reuse.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/reuse/results.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/reuse/README.md"
+    }
+  ],
+  "finding": "A 30.41 MB fixture saved 17 MiB with ranges and 12 MiB when ranges were refused. A changed local byte triggered one part retry.",
+  "id": "U02",
+  "limits": "Multipart policy. A stale list or missing file erased the saving.",
+  "metrics": {
+    "saved_bytes": {
+      "good": 17825792,
+      "no_ranges": 12582912,
+      "single_wrong_byte": 13631488,
+      "stale_manifest": 0
+    },
+    "tests": 10,
+    "zip_bytes": 30409793
+  },
+  "needs": "",
+  "next_test": "Measure retry traffic when a range source fails midway.",
+  "replaces": [],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Individual file reuse"
+}

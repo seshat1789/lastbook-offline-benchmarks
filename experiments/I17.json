@@ -1,0 +1,198 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "I16",
+    "I18",
+    "I19"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/capacity-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/capacity-pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/capacity_check.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/compare-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/compare-pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/first-attempt.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/full-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/full-pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/full.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/test.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/main.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/stage.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/suite.py"
+    }
+  ],
+  "finding": "Main ran 1,180 tests and #610 ran 1,334. All 17 additions over round 19 passed on each snapshot and no previous test name disappeared. The full runs confirmed all 36 and 43 added cases respectively across both rounds. Each run ended with two failures and two errors. One failure was the previous root count mismatch. The other three problems reproduced on stock when disk space was tight.",
+  "id": "I17",
+  "limits": "An extra test in each raw comparison contained intervening log output before its final success. The counts use the test runner summaries. Both commands exited with status 1. These runs precede the isolated free-space test changes. They cover the I16 patch lists and exclude the other independent candidates.",
+  "metrics": {
+    "main": {
+      "added": [
+        "test_blocked_rename_can_be_retried (app.tests.test_download_writes.CompletePartial.test_blocked_rename_can_be_retried)",
+        "test_cannot_select_the_folder_about_to_be_removed (app.tests.test_setup.DeferredChoiceTest.test_cannot_select_the_folder_about_to_be_removed)",
+        "test_complete_after_last_checkpoint (app.tests.test_download_writes.CompletePartial.test_complete_after_last_checkpoint)",
+        "test_different_publication_does_not_match (app.tests.test_download_writes.CompletePartial.test_different_publication_does_not_match)",
+        "test_exact_bytes_without_validator (app.tests.test_download_writes.CompletePartial.test_exact_bytes_without_validator)",
+        "test_file_still_in_use_leaves_the_switch_retryable (app.tests.test_setup.DeferredChoiceTest.test_file_still_in_use_leaves_the_switch_retryable)",
+        "test_find_scan_by_title_without_inventing_a_page_hit (app.tests.test_library_extract.PdfOcrCache.test_find_scan_by_title_without_inventing_a_page_hit)",
+        "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs (app.tests.test_bridge.BufferTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs)",
+        "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs (app.tests.test_bridge.StreamTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs)",
+        "test_incomplete_prefix_needs_its_validator (app.tests.test_download_writes.CompletePartial.test_incomplete_prefix_needs_its_validator)",
+        "test_open_backup_is_not_offered_or_accepted_for_removal (app.tests.test_setup.ActiveBackupTest.test_open_backup_is_not_offered_or_accepted_for_removal)",
+        "test_parallel_hole_keeps_only_the_hashed_run (app.tests.test_download_writes.CompletePartial.test_parallel_hole_keeps_only_the_hashed_run)",
+        "test_pause_keeps_all_bytes (app.tests.test_download_writes.CompletePartial.test_pause_keeps_all_bytes)",
+        "test_pdf_page_without_a_writable_cache (app.tests.test_bridge.BufferTests.test_pdf_page_without_a_writable_cache)",
+        "test_pdf_page_without_a_writable_cache (app.tests.test_bridge.StreamTests.test_pdf_page_without_a_writable_cache)",
+        "test_read_error_is_not_a_bad_hash (app.tests.test_download_writes.CompletePartial.test_read_error_is_not_a_bad_hash)",
+        "test_selecting_another_library_keeps_the_only_model (app.tests.test_setup.DeferredChoiceTest.test_selecting_another_library_keeps_the_only_model)"
+      ],
+      "all_new_passes": 36,
+      "baseline": {
+        "errors": 0,
+        "expected_failures": 11,
+        "failures": 1,
+        "skips": 19,
+        "total": 1163,
+        "unexpected_successes": 0
+      },
+      "counts": {
+        "errors": 2,
+        "expected_failures": 11,
+        "failures": 2,
+        "skips": 19,
+        "total": 1180,
+        "unexpected_successes": 0
+      },
+      "flags": [
+        "test_first_run_end_to_end (app.tests.test_setup.Jobs.test_first_run_end_to_end)",
+        "test_home_disk_first (app.tests.test_setup.Recommend.test_home_disk_first)",
+        "test_space_counts_the_map (app.tests.test_setup.AddressIndexes.test_space_counts_the_map)",
+        "test_space_counts_the_map (app.tests.test_setup.Maps.test_space_counts_the_map)"
+      ],
+      "module_count": 52,
+      "problems": [
+        "test_space_counts_the_map (app.tests.test_setup.AddressIndexes.test_space_counts_the_map)",
+        "test_space_counts_the_map (app.tests.test_setup.Maps.test_space_counts_the_map)",
+        "test_roots_only (app.tests.test_setup.Downloads.test_roots_only)",
+        "test_first_run_end_to_end (app.tests.test_setup.Jobs.test_first_run_end_to_end)"
+      ]
+    },
+    "pr610": {
+      "added": [
+        "test_blocked_rename_can_be_retried (app.tests.test_download_writes.CompletePartial.test_blocked_rename_can_be_retried)",
+        "test_cannot_select_the_folder_about_to_be_removed (app.tests.test_setup.DeferredChoiceTest.test_cannot_select_the_folder_about_to_be_removed)",
+        "test_complete_after_last_checkpoint (app.tests.test_download_writes.CompletePartial.test_complete_after_last_checkpoint)",
+        "test_different_publication_does_not_match (app.tests.test_download_writes.CompletePartial.test_different_publication_does_not_match)",
+        "test_exact_bytes_without_validator (app.tests.test_download_writes.CompletePartial.test_exact_bytes_without_validator)",
+        "test_file_still_in_use_leaves_the_switch_retryable (app.tests.test_setup.DeferredChoiceTest.test_file_still_in_use_leaves_the_switch_retryable)",
+        "test_find_scan_by_title_without_inventing_a_page_hit (app.tests.test_library_extract.PdfOcrCache.test_find_scan_by_title_without_inventing_a_page_hit)",
+        "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs (app.tests.test_bridge.BufferTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs)",
+        "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs (app.tests.test_bridge.StreamTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs)",
+        "test_incomplete_prefix_needs_its_validator (app.tests.test_download_writes.CompletePartial.test_incomplete_prefix_needs_its_validator)",
+        "test_open_backup_is_not_offered_or_accepted_for_removal (app.tests.test_setup.ActiveBackupTest.test_open_backup_is_not_offered_or_accepted_for_removal)",
+        "test_parallel_hole_keeps_only_the_hashed_run (app.tests.test_download_writes.CompletePartial.test_parallel_hole_keeps_only_the_hashed_run)",
+        "test_pause_keeps_all_bytes (app.tests.test_download_writes.CompletePartial.test_pause_keeps_all_bytes)",
+        "test_pdf_page_without_a_writable_cache (app.tests.test_bridge.BufferTests.test_pdf_page_without_a_writable_cache)",
+        "test_pdf_page_without_a_writable_cache (app.tests.test_bridge.StreamTests.test_pdf_page_without_a_writable_cache)",
+        "test_read_error_is_not_a_bad_hash (app.tests.test_download_writes.CompletePartial.test_read_error_is_not_a_bad_hash)",
+        "test_selecting_another_library_keeps_the_only_model (app.tests.test_setup.DeferredChoiceTest.test_selecting_another_library_keeps_the_only_model)"
+      ],
+      "all_new_passes": 43,
+      "baseline": {
+        "errors": 0,
+        "expected_failures": 11,
+        "failures": 1,
+        "skips": 20,
+        "total": 1317,
+        "unexpected_successes": 0
+      },
+      "counts": {
+        "errors": 2,
+        "expected_failures": 11,
+        "failures": 2,
+        "skips": 20,
+        "total": 1334,
+        "unexpected_successes": 0
+      },
+      "flags": [
+        "test_cancel_completed_map_discards_staging_without_changing_library (app.tests.test_setup.AddressIndexes.test_cancel_completed_map_discards_staging_without_changing_library)",
+        "test_first_run_end_to_end (app.tests.test_setup.Jobs.test_first_run_end_to_end)",
+        "test_space_counts_the_map (app.tests.test_setup.AddressIndexes.test_space_counts_the_map)",
+        "test_space_counts_the_map (app.tests.test_setup.Maps.test_space_counts_the_map)"
+      ],
+      "module_count": 55,
+      "problems": [
+        "test_space_counts_the_map (app.tests.test_setup.AddressIndexes.test_space_counts_the_map)",
+        "test_space_counts_the_map (app.tests.test_setup.Maps.test_space_counts_the_map)",
+        "test_roots_only (app.tests.test_setup.Downloads.test_roots_only)",
+        "test_first_run_end_to_end (app.tests.test_setup.Jobs.test_first_run_end_to_end)"
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with controlled free space, preserving the original failure receipts. Address the separate root-count mismatch on its own.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Rerun the complete contributor suites with all selected desktop changes",
+  "updates": [
+    "I14",
+    "I15"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G158",
+    "G163"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/tree.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/assemble.mjs"
+    }
+  ],
+  "finding": "Opening the geometry grew from 108,255 to 125,043 requested bytes. Across 115 grouped views including that opening, the total fell from 84,358,748 to 82,854,147 bytes while calls rose from 7,493 to 7,499. Both schedules matched 995,162 ordered results and 48,405,360 words over 1,497 tiles.",
+  "id": "G166",
+  "limits": "The 1,518,656-byte JavaScript decoder tables sit alongside a 2,228,224-byte Wasm workspace. Reader limits exclude returned rows and runtime memory. These counts cannot establish device latency or battery impact.",
+  "metrics": {
+    "bytes": 82854147,
+    "calls": 7499,
+    "openingBytes": 125043,
+    "r16Bytes": 84358748,
+    "r16Calls": 7493,
+    "r16OpeningBytes": 108255,
+    "rows": 995162,
+    "tiles": 1497,
+    "views": 115,
+    "words": 48405360
+  },
+  "needs": "",
+  "next_test": "Repeat the directory cache trials against OP18 and record memory, CPU, first visible tile and resulting frame.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Count complete geometry requests with the new OP18 envelope",
+  "updates": [
+    "G125",
+    "G128",
+    "G137",
+    "G142"
+  ]
+}

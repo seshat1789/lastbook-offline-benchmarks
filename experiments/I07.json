@@ -1,0 +1,123 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "R16"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/focus.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/focus.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/627-setup.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/retry/windows-map-fixtures.patch"
+    }
+  ],
+  "finding": "The candidate passed all nine selected validation and test-list checks. With separate Windows fixture cleanup, the wider selection passed 47 checks before adding the candidate and 53 after.",
+  "id": "I07",
+  "limits": "Targeted #610 checks overlap the ten-test run. The harness used an ordinary temporary folder in place of the Windows short-path helper. The Windows fixture cleanup is separate.",
+  "metrics": {
+    "candidate": {
+      "counts": {
+        "test_geometry_pair": 6,
+        "test_test_list": 3
+      },
+      "failures": [],
+      "patches": [
+        {
+          "files": [
+            "engine/setup/geometry_pair.py",
+            "engine/setup/install.py",
+            "packaging/linux/stage_linux.py",
+            "app/tests/geo_fixture.py",
+            "app/tests/test_geometry_pair.py",
+            "CONTRIBUTING.md"
+          ],
+          "name": "627-setup.patch",
+          "sha256": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac"
+        }
+      ],
+      "status": "OK",
+      "total": 9
+    },
+    "windows_base": {
+      "counts": {
+        "test_multi_map": 34,
+        "test_stage_linux": 10,
+        "test_test_list": 3
+      },
+      "failures": [],
+      "patches": [
+        {
+          "files": [
+            "app/tests/test_map_sets.py",
+            "app/tests/test_multi_map.py"
+          ],
+          "name": "windows-map-fixtures.patch",
+          "sha256": "10c5ba0753ba4ab976d65d2966cad494780176855e9e83edbfd0124decf6ed05"
+        }
+      ],
+      "status": "OK",
+      "total": 47
+    },
+    "windows_candidate": {
+      "counts": {
+        "test_geometry_pair": 6,
+        "test_multi_map": 34,
+        "test_stage_linux": 10,
+        "test_test_list": 3
+      },
+      "failures": [],
+      "patches": [
+        {
+          "files": [
+            "engine/setup/geometry_pair.py",
+            "engine/setup/install.py",
+            "packaging/linux/stage_linux.py",
+            "app/tests/geo_fixture.py",
+            "app/tests/test_geometry_pair.py",
+            "CONTRIBUTING.md"
+          ],
+          "name": "627-setup.patch",
+          "sha256": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac"
+        },
+        {
+          "files": [
+            "app/tests/test_map_sets.py",
+            "app/tests/test_multi_map.py"
+          ],
+          "name": "windows-map-fixtures.patch",
+          "sha256": "10c5ba0753ba4ab976d65d2966cad494780176855e9e83edbfd0124decf6ed05"
+        }
+      ],
+      "status": "OK",
+      "total": 53
+    }
+  },
+  "needs": "",
+  "next_test": "Run the branch suite on Linux and Windows when setup changes settle.",
+  "replaces": [],
+  "round": "J",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Independently check staging validation and test registration",
+  "updates": [
+    "I05",
+    "I06"
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "area": "Installation",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/local-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/map-stock.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/maps-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/results.json"
+    }
+  ],
+  "finding": "Setup allowed zero extra bytes for a local model copied across drives. Both tested versions now reserve the full 262,144-byte test file, keep same-drive moves free and remove new temporary files after write or rename failure.",
+  "id": "S12",
+  "limits": "Generated model, simulated volume comparison, low space and write failures. The normal reserve remains unchanged.",
+  "metrics": {
+    "pr610": {
+      "baseline": {
+        "across": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [
+            262144
+          ],
+          "quoted_above_margin": 0
+        },
+        "cancel": {
+          "model_unchanged": true,
+          "prior_partial_preserved": false,
+          "source_unchanged": true
+        },
+        "full_rename": {
+          "attempt": {
+            "error": "no_space",
+            "state": "failed"
+          },
+          "copied": [
+            262144
+          ],
+          "leftover": 262144,
+          "quoted_above_margin": 0,
+          "retry": {
+            "error": null,
+            "state": "done"
+          }
+        },
+        "full_write": {
+          "attempt": {
+            "error": "no_space",
+            "state": "failed"
+          },
+          "copied": [
+            8192
+          ],
+          "leftover": 8192,
+          "quoted_above_margin": 0,
+          "retry": {
+            "error": null,
+            "state": "done"
+          }
+        },
+        "low": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [
+            262144
+          ],
+          "quoted_above_margin": 0
+        },
+        "same": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [],
+          "quoted_above_margin": 0
+        }
+      },
+      "candidate": {
+        "across": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [
+            262144
+          ],
+          "quoted_above_margin": 262144
+        },
+        "cancel": {
+          "model_unchanged": true,
+          "prior_partial_preserved": true,
+          "source_unchanged": true
+        },
+        "full_rename": {
+          "attempt": {
+            "error": "no_space",
+            "state": "failed"
+          },
+          "copied": [
+            262144
+          ],
+          "leftover": 0,
+          "quoted_above_margin": 262144,
+          "retry": {
+            "error": null,
+            "state": "done"
+          }
+        },
+        "full_write": {
+          "attempt": {
+            "error": "no_space",
+            "state": "failed"
+          },
+          "copied": [
+            8192
+          ],
+          "leftover": 0,
+          "quoted_above_margin": 262144,
+          "retry": {
+            "error": null,
+            "state": "done"
+          }
+        },
+        "low": {
+          "attempt": {
+            "need": 2000262144,
+            "state": "no_space"
+          },
+          "copied": [],
+          "quoted_above_margin": 262144
+        },
+        "same": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [],
+          "quoted_above_margin": 0
+        }
+      }
+    },
+    "stock": {
+      "baseline": {
+        "across": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [
+            262144
+          ],
+          "quoted_above_margin": 0
+        },
+        "cancel": {
+          "model_unchanged": true,
+          "prior_partial_preserved": false,
+          "source_unchanged": true
+        },
+        "full_rename": {
+          "attempt": {
+            "error": "no_space",
+            "state": "failed"
+          },
+          "copied": [
+            262144
+          ],
+          "leftover": 262144,
+          "quoted_above_margin": 0,
+          "retry": {
+            "error": null,
+            "state": "done"
+          }
+        },
+        "full_write": {
+          "attempt": {
+            "error": "no_space",
+            "state": "failed"
+          },
+          "copied": [
+            8192
+          ],
+          "leftover": 8192,
+          "quoted_above_margin": 0,
+          "retry": {
+            "error": null,
+            "state": "done"
+          }
+        },
+        "low": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [
+            262144
+          ],
+          "quoted_above_margin": 0
+        },
+        "same": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [],
+          "quoted_above_margin": 0
+        }
+      },
+      "candidate": {
+        "across": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [
+            262144
+          ],
+          "quoted_above_margin": 262144
+        },
+        "cancel": {
+          "model_unchanged": true,
+          "prior_partial_preserved": true,
+          "source_unchanged": true
+        },
+        "full_rename": {
+          "attempt": {
+            "error": "no_space",
+            "state": "failed"
+          },
+          "copied": [
+            262144
+          ],
+          "leftover": 0,
+          "quoted_above_margin": 262144,
+          "retry": {
+            "error": null,
+            "state": "done"
+          }
+        },
+        "full_write": {
+          "attempt": {
+            "error": "no_space",
+            "state": "failed"
+          },
+          "copied": [
+            8192
+          ],
+          "leftover": 0,
+          "quoted_above_margin": 262144,
+          "retry": {
+            "error": null,
+            "state": "done"
+          }
+        },
+        "low": {
+          "attempt": {
+            "need": 2000262144,
+            "state": "no_space"
+          },
+          "copied": [],
+          "quoted_above_margin": 262144
+        },
+        "same": {
+          "attempt": {
+            "error": null,
+            "state": "done"
+          },
+          "copied": [],
+          "quoted_above_margin": 0
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Try separate physical drives and remove the source volume during the copy.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Budget space for a cross-volume model copy",
+  "updates": []
+}

@@ -1,0 +1,233 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/REVERSE.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/TX.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/controls.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/reverse.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/reverse.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/train.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/transport.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/transport.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-cost.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-cost.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-scatter.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-scatter.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-transport.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-transport.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/verified.json"
+    }
+  ],
+  "finding": "On the shared base, Rhode Island and Delaware layers, keeping one parent dependency reduced T21 storage from 87,333,888 to 70,962,176 bytes. A longer chain reached 66,453,504. Both recovered every sample and the original inflated scanlines on 2,387 shuffled tile reads. Without an application cache the longer chain required 8,439 indexed lookups and 299,225,570 payload bytes instead of 2,387 and 86,505,436.",
+  "id": "T31",
+  "limits": "Member lengths use level 3 and exclude ZIP headers. The two formats replace the same carrier. Read counts measure requested compressed payloads. The grouped 768-request control used an eight-entry cache and a different route. The reader rejected damaged records, wrong parents and wrong quadrants.",
+  "metrics": {
+    "chain": {
+      "bytes": 66453504,
+      "grouped": {
+        "cache_hits": 640,
+        "indexed_gets": 628,
+        "max_calls": 5,
+        "ms_total": 3714,
+        "payload_bytes": 16325082,
+        "requests": 768
+      },
+      "member_bytes": 66106139,
+      "payload_bytes": 65698027,
+      "uncached": {
+        "cache_hits": 0,
+        "indexed_gets": 8439,
+        "max_calls": 5,
+        "ms_total": 53597,
+        "payload_bytes": 299225570,
+        "requests": 2387
+      }
+    },
+    "child_trials": {
+      "abs_delta_hist": [
+        16627037,
+        11725671,
+        6172968,
+        501267,
+        2049
+      ],
+      "better": 2082,
+      "child_bytes": 85105397,
+      "constant": 201,
+      "fitted_bytes": 64301903,
+      "fitted_wins": 2038,
+      "missing": 48,
+      "rejected": 56,
+      "rows": 2387,
+      "simple_bytes": 71342293,
+      "t22p_bytes": 64299425
+    },
+    "negative_controls": {
+      "cache_copy": true,
+      "damaged_records_rejected": true,
+      "roundtrips": 8,
+      "wrong_parent_and_quadrant_rejected": true
+    },
+    "one": {
+      "bytes": 70962176,
+      "grouped": {
+        "cache_hits": 553,
+        "indexed_gets": 449,
+        "max_calls": 2,
+        "ms_total": 2574,
+        "payload_bytes": 11588407,
+        "requests": 768
+      },
+      "member_bytes": 70621082,
+      "payload_bytes": 70193494,
+      "uncached": {
+        "cache_hits": 0,
+        "indexed_gets": 4025,
+        "max_calls": 2,
+        "ms_total": 24042,
+        "payload_bytes": 144856314,
+        "requests": 2387
+      }
+    },
+    "python_recompress_match": 2387,
+    "t21": {
+      "bytes": 87333888,
+      "grouped": {
+        "cache_hits": 384,
+        "indexed_gets": 384,
+        "max_calls": 1,
+        "ms_total": 1987,
+        "payload_bytes": 11115969,
+        "requests": 768
+      },
+      "member_bytes": 87007115,
+      "payload_bytes": 86505436,
+      "uncached": {
+        "cache_hits": 0,
+        "indexed_gets": 2387,
+        "max_calls": 1,
+        "ms_total": 13027,
+        "payload_bytes": 86505436,
+        "requests": 2387
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare bounded dependency depths on independent terrain and test cold interaction latency with missing parents.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Use coarser terrain to predict finer tiles and count extra reads",
+  "updates": [
+    "T21",
+    "G222"
+  ]
+}

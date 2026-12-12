@@ -1,0 +1,184 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G10"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/spans.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/tiles.mjs"
+    }
+  ],
+  "finding": "With 99,304 ordered hits matched, uncached median time rose 53.44 → 95.78 ms. Repeat median fell 16.63 → 14.87 ms but p95 rose 87.79 → 112.88 ms.",
+  "id": "G11",
+  "limits": "Six rotations in Node with warm OS caches, without a renderer. The pooled geometry cache cut repeated page reads from 162 to zero for both formats.",
+  "metrics": {
+    "pooled": {
+      "empty": {
+        "ix03_gx03": {
+          "median_ms": 72.611,
+          "n": 72,
+          "p95_ms": 277.821,
+          "total_ms": 6561.942
+        },
+        "read_pages": [
+          [
+            6198,
+            6156
+          ],
+          [
+            6198,
+            6156
+          ]
+        ],
+        "rg04": {
+          "median_ms": 98.429,
+          "n": 72,
+          "p95_ms": 235.445,
+          "total_ms": 8193.197
+        }
+      },
+      "maxRetainedGeometryBytes": [
+        801808,
+        801808
+      ],
+      "node": "v24.22.1",
+      "pooled": true,
+      "repeat": {
+        "ix03_gx03": {
+          "median_ms": 13.117,
+          "n": 72,
+          "p95_ms": 98.996,
+          "total_ms": 1967.374
+        },
+        "read_pages": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "rg04": {
+          "median_ms": 16.861,
+          "n": 72,
+          "p95_ms": 87.865,
+          "total_ms": 2396.357
+        }
+      },
+      "rounds": 6,
+      "rows": 99304,
+      "tiles": 108
+    },
+    "standard": {
+      "empty": {
+        "ix03_gx03": {
+          "median_ms": 40.696,
+          "n": 72,
+          "p95_ms": 144.839,
+          "total_ms": 3582.91
+        },
+        "read_pages": [
+          [
+            6198,
+            6300
+          ],
+          [
+            6198,
+            6300
+          ]
+        ],
+        "rg04": {
+          "median_ms": 63.523,
+          "n": 72,
+          "p95_ms": 181.21,
+          "total_ms": 5220.949
+        }
+      },
+      "node": "v24.22.1",
+      "off": {
+        "ix03_gx03": {
+          "median_ms": 53.435,
+          "n": 72,
+          "p95_ms": 135.397,
+          "total_ms": 4812.842
+        },
+        "read_pages": [
+          [
+            13974,
+            13740
+          ],
+          [
+            13974,
+            13740
+          ]
+        ],
+        "rg04": {
+          "median_ms": 95.776,
+          "n": 72,
+          "p95_ms": 217.683,
+          "total_ms": 7674.225
+        }
+      },
+      "repeat": {
+        "ix03_gx03": {
+          "median_ms": 16.625,
+          "n": 72,
+          "p95_ms": 87.794,
+          "total_ms": 2024.99
+        },
+        "read_pages": [
+          [
+            0,
+            162
+          ],
+          [
+            0,
+            162
+          ]
+        ],
+        "rg04": {
+          "median_ms": 14.87,
+          "n": 72,
+          "p95_ms": 112.877,
+          "total_ms": 2402.583
+        }
+      },
+      "rounds": 6,
+      "rows": 99304,
+      "tiles": 108
+    }
+  },
+  "needs": "",
+  "next_test": "Profile decoding in the target reader and on a low-powered device before committing to the format.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "More CPU for uncached RG04 views",
+  "updates": []
+}

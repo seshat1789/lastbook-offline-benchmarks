@@ -1,0 +1,150 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "P02"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/cpu.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/bench_tiles.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/cpu.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/roofs.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/indexlab/sample.py"
+    }
+  ],
+  "finding": "Across 54 dense tiles, first-hit p95 rose from 1.788 to 13.289 ms with coding and a bounded cache. Across all 298 immediate repeats it fell from 1.090 to 0.414 ms. All four readers matched 894 responses apiece.",
+  "id": "P03",
+  "limits": "Deliberately dense sample with absent tiles. Python desktop, process caches and OS cache. First lookup is more important than exact immediate repeats for some views.",
+  "metrics": {
+    "agreements": {
+      "first": 298,
+      "repeat": 298,
+      "revisit": 298
+    },
+    "first_large": {
+      "capped": {
+        "count": 54,
+        "max_ms": 15.2839,
+        "median_ms": 6.343,
+        "p95_ms": 13.2887,
+        "sum_ms": 384.492
+      },
+      "layout": {
+        "count": 54,
+        "max_ms": 1.5371,
+        "median_ms": 0.7187,
+        "p95_ms": 1.3782,
+        "sum_ms": 42.339
+      },
+      "stock": {
+        "count": 54,
+        "max_ms": 1.8327,
+        "median_ms": 1.0307,
+        "p95_ms": 1.788,
+        "sum_ms": 57.374
+      },
+      "uncached": {
+        "count": 54,
+        "max_ms": 15.8057,
+        "median_ms": 6.3495,
+        "p95_ms": 14.1124,
+        "sum_ms": 381.43
+      }
+    },
+    "repeat": {
+      "capped": {
+        "count": 298,
+        "max_ms": 0.8768,
+        "median_ms": 0.1478,
+        "p95_ms": 0.4138,
+        "sum_ms": 58.181
+      },
+      "layout": {
+        "count": 298,
+        "max_ms": 1.7925,
+        "median_ms": 0.1573,
+        "p95_ms": 1.0115,
+        "sum_ms": 86.838
+      },
+      "stock": {
+        "count": 298,
+        "max_ms": 1.5484,
+        "median_ms": 0.1883,
+        "p95_ms": 1.09,
+        "sum_ms": 101.073
+      },
+      "uncached": {
+        "count": 298,
+        "max_ms": 15.4644,
+        "median_ms": 0.2288,
+        "p95_ms": 9.2661,
+        "sum_ms": 445.91
+      }
+    },
+    "revisit": {
+      "capped": {
+        "count": 298,
+        "max_ms": 19.4081,
+        "median_ms": 0.2982,
+        "p95_ms": 9.6415,
+        "sum_ms": 500.089
+      },
+      "layout": {
+        "count": 298,
+        "max_ms": 1.895,
+        "median_ms": 0.2161,
+        "p95_ms": 1.1261,
+        "sum_ms": 107.641
+      },
+      "stock": {
+        "count": 298,
+        "max_ms": 2.5983,
+        "median_ms": 0.2951,
+        "p95_ms": 1.5309,
+        "sum_ms": 140.974
+      },
+      "uncached": {
+        "count": 298,
+        "max_ms": 18.1952,
+        "median_ms": 0.3002,
+        "p95_ms": 10.8889,
+        "sum_ms": 520.849
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a bounded native decoder against a realistic sequence of adjacent camera positions.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Time first and repeated building queries",
+  "updates": []
+}

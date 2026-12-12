@@ -1,0 +1,309 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G78"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/analyze.mjs"
+    }
+  ],
+  "finding": "With 20 MiB/s and a 1 ms serial wait per call carrying a miss, HG11 beat RG04 by 18–24% on the three small-cache routes. The main trip modeled 9.95 s for HG11 and 10.04 s for ZG09. ZG09 still had the lower model p95.",
+  "id": "G79",
+  "limits": "The model replaces time inside file reads using a 256 KiB cache of 4 KiB blocks. Faster sensitivity uses 120 MiB/s and 0.1 ms. Neither setting models parallel reads or read-ahead.",
+  "metrics": {
+    "large": {
+      "HG11": {
+        "extra": {
+          "fast": {
+            "p50": 30.842,
+            "p95": 126.181,
+            "total": 971.675,
+            "worst": 131.234
+          },
+          "slow": {
+            "p50": 104.87,
+            "p95": 435.977,
+            "total": 3295.13,
+            "worst": 470.615
+          }
+        },
+        "fresh": {
+          "fast": {
+            "p50": 23.918,
+            "p95": 136.106,
+            "total": 623.786,
+            "worst": 158.941
+          },
+          "slow": {
+            "p50": 62.35,
+            "p95": 486.537,
+            "total": 2069.259,
+            "worst": 514.369
+          }
+        },
+        "main": {
+          "fast": {
+            "p50": 19.607,
+            "p95": 117.909,
+            "total": 2585.35,
+            "worst": 193.716
+          },
+          "slow": {
+            "p50": 59.095,
+            "p95": 426.757,
+            "total": 8702.63,
+            "worst": 640.27
+          }
+        }
+      },
+      "RG04": {
+        "extra": {
+          "fast": {
+            "p50": 23.917,
+            "p95": 147.883,
+            "total": 932.088,
+            "worst": 177.193
+          },
+          "slow": {
+            "p50": 103.428,
+            "p95": 567.205,
+            "total": 3546.227,
+            "worst": 619.278
+          }
+        },
+        "fresh": {
+          "fast": {
+            "p50": 22.331,
+            "p95": 135.099,
+            "total": 611.205,
+            "worst": 148.531
+          },
+          "slow": {
+            "p50": 79.213,
+            "p95": 542.775,
+            "total": 2385.111,
+            "worst": 546.297
+          }
+        },
+        "main": {
+          "fast": {
+            "p50": 18.798,
+            "p95": 137.832,
+            "total": 2895.873,
+            "worst": 234.925
+          },
+          "slow": {
+            "p50": 65.687,
+            "p95": 484.183,
+            "total": 10386.789,
+            "worst": 749.837
+          }
+        }
+      },
+      "ZG09": {
+        "extra": {
+          "fast": {
+            "p50": 22.99,
+            "p95": 102.971,
+            "total": 747.101,
+            "worst": 109.376
+          },
+          "slow": {
+            "p50": 88.651,
+            "p95": 436.237,
+            "total": 2885.815,
+            "worst": 447.811
+          }
+        },
+        "fresh": {
+          "fast": {
+            "p50": 20.848,
+            "p95": 104.461,
+            "total": 490.41,
+            "worst": 108.12
+          },
+          "slow": {
+            "p50": 63.923,
+            "p95": 425.595,
+            "total": 1878.077,
+            "worst": 428.956
+          }
+        },
+        "main": {
+          "fast": {
+            "p50": 17.792,
+            "p95": 93.879,
+            "total": 2307.276,
+            "worst": 162.253
+          },
+          "slow": {
+            "p50": 62.375,
+            "p95": 387.298,
+            "total": 8358.274,
+            "worst": 599.695
+          }
+        }
+      }
+    },
+    "small": {
+      "HG11": {
+        "extra": {
+          "fast": {
+            "p50": 30.993,
+            "p95": 128.3,
+            "total": 995.817,
+            "worst": 143.169
+          },
+          "slow": {
+            "p50": 110.203,
+            "p95": 447.947,
+            "total": 3530.54,
+            "worst": 545.702
+          }
+        },
+        "fresh": {
+          "fast": {
+            "p50": 27.429,
+            "p95": 129.088,
+            "total": 655.575,
+            "worst": 135.461
+          },
+          "slow": {
+            "p50": 88.774,
+            "p95": 505.29,
+            "total": 2280.424,
+            "worst": 505.363
+          }
+        },
+        "main": {
+          "fast": {
+            "p50": 20.475,
+            "p95": 138.276,
+            "total": 3018.62,
+            "worst": 241.105
+          },
+          "slow": {
+            "p50": 72.398,
+            "p95": 441.447,
+            "total": 9947.558,
+            "worst": 732.21
+          }
+        }
+      },
+      "RG04": {
+        "extra": {
+          "fast": {
+            "p50": 36.524,
+            "p95": 170.845,
+            "total": 1135.15,
+            "worst": 248.941
+          },
+          "slow": {
+            "p50": 136.928,
+            "p95": 614.387,
+            "total": 4399.094,
+            "worst": 689.887
+          }
+        },
+        "fresh": {
+          "fast": {
+            "p50": 27.54,
+            "p95": 144.676,
+            "total": 698.146,
+            "worst": 184.389
+          },
+          "slow": {
+            "p50": 110.899,
+            "p95": 570.419,
+            "total": 3003.039,
+            "worst": 610.131
+          }
+        },
+        "main": {
+          "fast": {
+            "p50": 23.131,
+            "p95": 129.639,
+            "total": 2934.27,
+            "worst": 247.696
+          },
+          "slow": {
+            "p50": 90.397,
+            "p95": 509.587,
+            "total": 12172.794,
+            "worst": 827.815
+          }
+        }
+      },
+      "ZG09": {
+        "extra": {
+          "fast": {
+            "p50": 28.736,
+            "p95": 125.841,
+            "total": 931.706,
+            "worst": 165.511
+          },
+          "slow": {
+            "p50": 113.838,
+            "p95": 493.773,
+            "total": 3551.64,
+            "worst": 547.819
+          }
+        },
+        "fresh": {
+          "fast": {
+            "p50": 34.531,
+            "p95": 127.482,
+            "total": 681.224,
+            "worst": 196.331
+          },
+          "slow": {
+            "p50": 103.389,
+            "p95": 460.009,
+            "total": 2475.745,
+            "worst": 536.783
+          }
+        },
+        "main": {
+          "fast": {
+            "p50": 22.179,
+            "p95": 101.584,
+            "total": 2592.796,
+            "worst": 156.16
+          },
+          "slow": {
+            "p50": 86.112,
+            "p95": 405.952,
+            "total": 10037.991,
+            "worst": 630.262
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare against the same physical storage and view sequence before choosing a default.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Model storage delay for the three HG11 comparison routes",
+  "updates": [
+    "G59"
+  ]
+}

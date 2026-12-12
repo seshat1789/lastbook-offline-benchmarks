@@ -1,0 +1,287 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/active.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/active.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/check.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/compact-tables.patch"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/confirm.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/events.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/init32.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/paired.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/probe.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/repeats.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/report.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/run.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/timed.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ux21/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timing/views.csv"
+    }
+  ],
+  "finding": "Warm repetitions with no file reads or new decodes showed a small median zoom difference, 0.91 ms on UX21 and 0.99 ms on UV21. During the original route, two instrumented UV21 zooms spent 6.29 and 4.07 ms in major garbage collection. In a separate comparison the event moved from New York view 2 to view 6 on both runs after context remapping.",
+  "id": "G229",
+  "limits": "This explains part of the observed zoom delay. The pan showed no equivalent pause in the first traces. Moving collection to a later view does not guarantee a lower cumulative cost. Instrumented probes ran separately from the six matched timing passes.",
+  "metrics": {
+    "confirmation_major_collections": [
+      {
+        "batch": "compare",
+        "loop": "1",
+        "majorCount": "1",
+        "majorMs": "4.4592",
+        "markCount": "0",
+        "markMs": "0",
+        "minorCount": "0",
+        "minorMs": "0",
+        "mode": "joined",
+        "total": "10.466",
+        "view": "2"
+      },
+      {
+        "batch": "compare",
+        "loop": "2",
+        "majorCount": "1",
+        "majorMs": "4.0036",
+        "markCount": "0",
+        "markMs": "0",
+        "minorCount": "0",
+        "minorMs": "0",
+        "mode": "joined",
+        "total": "8.1132",
+        "view": "2"
+      },
+      {
+        "batch": "compare",
+        "loop": "1",
+        "majorCount": "1",
+        "majorMs": "5.2485",
+        "markCount": "0",
+        "markMs": "0",
+        "minorCount": "1",
+        "minorMs": "0.3562",
+        "mode": "thin",
+        "total": "62.0348",
+        "view": "6"
+      },
+      {
+        "batch": "compare",
+        "loop": "2",
+        "majorCount": "1",
+        "majorMs": "3.8472",
+        "markCount": "0",
+        "markMs": "0",
+        "minorCount": "1",
+        "minorMs": "0.3919",
+        "mode": "thin",
+        "total": "47.8467",
+        "view": "6"
+      }
+    ],
+    "repeats": [
+      {
+        "calls": "0",
+        "count": "35",
+        "geometries": "0",
+        "indices": "0",
+        "median": "1.7916",
+        "mode": "stock",
+        "p95": "2.4516",
+        "threadPairTotal": "94",
+        "view": "1"
+      },
+      {
+        "calls": "0",
+        "count": "35",
+        "geometries": "0",
+        "indices": "0",
+        "median": "0.9077",
+        "mode": "stock",
+        "p95": "1.2143",
+        "threadPairTotal": "94",
+        "view": "2"
+      },
+      {
+        "calls": "0",
+        "count": "35",
+        "geometries": "0",
+        "indices": "0",
+        "median": "1.9074",
+        "mode": "joined",
+        "p95": "2.6972",
+        "threadPairTotal": "109",
+        "view": "1"
+      },
+      {
+        "calls": "0",
+        "count": "35",
+        "geometries": "0",
+        "indices": "0",
+        "median": "0.9909",
+        "mode": "joined",
+        "p95": "1.202",
+        "threadPairTotal": "109",
+        "view": "2"
+      },
+      {
+        "calls": "0",
+        "count": "35",
+        "geometries": "0",
+        "indices": "0",
+        "median": "1.8183",
+        "mode": "lazy",
+        "p95": "2.5392",
+        "threadPairTotal": "94",
+        "view": "1"
+      },
+      {
+        "calls": "0",
+        "count": "35",
+        "geometries": "0",
+        "indices": "0",
+        "median": "0.9306",
+        "mode": "lazy",
+        "p95": "1.3706",
+        "threadPairTotal": "94",
+        "view": "2"
+      }
+    ],
+    "timing": {
+      "cold_joined": {
+        "fullP95": 128.01678,
+        "nyPan": 91.10708,
+        "nyZoom": 85.13132,
+        "peakKiB": 115718.0,
+        "threadMs": 1488.5,
+        "viewMedian": 64.77265
+      },
+      "cold_stock": {
+        "fullP95": 142.76145,
+        "nyPan": 110.48205,
+        "nyZoom": 80.1851,
+        "peakKiB": 139206.0,
+        "threadMs": 1867.5,
+        "viewMedian": 75.85513
+      },
+      "cold_thin": {
+        "fullP95": 106.575,
+        "nyPan": 60.7583,
+        "nyZoom": 36.98858,
+        "peakKiB": 130490.0,
+        "threadMs": 1128.5,
+        "viewMedian": 42.11042
+      },
+      "session_joined": {
+        "fullP95": 144.34407,
+        "nyPan": 20.39263,
+        "nyZoom": 8.86788,
+        "peakKiB": 115718.0,
+        "threadMs": 664.5,
+        "viewMedian": 11.29699
+      },
+      "session_stock": {
+        "fullP95": 139.28185,
+        "nyPan": 16.89325,
+        "nyZoom": 1.86805,
+        "peakKiB": 139206.0,
+        "threadMs": 621.0,
+        "viewMedian": 7.89001
+      },
+      "session_thin": {
+        "fullP95": 88.39387,
+        "nyPan": 10.66105,
+        "nyZoom": 2.34993,
+        "peakKiB": 130490.0,
+        "threadMs": 543.0,
+        "viewMedian": 7.49099
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat longer interactions with allocations, garbage collection and the entire view sequence captured together.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Trace the slowdown when a New York zoom makes no file reads",
+  "updates": [
+    "G228"
+  ]
+}

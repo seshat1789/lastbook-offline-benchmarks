@@ -1,0 +1,169 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "I02"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/candidates.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/base.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/suite.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/focus.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/focus.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/lanes.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/lanes.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/preserve-notes.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/reviewed-proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/current-files.patch"
+    }
+  ],
+  "finding": "The three patches together had 1,121 passes in 1,153 tests, 19 skips and 11 expected failures. Two checks failed, one for certificate count and one for bridge timing (564.57 ms vs 500 ms). Bridge timing passed 6/6 isolated reruns across both versions.",
+  "id": "I03",
+  "limits": "Both versions failed the certificate check. The original browser test and the candidate timing failure differ. Matching totals do not establish matched behavior.",
+  "metrics": {
+    "bridge_ms": 564.57,
+    "combined": {
+      "errors": 0,
+      "expected_failures": 11,
+      "failures": 2,
+      "passes": 1121,
+      "skips": 19,
+      "total": 1153,
+      "unexpected_successes": 0
+    },
+    "combined_failures": [
+      "test_slow_api_with_the_key_makes_the_lane_grow (app.tests.test_bridge.BufferTests.test_slow_api_with_the_key_makes_the_lane_grow)",
+      "test_roots_only (app.tests.test_setup.Downloads.test_roots_only)"
+    ],
+    "isolated_runs": [
+      {
+        "count": 1,
+        "exit": 0,
+        "status": [
+          "OK"
+        ],
+        "variant": "before"
+      },
+      {
+        "count": 1,
+        "exit": 0,
+        "status": [
+          "OK"
+        ],
+        "variant": "after"
+      },
+      {
+        "count": 1,
+        "exit": 0,
+        "status": [
+          "OK"
+        ],
+        "variant": "after"
+      },
+      {
+        "count": 1,
+        "exit": 0,
+        "status": [
+          "OK"
+        ],
+        "variant": "before"
+      },
+      {
+        "count": 1,
+        "exit": 0,
+        "status": [
+          "OK"
+        ],
+        "variant": "before"
+      },
+      {
+        "count": 1,
+        "exit": 0,
+        "status": [
+          "OK"
+        ],
+        "variant": "after"
+      }
+    ],
+    "original": {
+      "errors": 0,
+      "expected_failures": 11,
+      "failures": 2,
+      "passes": 1112,
+      "skips": 19,
+      "total": 1144,
+      "unexpected_successes": 0
+    },
+    "patches": [
+      {
+        "files": [
+          "engine/notes.py",
+          "web/app.js",
+          "app/tests/test_notes.py",
+          "app/tests/notes_test.mjs"
+        ],
+        "name": "preserve-notes.patch",
+        "sha256": "6ce7d26b0531f4e87a4aa4db095231c3eb45aff973c9d05ab2cca8f803bf0a92"
+      },
+      {
+        "files": [
+          "engine/address_search.py",
+          "app/tests/test_address_search.py"
+        ],
+        "name": "reviewed-proximity.patch",
+        "sha256": "0553224bb5b3e93b0f91559b4852ab50dfe606cef3b34538fa92850e6d24e428"
+      },
+      {
+        "files": [
+          "packaging/build_packs.py",
+          "packaging/test_incremental_pack.py"
+        ],
+        "name": "current-files.patch",
+        "sha256": "a7a3cef12418c817cada099363a9a51248496f57967baabdae0db6ad861ee5c0"
+      }
+    ],
+    "timing_limit_ms": 500
+  },
+  "needs": "",
+  "next_test": "Repeat the entire suite in the same browser and trust environment with consistent machine load.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Three-candidate full trial",
+  "updates": []
+}

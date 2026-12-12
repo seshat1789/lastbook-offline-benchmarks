@@ -1,0 +1,94 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G167"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/native.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/review.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/receipt.json"
+    }
+  ],
+  "finding": "Keeping PP14 in one file matched all offset and length requests against the standalone control. The 157 queries returned 239,150 ordered rows in 20,418 geometry reads and 114,749,072 bytes. This avoided the 40,322 geometry calls observed with the split upgrade layout.",
+  "id": "G169",
+  "limits": "This comparison includes geometry opening reads. File selection separately consumed 2,807 control bytes, 16 length checks and a marker hash. Keeping the unchanged file layout required more upgrade space than G149. No elapsed speed or battery measurement.",
+  "metrics": {
+    "control": {
+      "bytes": 114749072,
+      "calls": 20418,
+      "queries": 157,
+      "results": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+      "rows": 239150,
+      "start": {
+        "bytes": 108255,
+        "calls": 2
+      },
+      "trace": "7cfd2da73098067095842df56e0a95d0d4c957ca4d947e9975cc61ea186a9a11"
+    },
+    "detach": {
+      "bytes": 703267,
+      "calls": 118,
+      "queries": 6,
+      "results": "d972c102a2a4110f6f5d0376f3d7a4763326b6573c07cc2bdf7fbb01523245c7",
+      "rows": 6295,
+      "start": {
+        "bytes": 108255,
+        "calls": 2
+      },
+      "trace": "c85e7d2b6936f5fd6817570b60f37d9cd659dae9dfd2577e0f1dc07fba1feed4"
+    },
+    "rollback": {
+      "bytes": 705730,
+      "calls": 118,
+      "queries": 6,
+      "results": "d972c102a2a4110f6f5d0376f3d7a4763326b6573c07cc2bdf7fbb01523245c7",
+      "rows": 6295,
+      "start": {
+        "bytes": 98374,
+        "calls": 2
+      },
+      "trace": "6ba5955880a6cc42f08a36f31990fb181e3d20aec24df3c95e7606235424965d"
+    },
+    "shared": {
+      "bytes": 114749072,
+      "calls": 20418,
+      "queries": 157,
+      "results": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+      "rows": 239150,
+      "start": {
+        "bytes": 108255,
+        "calls": 2
+      },
+      "trace": "7cfd2da73098067095842df56e0a95d0d4c957ca4d947e9975cc61ea186a9a11"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an actual slow removable drive and inspect the first visible frame.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Verify the geometry read sequence with a shared library",
+  "updates": [
+    "G151",
+    "G154"
+  ]
+}

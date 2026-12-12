@@ -1,0 +1,285 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/build_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/check_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/collect_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/combined_find.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/combined_geometry.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/conditional.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/conditional.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/exact_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/ny-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/peers.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/projection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/routes_checked.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/routes_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/sources.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/newyork/together.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/ny-verify.json"
+    }
+  ],
+  "finding": "New York detail and width-coded addresses added 168,608,047 ZIP bytes and 176,108,640 installed bytes to the existing base. Charging the full base gives 577,802,922 and 618,118,644 bytes. The readback matched 66,102 geometry pages, 6,471,387 addresses and 396 selected desktop responses.",
+  "id": "G206",
+  "limits": "Only 47.60% of the combined source ZIP bytes were covered. Terrain, buildings, water and other New York members were missing. The handler used an empty local overlay. Three place-name probes returned nothing. Using the same unverified base places file on both sides gave 108 matching queries but cannot establish full New York search.",
+  "metrics": {
+    "addresses": {
+      "binary64_axes": 12942774,
+      "blocks": 114461,
+      "dictionaries": true,
+      "flat_rowids": true,
+      "leading_zero_zips": 615,
+      "metadata": true,
+      "missing_postcodes": 5,
+      "not_uppercase_numbers": 0,
+      "number_codes": 70665,
+      "ordered_page_rows_sha256": "cb5cff7150d74ae090fc47176fa2307a550c1d9634fc839d5418deae02298b33",
+      "rows": 6471387,
+      "rows_with_code_over_65535": 390799,
+      "sqlite_integrity": true
+    },
+    "conditional": {
+      "base_scope_only": true,
+      "counts": {
+        "city_available": 96,
+        "city_sample": 12,
+        "hits": 1358,
+        "island_available": 357,
+        "island_sample": 12,
+        "nonempty": 108,
+        "queries": 108,
+        "ranking_queries": 1010,
+        "town_available": 871,
+        "town_sample": 12,
+        "village_available": 2394,
+        "village_sample": 12
+      },
+      "directory_matches": true,
+      "ordered_sha256": "7187d13564f71dd69ec512452984f4b0bc56929433613376206d1efc2ec04aaa",
+      "signatures": {
+        "bytes": 31490048,
+        "compressed": 9097940,
+        "crc": 3033104643
+      },
+      "verified_as_ny_member": false
+    },
+    "missing": [
+      "NY buildings",
+      "NY crops",
+      "NY terrain",
+      "NY water",
+      "NY resource atlas",
+      "unverified NY places",
+      "unverified NY map support"
+    ],
+    "projection": {
+      "feat": 10550,
+      "feat_idx": 10550,
+      "meta": 1,
+      "poi": 77047,
+      "rankplace": 10550
+    },
+    "routes": {
+      "members": {
+        "experimental_payload_bytes": 209022,
+        "identical_wire_payloads_and_selected_headers": 37,
+        "original_payload_bytes": 209022,
+        "requests": 37,
+        "status_200": 37
+      },
+      "near": {
+        "experimental_payload_bytes": 122200,
+        "identical_wire_payloads_and_selected_headers": 37,
+        "items": 925,
+        "original_payload_bytes": 122200,
+        "requests": 37,
+        "status_200": 37
+      },
+      "pins": {
+        "experimental_payload_bytes": 543853,
+        "identical_wire_payloads_and_selected_headers": 37,
+        "original_payload_bytes": 543853,
+        "points": 2243,
+        "requests": 37,
+        "status_200": 37
+      },
+      "places": {
+        "experimental_payload_bytes": 17660,
+        "identical_wire_payloads_and_selected_headers": 96,
+        "items": 113,
+        "original_payload_bytes": 17660,
+        "requests": 96,
+        "status_200": 96
+      },
+      "tile": {
+        "buildings": 0,
+        "experimental_payload_bytes": 19096461,
+        "features": 201257,
+        "identical_wire_payloads_and_selected_headers": 189,
+        "nonempty": 184,
+        "original_payload_bytes": 19096461,
+        "requests": 189,
+        "status_200": 189
+      }
+    },
+    "summary": {
+      "address_comparisons": 1248,
+      "features": 8460909,
+      "geometry_queries": 40,
+      "incomplete": true,
+      "merged_rows": 56006,
+      "pages": 66102,
+      "rejected_metadata": [
+        "role",
+        "release",
+        "incomplete",
+        "missing",
+        "allowed_base_files",
+        "requires.sha256",
+        "addresses.state",
+        "addresses.layout",
+        "addresses.rows",
+        "geometry.format",
+        "geometry.cutoff",
+        "geometry.base.sha256",
+        "geometry.detail.size"
+      ],
+      "routes": 396,
+      "source_coverage": {
+        "addresses_zip": 236229049,
+        "catalog_pair": 2395320998,
+        "combined_pct": 47.5958,
+        "covered": 1140072672,
+        "installed_covered": 3201355776,
+        "map_pct": 41.8622,
+        "national_member": 903843623,
+        "uncovered_map": 1255248326
+      },
+      "totals": {
+        "all": {
+          "bytes": 696055291,
+          "installed": 770631876
+        },
+        "base": {
+          "bytes": 409194875,
+          "installed": 442010004
+        },
+        "increment": {
+          "bytes": 168608047,
+          "installed": 176108640
+        },
+        "ny_with_base": {
+          "bytes": 577802922,
+          "installed": 618118644
+        },
+        "ri_de": {
+          "bytes": 527447244,
+          "installed": 594523236
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the extraction and the Buffalo, Albany and New York probes with a complete verified state archive.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Reopen a partial New York national layer and all addresses on the US17 base",
+  "updates": [
+    "G89",
+    "G101",
+    "G143",
+    "G159"
+  ]
+}

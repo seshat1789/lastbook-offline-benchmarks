@@ -1,0 +1,129 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "U09"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/FORMAT.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/build_terrain.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/build_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/layers.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/overlap.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/package_layers.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/summarize.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/terrain-build.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/test_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/totals.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/verify_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water-build.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water-verified.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water_codec.mjs"
+    }
+  ],
+  "finding": "Terrain in the two states fell from 253,091,840 to 102,416,384 database bytes. Reopening both combinations verified 267,845,632 height pixels across 4,087 tiles.",
+  "id": "T10",
+  "limits": "Counts include checking the shared layer twice. Installed databases only. The earlier LBT2 encoding contributes to this result.",
+  "metrics": {
+    "height_checks": {
+      "de": {
+        "height_pixels": 138280960,
+        "tiles": 2110
+      },
+      "ri": {
+        "height_pixels": 129564672,
+        "tiles": 1977
+      }
+    },
+    "terrain": {
+      "both": {
+        "published": 253091840,
+        "saved": 150675456,
+        "saved_zip_payload": 152344438,
+        "source_zip_payload": 253091840,
+        "trial": 102416384,
+        "trial_zip_payload": 100747402
+      },
+      "de": {
+        "published": 129232896,
+        "saved": 34635776,
+        "saved_zip_payload": 36101310,
+        "source_zip_payload": 129232896,
+        "trial": 94597120,
+        "trial_zip_payload": 93131586
+      },
+      "ri": {
+        "published": 123858944,
+        "saved": 33390592,
+        "saved_zip_payload": 34720887,
+        "source_zip_payload": 123858944,
+        "trial": 90468352,
+        "trial_zip_payload": 89138057
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Verify the reader at tile boundaries and after swapping one state independently.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Share low-zoom LBT2 terrain",
+  "updates": [
+    "T06"
+  ]
+}

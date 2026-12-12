@@ -1,0 +1,62 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "investigate",
+  "depends_on": [
+    "G102"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/status.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/counts.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/counts.csv"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    }
+  ],
+  "finding": "Under the pinned status-file format each of 52 ZIP checksums had one candidate count. Three regional counts matched independent reads. Puerto Rico alone implied exactly 4,137,601 features, the observed shared base count, leaving zero regional rows if the same base applies.",
+  "id": "G103",
+  "limits": "The serializer, status freshness and common base are assumptions. Puerto Rico coverage remains unknown. Counts do not establish which records are present or how many bytes would be saved.",
+  "metrics": {
+    "assumption": "52 copies of the same low-zoom feature set",
+    "common_rows": 4137601,
+    "format_candidates": 9000000,
+    "independently_counted": [
+      "DE",
+      "NY",
+      "RI"
+    ],
+    "raw_total": 303353579,
+    "regional_rows": 88198327,
+    "repeated_base_rows": 211017651,
+    "status_sha_matched": [
+      "DE",
+      "RI"
+    ],
+    "unique_on_format": 52
+  },
+  "needs": "",
+  "next_test": "Inspect a trusted Puerto Rico package directly, compare actual features and check road coverage at street zoom.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Test the national feature-count hypothesis against published status metadata",
+  "updates": [
+    "G24",
+    "G36"
+  ]
+}

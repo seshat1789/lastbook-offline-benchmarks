@@ -1,0 +1,513 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/calc.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/capture.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/check.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/layout.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/layout.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/paired.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/phases.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/pp14-cache.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/results.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/routes.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/shift.csv"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/assemble.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/replay.json"
+    }
+  ],
+  "finding": "Keeping the same PP14 file and 64 KiB metadata allowance, aligned 1 KiB reads lowered viewport requests from 84,250,493 to 79,693,718 bytes and separate tile requests from 185,819,076 to 170,549,213. Calls fell in both larger replays. The shorter Berlin routes used fewer bytes but made 13 more calls each. Eight sweeps matched the same 509,235 pages and 63,655 nodes.",
+  "id": "G137",
+  "limits": "Calls increased on 31 views. Across all views the 95th percentile rose from 207 to 227 calls, and a sequential metadata sweep needed 4,478 calls against 1,121. Geometry ranges matched. The experimental patch requires refreshed reader identity checks.",
+  "metrics": {
+    "actual": {
+      "berlin_tile": {
+        "1024": {
+          "LRU64": 386,
+          "bytes": 2022894,
+          "calls": 282,
+          "capBytes": 65536,
+          "metaBytes": 30720,
+          "metaCalls": 30,
+          "touch4": 739,
+          "view4096": 290,
+          "views": 4
+        },
+        "2048": {
+          "LRU64": 385,
+          "bytes": 2043374,
+          "calls": 277,
+          "capBytes": 65536,
+          "metaBytes": 51200,
+          "metaCalls": 25,
+          "touch4": 734,
+          "view4096": 290,
+          "views": 4
+        },
+        "4096": {
+          "LRU64": 381,
+          "bytes": 2053614,
+          "calls": 267,
+          "capBytes": 65536,
+          "metaBytes": 61440,
+          "metaCalls": 15,
+          "touch4": 724,
+          "view4096": 290,
+          "views": 4
+        },
+        "old": {
+          "LRU64": 391,
+          "bytes": 2061806,
+          "calls": 269,
+          "capBytes": 65536,
+          "metaBytes": 69632,
+          "metaCalls": 17,
+          "touch4": 743,
+          "view4096": 296,
+          "views": 4
+        },
+        "r16": {
+          "LRU64": 392,
+          "bytes": 2033134,
+          "calls": 292,
+          "capBytes": 16384,
+          "metaBytes": 40960,
+          "metaCalls": 40,
+          "touch4": 749,
+          "view4096": 291,
+          "views": 4
+        },
+        "r48": {
+          "LRU64": 386,
+          "bytes": 2022894,
+          "calls": 282,
+          "capBytes": 49152,
+          "metaBytes": 30720,
+          "metaCalls": 30,
+          "touch4": 739,
+          "view4096": 290,
+          "views": 4
+        },
+        "rows": {
+          "LRU64": 387,
+          "bytes": 2021614,
+          "calls": 283,
+          "capBytes": 65536,
+          "metaBytes": 29440,
+          "metaCalls": 31,
+          "touch4": 742,
+          "view4096": 290,
+          "views": 4
+        },
+        "u1": {
+          "LRU64": 387,
+          "bytes": 2022894,
+          "calls": 282,
+          "capBytes": 65536,
+          "metaBytes": 30720,
+          "metaCalls": 30,
+          "touch4": 743,
+          "view4096": 291,
+          "views": 4
+        }
+      },
+      "berlin_viewport": {
+        "1024": {
+          "LRU64": 281,
+          "bytes": 985254,
+          "calls": 107,
+          "capBytes": 65536,
+          "metaBytes": 30720,
+          "metaCalls": 30,
+          "touch4": 335,
+          "view4096": 285,
+          "views": 4
+        },
+        "2048": {
+          "LRU64": 281,
+          "bytes": 1005734,
+          "calls": 102,
+          "capBytes": 65536,
+          "metaBytes": 51200,
+          "metaCalls": 25,
+          "touch4": 330,
+          "view4096": 285,
+          "views": 4
+        },
+        "4096": {
+          "LRU64": 281,
+          "bytes": 1015974,
+          "calls": 92,
+          "capBytes": 65536,
+          "metaBytes": 61440,
+          "metaCalls": 15,
+          "touch4": 320,
+          "view4096": 285,
+          "views": 4
+        },
+        "old": {
+          "LRU64": 287,
+          "bytes": 1024166,
+          "calls": 94,
+          "capBytes": 65536,
+          "metaBytes": 69632,
+          "metaCalls": 17,
+          "touch4": 339,
+          "view4096": 291,
+          "views": 4
+        },
+        "r16": {
+          "LRU64": 285,
+          "bytes": 992422,
+          "calls": 114,
+          "capBytes": 16384,
+          "metaBytes": 37888,
+          "metaCalls": 37,
+          "touch4": 342,
+          "view4096": 289,
+          "views": 4
+        },
+        "r48": {
+          "LRU64": 281,
+          "bytes": 985254,
+          "calls": 107,
+          "capBytes": 49152,
+          "metaBytes": 30720,
+          "metaCalls": 30,
+          "touch4": 335,
+          "view4096": 285,
+          "views": 4
+        },
+        "rows": {
+          "LRU64": 281,
+          "bytes": 983974,
+          "calls": 108,
+          "capBytes": 65536,
+          "metaBytes": 29440,
+          "metaCalls": 31,
+          "touch4": 338,
+          "view4096": 285,
+          "views": 4
+        },
+        "u1": {
+          "LRU64": 282,
+          "bytes": 985254,
+          "calls": 107,
+          "capBytes": 65536,
+          "metaBytes": 30720,
+          "metaCalls": 30,
+          "touch4": 339,
+          "view4096": 286,
+          "views": 4
+        }
+      },
+      "stock_tile": {
+        "1024": {
+          "LRU64": 43983,
+          "bytes": 170549213,
+          "calls": 19769,
+          "capBytes": 65536,
+          "metaBytes": 1602560,
+          "metaCalls": 1565,
+          "touch4": 61391,
+          "view4096": 22607,
+          "views": 115
+        },
+        "2048": {
+          "LRU64": 45899,
+          "bytes": 176960477,
+          "calls": 22117,
+          "capBytes": 65536,
+          "metaBytes": 8013824,
+          "metaCalls": 3913,
+          "touch4": 63739,
+          "view4096": 22901,
+          "views": 115
+        },
+        "4096": {
+          "LRU64": 47272,
+          "bytes": 183891407,
+          "calls": 21853,
+          "capBytes": 65536,
+          "metaBytes": 14944754,
+          "metaCalls": 3649,
+          "touch4": 63475,
+          "view4096": 23020,
+          "views": 115
+        },
+        "old": {
+          "LRU64": 49913,
+          "bytes": 185819076,
+          "calls": 22324,
+          "capBytes": 65536,
+          "metaBytes": 16872423,
+          "metaCalls": 4120,
+          "touch4": 68065,
+          "view4096": 23458,
+          "views": 115
+        },
+        "r16": {
+          "LRU64": 52407,
+          "bytes": 183432157,
+          "calls": 32350,
+          "capBytes": 16384,
+          "metaBytes": 14485504,
+          "metaCalls": 14146,
+          "touch4": 73972,
+          "view4096": 23444,
+          "views": 115
+        },
+        "r48": {
+          "LRU64": 44682,
+          "bytes": 171546589,
+          "calls": 20743,
+          "capBytes": 49152,
+          "metaBytes": 2599936,
+          "metaCalls": 2539,
+          "touch4": 62365,
+          "view4096": 22752,
+          "views": 115
+        },
+        "rows": {
+          "LRU64": 43977,
+          "bytes": 170418141,
+          "calls": 19702,
+          "capBytes": 65536,
+          "metaBytes": 1471488,
+          "metaCalls": 1498,
+          "touch4": 61369,
+          "view4096": 22604,
+          "views": 115
+        },
+        "u1": {
+          "LRU64": 44174,
+          "bytes": 170588100,
+          "calls": 19807,
+          "capBytes": 65536,
+          "metaBytes": 1641447,
+          "metaCalls": 1603,
+          "touch4": 61821,
+          "view4096": 22670,
+          "views": 115
+        }
+      },
+      "stock_viewport": {
+        "1024": {
+          "LRU64": 23253,
+          "bytes": 79693718,
+          "calls": 7457,
+          "capBytes": 65536,
+          "metaBytes": 1473536,
+          "metaCalls": 1439,
+          "touch4": 26629,
+          "view4096": 22746,
+          "views": 115
+        },
+        "2048": {
+          "LRU64": 23736,
+          "bytes": 82410390,
+          "calls": 8064,
+          "capBytes": 65536,
+          "metaBytes": 4190208,
+          "metaCalls": 2046,
+          "touch4": 27236,
+          "view4096": 23059,
+          "views": 115
+        },
+        "4096": {
+          "LRU64": 23917,
+          "bytes": 84043144,
+          "calls": 7440,
+          "capBytes": 65536,
+          "metaBytes": 5822962,
+          "metaCalls": 1422,
+          "touch4": 26612,
+          "view4096": 23188,
+          "views": 115
+        },
+        "old": {
+          "LRU64": 24539,
+          "bytes": 84250493,
+          "calls": 7491,
+          "capBytes": 65536,
+          "metaBytes": 6030311,
+          "metaCalls": 1473,
+          "touch4": 28135,
+          "view4096": 23696,
+          "views": 115
+        },
+        "r16": {
+          "LRU64": 24600,
+          "bytes": 82012054,
+          "calls": 9721,
+          "capBytes": 16384,
+          "metaBytes": 3791872,
+          "metaCalls": 3703,
+          "touch4": 28893,
+          "view4096": 23664,
+          "views": 115
+        },
+        "r48": {
+          "LRU64": 23455,
+          "bytes": 80095126,
+          "calls": 7849,
+          "capBytes": 49152,
+          "metaBytes": 1874944,
+          "metaCalls": 1831,
+          "touch4": 27021,
+          "view4096": 22872,
+          "views": 115
+        },
+        "rows": {
+          "LRU64": 23224,
+          "bytes": 79523734,
+          "calls": 7360,
+          "capBytes": 65536,
+          "metaBytes": 1303552,
+          "metaCalls": 1342,
+          "touch4": 26580,
+          "view4096": 22718,
+          "views": 115
+        },
+        "u1": {
+          "LRU64": 23344,
+          "bytes": 79710077,
+          "calls": 7473,
+          "capBytes": 65536,
+          "metaBytes": 1489895,
+          "metaCalls": 1455,
+          "touch4": 26993,
+          "view4096": 22818,
+          "views": 115
+        }
+      }
+    },
+    "sweeps": {
+      "1024": {
+        "bytes": 4583986,
+        "calls": 4478,
+        "nodes": 63655,
+        "pages": 509235,
+        "rangesSHA": "e1a535aba897abe46ad944366ab7f532eba9f2c6083ce72930d452d75163005c",
+        "sha256": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59"
+      },
+      "2048": {
+        "bytes": 4585010,
+        "calls": 2240,
+        "nodes": 63655,
+        "pages": 509235,
+        "rangesSHA": "dc96afffcdbe856edccd965134b89a04f19447f0627473f116bf36f541825de5",
+        "sha256": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59"
+      },
+      "4096": {
+        "bytes": 4589106,
+        "calls": 1121,
+        "nodes": 63655,
+        "pages": 509235,
+        "rangesSHA": "527a5bac4400c8a98e3c6ef1ebd948b13639c2abf982df232cf37de665cac5ca",
+        "sha256": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59"
+      },
+      "old": {
+        "bytes": 4586008,
+        "calls": 1121,
+        "nodes": 63655,
+        "pages": 509235,
+        "rangesSHA": "41a6302c72147a69fbacf2a287c614765af06d56ec1a68c74927cb82e67f6a8a",
+        "sha256": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59"
+      },
+      "r16": {
+        "bytes": 4583986,
+        "calls": 4478,
+        "nodes": 63655,
+        "pages": 509235,
+        "rangesSHA": "e1a535aba897abe46ad944366ab7f532eba9f2c6083ce72930d452d75163005c",
+        "sha256": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59"
+      },
+      "r48": {
+        "bytes": 4583986,
+        "calls": 4478,
+        "nodes": 63655,
+        "pages": 509235,
+        "rangesSHA": "e1a535aba897abe46ad944366ab7f532eba9f2c6083ce72930d452d75163005c",
+        "sha256": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59"
+      },
+      "rows": {
+        "bytes": 4583400,
+        "calls": 4975,
+        "nodes": 63655,
+        "pages": 509235,
+        "rangesSHA": "96bb33c75f68f8cebd31e310f0dd2cd323f9d5d86ae6485c2ce9d889ed1fb6c6",
+        "sha256": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59"
+      },
+      "u1": {
+        "bytes": 4583960,
+        "calls": 4477,
+        "nodes": 63655,
+        "pages": 509235,
+        "rangesSHA": "e458c82e83d05945dfe3805c7045fc099009c4a99638183676ce11be97b3c133",
+        "sha256": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Try the smaller reads on a low-end device, including a dense street, repeat opening and a real page cache.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Read small metadata chunks at the physical file offsets",
+  "updates": [
+    "G124",
+    "G125",
+    "G128"
+  ]
+}

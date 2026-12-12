@@ -1,0 +1,73 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G80"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/bank.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/check-bank.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/evidence.json"
+    }
+  ],
+  "finding": "The measured 256 KiB buffer avoided 597 reads, including 443 on exact repeats and 154 on pans. It saved nothing on cold views. Replaying the same requests predicts 132 pan hits at 128 KiB and 168 at 512 KiB.",
+  "id": "G82",
+  "limits": "Only 256 KiB ran in the reader. A visible map may avoid exact repeats by reusing the rendered tiles.",
+  "metrics": [
+    {
+      "bytesSaved": 438854,
+      "panHits": 49,
+      "repeatHits": 61,
+      "totalKiB": 32
+    },
+    {
+      "bytesSaved": 855448,
+      "panHits": 80,
+      "repeatHits": 123,
+      "totalKiB": 64
+    },
+    {
+      "bytesSaved": 1612364,
+      "panHits": 132,
+      "repeatHits": 249,
+      "totalKiB": 128
+    },
+    {
+      "bytesSaved": 2832195,
+      "panHits": 154,
+      "repeatHits": 443,
+      "totalKiB": 256
+    },
+    {
+      "bytesSaved": 5020137,
+      "panHits": 168,
+      "repeatHits": 637,
+      "totalKiB": 512
+    }
+  ],
+  "needs": "",
+  "next_test": "Run 128 KiB directly alongside 256 KiB with pan-only requests and canvas reuse.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Separate repeat hits from pan hits in the previous-view cache",
+  "updates": []
+}

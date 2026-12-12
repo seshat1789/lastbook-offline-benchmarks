@@ -1,0 +1,249 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G146"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/trials.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/observe.js"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/analyze.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/browser.cjs"
+    }
+  ],
+  "finding": "On the saved street, first-paint medians were 631 ms for single-tile requests, 643 ms for one tile first and 1,152 ms for whole groups. Completion took 990, 1,087 and 1,152 ms respectively. The largest geometry read reduction came with the latest first visible result.",
+  "id": "G147",
+  "limits": "Three passes per schedule on a shared Windows host. Timings use observed browser paint boundaries. They do not predict a physical display, slow-device energy or latency with genuinely cold operating-system caches.",
+  "metrics": {
+    "busy": [
+      57.9,
+      67.2,
+      75.2,
+      70.8,
+      72.2,
+      52.6,
+      58.3,
+      61.6,
+      69.3
+    ],
+    "runtime": {
+      "chromium": "151.0.7922.34",
+      "node": "v24.22.1"
+    },
+    "timing": {
+      "group": {
+        "byView": {
+          "east": {
+            "bytes": 35563,
+            "complete": 191,
+            "completeFromReady": 179.3,
+            "envelope": 172,
+            "first": 191,
+            "firstFromReady": 179.3,
+            "reads": 5,
+            "requests": 1,
+            "tiles": 3,
+            "urls": 176
+          },
+          "saved": {
+            "bytes": 203533,
+            "complete": 1151.8,
+            "completeFromReady": 734.6,
+            "envelope": 334,
+            "first": 1151.8,
+            "firstFromReady": 734.6,
+            "reads": 24,
+            "requests": 1,
+            "tiles": 12,
+            "urls": 311
+          },
+          "west": {
+            "bytes": 35130,
+            "complete": 78.7,
+            "completeFromReady": 72,
+            "envelope": 172,
+            "first": 78.6,
+            "firstFromReady": 71.9,
+            "reads": 8,
+            "requests": 1,
+            "tiles": 3,
+            "urls": 176
+          },
+          "zoom": {
+            "bytes": 40532,
+            "complete": 176.2,
+            "completeFromReady": 168,
+            "envelope": 334,
+            "first": 176.2,
+            "firstFromReady": 168,
+            "reads": 6,
+            "requests": 1,
+            "tiles": 12,
+            "urls": 311
+          }
+        },
+        "openComplete": [
+          1203.9,
+          1034.6,
+          1151.8
+        ],
+        "openFirst": [
+          1203.9,
+          1034.6,
+          1151.8
+        ]
+      },
+      "single": {
+        "byView": {
+          "east": {
+            "bytes": 39977,
+            "complete": 203.1,
+            "completeFromReady": 191.6,
+            "envelope": 290,
+            "first": 122,
+            "firstFromReady": 110.5,
+            "reads": 9,
+            "requests": 2,
+            "tiles": 3,
+            "urls": 307
+          },
+          "saved": {
+            "bytes": 251800,
+            "complete": 1086.7,
+            "completeFromReady": 727,
+            "envelope": 452,
+            "first": 643,
+            "firstFromReady": 270.2,
+            "reads": 29,
+            "requests": 2,
+            "tiles": 12,
+            "urls": 442
+          },
+          "west": {
+            "bytes": 26099,
+            "complete": 132.4,
+            "completeFromReady": 124.7,
+            "envelope": 290,
+            "first": 80.7,
+            "firstFromReady": 73,
+            "reads": 6,
+            "requests": 2,
+            "tiles": 3,
+            "urls": 307
+          },
+          "zoom": {
+            "bytes": 41723,
+            "complete": 219.9,
+            "completeFromReady": 211.5,
+            "envelope": 452,
+            "first": 67,
+            "firstFromReady": 58.9,
+            "reads": 13,
+            "requests": 2,
+            "tiles": 12,
+            "urls": 442
+          }
+        },
+        "openComplete": [
+          1080,
+          1086.7,
+          1207.4
+        ],
+        "openFirst": [
+          596.2,
+          643,
+          715.7
+        ]
+      },
+      "tile": {
+        "byView": {
+          "east": {
+            "bytes": 47536,
+            "complete": 166.6,
+            "completeFromReady": 153.2,
+            "envelope": 0,
+            "first": 122.7,
+            "firstFromReady": 111.6,
+            "reads": 14,
+            "requests": 3,
+            "tiles": 3,
+            "urls": 429
+          },
+          "saved": {
+            "bytes": 384712,
+            "complete": 990.4,
+            "completeFromReady": 610.2,
+            "envelope": 0,
+            "first": 631.2,
+            "firstFromReady": 248.8,
+            "reads": 72,
+            "requests": 12,
+            "tiles": 12,
+            "urls": 1716
+          },
+          "west": {
+            "bytes": 20759,
+            "complete": 86.3,
+            "completeFromReady": 79.1,
+            "envelope": 0,
+            "first": 67.1,
+            "firstFromReady": 60.4,
+            "reads": 4,
+            "requests": 3,
+            "tiles": 3,
+            "urls": 429
+          },
+          "zoom": {
+            "bytes": 37461,
+            "complete": 219.8,
+            "completeFromReady": 210.8,
+            "envelope": 0,
+            "first": 77.1,
+            "firstFromReady": 69.4,
+            "reads": 15,
+            "requests": 12,
+            "tiles": 12,
+            "urls": 1716
+          }
+        },
+        "openComplete": [
+          1051.6,
+          894.1,
+          990.4
+        ],
+        "openFirst": [
+          659.9,
+          568.4,
+          631.2
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep tile requests as the latency control and test whether progressive delivery improves the tail without increasing peak memory.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Measure first and complete map frames after grouping requests",
+  "updates": [
+    "G132",
+    "G133"
+  ]
+}

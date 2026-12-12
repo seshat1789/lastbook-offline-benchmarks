@@ -1,0 +1,112 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T36",
+    "T38"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/png.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/split.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/split.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/integrated/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/tx-joined.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/tx-bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/verified.json"
+    }
+  ],
+  "finding": "Re-encoding all 29,909 Texas tiles reduced installed terrain from 1,683,738,624 to 916,524,032 bytes. The 767,214,592-byte difference includes 728,609,088 fewer encoded payload bytes. Reopening and independent source decoding matched all 1,960,116,224 RGB pixels. Reusing the earlier 1,700-tile base left 28,209 Texas details and cost 3,072 extra bytes for Texas alone.",
+  "id": "G237",
+  "limits": "This is one installed terrain database. Carrier bytes differ from the original PNGs. The separate common base is shared across states only when its keys and encoded records match. Reader and package changes are required.",
+  "metrics": {
+    "split": {
+      "extra_for_one": 3072,
+      "ingredients": {
+        "base": {
+          "bytes": 72105984,
+          "sha256": "7cd8c42e3ca42e0a93cf6410dd505943b581f9c2b21a3ca4b0d3d1c7a4ea4288"
+        },
+        "de": {
+          "bytes": 8981504,
+          "sha256": "3c3ab9e5e53e5689694dba6fc6d0ba083edd434033c4e21a1c27642d5867c24a"
+        },
+        "ri": {
+          "bytes": 6246400,
+          "sha256": "c0c66a4f974a288fd6feb8cf23bb32863e01721872f961431d90ef4db094844f"
+        },
+        "tx": {
+          "bytes": 844421120,
+          "sha256": "ba0e95b8ee3b30ec1ccb34b9278397ddd0d85cd14e5e81fe36df882a92dcce34"
+        }
+      },
+      "split": {
+        "common_sha256": "a1c7815e7a3a355d5ff849a1198770a19e5904af1ddcc98fa0eb6f5f64948e91",
+        "other": 28209,
+        "shared": 1700
+      },
+      "standalone": 916524032,
+      "stored": {
+        "all": 931755008,
+        "ri_de": 87333888,
+        "tx": 916527104
+      }
+    },
+    "texas": {
+      "payload": 906420019,
+      "png": 1635029107,
+      "rgb_sha256": "994f7607c300b75c8dc5db6427bf29b5b2f6ffc862ced94aee6d9d8cf1ea575b",
+      "rows": 29909,
+      "sha256": "92339be3901ccfdb44e7ca99caf0cd451b3f9ec025647e5ab5537a958e73bb05",
+      "source_bytes": 1683738624,
+      "stored": 916524032
+    }
+  },
+  "needs": "",
+  "next_test": "Test direct access across all four physical layers with independent application-level checks and startup cost.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Build and reopen the complete Texas T21 database",
+  "updates": [
+    "T21",
+    "G222"
+  ]
+}

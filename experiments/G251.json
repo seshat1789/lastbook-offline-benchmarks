@@ -1,0 +1,225 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/additional.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/additional.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/alloc.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/check.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/chunks.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/count.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/direct.inc"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/direct.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/examine.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/paired.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/pool.inc"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/pool.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/run.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/run.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/stress.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/paired.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/report.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/run.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/tail/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/timing.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/nycpu/watch.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ny/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/jointny/proof.json"
+    }
+  ],
+  "finding": "Replaying the same geometry reads and answers across 73 sessions, the reuse variant cut median thread CPU on 24 fresh opens to 1,070 ms against 1,257.5 ms for compact tables alone and 1,476 ms for joined UV21. Median process peak fell from 130,258 to 107,402 KiB versus compact tables. With retained readers, reuse took 570 ms against 539 ms for the scratch variant and 554.5 ms for joined UV21.",
+  "id": "G251",
+  "limits": "This modifies generated geometry readers on a shared Windows host. It leaves all archives unchanged. The retained-session p95 rose to 124.71 ms for reuse, compared with 84.95 ms for the scratch reader in this four-pass comparison.",
+  "metrics": {
+    "held_results": 7,
+    "medians": {
+      "cold_joined": {
+        "laterTotal": 1263.3901,
+        "ny6": 94.46685,
+        "nyZoom": 63.36765,
+        "peakKiB": 116158.0,
+        "threadMs": 1476.0,
+        "viewP95": 116.18905
+      },
+      "cold_reuse": {
+        "laterTotal": 818.1356,
+        "ny6": 49.34305,
+        "nyZoom": 31.74205,
+        "peakKiB": 107402.0,
+        "threadMs": 1070.0,
+        "viewP95": 78.36345
+      },
+      "cold_single": {
+        "laterTotal": 983.8637,
+        "ny6": 55.09755,
+        "nyZoom": 45.74245,
+        "peakKiB": 123132.0,
+        "threadMs": 1132.5,
+        "viewP95": 126.66595
+      },
+      "cold_thin": {
+        "laterTotal": 957.73725,
+        "ny6": 78.4388,
+        "nyZoom": 40.9096,
+        "peakKiB": 130258.0,
+        "threadMs": 1257.5,
+        "viewP95": 104.98245
+      },
+      "session_joined": {
+        "laterTotal": 248.64875,
+        "ny6": 35.8648,
+        "nyZoom": 8.396,
+        "peakKiB": 116158.0,
+        "threadMs": 554.5,
+        "viewP95": 106.8532
+      },
+      "session_reuse": {
+        "laterTotal": 234.70305,
+        "ny6": 45.28445,
+        "nyZoom": 2.3784,
+        "peakKiB": 107402.0,
+        "threadMs": 570.0,
+        "viewP95": 124.7091
+      },
+      "session_single": {
+        "laterTotal": 228.5016,
+        "ny6": 42.36885,
+        "nyZoom": 1.9929,
+        "peakKiB": 123132.0,
+        "threadMs": 539.0,
+        "viewP95": 84.9494
+      },
+      "session_thin": {
+        "laterTotal": 268.9749,
+        "ny6": 60.8537,
+        "nyZoom": 2.4906,
+        "peakKiB": 130258.0,
+        "threadMs": 578.0,
+        "viewP95": 89.39895
+      }
+    },
+    "sessions": 73,
+    "stress_views": 25
+  },
+  "needs": "",
+  "next_test": "Measure long sessions, allocation pressure and later frame delays before carrying a reusable buffer pool into the application.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Test buffer reuse against the previous compact geometry reader",
+  "updates": [
+    "G230",
+    "G247"
+  ]
+}

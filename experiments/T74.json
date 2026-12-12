@@ -1,0 +1,139 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "T67"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/capture.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/traces.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/SCHEDULING.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/access/README.md"
+    }
+  ],
+  "finding": "On 335 nearby California requests the ordinary two-grid cache required 424 SQL lookups. Keeping two parents reduced this to 406. Grouping siblings within the bounded queue reduced it further to 401 and lowered file-interface bytes from 20,441,088 to 19,072,000 overall. Independent checks matched 47,316,992 samples on 722 distinct grids.",
+  "id": "T74",
+  "limits": "Dispersed requests showed little benefit, and isolated lookups had none. Fewer reads do not ensure lower total latency. The reader needs the compact regional files.",
+  "metrics": {
+    "nearby": {
+      "lru2": {
+        "logical": {
+          "absent": 3,
+          "dependency_gets": 89,
+          "dependency_hits": 56,
+          "payload_bytes": 19808017,
+          "requires_parent": 145,
+          "sql_gets": 424
+        },
+        "reads": {
+          "aligned_bytes": 21676032,
+          "aligned_misses": 5292,
+          "runs": 943,
+          "vfs_bytes": 20441088,
+          "vfs_calls": 19962
+        }
+      },
+      "parents2": {
+        "logical": {
+          "absent": 3,
+          "dependency_gets": 71,
+          "dependency_hits": 74,
+          "payload_bytes": 18827119,
+          "requires_parent": 145,
+          "sql_gets": 406
+        },
+        "reads": {
+          "aligned_bytes": 20897792,
+          "aligned_misses": 5102,
+          "runs": 916,
+          "vfs_bytes": 19432448,
+          "vfs_calls": 18977
+        }
+      },
+      "siblings2": {
+        "logical": {
+          "absent": 3,
+          "dependency_gets": 66,
+          "dependency_hits": 79,
+          "payload_bytes": 18546127,
+          "requires_parent": 145,
+          "sql_gets": 401
+        },
+        "reads": {
+          "aligned_bytes": 20275200,
+          "aligned_misses": 4950,
+          "runs": 856,
+          "vfs_bytes": 19072000,
+          "vfs_calls": 18625
+        }
+      }
+    },
+    "proof": {
+      "codec_sha256": "56b75f0c954c186934c21d985fde4b68f3ba4161614b2f8e5c30ebfd3205b98a",
+      "distinct_lookup_keys": 725,
+      "distinct_samples": 47316992,
+      "extra_parent_keys": 152,
+      "node": "v24.22.1",
+      "png_sha256": "b45bcf799b2a1d3931306ad3c21e30ee300a0dd2eba1c881e81480eefe059cd9",
+      "present_grids": 722,
+      "requested_keys": 573,
+      "source_binding": "68e6819a10ff6bd2d01bc0f113297717cb0c38af1fd2301061d549e82b3e88e7",
+      "traces": {
+        "dispersed": {
+          "absent": 3,
+          "calls": 475,
+          "hits": 4,
+          "ordered_rgb_signatures": "7953e900515455e775e00e399fce00aeced95427079dbe92207fd87f5073dc39",
+          "parents": 141,
+          "payload_bytes": 22675011,
+          "requests": 335
+        },
+        "nearby": {
+          "absent": 3,
+          "calls": 401,
+          "hits": 79,
+          "ordered_rgb_signatures": "abcc0a769f9e986349970561ce770e6c82ec273b4c640a70d260543b0ae95b04",
+          "parents": 66,
+          "payload_bytes": 18546127,
+          "requests": 335
+        },
+        "singles": {
+          "absent": 0,
+          "calls": 402,
+          "hits": 0,
+          "ordered_rgb_signatures": "82a88da85bb8ddab93275d99e0c665c26b72412d991b1b2fcfc3d9e96a47a87e",
+          "parents": 162,
+          "payload_bytes": 14359018,
+          "requests": 240
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare visible center latency and canceled work under a moving viewport on low-end storage.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Keep two parent grids and schedule siblings together",
+  "updates": [
+    "T54",
+    "T62"
+  ]
+}

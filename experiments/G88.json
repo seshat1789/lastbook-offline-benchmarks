@@ -1,0 +1,53 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G86"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/restart.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/restarts.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/summary.json"
+    }
+  ],
+  "finding": "Seven fresh Python processes served 32 spot requests. A held Rhode Island reader could still fetch a tile after another process selected Delaware alone. The tests rejected 96 incompatible releases and 12 broken selections or bindings. Reversing activation order preserved results.",
+  "id": "G88",
+  "limits": "Real reads, generated selection state and logical cleanup only. No physical files were deleted. A trusted local catalogue supplies the expected identity.",
+  "metrics": {
+    "release_controls": 96,
+    "restart_controls": 12,
+    "restart_requests": 32,
+    "restarts": 7
+  },
+  "needs": "",
+  "next_test": "Test a process exit while retiring a shared revision and confirm eventual cleanup after every reader closes.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Reopen shared selections with a live reader during retirement",
+  "updates": [
+    "G37"
+  ]
+}

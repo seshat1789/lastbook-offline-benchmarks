@@ -1,0 +1,90 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "parked",
+  "depends_on": [
+    "Q01"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/search-excerpts.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/video-memory.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/study.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/optional_check.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/optional-check.json"
+    }
+  ],
+  "finding": "The extra cache cut warm broad video search to 52.69 ms but missed an updated video. A first rare query rose from 12.88 to 72.59 ms.",
+  "id": "Q02",
+  "limits": "A same-size in-place change restored the original timestamp. Stock and Q01 found the new match.",
+  "metrics": {
+    "absent_key_list_falls_back": true,
+    "broad": {
+      "excerpts": {
+        "calls": 12,
+        "median_ms": 147.544,
+        "p95_ms": 214.719
+      },
+      "original": {
+        "calls": 12,
+        "median_ms": 345.463,
+        "p95_ms": 445.331
+      },
+      "video_keys": {
+        "calls": 12,
+        "median_ms": 52.685,
+        "p95_ms": 63.972
+      }
+    },
+    "completed_update_results": {
+      "excerpts": [
+        "v0"
+      ],
+      "original": [
+        "v0"
+      ],
+      "video_keys": []
+    },
+    "first_video_primrose_ms": {
+      "excerpts": 8.728,
+      "original": 12.881,
+      "video_keys": 72.588
+    },
+    "forced_same_metadata": true,
+    "invalid_external_hints_ignored": true,
+    "memory_key_chars": 21995,
+    "optional_recovered_after_reset": true
+  },
+  "needs": "",
+  "next_test": "Revisit only with reliable library-change invalidation.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Video key cache"
+}

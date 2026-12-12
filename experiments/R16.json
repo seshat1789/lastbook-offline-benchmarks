@@ -1,0 +1,68 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/627-setup.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/find-restart.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/review/staged-tested.patch"
+    }
+  ],
+  "finding": "The preferred #627 patch keeps the reviewed staging changes and adds a Find regression. A replacement Rhode Island map moved ahead of Delaware. Both complete results survived a fresh interpreter. All ten focused tests passed and both negative controls failed as intended.",
+  "id": "R16",
+  "limits": "Use Lastbook-627-setup.patch alone on the pinned #610 revision. The earlier patch is already included. The test invokes the existing desktop SQL reader on synthetic maps. No graphical shell or compact reader is required.",
+  "metrics": {
+    "amended": {
+      "expected_failure": null,
+      "observed_status": 0,
+      "tests": 10
+    },
+    "combined_sha256": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac",
+    "empty_restart": {
+      "expected_failure": "Lists differ: [] != ",
+      "observed_status": 1,
+      "tests": 1
+    },
+    "inserted_lines": 37,
+    "no_city": {
+      "expected_failure": "['Delaware', 'New RI']",
+      "observed_status": 1,
+      "tests": 1
+    },
+    "reviewed_sha256": "ee7e28301ffe93c403741f666683e6dce52d571ec3eabe3ff5067ee633220d46"
+  },
+  "needs": "",
+  "next_test": "Coordinate the small staging change with the maintainer before proposing a different reader.",
+  "replaces": [],
+  "round": "J",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Exercise offline Find after a staged map update and process restart",
+  "updates": [
+    "R10",
+    "R14",
+    "I06"
+  ]
+}

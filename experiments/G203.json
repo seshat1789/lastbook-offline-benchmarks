@@ -1,0 +1,305 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G201",
+    "G202"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/storage.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/profiles.csv"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/comparisons.csv"
+    }
+  ],
+  "finding": "Paired OP18 had lower cumulative modeled service time than paired PP14 in 13 of 18 settings under each delivery schedule. At 1 MiB cache capacity the viewport model favored OP18 by 112 ms for 4 KiB pages and PP14 by 180 ms for 64 KiB pages. Pairing alone left 64 KiB misses unchanged on all 690 comparisons.",
+  "id": "G203",
+  "limits": "The grid combines three capacities from 256 KiB to 4 MiB with six page sizes from 4 to 128 KiB. It models serial reads. Counts over these settings cannot estimate market share or device speed.",
+  "metrics": {
+    "modeled_ms_by_cache_page_kib": {
+      "single": {
+        "1024-128": {
+          "OM19-pair": 33027.414,
+          "OP18-pair": 32814.841,
+          "OP18-wasm": 32831.327,
+          "PP14-io": 32719.684,
+          "PP14-pair": 32719.684
+        },
+        "1024-16": {
+          "OM19-pair": 14245.2,
+          "OP18-pair": 14279.234,
+          "OP18-wasm": 14351.234,
+          "PP14-io": 14316.72,
+          "PP14-pair": 14229.72
+        },
+        "1024-32": {
+          "OM19-pair": 16313.875,
+          "OP18-pair": 16268.728,
+          "OP18-wasm": 16277.728,
+          "PP14-io": 16507.421,
+          "PP14-pair": 16465.421
+        },
+        "1024-4": {
+          "OM19-pair": 14480.388,
+          "OP18-pair": 14443.18,
+          "OP18-wasm": 14764.18,
+          "PP14-io": 14934.789,
+          "PP14-pair": 14589.789
+        },
+        "1024-64": {
+          "OM19-pair": 22041.126,
+          "OP18-pair": 21630.147,
+          "OP18-wasm": 21627.147,
+          "PP14-io": 21608.418,
+          "PP14-pair": 21608.418
+        },
+        "1024-8": {
+          "OM19-pair": 13680.733,
+          "OP18-pair": 13719.58,
+          "OP18-wasm": 13884.253,
+          "PP14-io": 14003.235,
+          "PP14-pair": 13835.235
+        },
+        "256-128": {
+          "OM19-pair": 37544.484,
+          "OP18-pair": 36979.682,
+          "OP18-wasm": 37051.653,
+          "PP14-io": 37101.868,
+          "PP14-pair": 37040.41
+        },
+        "256-16": {
+          "OM19-pair": 18770.528,
+          "OP18-pair": 18753.765,
+          "OP18-wasm": 18852.387,
+          "PP14-io": 18893.296,
+          "PP14-pair": 18789.985
+        },
+        "256-32": {
+          "OM19-pair": 20935.622,
+          "OP18-pair": 20932.447,
+          "OP18-wasm": 20947.068,
+          "PP14-io": 21029.09,
+          "PP14-pair": 21004.333
+        },
+        "256-4": {
+          "OM19-pair": 18028.762,
+          "OP18-pair": 17901.101,
+          "OP18-wasm": 18240.265,
+          "PP14-io": 18412.739,
+          "PP14-pair": 18052.739
+        },
+        "256-64": {
+          "OM19-pair": 25898.692,
+          "OP18-pair": 25668.327,
+          "OP18-wasm": 25974.913,
+          "PP14-io": 26020.642,
+          "PP14-pair": 25693.813
+        },
+        "256-8": {
+          "OM19-pair": 17820.341,
+          "OP18-pair": 17734.528,
+          "OP18-wasm": 17908.528,
+          "PP14-io": 18046.719,
+          "PP14-pair": 17863.719
+        },
+        "4096-128": {
+          "OM19-pair": 20783.863,
+          "OP18-pair": 20370.433,
+          "OP18-wasm": 20367.433,
+          "PP14-io": 20249.089,
+          "PP14-pair": 20243.846
+        },
+        "4096-16": {
+          "OM19-pair": 8332.667,
+          "OP18-pair": 8335.011,
+          "OP18-wasm": 8362.011,
+          "PP14-io": 8399.192,
+          "PP14-pair": 8351.192
+        },
+        "4096-32": {
+          "OM19-pair": 8848.948,
+          "OP18-pair": 8857.948,
+          "OP18-wasm": 8851.948,
+          "PP14-io": 8991.727,
+          "PP14-pair": 8964.727
+        },
+        "4096-4": {
+          "OM19-pair": 9722.459,
+          "OP18-pair": 9734.837,
+          "OP18-wasm": 10022.837,
+          "PP14-io": 10070.668,
+          "PP14-pair": 9773.668
+        },
+        "4096-64": {
+          "OM19-pair": 12178.901,
+          "OP18-pair": 12111.18,
+          "OP18-wasm": 12105.18,
+          "PP14-io": 12059.451,
+          "PP14-pair": 12053.451
+        },
+        "4096-8": {
+          "OM19-pair": 8727.095,
+          "OP18-pair": 8731.078,
+          "OP18-wasm": 8839.078,
+          "PP14-io": 8937.038,
+          "PP14-pair": 8807.71
+        }
+      },
+      "viewport": {
+        "1024-128": {
+          "OM19-pair": 30889.793,
+          "OP18-pair": 30635.163,
+          "OP18-wasm": 30643.406,
+          "PP14-io": 30471.148,
+          "PP14-pair": 30474.148
+        },
+        "1024-16": {
+          "OM19-pair": 14666.987,
+          "OP18-pair": 14595.117,
+          "OP18-wasm": 14658.772,
+          "PP14-io": 14782.241,
+          "PP14-pair": 14713.241
+        },
+        "1024-32": {
+          "OM19-pair": 16278.22,
+          "OP18-pair": 16218.074,
+          "OP18-wasm": 16237.763,
+          "PP14-io": 16458.66,
+          "PP14-pair": 16443.66
+        },
+        "1024-4": {
+          "OM19-pair": 14691.436,
+          "OP18-pair": 14677.961,
+          "OP18-wasm": 15002.125,
+          "PP14-io": 15110.921,
+          "PP14-pair": 14790.084
+        },
+        "1024-64": {
+          "OM19-pair": 20946.631,
+          "OP18-pair": 20792.694,
+          "OP18-wasm": 20798.694,
+          "PP14-io": 20612.458,
+          "PP14-pair": 20612.458
+        },
+        "1024-8": {
+          "OM19-pair": 13968.379,
+          "OP18-pair": 13963.916,
+          "OP18-wasm": 14116.916,
+          "PP14-io": 14185.553,
+          "PP14-pair": 14026.553
+        },
+        "256-128": {
+          "OM19-pair": 34970.747,
+          "OP18-pair": 34612.689,
+          "OP18-wasm": 34693.632,
+          "PP14-io": 34623.317,
+          "PP14-pair": 34560.345
+        },
+        "256-16": {
+          "OM19-pair": 17954.743,
+          "OP18-pair": 17864.874,
+          "OP18-wasm": 17921.218,
+          "PP14-io": 18046.099,
+          "PP14-pair": 17966.788
+        },
+        "256-32": {
+          "OM19-pair": 19697.33,
+          "OP18-pair": 19704.844,
+          "OP18-wasm": 19717.223,
+          "PP14-io": 19701.409,
+          "PP14-pair": 19712.652
+        },
+        "256-4": {
+          "OM19-pair": 17508.744,
+          "OP18-pair": 17537.321,
+          "OP18-wasm": 17873.321,
+          "PP14-io": 17929.438,
+          "PP14-pair": 17596.438
+        },
+        "256-64": {
+          "OM19-pair": 24201.681,
+          "OP18-pair": 24063.852,
+          "OP18-wasm": 24337.059,
+          "PP14-io": 24362.195,
+          "PP14-pair": 24027.88
+        },
+        "256-8": {
+          "OM19-pair": 17155.098,
+          "OP18-pair": 17136.821,
+          "OP18-wasm": 17299.476,
+          "PP14-io": 17351.25,
+          "PP14-pair": 17176.922
+        },
+        "4096-128": {
+          "OM19-pair": 21374.293,
+          "OP18-pair": 20843.106,
+          "OP18-wasm": 20840.106,
+          "PP14-io": 20978.835,
+          "PP14-pair": 20978.835
+        },
+        "4096-16": {
+          "OM19-pair": 8264.367,
+          "OP18-pair": 8275.056,
+          "OP18-wasm": 8317.056,
+          "PP14-io": 8367.445,
+          "PP14-pair": 8319.445
+        },
+        "4096-32": {
+          "OM19-pair": 8788.834,
+          "OP18-pair": 8777.416,
+          "OP18-wasm": 8795.416,
+          "PP14-io": 8807.766,
+          "PP14-pair": 8781.145
+        },
+        "4096-4": {
+          "OM19-pair": 9887.459,
+          "OP18-pair": 9893.837,
+          "OP18-wasm": 10199.837,
+          "PP14-io": 10241.668,
+          "PP14-pair": 9938.668
+        },
+        "4096-64": {
+          "OM19-pair": 12465.017,
+          "OP18-pair": 12339.888,
+          "OP18-wasm": 12342.888,
+          "PP14-io": 12327.916,
+          "PP14-pair": 12333.159
+        },
+        "4096-8": {
+          "OM19-pair": 8747.767,
+          "OP18-pair": 8739.75,
+          "OP18-wasm": 8868.75,
+          "PP14-io": 9002.66,
+          "PP14-pair": 8858.66
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure actual device transfers in the settings where the modeled reader preference reversed.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Vary cache capacity and page size before selecting a reader",
+  "updates": [
+    "G173",
+    "G188"
+  ]
+}

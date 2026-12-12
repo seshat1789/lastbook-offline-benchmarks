@@ -1,0 +1,117 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "N30"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/host.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/main-guard.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/pr610-guard.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/transition-guard.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff-610.patch"
+    }
+  ],
+  "finding": "The R19 guard preserved all three storage strings through replacement, old-library deletion, an interrupted third edition and rollback on main, #610 and a main-to-#610 transition. Saved opened the updated manual and Resume advanced real playback. Five guarded and stock comparisons together used 70 fresh browser launches.",
+  "id": "N31",
+  "limits": "These tests verify the standalone handoff variants on a fixed origin. They do not address historical profiles already stranded in a backup. Main retains the missing-catalog limitation in S45. The transcript event was isolated in Q38.",
+  "metrics": {
+    "main-guard": {
+      "backup_profile": false,
+      "browser": "151.0.7922.34",
+      "confirmed": true,
+      "late": 3,
+      "launches": 14,
+      "progress": 38.120761,
+      "resumed": 38.215682,
+      "retained": true
+    },
+    "main-stock": {
+      "backup_profile": true,
+      "browser": "151.0.7922.34",
+      "confirmed": true,
+      "late": 3,
+      "launches": 14,
+      "progress": 39.115349,
+      "resumed": 39.21449,
+      "retained": false
+    },
+    "pr610-guard": {
+      "backup_profile": false,
+      "browser": "151.0.7922.34",
+      "confirmed": true,
+      "late": 3,
+      "launches": 14,
+      "progress": 38.116039,
+      "resumed": 38.214161,
+      "retained": true
+    },
+    "pr610-stock": {
+      "backup_profile": true,
+      "browser": "151.0.7922.34",
+      "confirmed": true,
+      "late": 3,
+      "launches": 14,
+      "progress": 39.117513,
+      "resumed": 39.207825,
+      "retained": false
+    },
+    "transition-guard": {
+      "backup_profile": false,
+      "browser": "151.0.7922.34",
+      "confirmed": true,
+      "late": 3,
+      "launches": 14,
+      "progress": 38.108402,
+      "resumed": 38.305864,
+      "retained": true
+    }
+  },
+  "needs": "",
+  "next_test": "Test a native WebView lock, a partially migrated folder and recovery of a previously stranded profile before release.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Verify the existing guarded handoff through removal, rollback and Resume",
+  "updates": [
+    "S44",
+    "S45",
+    "S46"
+  ]
+}

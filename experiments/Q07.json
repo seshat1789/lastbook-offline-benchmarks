@@ -1,0 +1,120 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "Q06"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/build.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/build.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/check.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/check.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/compare.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/cross.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/example.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/integration.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/slim-check.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/slim.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/wide.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/wide.py"
+    }
+  ],
+  "finding": "Omitting stored FTS token counts reduced the same index to 35,876,864 bytes. Ordered results still matched, including 19 cases with a rank and relevance tie at the limit.",
+  "id": "Q07",
+  "limits": "Alternative to Q06. Recomputing token counts varies with query breadth and SQLite behavior. The savings overlap.",
+  "metrics": {
+    "checked": {
+      "desktop": {
+        "calls_per_side": 210,
+        "national": false,
+        "nonempty": 192,
+        "results_per_side": 1702,
+        "server_sha256": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+        "sha256_python_repr_lines": "49c0f5f4d58bfd7cc1348a36379c02578e4f1c83a77bcc9c0cc1a486cc1a021c"
+      },
+      "records": {
+        "columns": [
+          "id",
+          "name",
+          "kind",
+          "detail",
+          "lat",
+          "lon",
+          "rank",
+          "source"
+        ],
+        "equal_rows": 582465,
+        "interior_missing_ids": 71,
+        "sha256_python_repr_lines": "8df0c2d2f939369c4b00a789556a5a09227a5732fc647705d493d4ef8a8ad254"
+      },
+      "sql": {
+        "desktop_and_ipad_sql_rows_each": 8195,
+        "more_than_200": 21,
+        "nonempty": 70,
+        "queries_per_projection": 75,
+        "sha256_ranked_201_python_repr_lines": "bbb70f3859a11ec8a897f5d0efd0a0f1fc77cbdd361e84e18efd0beba0cbed2c",
+        "tied_on_rank_and_bm25_at_cutoff": 19
+      }
+    },
+    "database": {
+      "pct": 54.4774,
+      "saved": 42934272
+    },
+    "payload": {
+      "pct": 31.4285,
+      "saved": 9072611
+    }
+  },
+  "needs": "",
+  "next_test": "Compare broad prefixes and exact names across SQLite versions with all place-ranking inputs.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Recompute place token counts at lookup time",
+  "updates": []
+}

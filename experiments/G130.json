@@ -1,0 +1,142 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G129"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/guarded.patch"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/views.patch"
+    }
+  ],
+  "finding": "Guarded ordinary tables brought both US inventory reads to 74,228 bytes but reduced Germany by only 73,728 bytes. The optional compact-view change saved another 24,137,728 bytes in Germany, reaching 23,179,864. It saved no additional US reads. All layer names, bounds and flags matched.",
+  "id": "G130",
+  "limits": "The two alternatives include the terrain guard. The compact-view path depends on specific experimental schemas. Counting this saving a second time alongside G110 would duplicate it.",
+  "metrics": {
+    "delaware": {
+      "guarded": {
+        "bytes": 74228,
+        "calls": 23,
+        "contours": true,
+        "layers": 10,
+        "vm_callbacks_every_100": 8
+      },
+      "stock": {
+        "bytes": 737780,
+        "calls": 185,
+        "contours": true,
+        "layers": 10,
+        "vm_callbacks_every_100": 134
+      },
+      "terrain": {
+        "bytes": 123380,
+        "calls": 35,
+        "contours": true,
+        "layers": 10,
+        "vm_callbacks_every_100": 134
+      },
+      "views": {
+        "bytes": 74228,
+        "calls": 23,
+        "contours": true,
+        "layers": 10,
+        "vm_callbacks_every_100": 8
+      }
+    },
+    "germany": {
+      "guarded": {
+        "bytes": 47317592,
+        "calls": 11558,
+        "contours": false,
+        "layers": 50,
+        "vm_callbacks_every_100": 195786
+      },
+      "stock": {
+        "bytes": 47391320,
+        "calls": 11576,
+        "contours": false,
+        "layers": 50,
+        "vm_callbacks_every_100": 195950
+      },
+      "terrain": {
+        "bytes": 47391320,
+        "calls": 11576,
+        "contours": false,
+        "layers": 50,
+        "vm_callbacks_every_100": 195950
+      },
+      "views": {
+        "bytes": 23179864,
+        "calls": 5665,
+        "contours": false,
+        "layers": 50,
+        "vm_callbacks_every_100": 164742
+      }
+    },
+    "ri": {
+      "guarded": {
+        "bytes": 74228,
+        "calls": 23,
+        "contours": true,
+        "layers": 7,
+        "vm_callbacks_every_100": 7
+      },
+      "stock": {
+        "bytes": 745972,
+        "calls": 187,
+        "contours": true,
+        "layers": 7,
+        "vm_callbacks_every_100": 57
+      },
+      "terrain": {
+        "bytes": 82420,
+        "calls": 25,
+        "contours": true,
+        "layers": 7,
+        "vm_callbacks_every_100": 57
+      },
+      "views": {
+        "bytes": 74228,
+        "calls": 23,
+        "contours": true,
+        "layers": 7,
+        "vm_callbacks_every_100": 7
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Confirm the companion key type and query plan on every supported compact builder before extending this path.",
+  "replaces": [],
+  "round": "P",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Separate table and compact-view benefits on the same packs",
+  "updates": [
+    "G110",
+    "G117",
+    "G118"
+  ]
+}

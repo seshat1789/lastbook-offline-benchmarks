@@ -1,0 +1,74 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G63"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/limits.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/limits.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/audit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/audit.json"
+    }
+  ],
+  "finding": "Assuming every path was already decoded would save 414,460 bytes in the sample. That assumption fails for 179,977 of 262,377 rows with multipart or span-dependent predictions. Another 133 building rotations would differ.",
+  "id": "G65",
+  "limits": "Hypothetical savings on 2,050 pages. Exact paths depend in part on the bounds needed for decoding. No savings from this shortcut enter HG11.",
+  "metrics": {
+    "circular_spans": 179977,
+    "pages": 2050,
+    "rotation_correction": 133,
+    "rows": 262377,
+    "training_pages": 1024,
+    "variants": [
+      {
+        "bytes": 564622,
+        "derived": 0,
+        "name": "independent",
+        "saved": 0
+      },
+      {
+        "bytes": 150162,
+        "derived": 262377,
+        "name": "paths_known",
+        "saved": 414460
+      },
+      {
+        "bytes": 442383,
+        "derived": 82400,
+        "name": "no_shortcut_cycle",
+        "saved": 122239
+      },
+      {
+        "bytes": 463098,
+        "derived": 74042,
+        "name": "high_zoom_only",
+        "saved": 101524
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Test a separate coarse filter for higher zooms and preserve direct decoding of all dependent paths.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Check whether decoded paths can reconstruct spatial bounds",
+  "updates": []
+}

@@ -1,0 +1,126 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T36"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/control.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/control.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/decoded.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/rings.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/rings.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/source.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txwater/tx.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/build.json"
+    }
+  ],
+  "finding": "The WO21 water layout reduced Texas from 715,780,096 to 235,881,549 installed bytes and from 268,178,415 to 161,057,432 compressed member bytes, including the shared base. The same split with Rice-coded SQLite records used 416,747,520 installed bytes. Reopening verified 1,631,637 features and bounds, 337,467,352 geometry bytes, 224,258 resources and 57 metadata entries.",
+  "id": "G243",
+  "limits": "This measures the water layer with level 6 ZIP compression and excludes ZIP headers. The 67 spatial boxes and 10 text probes are samples. Adding Texas to an existing matching base requires only the regional extension. The experimental reader and new dependency require separate application integration.",
+  "metrics": {
+    "metadata": 57,
+    "physical": {
+      "allRows": 1631637,
+      "base": {
+        "archive": 71336721,
+        "installed": 72173600,
+        "member": 71336597
+      },
+      "commonRows": 137512,
+      "decodedGeometry": 337467352,
+      "published": {
+        "installed": 715780096,
+        "member": 268178415
+      },
+      "queries": {
+        "boxes": 67,
+        "detail": 349,
+        "geometryBytes": 4799356,
+        "nonempty": 60,
+        "rows": 1401
+      },
+      "searches": 10,
+      "stateRows": 1494125,
+      "tx": {
+        "archive": 89721061,
+        "installed": 163707949,
+        "member": 89720835
+      },
+      "withBase": {
+        "archive": 161057782,
+        "installed": 235881549,
+        "member": 161057432
+      },
+      "withBaseReduction": {
+        "installed": 479898547,
+        "member": 107120983
+      }
+    },
+    "resources": 224258,
+    "same_payload_layout": {
+      "installed": 416747520,
+      "member": 192530957
+    },
+    "wrong_parents_rejected": 2
+  },
+  "needs": "",
+  "next_test": "Check independent removal of the shared base, text and spatial query parity across state orders and cost on slower storage.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Charge the shared water base once for Texas",
+  "updates": [
+    "T24",
+    "T25"
+  ]
+}

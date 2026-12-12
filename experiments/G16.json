@@ -1,0 +1,380 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G13"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/capture.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/cpu.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/device.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/make-trace.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/model.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/requests.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/time.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/readers/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/readers/tiles.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/readers/fast.mjs"
+    }
+  ],
+  "finding": "At triple engine cost, Fast RG04 beat IX03/GX03 by 23.9% in a 20 MiB/s, 1 ms model but took 24.5% longer at 120 MiB/s and 0.1 ms. The smaller file alone cannot predict performance.",
+  "id": "G16",
+  "limits": "504 requests when retaining overlapping tiles. CPU proxy from equally warmed desktop runs. Storage model assumes serial transfers and no read-ahead, queueing or overlap. Battery was unmeasured.",
+  "metrics": {
+    "settings": {
+      "block": 4096,
+      "cache": 262144,
+      "geometry": 24,
+      "geometryBytes": 1048576,
+      "index": 96
+    },
+    "trace_digest": "7a0a525238770141bd25d38e704ce8493db453701cc312a178499da9ec21846c",
+    "trace_rows": 368454,
+    "trip": {
+      "breakEvenSeekAt20MiBsFor1x3x6x": [
+        [
+          0,
+          0.401,
+          1.065
+        ],
+        [
+          0,
+          0.137,
+          0.535
+        ]
+      ],
+      "reader": {
+        "fast_rg04": {
+          "perViewMedianMsP50P95": [
+            7.395,
+            62.919
+          ],
+          "rawMsP50P95": [
+            8.243,
+            65.684
+          ],
+          "sumPerViewMediansMs": 1205.979
+        },
+        "ix03_gx03": {
+          "perViewMedianMsP50P95": [
+            6.377,
+            38.828
+          ],
+          "rawMsP50P95": [
+            6.757,
+            38.828
+          ],
+          "sumPerViewMediansMs": 771.451
+        },
+        "rg04": {
+          "perViewMedianMsP50P95": [
+            11.711,
+            76.64
+          ],
+          "rawMsP50P95": [
+            12.328,
+            81.278
+          ],
+          "sumPerViewMediansMs": 1492.836
+        }
+      },
+      "table": [
+        {
+          "cpuFactor": 1,
+          "fasterViewsVsOriginal": [
+            17,
+            50
+          ],
+          "mib": 120,
+          "msP50P95": {
+            "fast_rg04": [
+              10.529,
+              93.54
+            ],
+            "ix03_gx03": [
+              12.082,
+              99.266
+            ],
+            "rg04": [
+              14.682,
+              102.646
+            ]
+          },
+          "seekMs": 0.1,
+          "sumChangePercentVsOriginal": [
+            13.637,
+            -1.908
+          ]
+        },
+        {
+          "cpuFactor": 3,
+          "fasterViewsVsOriginal": [
+            5,
+            21
+          ],
+          "mib": 120,
+          "msP50P95": {
+            "fast_rg04": [
+              25.421,
+              212.652
+            ],
+            "ix03_gx03": [
+              23.764,
+              176.922
+            ],
+            "rg04": [
+              38.03,
+              253.815
+            ]
+          },
+          "seekMs": 0.1,
+          "sumChangePercentVsOriginal": [
+            49.922,
+            24.547
+          ]
+        },
+        {
+          "cpuFactor": 6,
+          "fasterViewsVsOriginal": [
+            5,
+            18
+          ],
+          "mib": 120,
+          "msP50P95": {
+            "fast_rg04": [
+              47.607,
+              401.41
+            ],
+            "ix03_gx03": [
+              43.202,
+              293.405
+            ],
+            "rg04": [
+              73.163,
+              483.735
+            ]
+          },
+          "seekMs": 0.1,
+          "sumChangePercentVsOriginal": [
+            67.587,
+            37.426
+          ]
+        },
+        {
+          "cpuFactor": 1,
+          "fasterViewsVsOriginal": [
+            66,
+            72
+          ],
+          "mib": 20,
+          "msP50P95": {
+            "fast_rg04": [
+              35.304,
+              366.64
+            ],
+            "ix03_gx03": [
+              60.675,
+              560.656
+            ],
+            "rg04": [
+              38.169,
+              376.647
+            ]
+          },
+          "seekMs": 1,
+          "sumChangePercentVsOriginal": [
+            -33.073,
+            -36.007
+          ]
+        },
+        {
+          "cpuFactor": 3,
+          "fasterViewsVsOriginal": [
+            61,
+            69
+          ],
+          "mib": 20,
+          "msP50P95": {
+            "fast_rg04": [
+              48.357,
+              484.639
+            ],
+            "ix03_gx03": [
+              74.526,
+              638.312
+            ],
+            "rg04": [
+              61.349,
+              512.659
+            ]
+          },
+          "seekMs": 1,
+          "sumChangePercentVsOriginal": [
+            -16.527,
+            -23.938
+          ]
+        },
+        {
+          "cpuFactor": 6,
+          "fasterViewsVsOriginal": [
+            32,
+            64
+          ],
+          "mib": 20,
+          "msP50P95": {
+            "fast_rg04": [
+              69.974,
+              661.637
+            ],
+            "ix03_gx03": [
+              90.294,
+              754.796
+            ],
+            "rg04": [
+              95.69,
+              716.677
+            ]
+          },
+          "seekMs": 1,
+          "sumChangePercentVsOriginal": [
+            1.511,
+            -10.781
+          ]
+        },
+        {
+          "cpuFactor": 1,
+          "fasterViewsVsOriginal": [
+            68,
+            72
+          ],
+          "mib": 10,
+          "msP50P95": {
+            "fast_rg04": [
+              103.081,
+              1176.281
+            ],
+            "ix03_gx03": [
+              195.19,
+              1878.484
+            ],
+            "rg04": [
+              107.447,
+              1189.287
+            ]
+          },
+          "seekMs": 4,
+          "sumChangePercentVsOriginal": [
+            -40.369,
+            -41.375
+          ]
+        },
+        {
+          "cpuFactor": 3,
+          "fasterViewsVsOriginal": [
+            66,
+            72
+          ],
+          "mib": 10,
+          "msP50P95": {
+            "fast_rg04": [
+              116.134,
+              1294.279
+            ],
+            "ix03_gx03": [
+              205.508,
+              1956.14
+            ],
+            "rg04": [
+              125.23,
+              1325.3
+            ]
+          },
+          "seekMs": 4,
+          "sumChangePercentVsOriginal": [
+            -34.676,
+            -37.22
+          ]
+        },
+        {
+          "cpuFactor": 6,
+          "fasterViewsVsOriginal": [
+            63,
+            71
+          ],
+          "mib": 10,
+          "msP50P95": {
+            "fast_rg04": [
+              135.714,
+              1471.278
+            ],
+            "ix03_gx03": [
+              230.79,
+              2072.624
+            ],
+            "rg04": [
+              161.104,
+              1529.318
+            ]
+          },
+          "seekMs": 4,
+          "sumChangePercentVsOriginal": [
+            -26.99,
+            -31.611
+          ]
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Measure slow flash and fast local storage on lower-end devices with real dispatch and rendering.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Model serial storage delays during pans and zooms",
+  "updates": [
+    "G11"
+  ]
+}

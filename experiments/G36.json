@@ -1,0 +1,149 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/build_ny.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/check_views.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/controls.txt"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/dependencies.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/detail_overlap.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/equivalence.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/equivalence.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/int32-layer.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/intersections.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/lifecycle.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/test_gates.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/views.json"
+    }
+  ],
+  "finding": "New York matched all 4,137,601 background features and index leaves. Three states fell from 1,037,419,633 to 458,876,231 geometry bytes. All six load orders agreed on 268,838 results.",
+  "id": "G36",
+  "limits": "Installed geometry only. New York and Rhode Island also share 29,667 higher-zoom features. Union queries coalesce exact duplicates. The count excludes other map layers and client overhead.",
+  "metrics": {
+    "exact": {
+      "cutoff": 8,
+      "exact": true,
+      "features": {
+        "geometries": 0,
+        "int32_bytes": 812462144,
+        "labels": 0,
+        "matched": 4137601,
+        "max_id": 62965912,
+        "only_candidate": 0,
+        "only_reference": 0,
+        "packed_bytes": 332342203,
+        "paired": 4137601,
+        "style_or_zoom": 0
+      },
+      "leaves22": {
+        "candidate": 4137601,
+        "matched": 4137601,
+        "reference": 4137601
+      }
+    },
+    "overlap": {
+      "de_ny": {
+        "changed": 0,
+        "identical_leaves": 0,
+        "identical_rows": 0
+      },
+      "ri_ny": {
+        "changed": 0,
+        "identical_leaves": 29667,
+        "identical_rows": 29667
+      }
+    },
+    "sizes": {
+      "local_details": {
+        "de": 13539201,
+        "ny": 148504790,
+        "ri": 10111303
+      },
+      "percent_saved": 55.7675,
+      "saved": 578543402,
+      "standalone": {
+        "de": 300977872,
+        "ny": 439198600,
+        "ri": 297243161
+      },
+      "three_standalone": 1037419633,
+      "three_with_sharing": 458876231
+    },
+    "views": {
+      "boundary_queries": 12,
+      "combined": 268838,
+      "common_base": 75427,
+      "conflict_refused": true,
+      "order_count": 6,
+      "overlap_queries": 12,
+      "prior_trace_counts": {
+        "de": 17672,
+        "ny": 58542,
+        "ri": 22387
+      },
+      "queries": 276,
+      "raw": 419789,
+      "repeated_detail": 97,
+      "union_sha256": "fce351c0c436fc47f784cddbf62efc5dd581747080ec877627a2f9fb37f0e5d1"
+    }
+  },
+  "needs": "",
+  "next_test": "Test a distant state from the same release and the same state across different releases.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Reuse the verified regional background in New York",
+  "updates": [
+    "G25"
+  ]
+}

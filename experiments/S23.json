@@ -1,0 +1,233 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/recovery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/recovery/proof.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/recovery/repair-live-model-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/recovery/repair-live-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/recovery/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/recovery/results.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/base-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/live-model.patch"
+    }
+  ],
+  "finding": "Both snapshots lost the sole 131,072-byte model when the worker exited before publishing the pending switch and a paused repair was canceled. S15 preserved it but accepted a damaged same-size copy. The revised patches rejected that copy, recovered on retry and passed 34 focused checks per snapshot.",
+  "id": "S23",
+  "limits": "Real worker exits and generated libraries. Disk-full and sharing failures were injected. Use the patch matching the snapshot. A missing catalog required one model copy on main and none on #610.",
+  "metrics": {
+    "main": {
+      "after": {
+        "cancel": {
+          "exact_library": true,
+          "live_before_restart": true,
+          "staged_model": false,
+          "survives_cancel": true
+        },
+        "corrupt": {
+          "active_correct": true,
+          "clean_retry": true,
+          "completed_copy_sizes": [
+            131072,
+            131072
+          ],
+          "first": "checksum",
+          "live_before_restart": true,
+          "mark_checked_calls": 1,
+          "staged_model": true
+        },
+        "full_copy": {
+          "active_correct": true,
+          "clean_retry": true,
+          "completed_copy_sizes": [
+            131072
+          ],
+          "first": "no_space",
+          "live_before_restart": true,
+          "mark_checked_calls": 1,
+          "staged_model": true
+        },
+        "interrupt": {
+          "child_exit": 73,
+          "exact_library": true,
+          "job_before_cancel": "paused",
+          "live_before_restart": true,
+          "staged_model": false,
+          "survives_cancel": true
+        },
+        "missing": {
+          "active_correct": true,
+          "completed_copy_sizes": [
+            131072
+          ],
+          "live_before_restart": true,
+          "mark_checked_calls": 1,
+          "staged_model": true
+        }
+      },
+      "before": {
+        "child_exit": 73,
+        "exact_library": false,
+        "job_before_cancel": "paused",
+        "live_before_restart": false,
+        "staged_model": true,
+        "survives_cancel": false
+      },
+      "initial": {
+        "corrupt": {
+          "bad_staged_copy_with_original_digest": true,
+          "first": "done"
+        },
+        "interrupt": {
+          "child_exit": 73,
+          "exact_library": true,
+          "job_before_cancel": "paused",
+          "live_before_restart": true,
+          "staged_model": false,
+          "survives_cancel": true
+        }
+      },
+      "tests": {
+        "Switching_disk_only": 27,
+        "Switching_excluded": [
+          "test_a_library_download_drops_a_deferred_switch",
+          "test_a_new_job_leaves_a_switch_staged_as_usual",
+          "test_a_work_folder_that_is_a_link_is_not_followed",
+          "test_ai_only_in_manage_mode",
+          "test_an_ai_job_keeps_a_deferred_switch_through_the_next_start",
+          "test_cancelling_an_ai_job_keeps_a_deferred_switch_through_the_next_start",
+          "test_choosing_another_library_drops_a_deferred_switch",
+          "test_choosing_the_switch_target_keeps_a_deferred_switch",
+          "test_kept_files_survive_another_job_and_its_switch",
+          "test_kept_files_survive_another_job_cancelled_part_way",
+          "test_upgrade_keeps_old_and_carries_the_model"
+        ],
+        "app.tests.test_setup.RepairLiveModel": 4,
+        "app.tests.test_test_list": 3
+      }
+    },
+    "pr610": {
+      "after": {
+        "cancel": {
+          "exact_library": true,
+          "live_before_restart": true,
+          "staged_model": false,
+          "survives_cancel": true
+        },
+        "corrupt": {
+          "active_correct": true,
+          "clean_retry": true,
+          "completed_copy_sizes": [
+            131072,
+            131072
+          ],
+          "first": "checksum",
+          "live_before_restart": true,
+          "mark_checked_calls": 1,
+          "staged_model": true
+        },
+        "full_copy": {
+          "active_correct": true,
+          "clean_retry": true,
+          "completed_copy_sizes": [
+            131072
+          ],
+          "first": "no_space",
+          "live_before_restart": true,
+          "mark_checked_calls": 1,
+          "staged_model": true
+        },
+        "interrupt": {
+          "child_exit": 73,
+          "exact_library": true,
+          "job_before_cancel": "paused",
+          "live_before_restart": true,
+          "staged_model": false,
+          "survives_cancel": true
+        },
+        "missing": {
+          "active_correct": true,
+          "completed_copy_sizes": [],
+          "live_before_restart": true,
+          "mark_checked_calls": 0,
+          "staged_model": false
+        }
+      },
+      "before": {
+        "child_exit": 73,
+        "exact_library": false,
+        "job_before_cancel": "paused",
+        "live_before_restart": false,
+        "staged_model": true,
+        "survives_cancel": false
+      },
+      "initial": {
+        "corrupt": {
+          "bad_staged_copy_with_original_digest": true,
+          "first": "done"
+        },
+        "interrupt": {
+          "child_exit": 73,
+          "exact_library": true,
+          "job_before_cancel": "paused",
+          "live_before_restart": true,
+          "staged_model": false,
+          "survives_cancel": true
+        }
+      },
+      "tests": {
+        "Switching_disk_only": 27,
+        "Switching_excluded": [
+          "test_a_library_download_drops_a_deferred_switch",
+          "test_a_new_job_leaves_a_switch_staged_as_usual",
+          "test_a_work_folder_that_is_a_link_is_not_followed",
+          "test_ai_only_in_manage_mode",
+          "test_an_ai_job_keeps_a_deferred_switch_through_the_next_start",
+          "test_cancelling_an_ai_job_keeps_a_deferred_switch_through_the_next_start",
+          "test_choosing_another_library_drops_a_deferred_switch",
+          "test_choosing_the_switch_target_keeps_a_deferred_switch",
+          "test_kept_files_survive_another_job_and_its_switch",
+          "test_kept_files_survive_another_job_cancelled_part_way",
+          "test_upgrade_keeps_old_and_carries_the_model"
+        ],
+        "app.tests.test_setup.RepairLiveModel": 4,
+        "app.tests.test_test_list": 3
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test removable drives and larger models through the desktop setup flow. Keep the pending-record recovery test in the matrix.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Preserve the live model and verify any fallback copy",
+  "updates": [
+    "S15"
+  ]
+}

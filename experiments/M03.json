@@ -1,0 +1,110 @@
+{
+  "area": "PDF reading",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "M02"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/edge.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/edge_cases.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/encoder.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/both.patch"
+    }
+  ],
+  "finding": "A nearly blank bitonal page grew from 7,469 to 11,101 bytes. Dense text fell from 71,961 to 42,506. A flat color page was slightly slower.",
+  "id": "M03",
+  "limits": "Deliberate raster extremes. Size effects are more reliable than small timing differences.",
+  "metrics": {
+    "binary noise": {
+      "height": 1400,
+      "stock_bytes": 330557,
+      "stock_ms": 347.471,
+      "trial_bytes": 332970,
+      "trial_ms": 34.599,
+      "width": 1050
+    },
+    "dense bitonal text": {
+      "height": 1400,
+      "stock_bytes": 71961,
+      "stock_ms": 63.923,
+      "trial_bytes": 42506,
+      "trial_ms": 14.089,
+      "width": 1050
+    },
+    "flat green": {
+      "height": 1400,
+      "stock_bytes": 7264,
+      "stock_ms": 32.017,
+      "trial_bytes": 7260,
+      "trial_ms": 36.144,
+      "width": 1050
+    },
+    "gradient": {
+      "height": 1400,
+      "stock_bytes": 562866,
+      "stock_ms": 72.071,
+      "trial_bytes": 52977,
+      "trial_ms": 45.39,
+      "width": 1050
+    },
+    "one bitonal line": {
+      "height": 1400,
+      "stock_bytes": 7469,
+      "stock_ms": 35.59,
+      "trial_bytes": 11101,
+      "trial_ms": 8.987,
+      "width": 1050
+    },
+    "screened dots": {
+      "height": 1400,
+      "stock_bytes": 84206,
+      "stock_ms": 76.907,
+      "trial_bytes": 63517,
+      "trial_ms": 17.222,
+      "width": 1050
+    },
+    "small color illustration": {
+      "height": 120,
+      "stock_bytes": 619,
+      "stock_ms": 0.52,
+      "trial_bytes": 644,
+      "trial_ms": 0.555,
+      "width": 180
+    },
+    "synthetic noisy color": {
+      "height": 1400,
+      "stock_bytes": 4412813,
+      "stock_ms": 254.927,
+      "trial_bytes": 4412813,
+      "trial_ms": 75.874,
+      "width": 1050
+    }
+  },
+  "needs": "",
+  "next_test": "Measure these cases in real manuals before choosing the default encoder.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "PDF encoder edge cases"
+}

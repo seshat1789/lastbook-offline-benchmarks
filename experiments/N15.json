@@ -1,0 +1,97 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "N14"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/pairs.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/pairs.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/races.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/results.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-lock.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-merge.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/disjoint-after-lock.patch"
+    }
+  ],
+  "finding": "For each of two paths, direct saves and retry after quota failure, the merge retained both independent changes in 26 of 36 ordered edit pairs and flagged all ten conflicts. The stricter lock-only version flagged all 36. A separate probe kept a pending answer through an unrelated chat update.",
+  "id": "N15",
+  "limits": "The matrix used a small generated history with edits, creations and deletions. The merge requires a trusted earlier snapshot and does not resolve competing edits to one conversation.",
+  "metrics": {
+    "boundaries": {
+      "cap": "preserved with warning",
+      "cleared": "preserved with warning",
+      "corrupt": "preserved with warning",
+      "duplicate": "preserved with warning",
+      "lock_denied": "warned without writing"
+    },
+    "pairs": {
+      "guard": {
+        "quota_then_retry": {
+          "both": 0,
+          "conflict": 36,
+          "verified_final_states": 36
+        },
+        "two_saves": {
+          "both": 0,
+          "conflict": 36,
+          "verified_final_states": 36
+        }
+      },
+      "merge": {
+        "quota_then_retry": {
+          "both": 26,
+          "conflict": 10,
+          "verified_final_states": 36
+        },
+        "two_saves": {
+          "both": 26,
+          "conflict": 10,
+          "verified_final_states": 36
+        }
+      }
+    },
+    "quota": {
+      "ids": [
+        "b"
+      ],
+      "stored": [
+        "reply"
+      ],
+      "warning": false
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise a browser restart after quota rejection and verify that concurrent deletion of the active conversation cannot restore it.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Combine independent chat edits and refuse changes to the same conversation",
+  "updates": [
+    "N07",
+    "N08",
+    "N09"
+  ]
+}

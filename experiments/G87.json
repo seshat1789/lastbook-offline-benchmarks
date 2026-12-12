@@ -1,0 +1,180 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G86"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/features.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/ground.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/all_layers.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/access.mjs"
+    }
+  ],
+  "finding": "The extracted set restored 4,836,637 features and 953,729 addresses, including 391,434 Rhode Island rows with leading-zero ZIP codes. Both ranking modes matched across 832 searches. Of 568 paired handler responses, 530 matched status, selected headers and exact payloads. The other 38 decoded to identical terrain pixels.",
+  "id": "G87",
+  "limits": "Read-only data providers, independent state contexts, selected handler branches and controlled requests. The address and geometry checks cover the full source streams. No client rendering or mobile timing.",
+  "metrics": {
+    "handlers": {
+      "bldg3d": {
+        "experimental_payload_bytes": 1469912,
+        "identical_wire_payloads_and_selected_headers": 34,
+        "original_payload_bytes": 1469912,
+        "requests": 34,
+        "status_200": 34
+      },
+      "crops": {
+        "experimental_payload_bytes": 20135,
+        "identical_wire_payloads_and_selected_headers": 34,
+        "original_payload_bytes": 20135,
+        "requests": 34,
+        "status_200": 26,
+        "status_204": 8
+      },
+      "members": {
+        "experimental_payload_bytes": 426457,
+        "identical_wire_payloads_and_selected_headers": 34,
+        "original_payload_bytes": 426457,
+        "requests": 34,
+        "status_200": 34
+      },
+      "near": {
+        "experimental_payload_bytes": 245893,
+        "identical_wire_payloads_and_selected_headers": 72,
+        "items": 1570,
+        "original_payload_bytes": 245893,
+        "requests": 72,
+        "status_200": 72
+      },
+      "pins": {
+        "experimental_payload_bytes": 309857,
+        "identical_wire_payloads_and_selected_headers": 36,
+        "original_payload_bytes": 309857,
+        "points": 1070,
+        "requests": 36,
+        "status_200": 36
+      },
+      "places": {
+        "experimental_payload_bytes": 78548,
+        "identical_wire_payloads_and_selected_headers": 160,
+        "items": 493,
+        "original_payload_bytes": 78548,
+        "requests": 160,
+        "status_200": 160
+      },
+      "resources": {
+        "experimental_payload_bytes": 14441,
+        "identical_wire_payloads_and_selected_headers": 34,
+        "original_payload_bytes": 14441,
+        "points": 50,
+        "requests": 34,
+        "status_200": 34
+      },
+      "terrain": {
+        "experimental_payload_bytes": 7483986,
+        "identical_wire_payloads_and_selected_headers": 2,
+        "original_payload_bytes": 1825853,
+        "reencoded_same_rgb": 38,
+        "requests": 40,
+        "status_200": 38,
+        "status_204": 2
+      },
+      "tile": {
+        "buildings": 14950,
+        "experimental_payload_bytes": 16279705,
+        "features": 93961,
+        "identical_wire_payloads_and_selected_headers": 124,
+        "nonempty": 120,
+        "original_payload_bytes": 16279705,
+        "requests": 124,
+        "status_200": 124
+      }
+    },
+    "stats": {
+      "address_queries": 128,
+      "address_rows": 953729,
+      "binary64_axes": 1907458,
+      "feature_pages": 37788,
+      "feature_rows": 4836637,
+      "handler_identical": 530,
+      "handler_requests": 568,
+      "importance_sql": 328,
+      "linked_targets": 32,
+      "number_boundary_tests": 43,
+      "ordered_features": 42085,
+      "pair_route_payload_bytes": 26328934,
+      "place_queries": 18,
+      "poi_queries": 896,
+      "poi_rows": 7420,
+      "release_controls": 96,
+      "restart_controls": 12,
+      "restart_requests": 32,
+      "restarts": 7,
+      "sqlite_integrity": 18,
+      "terrain_pixels": 267845632,
+      "terrain_reencoded": 38,
+      "tile_queries": 352,
+      "two_state_searches": 832,
+      "unmodified_engine_matches": 128,
+      "water_features": 313334,
+      "zip_members": 27
+    }
+  },
+  "needs": "",
+  "next_test": "Check a browser session that activates both maps in each order and revisits a cross-pack result.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Recover every geometry and address row and compare desktop responses",
+  "updates": [
+    "G23",
+    "G33",
+    "G68",
+    "A26"
+  ]
+}

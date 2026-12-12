@@ -1,0 +1,85 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/catalog.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/catalog_reads.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/folder-index.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/no-parser.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/optional-transcript.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/reopen-saved.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/reopen.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/reopen.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/skip-unused-catalog.patch"
+    }
+  ],
+  "finding": "A real Windows lock on the optional WebVTT file made all six saved-page requests fail with HTTP 500. The candidate kept every page readable and recovered the changed transcript on the next open. Six tests passed with and without BeautifulSoup.",
+  "id": "R17",
+  "limits": "Synthetic local content on the real desktop bridge. The page temporarily omits the transcript without a separate notification. The HTML read itself retains its existing failure behavior.",
+  "metrics": {
+    "no_parser": {
+      "buffer": {
+        "locked_failures_before": 3,
+        "locked_successes_after": 3,
+        "new_tracks_after": 3
+      },
+      "stream": {
+        "locked_failures_before": 3,
+        "locked_successes_after": 3,
+        "new_tracks_after": 3
+      }
+    },
+    "normal": {
+      "buffer": {
+        "locked_failures_before": 3,
+        "locked_successes_after": 3,
+        "new_tracks_after": 3
+      },
+      "stream": {
+        "locked_failures_before": 3,
+        "locked_successes_after": 3,
+        "new_tracks_after": 3
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise a browser reopen while a real transcript is replaced and check the next successful open.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Open saved pages while an optional transcript is busy",
+  "updates": []
+}

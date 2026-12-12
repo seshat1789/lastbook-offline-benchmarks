@@ -1,0 +1,94 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "P31"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/repeat.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/retry-keys.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/compact-keys.patch"
+    }
+  ],
+  "finding": "For 16,384 long keys the temporary SQLite table fell from 1,444 KiB to 308–320 KiB. Short keys moved the other way, from 20 to 24 KiB for 1,024 entries. Forced hash collisions preserved the winners by rechecking both original fields.",
+  "id": "P33",
+  "limits": "Apply compact-keys.patch only after the retry. Temporary key storage excludes journals, sorting, native cache and device write traffic. Collisions can restore wider lookups. Missing IDs still use copy counting.",
+  "metrics": {
+    "key_table_bytes": [
+      {
+        "pressure": {
+          "compact": 327680,
+          "dense": 1478656,
+          "retry": 1478656
+        },
+        "real": {
+          "compact": 16384,
+          "dense": 49152,
+          "retry": 49152,
+          "stock": 0
+        },
+        "short": {
+          "compact": 24576,
+          "dense": 20480,
+          "retry": 20480,
+          "stock": 0
+        }
+      },
+      {
+        "pressure": {
+          "compact": 315392,
+          "dense": 1478656,
+          "retry": 1478656
+        },
+        "real": {
+          "compact": 16384,
+          "dense": 49152,
+          "retry": 49152,
+          "stock": 0
+        },
+        "short": {
+          "compact": 24576,
+          "dense": 20480,
+          "retry": 20480,
+          "stock": 0
+        }
+      }
+    ],
+    "sample_controls": [
+      "test_resource_key_collisions_still_compare_both_source_fields",
+      "test_resource_keys_retry_when_source_changes_between_passes",
+      "test_resource_overlap_keeps_content_winner_for_repeated_source_key",
+      "test_resource_grouping_distinguishes_local_and_source_ids"
+    ]
+  },
+  "needs": "",
+  "next_test": "Stress long keys with many duplicates and measure write volume and fallback work on a constrained drive.",
+  "replaces": [],
+  "round": "M",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Check compact temporary resource keys under pressure",
+  "updates": []
+}

@@ -1,0 +1,115 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G163",
+    "G164"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/check.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/browser.json"
+    }
+  ],
+  "finding": "In twelve offline Chromium sessions, 22 frames matched controls and eleven primary frames matched the prior pair directly. The three Berlin matches stayed unchanged. Address SQLite traffic fell from 295,112 to 213,092 bytes. Opening with shortcuts cost more on all six profiles, including 8,371,031 bytes versus 8,339,451 on the small desktop and 1,846,932 versus 1,760,817 on the saved street.",
+  "id": "G165",
+  "limits": "Selected logical bytes include verification. Three opening controls showed different response sequences even though the rendered frames matched. Four timing diagnostics checked desktop and tablet overlays. The phone fallback had no separate delay trial. These screen sizes ran on desktop Chromium.",
+  "metrics": {
+    "newFind": {
+      "bytes": 213092,
+      "calls": 27,
+      "opens": 1
+    },
+    "oldFind": {
+      "bytes": 295112,
+      "calls": 38,
+      "opens": 2
+    },
+    "opens": {
+      "earlyResize": 0,
+      "matchedControls": 11,
+      "matchedFrames": 22,
+      "profiles": 6,
+      "selectedOpeningBytes": {
+        "desktop": {
+          "r16Fast": 8410867,
+          "r18Fast": 8442447
+        },
+        "phone360": {
+          "r16Fast": 8290299,
+          "r18Fast": 8371031
+        },
+        "phone390": {
+          "r16Fast": 8290299,
+          "r18Fast": 8371031
+        },
+        "saved": {
+          "fewerPercent": 96.252,
+          "r16Fast": 1760817,
+          "r18Fast": 1846932,
+          "r18Live": 49278894
+        },
+        "smallDesktop": {
+          "fewerPercent": 95.333,
+          "r16Fast": 8339451,
+          "r18Fast": 8371031,
+          "r18Live": 179358042
+        },
+        "tablet": {
+          "fewerPercent": 95.98,
+          "r16Fast": 8361715,
+          "r18Fast": 8442447,
+          "r18Live": 210006185
+        }
+      },
+      "sessions": 12
+    },
+    "verified": {
+      "backend": 7336,
+      "code": 648464,
+      "elevation": 11852,
+      "marker": 6827,
+      "receipt": 2891,
+      "vfs": 9782
+    }
+  },
+  "needs": "",
+  "next_test": "Measure first paint and Find on low-end hardware with the verification work charged to both readers.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Compare first openings, Berlin Find and the saved street in Chromium",
+  "updates": [
+    "G106",
+    "G126",
+    "G127",
+    "G136",
+    "A40"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T38"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/limits.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/limits.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/validation/README.md"
+    }
+  ],
+  "finding": "All nine boundary tiles round-tripped directly through T21. The earlier adapter accepted five and rejected four at its first-code or signed residual boundaries. Adjacent codes 16,777,212 and 16,777,213 produce the same Float32 height. An exact pixel test can detect that difference even where height comparison cannot.",
+  "id": "T39",
+  "limits": "These deliberately constructed values establish a limit of the representation. No failure was observed on the real samples in T38.",
+  "metrics": {
+    "cases": [
+      {
+        "bridge_accepted": true,
+        "delta": 0,
+        "first": 0,
+        "last": 0,
+        "t21_exact": true
+      },
+      {
+        "bridge_accepted": true,
+        "delta": 0,
+        "first": 100000,
+        "last": 100000,
+        "t21_exact": true
+      },
+      {
+        "bridge_accepted": true,
+        "delta": 0,
+        "first": 8388607,
+        "last": 8388607,
+        "t21_exact": true
+      },
+      {
+        "bridge_accepted": false,
+        "delta": 0,
+        "first": 8388608,
+        "last": 8388608,
+        "t21_exact": true
+      },
+      {
+        "bridge_accepted": true,
+        "delta": 32767,
+        "first": 100000,
+        "last": 132767,
+        "t21_exact": true
+      },
+      {
+        "bridge_accepted": false,
+        "delta": 32768,
+        "first": 100000,
+        "last": 132768,
+        "t21_exact": true
+      },
+      {
+        "bridge_accepted": true,
+        "delta": -32768,
+        "first": 100000,
+        "last": 67232,
+        "t21_exact": true
+      },
+      {
+        "bridge_accepted": false,
+        "delta": -32769,
+        "first": 100000,
+        "last": 67231,
+        "t21_exact": true
+      },
+      {
+        "bridge_accepted": false,
+        "delta": 0,
+        "first": 16777215,
+        "last": 16777215,
+        "t21_exact": true
+      }
+    ],
+    "equal_float32_distinct_rgb": {
+      "codes": [
+        16777212,
+        16777213
+      ],
+      "height": 1667721.25
+    },
+    "node": "v24.22.1"
+  },
+  "needs": "",
+  "next_test": "Check first values and residual bounds when importing unfamiliar sources and compare packed RGB values before reducing to Float32.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Test the limits of height-only verification with synthetic RGB codes",
+  "updates": [
+    "T21"
+  ]
+}

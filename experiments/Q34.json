@@ -1,0 +1,269 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/after-r18.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/cards.cjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/context-pdf.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/lead-after-r18.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/main-cards.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/main.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/staging-cards.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/study.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/ranked-passage.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/late-pdf-match.patch"
+    }
+  ],
+  "finding": "The previous fix dropped a condition limiting the match to an earlier print run, repeated a single match on another and dropped a match after a table on a third. The revised patch fixed all three on main and #610. Each first request used at most 3,200 page characters. With tables both on and off, 36 of 36 position tests kept the term versus 21 on stock. All 180 negative controls per setting left the opening unchanged.",
+  "id": "Q34",
+  "limits": "Use context-pdf.patch on stock or after-r18.patch on top of Q33. A late hit in one long sentence was lost on the revision. Extra context displaces early prose. Generated PDF pages used cached OCR. This checks text delivery to a scripted model, without measuring answer quality.",
+  "metrics": {
+    "context": "780d0be715a61e79bd186c6753dcac974eb7864e18de1e464d258ffb7f55ebf1",
+    "controls": {
+      "matrix": {
+        "tables_0": {
+          "amended": 36,
+          "cases": 36,
+          "misses": [],
+          "negative_controls": 180,
+          "prior": 36,
+          "stock": 21,
+          "verified_windows": 21
+        },
+        "tables_1": {
+          "amended": 36,
+          "cases": 36,
+          "misses": [],
+          "negative_controls": 180,
+          "prior": 36,
+          "stock": 21,
+          "verified_windows": 21
+        }
+      },
+      "uncertain_cases": {
+        "duplicate": {
+          "amended_appended": false,
+          "prior_appended": true
+        },
+        "missing": {
+          "amended_appended": false,
+          "prior_appended": false
+        },
+        "one_long_sentence": {
+          "amended_appended": false,
+          "prior_appended": true
+        },
+        "partial_word": {
+          "amended_appended": false,
+          "prior_appended": true
+        }
+      }
+    },
+    "delta": "465a61fb653f3272bd5e0a31a07d788240c1947de0ff510ff717d43beaac059e",
+    "fixture": {
+      "html": 3,
+      "late_hit": 4443,
+      "near_cut": 2973,
+      "pdf_ocr_chars": [
+        5212,
+        5298,
+        4984,
+        274
+      ],
+      "reportlab": "4.4.9"
+    },
+    "prior": {
+      "archivalprint": {
+        "doc": "paper",
+        "excerpt_hits": 1,
+        "formatted_ink_table": true,
+        "literal_in_origin": true,
+        "marker_on_target": true,
+        "page": 3,
+        "prompt_chars": 3200,
+        "prompt_hits": 0,
+        "rank": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_hits": 1,
+        "wrapped_row": false
+      },
+      "doubleleaf": {
+        "doc": "paper",
+        "excerpt_hits": 1,
+        "literal_in_origin": true,
+        "marker_on_target": true,
+        "page": 2,
+        "prompt_chars": 3199,
+        "prompt_hits": 2,
+        "rank": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_hits": 1
+      },
+      "meadowprint": {
+        "condition_in_prompt": false,
+        "condition_in_source": false,
+        "doc": "paper",
+        "excerpt_hits": 1,
+        "literal_in_origin": true,
+        "marker_on_target": true,
+        "page": 1,
+        "prompt_chars": 3199,
+        "prompt_hits": 1,
+        "rank": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_hits": 1
+      }
+    },
+    "revised": {
+      "archivalprint": {
+        "doc": "paper",
+        "excerpt_hits": 1,
+        "formatted_ink_table": true,
+        "literal_in_origin": true,
+        "marker_on_target": true,
+        "page": 3,
+        "prompt_chars": 3149,
+        "prompt_hits": 1,
+        "rank": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_hits": 1,
+        "wrapped_row": false
+      },
+      "doubleleaf": {
+        "doc": "paper",
+        "excerpt_hits": 1,
+        "literal_in_origin": true,
+        "marker_on_target": true,
+        "page": 2,
+        "prompt_chars": 3185,
+        "prompt_hits": 1,
+        "rank": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_hits": 1
+      },
+      "meadowprint": {
+        "condition_in_prompt": true,
+        "condition_in_source": false,
+        "doc": "paper",
+        "excerpt_hits": 1,
+        "literal_in_origin": true,
+        "marker_on_target": true,
+        "page": 1,
+        "prompt_chars": 3163,
+        "prompt_hits": 1,
+        "rank": {
+          "keyword": 1
+        },
+        "score": 16.39,
+        "tool_hits": 1
+      }
+    },
+    "tests": {
+      "context": {
+        "failing_methods": [],
+        "tests": 35
+      },
+      "extended": {
+        "failing_methods": [],
+        "tests": 35
+      },
+      "r18": {
+        "failing_methods": [
+          "test_late_excerpt_keeps_its_condition_and_cannot_match_inside_a_word",
+          "test_match_crossing_the_cut_is_not_repeated",
+          "test_only_unchanged_prose_after_a_rebuilt_table_is_moved"
+        ],
+        "tests": 35
+      },
+      "rank_prior": {
+        "failing_assertions": 1,
+        "failing_methods": [
+          "test_late_match_keeps_a_preceding_condition_that_fits"
+        ],
+        "tests": 9
+      },
+      "rank_with_lead": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 9
+      },
+      "search_510": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 9
+      },
+      "with_510": {
+        "failing_assertions": 0,
+        "failing_methods": [],
+        "tests": 35
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test more multi-column pages and pages with a later rebuilt table before deciding whether to relax the sentence rules.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Keep a late PDF match with its condition in the first Chat request",
+  "updates": [
+    "Q33"
+  ]
+}

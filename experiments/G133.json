@@ -1,0 +1,123 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G125",
+    "G132"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/defer.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/proof.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/runs.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/client.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/replay.json"
+    }
+  ],
+  "finding": "The unmodified PP14 reader returned one nonempty tile before pausing on each of 115 views, with no reads during the pause. All 1,497 tiles matched. Complete views used 97,676,216 bytes in 8,093 calls, down 47.43% from individual tiles. This retained 86.78% of grouped byte savings.",
+  "id": "G133",
+  "limits": "First results required 21,405,412 bytes, up 2.93% from separate tile requests. First-result timing was mixed. The service would need to collect outstanding requests. There was no live browser interruption or paint measurement.",
+  "metrics": {
+    "proof": {
+      "all": {
+        "bytes": 97676216,
+        "calls": 8093
+      },
+      "checks": {
+        "extra": "afe0673bfb316d4a5a018f6a3525093d47335a5a8b3fd493e2d5d84f5eb2bd6d",
+        "fresh": "9b0e35615c9aa7026a39fca29b77928109f23d7d1c303b492ea9ef770efd93ab",
+        "main": "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa"
+      },
+      "first": {
+        "bytes": 21405412,
+        "calls": 2455
+      },
+      "nonempty": 115,
+      "opened": {
+        "bytes": 108255,
+        "calls": 2
+      },
+      "tiles": 1497,
+      "turns": 115,
+      "unmodifiedReader": true,
+      "views": 115
+    },
+    "summary": {
+      "all": {
+        "bytes": 97676216,
+        "calls": 8093,
+        "meanMs": [
+          39.903,
+          32.778
+        ],
+        "p95Ms": [
+          125.818,
+          104.451
+        ]
+      },
+      "eight": {
+        "bytes": 97676216,
+        "calls": 8093,
+        "meanMs": [
+          39.903,
+          32.778
+        ],
+        "p95Ms": [
+          125.818,
+          104.451
+        ]
+      },
+      "first": {
+        "bytes": 21405412,
+        "calls": 2455,
+        "meanMs": [
+          7.672,
+          6.429
+        ],
+        "p95Ms": [
+          19.919,
+          17.559
+        ]
+      },
+      "firstByteChangePct": 2.93,
+      "shareOfViewportSavingsPct": 86.78,
+      "totalSavedPct": 47.43
+    }
+  },
+  "needs": "",
+  "next_test": "Try this bounded first request at the desktop boundary and discard the remaining work if a newer view supersedes it.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Return one tile and yield the event loop before requesting the rest",
+  "updates": [
+    "G116"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "Q36"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/scan-title.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/scan-title-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/refresh.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/refresh/refresh-610.patch"
+    }
+  ],
+  "finding": "When text became available the candidate alone reused the old image status for an already cached search. The matching refresh change corrected the warm response. Repeating after clearing the cache produced two text hits in either case. All ten combined checks passed on each snapshot.",
+  "id": "Q37",
+  "limits": "Use the matching refresh variant for each snapshot. A successful response after clearing the cache would miss the earlier stale result. The test addresses this particular catalog transition.",
+  "metrics": {
+    "refresh": [
+      "07191bb3ecd950711050ca6b97157ee4f56e12c478381470bd56c0d4661e88f0",
+      "cc48e8ee0228c65c3dd527747d8ac884cbaa2a4b34fdc4c445b22a9b2e78969e"
+    ],
+    "tests": {
+      "amended": {
+        "count": 9,
+        "failures": []
+      },
+      "original": {
+        "count": 9,
+        "failures": [
+          "test_find_scan_by_title_without_inventing_a_page_hit"
+        ]
+      },
+      "with_refresh": {
+        "count": 10,
+        "failures": []
+      }
+    },
+    "update": {
+      "amended": {
+        "hot_query_kept_old_image_status": true,
+        "restored_one_record": true,
+        "text_hits_after_clear": 2
+      },
+      "with_refresh": {
+        "hot_query_kept_old_image_status": false,
+        "restored_one_record": true,
+        "text_hits_after_clear": 2
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a live replacement of a scanned book and its OCR sidecar while the result is visible.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Recheck a cached title after the scan gets searchable text",
+  "updates": [
+    "Q03",
+    "Q19",
+    "Q20"
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G38"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/metadata.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/ordered-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/ordered-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/reference.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/rg04.c"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/rg04.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/tg07.c"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/readers/tg07.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/reference-check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/reference.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/results.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/runs.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/tree-check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/tree.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/worker.mjs"
+    }
+  ],
+  "finding": "WebAssembly reduced TG07 trip p95 from 132.533 to 67.139 ms on another route. RG04 with WebAssembly reached 52.639 ms. The two requested 31.58 and 38.93 MB respectively after opening.",
+  "id": "G39",
+  "limits": "Two Windows runs, 752 tile requests and 508,162 features. The application cache and data layout differ between readers. No device or renderer was measured.",
+  "metrics": {
+    "heap": 79691776,
+    "readers": {
+      "eager_RG04": {
+        "requested": {
+          "empty": 22070335,
+          "open": 56624552,
+          "repeat": 20468444,
+          "trip": 35568631
+        },
+        "timings": {
+          "empty": [
+            24.461,
+            96.306,
+            110.875
+          ],
+          "open": [
+            39.082,
+            39.082,
+            39.082
+          ],
+          "repeat": [
+            23.935,
+            98.229,
+            111.272
+          ],
+          "trip": [
+            10.359,
+            65.355,
+            109.728
+          ]
+        }
+      },
+      "eager_TG07": {
+        "requested": {
+          "empty": 18678376,
+          "open": 33461746,
+          "repeat": 17277664,
+          "trip": 30108371
+        },
+        "timings": {
+          "empty": [
+            42.232,
+            214.371,
+            244.444
+          ],
+          "open": [
+            222.906,
+            222.906,
+            222.906
+          ],
+          "repeat": [
+            43.676,
+            226.854,
+            226.934
+          ],
+          "trip": [
+            19.64,
+            118.673,
+            266.118
+          ]
+        }
+      },
+      "lazy_RG04": {
+        "requested": {
+          "empty": 27317311,
+          "open": 99460,
+          "repeat": 21570268,
+          "trip": 39803895
+        },
+        "timings": {
+          "empty": [
+            19.648,
+            90.367,
+            92.569
+          ],
+          "open": [
+            3.074,
+            3.074,
+            3.074
+          ],
+          "repeat": [
+            20.438,
+            88.609,
+            94.238
+          ],
+          "trip": [
+            10.013,
+            62.334,
+            114.327
+          ]
+        }
+      },
+      "lazy_TG07": {
+        "requested": {
+          "empty": 22409832,
+          "open": 205956,
+          "repeat": 17670880,
+          "trip": 32430803
+        },
+        "timings": {
+          "empty": [
+            44.543,
+            211.867,
+            273.978
+          ],
+          "open": [
+            10.165,
+            10.165,
+            10.165
+          ],
+          "repeat": [
+            43.732,
+            244.419,
+            272.644
+          ],
+          "trip": [
+            20.179,
+            132.533,
+            282.671
+          ]
+        }
+      },
+      "wasm_RG04": {
+        "requested": {
+          "empty": 27317311,
+          "open": 99460,
+          "repeat": 21570268,
+          "trip": 38932222
+        },
+        "timings": {
+          "empty": [
+            26.167,
+            98.14,
+            105.092
+          ],
+          "open": [
+            2.693,
+            2.693,
+            2.693
+          ],
+          "repeat": [
+            23.33,
+            97.905,
+            97.931
+          ],
+          "trip": [
+            10.454,
+            52.639,
+            178.799
+          ]
+        }
+      },
+      "wasm_TG07": {
+        "requested": {
+          "empty": 22409832,
+          "open": 205956,
+          "repeat": 17670880,
+          "trip": 31579948
+        },
+        "timings": {
+          "empty": [
+            24.556,
+            110.445,
+            118.233
+          ],
+          "open": [
+            5.893,
+            5.893,
+            5.893
+          ],
+          "repeat": [
+            24.274,
+            110.989,
+            132.397
+          ],
+          "trip": [
+            10.663,
+            67.139,
+            132.818
+          ]
+        }
+      }
+    },
+    "reference": {
+      "featuresIncludingRepeats": 1006756,
+      "fullHash": "323b5022e2446dc8d697dbe98984009b46ebed2b161eb672c65f45fad2b690af",
+      "readerHash": "b8829c2fbce55536cea3ec6582dea8b057a7f82e42ad9984b52fde63bb3a6568",
+      "tilesIncludingRepeats": 1328,
+      "tripHash": "cf69701bdba545c358fe49d8162db9cf80208204a0cfc6359d62be87f5682629",
+      "wordsIncludingRepeats": 43215736
+    },
+    "rounds": 2,
+    "route": {
+      "features": 508162,
+      "fullHashWithColdRepeats": "323b5022e2446dc8d697dbe98984009b46ebed2b161eb672c65f45fad2b690af",
+      "tiles": 752,
+      "tripHash": "cf69701bdba545c358fe49d8162db9cf80208204a0cfc6359d62be87f5682629",
+      "views": 96,
+      "words": 22549610
+    },
+    "tree": {
+      "bytes": 50463600,
+      "checks": 65711,
+      "matchingHeaderAndStyles": true,
+      "matchingIndexLengths": 509235,
+      "nodes": 2102650,
+      "packed": 30249712,
+      "treeSHA256": "74f5d48465098f3c3b3094e525a2ab4a27582aad52ce30f3d45f251888fc4c65"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat after stabilizing module warmup, heap pressure and cache limits.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Replay across sixteen additional German locations",
+  "updates": [
+    "G30",
+    "G31"
+  ]
+}

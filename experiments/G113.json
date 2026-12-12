@@ -1,0 +1,149 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "G110"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/switch.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/test_map_inventory.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/fixture.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/evidence.json"
+    }
+  ],
+  "finding": "The original #610 handler returned a retired map when Setup switched libraries between the layer and bounds calls. A token check and one retry returned the replacement. Six #610 tests passed, with three passes and one skip on classic.",
+  "id": "G113",
+  "limits": "A second change during retry can leave the immediate response inconsistent, although that result is never cached. An in-place edit with a restored timestamp can still evade detection. The test writer correction is independent.",
+  "metrics": {
+    "snapshots": {
+      "delaware": {
+        "candidate": {
+          "bytes": 74228,
+          "calls": 23,
+          "layers": 10,
+          "per_file_bytes": {
+            "atlas": 8292,
+            "crops": 16484,
+            "map": 8292,
+            "terrain": 20580,
+            "water": 20580
+          },
+          "sha256": "a9ccc894fe54cfeb74ddbe8d403e8606c1ced6d80fe7a9f1740805b5496161e3",
+          "warm_extra_reads": 0
+        },
+        "stock": {
+          "bytes": 737780,
+          "calls": 185,
+          "layers": 10,
+          "per_file_bytes": {
+            "atlas": 8292,
+            "crops": 20580,
+            "map": 8292,
+            "terrain": 634980,
+            "water": 65636
+          },
+          "sha256": "a9ccc894fe54cfeb74ddbe8d403e8606c1ced6d80fe7a9f1740805b5496161e3",
+          "warm_extra_reads": 0
+        }
+      },
+      "germany": {
+        "candidate": {
+          "bytes": 23179864,
+          "calls": 5665,
+          "layers": 50,
+          "per_file_bytes": {
+            "atlas": 8292,
+            "crops": 36964,
+            "map": 8292,
+            "national": 23093348,
+            "terrain": 12388,
+            "water": 20580
+          },
+          "sha256": "f4de50fd7f3c37f069b2383cfcc4d0f8f00edf85107f445129da73e4d3add7d7",
+          "warm_extra_reads": 0
+        },
+        "stock": {
+          "bytes": 47391320,
+          "calls": 11576,
+          "layers": 50,
+          "per_file_bytes": {
+            "atlas": 8292,
+            "crops": 1638500,
+            "map": 8292,
+            "national": 45629540,
+            "terrain": 12388,
+            "water": 94308
+          },
+          "sha256": "f4de50fd7f3c37f069b2383cfcc4d0f8f00edf85107f445129da73e4d3add7d7",
+          "warm_extra_reads": 0
+        }
+      },
+      "ri": {
+        "candidate": {
+          "bytes": 74228,
+          "calls": 23,
+          "layers": 7,
+          "per_file_bytes": {
+            "atlas": 16484,
+            "crops": 8292,
+            "map": 8292,
+            "terrain": 20580,
+            "water": 20580
+          },
+          "sha256": "9183bc12e777801324ac882e600175ba0fd2d9cb6f70fb337117bdadb6b407aa",
+          "warm_extra_reads": 0
+        },
+        "stock": {
+          "bytes": 745972,
+          "calls": 187,
+          "layers": 7,
+          "per_file_bytes": {
+            "atlas": 16484,
+            "crops": 8292,
+            "map": 8292,
+            "terrain": 684132,
+            "water": 28772
+          },
+          "sha256": "9183bc12e777801324ac882e600175ba0fd2d9cb6f70fb337117bdadb6b407aa",
+          "warm_extra_reads": 0
+        }
+      }
+    },
+    "stock_switch_returned_old": true,
+    "tests": {
+      "passed": 6,
+      "skipped": 0
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat under two rapid changes and verify that no retired map remains after the next stable read.",
+  "replaces": [],
+  "round": "N",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Retry when Setup changes the map during the inventory read",
+  "updates": [
+    "G97"
+  ]
+}

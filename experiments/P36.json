@@ -1,0 +1,243 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/services/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/services/check.cjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/services/check.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/services/combined-picker.png"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/services/results.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/services/service-layers.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/services/unlisted-control.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/services/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/map-service-classes.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/results.json"
+    }
+  ],
+  "finding": "Neither the server nor the picker change alone produced working pins for the four classes. Together they showed all four pins and matching cards in both prepared trees, including the German sample. After a delayed inventory response, a saved Water tanks choice returned and Clinics retained keyboard focus.",
+  "id": "P36",
+  "limits": "Fourteen isolated Chromium scenarios across local prepared sources. The first UI experiment exposed unsupported controls without an inventory. The revised picker requires that inventory for new layers. Listings convey no service, public access or water quality guarantee.",
+  "metrics": {
+    "combined": {
+      "combined.germany.both": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 44,
+        "successfulCards": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "successfulPins": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ]
+      },
+      "combined.limited.both": {
+        "advertised": [],
+        "inventory": 3,
+        "successfulCards": [],
+        "successfulPins": []
+      },
+      "combined.sample.both": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 7,
+        "successfulCards": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "successfulPins": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ]
+      },
+      "combined.sample.server": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 7,
+        "successfulCards": [],
+        "successfulPins": []
+      },
+      "combined.sample.stock": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 7,
+        "successfulCards": [],
+        "successfulPins": []
+      },
+      "combined.sample.ui": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 7,
+        "successfulCards": [],
+        "successfulPins": []
+      },
+      "combined.unlisted.both": {
+        "advertised": [],
+        "inventory": null,
+        "successfulCards": [],
+        "successfulPins": []
+      }
+    },
+    "prepared": {
+      "prepared.germany.both": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 44,
+        "successfulCards": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "successfulPins": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ]
+      },
+      "prepared.limited.both": {
+        "advertised": [],
+        "inventory": 3,
+        "successfulCards": [],
+        "successfulPins": []
+      },
+      "prepared.sample.both": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 7,
+        "successfulCards": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "successfulPins": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ]
+      },
+      "prepared.sample.server": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 7,
+        "successfulCards": [],
+        "successfulPins": []
+      },
+      "prepared.sample.stock": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 7,
+        "successfulCards": [],
+        "successfulPins": []
+      },
+      "prepared.sample.ui": {
+        "advertised": [
+          "ambulance_station",
+          "assembly_point",
+          "water_point",
+          "water_tank"
+        ],
+        "inventory": 7,
+        "successfulCards": [],
+        "successfulPins": []
+      },
+      "prepared.unlisted.both": {
+        "advertised": [],
+        "inventory": null,
+        "successfulCards": [],
+        "successfulPins": []
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check the layer labels, saved choices and keyboard navigation on another device before adopting the separate picker change.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Expose four opt-in service types in the layer picker when supported",
+  "updates": [
+    "P17",
+    "P22",
+    "P23"
+  ]
+}

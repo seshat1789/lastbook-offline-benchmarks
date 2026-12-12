@@ -1,0 +1,105 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "Q28"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/main.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/positions.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/quickcheck.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/positions/staging.json"
+    }
+  ],
+  "finding": "Each replay refused 28 unsupported cases, including conflicting bookmarks, missing provenance, an edited source, an active conversation and a changed snapshot. The controls covered 24 permutations with repeated or blank slides. Repeating the preview produced the same result and preserved saved answers and unrelated data.",
+  "id": "Q29",
+  "limits": "The preview requires verifiable provenance. Existing numeric links with no trustworthy history remain ambiguous. Text already written into prose and instructions was left untouched.",
+  "metrics": {
+    "controls": {
+      "all_groups": true,
+      "duplicate_and_blank_permutations": 24,
+      "no_prose_or_step_rewrite": true,
+      "rejected": {
+        "bad_permutation": "Incomplete slide order",
+        "bad_sha": "Unverified source",
+        "citation_excerpt": "Citation text mismatch",
+        "citation_page": "Missing or invalid slide",
+        "citation_pages": "Different source",
+        "different_bytes": "Different document or unsupported transition",
+        "different_doc": "Different document or unsupported transition",
+        "different_title": "Different document or unsupported transition",
+        "double_page": "Expected an explicit, unambiguous page",
+        "duplicate_bookmark": "Bookmark collision",
+        "in_flight": "Active conversation",
+        "inconsistent_recent": "Ambiguous recent",
+        "invalid": "Expected an explicit, unambiguous page",
+        "legacy_whole_deck": "Ambiguous bookmark",
+        "missing_new_marker": "Unverified corrected text",
+        "mixed_history": "Unknown prior history",
+        "nested": "Nested reader link",
+        "new_save_after_capture": "Snapshot changed since capture",
+        "no_page": "Expected an explicit, unambiguous page",
+        "past_end": "Missing or invalid slide",
+        "reverse": "Expected corrected destination",
+        "same_blob_edited_again": "Snapshot changed since capture",
+        "stale_legacy_text": "Cached text differs from source",
+        "unsupported_version": "Different document or unsupported transition",
+        "untagged": "No edition witness",
+        "wrong_context": "Inconsistent Ask context",
+        "wrong_marker": "Unverified corrected text",
+        "wrong_old_format": "Expected legacy extraction"
+      },
+      "saved_answer_unchanged": true,
+      "unrelated_unchanged": true
+    },
+    "corrected_find": 1,
+    "old_copy_intact": true,
+    "old_to_new": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "receipt_bytes": 180,
+    "second_preview_same": true,
+    "source_hash_matches": true
+  },
+  "needs": "",
+  "next_test": "Decide how to present unresolved links, including old whole-deck saves and stale conversation citations.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Reject ambiguous position repairs and keep existing answers intact",
+  "updates": [
+    "Q27"
+  ]
+}

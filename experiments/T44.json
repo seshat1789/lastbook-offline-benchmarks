@@ -1,0 +1,183 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/ACCESS.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/access.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/access.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/audit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/build.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/controls.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/plan.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/traces.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/traces.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-verify.json"
+    }
+  ],
+  "finding": "The one-parent planner changed 98 records compared with fixed zoom choices. It reduced the Texas detail database from 693,677,056 to 693,661,696 bytes. The entire advantage over the fixed rule was 15,360 bytes. The two encodings recovered all 1,848,705,024 RGB samples across 28,209 Texas detail tiles.",
+  "id": "T44",
+  "limits": "This limits depth in Texas detail only. The shared coarse base remains separate. Payload and modeled cold requests vary with depth. Only the fixed and optimized one-parent alternatives were physically rebuilt here.",
+  "metrics": {
+    "changes": {
+      "new_dependencies": 36,
+      "removed_dependencies": 62,
+      "rows": 98
+    },
+    "controls": {
+      "cases": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          30
+        ],
+        [
+          1,
+          100
+        ]
+      ],
+      "evaluated": 23836,
+      "forests": 130,
+      "runs": 1040
+    },
+    "files": {
+      "fixed": {
+        "bytes": 693677056,
+        "sha256": "bed360a95a102f8ddfbeb4d1afc6726286ea74feecf821a6215913cc67383cc2"
+      },
+      "one": {
+        "bytes": 693661696,
+        "sha256": "c2c16b77e41d2d72ada84e90b98ef7da3bc2ba4042d4cb94d6377ec643721907"
+      }
+    },
+    "policy": {
+      "chain": {
+        "cold_gets": 126319,
+        "cold_payload": 4727285085,
+        "converted": 26797,
+        "max_parents": 4,
+        "payload": 632340139
+      },
+      "direct": {
+        "cold_gets": 28209,
+        "cold_payload": 834939460,
+        "converted": 0,
+        "max_parents": 0,
+        "payload": 834939460
+      },
+      "fixed": {
+        "cold_gets": 49396,
+        "cold_payload": 1490047207,
+        "converted": 21187,
+        "max_parents": 1,
+        "payload": 684751684
+      },
+      "one": {
+        "cold_gets": 49370,
+        "cold_payload": 1489671063,
+        "converted": 21161,
+        "max_parents": 1,
+        "payload": 684735011
+      },
+      "three": {
+        "cold_gets": 99491,
+        "cold_payload": 3473666293,
+        "converted": 26417,
+        "max_parents": 3,
+        "payload": 637200155
+      },
+      "two": {
+        "cold_gets": 73451,
+        "cold_payload": 2369332774,
+        "converted": 25425,
+        "max_parents": 2,
+        "payload": 647790328
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the simple rule with the optimization under mixed zoom and scattered navigation. Retain the narrowest implementation that meets both storage and read budgets.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Optimize parent choices while limiting every tile to one dependency",
+  "updates": [
+    "T31",
+    "T32",
+    "G239"
+  ]
+}

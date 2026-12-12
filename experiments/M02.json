@@ -1,0 +1,81 @@
+{
+  "area": "PDF reading",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/bench_pdf.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/both.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/encoder.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/test_pdf.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/patch-tests.txt"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/build_patch.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/tests.txt"
+    }
+  ],
+  "finding": "On generated pages first-render median including decode fell 119.16 → 66.47 ms. PNG bytes fell 44.4%. Cached median changed 15.59 → 16.14 ms.",
+  "id": "M02",
+  "limits": "Joint encoder and cache patch. Eight page types rendered at one width. No browser paint time was measured.",
+  "metrics": {
+    "bytes_for_page_set": [
+      5232988,
+      2910156
+    ],
+    "first_median_ms": [
+      119.16,
+      66.47
+    ],
+    "first_p95_ms": [
+      671.863,
+      227.718
+    ],
+    "first_pairs": 48,
+    "pixels_compared_with_repeats_excluded": 70560000,
+    "repeat_median_ms": [
+      15.588,
+      16.14
+    ],
+    "repeat_pairs": 48,
+    "runs": 6,
+    "width": 1400
+  },
+  "needs": "NumPy, Pillow and PDFium for the replay. Use the combined patch or its individual pieces.",
+  "next_test": "Profile complete manuals on slow devices and measure peak memory.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Lossless PDF pages"
+}

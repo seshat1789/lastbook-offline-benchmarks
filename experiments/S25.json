@@ -1,0 +1,129 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/cases.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/focused.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/preserve-maps.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/same-size.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/scenario.py"
+    }
+  ],
+  "finding": "After the pack succeeded and the model step failed, #610 accepted an active-map switch, addition, replacement or removal. Retry reused the completed step. Restart undid all eight changes across the four actions with and without reopening Setup. Both unchanged controls passed. A second run with equal-length replacement data reproduced the result.",
+  "id": "S25",
+  "limits": "The changes survived in the old library but disappeared from the newly active library. Generated maps and a failed model transfer on #610. This scenario is separate from the #627 geometry validation request.",
+  "metrics": {
+    "example": {
+      "agrees": false,
+      "case": "remove",
+      "change": {
+        "map": "DE",
+        "ok": true
+      },
+      "current": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "expected": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE"
+        }
+      },
+      "original": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE",
+          "RI": "original-RI"
+        }
+      },
+      "requests": [
+        "Lastbook-Small.zip",
+        "model.gguf",
+        "model.gguf"
+      ],
+      "restart": true,
+      "retained_old": {
+        "active": "DE",
+        "maps": {
+          "DE": "original-DE"
+        }
+      }
+    },
+    "scenarios": {
+      "equal": {
+        "guard": {
+          "changes": 8,
+          "matched": 10,
+          "total": 10
+        },
+        "stock": {
+          "changes": 8,
+          "matched": 2,
+          "total": 10
+        },
+        "together": {
+          "changes": 8,
+          "matched": 10,
+          "total": 10
+        }
+      },
+      "ordinary": {
+        "guard": {
+          "changes": 8,
+          "matched": 10,
+          "total": 10
+        },
+        "stock": {
+          "changes": 8,
+          "matched": 2,
+          "total": 10
+        },
+        "together": {
+          "changes": 8,
+          "matched": 10,
+          "total": 10
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare deferring the copy with refreshing only the changed maps before activation.",
+  "replaces": [],
+  "round": "Q",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Retry a failed library update after changing the maps it already copied",
+  "updates": [
+    "S24",
+    "R20"
+  ]
+}

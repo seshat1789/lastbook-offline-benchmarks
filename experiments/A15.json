@@ -1,0 +1,111 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "A14"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/DISTINCT.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/check_distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/near_distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/near_fast.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/test_distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/distinct-real.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/distinct-synthetic.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/read_v2.py"
+    }
+  ],
+  "finding": "In 264 German comparisons, v2 corrected four mismatches, all for requests of 501. No retry was needed for the original 252 crowded probes.",
+  "id": "A15",
+  "limits": "Packed adapter and uncapped reference. Unlike A11, this probe exercises requests beyond the usual desktop limit.",
+  "metrics": {
+    "groups": {
+      "broad_prefix": {
+        "fixed_differences": 0,
+        "nonempty": 24,
+        "prior_differences": 0,
+        "queries": 24,
+        "retries": 0
+      },
+      "cap_boundary": {
+        "fixed_differences": 0,
+        "nonempty": 12,
+        "prior_differences": 4,
+        "queries": 12,
+        "retries": 4
+      },
+      "crowded_filter": {
+        "fixed_differences": 0,
+        "nonempty": 12,
+        "prior_differences": 0,
+        "queries": 12,
+        "retries": 0
+      },
+      "crowded_number_first": {
+        "fixed_differences": 0,
+        "nonempty": 24,
+        "prior_differences": 0,
+        "queries": 24,
+        "retries": 0
+      },
+      "crowded_prefix": {
+        "fixed_differences": 0,
+        "nonempty": 48,
+        "prior_differences": 0,
+        "queries": 48,
+        "retries": 0
+      },
+      "crowded_top1": {
+        "fixed_differences": 0,
+        "nonempty": 120,
+        "prior_differences": 0,
+        "queries": 120,
+        "retries": 0
+      },
+      "crowded_top8": {
+        "fixed_differences": 0,
+        "nonempty": 24,
+        "prior_differences": 0,
+        "queries": 24,
+        "retries": 0
+      }
+    },
+    "total": 264
+  },
+  "needs": "",
+  "next_test": "Reconcile the desired per-file cap with the public API before choosing a reader.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Direct requests for 501 results",
+  "updates": []
+}

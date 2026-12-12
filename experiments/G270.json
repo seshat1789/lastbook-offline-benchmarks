@@ -1,0 +1,126 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/CA.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/build.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/challenge.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/control-prices.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/freeze.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/plan.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/prefix.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/prefix.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/views.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/buildings/views.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/forecast.json"
+    }
+  ],
+  "finding": "The California building database changed from 609,193,984 to 307,875,821 bytes in the dense layout. The forecast was 311,054,563 bytes. The level-3 compressed payload occupied 304,257,100 bytes against 306,291,429 predicted. All 63,872 original compressed building records matched after decoding.",
+  "id": "G270",
+  "limits": "This tests one further holdout for the Rhode Island, Delaware and Texas model. The level-3 payload comparison excludes ZIP framing. These measurements cover the building layer alone.",
+  "metrics": {
+    "actual": {
+      "crc32": 1279381609,
+      "deflate_bytes": 304257100,
+      "deflate_sha256": "07ee8f460403bfdbd6a1b668885f16688f8a179faa5e2eca2c30ed187fb6e0a7",
+      "raw_bytes": 307875821,
+      "restored_sha256": "248d8a1009bbd3664365079cef21b8f6ac6e8a45f8a9994710bb7b49a8d42c68"
+    },
+    "original": {
+      "bytes": 609193984,
+      "crc32": 4226247749,
+      "sha256": "b4c0fba4dc88e80676ec0d742cf6f11fa6a473d8d3b58eeb12c8d561f8e45917",
+      "zip_payload": 559876174
+    },
+    "policy": {
+      "deflate3": 304257100,
+      "installed": 307875821
+    },
+    "predicted": {
+      "crc32": 4226247749,
+      "official": 559876174,
+      "predicted_deflate3": 306291429,
+      "predicted_installed": 311054563,
+      "predicted_raw_only": 274745817,
+      "raw": 609193984
+    },
+    "verified": {
+      "dual_decodes": 57574,
+      "empty": 207707,
+      "expanded_bytes": 1193841344,
+      "outside": 4,
+      "rows": 63872,
+      "same_zlib_blob": 63872,
+      "slots": 261960
+    }
+  },
+  "needs": "",
+  "next_test": "Measure first access on sparse and dense files in multiple regions and include decode CPU and directory memory.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Compare California building files with the original three-region forecast",
+  "updates": [
+    "G256",
+    "G257"
+  ]
+}

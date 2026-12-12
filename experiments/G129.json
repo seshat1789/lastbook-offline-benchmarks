@@ -1,0 +1,206 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/guarded.patch"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/terrain-only.patch"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/terrainquery/views.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/terrain-only.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/guarded.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/views.patch"
+    }
+  ],
+  "finding": "The nine-line #610 change reduced first inventory reads from 745,972 to 82,420 bytes on Rhode Island and from 737,780 to 123,380 on Delaware. Germany remained at 47,391,320 bytes. All three full responses matched. Warm calls needed no further SQL or reads. The computed terrain view and nonstandard keys retained the original query.",
+  "id": "G129",
+  "limits": "SQLite requests on fresh application connections. The OS cache, physical storage, UI, elapsed time and energy were outside the test. The complete US inventory includes other files in addition to the 20,580 bytes per terrain database.",
+  "metrics": {
+    "actual": {
+      "delaware": {
+        "guarded": {
+          "bytes": 74228,
+          "calls": 23,
+          "contours": true,
+          "layers": 10,
+          "vm_callbacks_every_100": 8
+        },
+        "stock": {
+          "bytes": 737780,
+          "calls": 185,
+          "contours": true,
+          "layers": 10,
+          "vm_callbacks_every_100": 134
+        },
+        "terrain": {
+          "bytes": 123380,
+          "calls": 35,
+          "contours": true,
+          "layers": 10,
+          "vm_callbacks_every_100": 134
+        },
+        "views": {
+          "bytes": 74228,
+          "calls": 23,
+          "contours": true,
+          "layers": 10,
+          "vm_callbacks_every_100": 8
+        }
+      },
+      "germany": {
+        "guarded": {
+          "bytes": 47317592,
+          "calls": 11558,
+          "contours": false,
+          "layers": 50,
+          "vm_callbacks_every_100": 195786
+        },
+        "stock": {
+          "bytes": 47391320,
+          "calls": 11576,
+          "contours": false,
+          "layers": 50,
+          "vm_callbacks_every_100": 195950
+        },
+        "terrain": {
+          "bytes": 47391320,
+          "calls": 11576,
+          "contours": false,
+          "layers": 50,
+          "vm_callbacks_every_100": 195950
+        },
+        "views": {
+          "bytes": 23179864,
+          "calls": 5665,
+          "contours": false,
+          "layers": 50,
+          "vm_callbacks_every_100": 164742
+        }
+      },
+      "ri": {
+        "guarded": {
+          "bytes": 74228,
+          "calls": 23,
+          "contours": true,
+          "layers": 7,
+          "vm_callbacks_every_100": 7
+        },
+        "stock": {
+          "bytes": 745972,
+          "calls": 187,
+          "contours": true,
+          "layers": 7,
+          "vm_callbacks_every_100": 57
+        },
+        "terrain": {
+          "bytes": 82420,
+          "calls": 25,
+          "contours": true,
+          "layers": 7,
+          "vm_callbacks_every_100": 57
+        },
+        "views": {
+          "bytes": 74228,
+          "calls": 23,
+          "contours": true,
+          "layers": 7,
+          "vm_callbacks_every_100": 7
+        }
+      }
+    },
+    "generated": {
+      "computed_view": {
+        "contours": true,
+        "route": "pk,range",
+        "stock": 8292,
+        "terrain": 8292
+      },
+      "desc_pk": {
+        "contours": true,
+        "route": "pk,top",
+        "stock": 28772,
+        "terrain": 12388
+      },
+      "empty": {
+        "contours": false,
+        "route": "pk,top",
+        "stock": 8292,
+        "terrain": 8292
+      },
+      "large_last": {
+        "contours": true,
+        "route": "pk,top",
+        "stock": 94308,
+        "terrain": 12388
+      },
+      "large_low": {
+        "contours": false,
+        "route": "pk,top",
+        "stock": 1130596,
+        "terrain": 12388
+      },
+      "second_key": {
+        "contours": true,
+        "route": "pk,range",
+        "stock": 12388,
+        "terrain": 12388
+      },
+      "text": {
+        "contours": true,
+        "route": "pk,range",
+        "stock": 1130596,
+        "terrain": 1130596
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the terrain-only candidate using the oldest supported SQLite and verify a simultaneous Setup switch.",
+  "replaces": [],
+  "round": "P",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Reopen three packs with the guarded terrain query alone",
+  "updates": [
+    "G112",
+    "G117",
+    "G118"
+  ]
+}

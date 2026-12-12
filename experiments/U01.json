@@ -1,0 +1,53 @@
+{
+  "area": "Upgrades",
+  "confidence": "high",
+  "decision": "baseline",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "pack-results.txt"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "ranges.tsv"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "upgrades.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/delivery-measures.json"
+    }
+  ],
+  "finding": "Medium and All list 46,777 matching paths, lengths and digests, totaling 60.944 GB. A 16 MiB file cutoff retains 53.953 GB before ZIP alignment.",
+  "id": "U01",
+  "limits": "Catalog and embedded lists only. The actual old files may differ.",
+  "metrics": {
+    "edition_pairs": {
+      "medium-all": {
+        "matched_files": 46777,
+        "same_bytes": 60944063406
+      },
+      "small-all": {
+        "matched_files": 802,
+        "same_bytes": 5740732730
+      },
+      "small-medium": {
+        "matched_files": 804,
+        "same_bytes": 5740769596
+      }
+    },
+    "large_file_bytes": 53953209873,
+    "large_file_count": 573,
+    "nonempty_matches": 46748
+  },
+  "needs": "Matching November release files or recorded byte ranges.",
+  "next_test": "Verify the candidates on disk before reuse.",
+  "replaces": [],
+  "round": "A",
+  "superseded_by": [],
+  "title": "Overlap ceiling"
+}

@@ -1,0 +1,223 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/build.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/container.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/earlier.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/fresh.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/partition.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/read-ahead.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/readback.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/records.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/sample-readback.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/mapscope/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/container.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/archives.json"
+    }
+  ],
+  "finding": "ZG09 split 505,664 pages and added 6,848,635 bytes to TG07, a 0.474% increase. Across two routes the median empty-cache view fell 17–18% and p95 fell 35–39%. All 967,901 results and 42,239,484 words matched.",
+  "id": "G42",
+  "limits": "The builder restored every changed page. An independent check sampled 4,098 pages. Timings cover two rounds per route on Windows with a warm OS cache. File calls rose 21–22% while requested bytes fell 8–9%.",
+  "metrics": {
+    "full_file": {
+      "all_changed_pages_restored": true,
+      "all_source_bindings_checked": true,
+      "codec": "ZG09",
+      "counts": {
+        "growth_cap": 1263,
+        "one_group": 456,
+        "split": 505664,
+        "tiny_high": 1852
+      },
+      "geometry_bytes": 962567969,
+      "growth_bytes": 6848635,
+      "growth_percent": 0.4738,
+      "largest_page_growth": 753,
+      "node": "v24.22.1",
+      "output": {
+        "bytes": 1452469366,
+        "sha256": "d335e112178856c9e11fb253efa4e31669fcf5490ab41d67db1f5398eb1eefe5"
+      },
+      "pages": 509235,
+      "prior_geometry_bytes": 955719334,
+      "rows": 65182057,
+      "seconds": 715.492,
+      "source": {
+        "bytes": 1445620731,
+        "sha256": "f209776e305e676c4fc80bd568c4ab220ded030361bb6c9562fc9dfa40297543"
+      },
+      "split_high_bytes": 408628023,
+      "split_low_bytes": 533829614,
+      "split_low_rows": 17197534,
+      "split_rows": 64724992,
+      "threshold": 15
+    },
+    "readback": {
+      "gx03_compressed_verified_bytes": 14093435,
+      "headers_tree_styles_exact": true,
+      "ix03_verified_bytes": 7500414,
+      "node": "v24.22.1",
+      "pages": 4098,
+      "rows": 524521,
+      "split": 4074,
+      "unchanged": 24,
+      "zg09_sha256": "d335e112178856c9e11fb253efa4e31669fcf5490ab41d67db1f5398eb1eefe5",
+      "zlib": "1.3.2.1-motley-285e94b"
+    },
+    "views": {
+      "earlier": {
+        "tg07": {
+          "cpu_ms": 4881,
+          "geometry_pages": 12844,
+          "index_pages": 12846,
+          "median_ms": 20.831,
+          "p95_ms": 84.525,
+          "read_bytes": 38945102,
+          "reads": 13430,
+          "total_ms": 4481.386,
+          "views": 144
+        },
+        "zg09": {
+          "cpu_ms": 3775,
+          "geometry_pages": 12844,
+          "index_pages": 12846,
+          "median_ms": 17.196,
+          "p95_ms": 54.818,
+          "read_bytes": 35970274,
+          "reads": 16220,
+          "total_ms": 3461.222,
+          "views": 144
+        }
+      },
+      "fresh": {
+        "tg07": {
+          "cpu_ms": 9059,
+          "geometry_pages": 25278,
+          "index_pages": 24710,
+          "median_ms": 29.185,
+          "p95_ms": 120.645,
+          "read_bytes": 75270830,
+          "reads": 26460,
+          "total_ms": 8228.427,
+          "views": 192
+        },
+        "zg09": {
+          "cpu_ms": 6238,
+          "geometry_pages": 25278,
+          "index_pages": 24710,
+          "median_ms": 23.98,
+          "p95_ms": 73.347,
+          "read_bytes": 68561106,
+          "reads": 32276,
+          "total_ms": 5978.635,
+          "views": 192
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the split reader with slower storage and a full address pair. Check whether reducing calls helps the first view.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Split German geometry at zoom 15 in a complete file",
+  "updates": [
+    "G31",
+    "G41"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/after.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/after.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/device-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/device-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/reconnect-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/reconnect-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/scenarios.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reconnect/worker.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/device-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/device-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/reconnect-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/reconnect-610.patch"
+    }
+  ],
+  "finding": "With the earlier recovery changes on main, five local actions overwrote or removed the pending portable activation record. Its files survived. On #610, Setup instead blocked all six local actions. These included canceling a failed local attempt.",
+  "id": "S35",
+  "limits": "Generated libraries in fresh Windows processes. Renaming a folder simulated disconnection. The controls combined the earlier fixes for each branch. The results describe those integrations.",
+  "metrics": {
+    "610": {
+      "between": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "launch local",
+          "upgrade blocked",
+          "launch portable-new"
+        ],
+        "portable": "recovered"
+      },
+      "cancel": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "upgrade blocked",
+          "launch portable-new"
+        ],
+        "portable": "recovered"
+      },
+      "fresh": {
+        "bytes_kept": true,
+        "events": [
+          "launch setup",
+          "upgrade blocked",
+          "launch portable-new"
+        ],
+        "portable": "recovered"
+      },
+      "map": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "upgrade blocked",
+          "launch old",
+          "explicit old"
+        ],
+        "find": [
+          "New RI",
+          "Delaware"
+        ],
+        "portable": "recovered"
+      },
+      "moved": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "upgrade blocked",
+          "launch portable-new"
+        ],
+        "portable": "recovered"
+      },
+      "ready": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "upgrade blocked",
+          "launch portable-new"
+        ],
+        "portable": "recovered"
+      },
+      "rollback": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "rollback old",
+          "launch portable-new",
+          "launch portable-new"
+        ],
+        "portable": "recovered"
+      }
+    },
+    "main": {
+      "between": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "launch local",
+          "upgrade staged",
+          "launch local-new"
+        ],
+        "portable": "no activation record"
+      },
+      "cancel": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "upgrade cancelled"
+        ],
+        "portable": "no activation record"
+      },
+      "fresh": {
+        "bytes_kept": true,
+        "events": [
+          "launch setup",
+          "upgrade staged",
+          "launch local-new"
+        ],
+        "portable": "no activation record"
+      },
+      "moved": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "upgrade staged",
+          "launch local-new"
+        ],
+        "portable": "no activation record"
+      },
+      "ready": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "upgrade staged",
+          "launch local-new"
+        ],
+        "portable": "no activation record"
+      },
+      "rollback": {
+        "bytes_kept": true,
+        "events": [
+          "launch local",
+          "rollback old",
+          "launch portable-new",
+          "launch portable-new"
+        ],
+        "portable": "recovered"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the two conflicting workflows on removable drives and check what the reader sees after reconnecting.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Try another installation while the library drive is away",
+  "updates": [
+    "S27",
+    "S28"
+  ]
+}

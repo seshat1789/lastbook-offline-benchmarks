@@ -1,0 +1,140 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff-after-pending-io-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff-after-pending-io.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-after-backup.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-main-active.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-main-backup.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-main-only.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-pr610-active.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-pr610-backup.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical-pr610-only.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/historical.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/keep-profile.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/profile.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/results.json"
+    }
+  ],
+  "finding": "On main and #610 the old WebView profile went into the backup. Confirming the replacement, removing that backup and starting again left zero copies of the original marker. Generated settings notes, model and address files survived. The ordinary copy to an empty folder included the three expected pack files and neither personal marker.",
+  "id": "S44",
+  "limits": "The real Setup and startup paths operated on synthetic directories and markers. The shell was replaced at its boundary. No native WebView or real browser history was opened. Which personal records a particular Windows installation could recover remains unknown.",
+  "metrics": {
+    "main": {
+      "after_confirm": "absent",
+      "after_delete_and_restart": "absent",
+      "backup_before_delete": "original",
+      "before": "original",
+      "copied_files": [
+        "library-data/catalog.json",
+        "pack-manifest.tsv",
+        "pack.json"
+      ],
+      "copy_plan": [
+        "library-data/catalog.json",
+        "pack-manifest.tsv",
+        "pack.json"
+      ],
+      "model_address_note_unchanged": true,
+      "nested_marker_survives": false,
+      "old_removed": true,
+      "original_markers_after_delete": 0
+    },
+    "pr610": {
+      "after_confirm": "absent",
+      "after_delete_and_restart": "absent",
+      "backup_before_delete": "original",
+      "before": "original",
+      "copied_files": [
+        "library-data/catalog.json",
+        "pack-manifest.tsv",
+        "pack.json"
+      ],
+      "copy_plan": [
+        "library-data/catalog.json",
+        "pack-manifest.tsv",
+        "pack.json"
+      ],
+      "model_address_note_unchanged": true,
+      "nested_marker_survives": false,
+      "old_removed": true,
+      "original_markers_after_delete": 0
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with disposable saved chats, video progress and bookmarks through a packaged Windows upgrade, backup removal and genuine restart.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Check where a same-folder Windows upgrade leaves personal browser data",
+  "updates": [
+    "N20",
+    "N21",
+    "N22",
+    "S23",
+    "S24",
+    "S37"
+  ]
+}

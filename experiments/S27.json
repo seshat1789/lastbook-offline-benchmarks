@@ -1,0 +1,256 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/desktop.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/reconnect-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/reconnect-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/unplug/worker.py"
+    }
+  ],
+  "finding": "Opening the local fallback could forget a pending update. Between renames, the portable target stayed absent even after reconnect. The candidate preserved the pending record and reopened the new catalog with one listed backup across five interruption cases on both sources. Both generated personal files retained their hashes throughout.",
+  "id": "S27",
+  "limits": "A directory rename simulated disconnection. The restore case simulated a temporary denial. The original files remained recoverable. A permanently absent parent can block later actions. Drive replacement and empty mount points remain open.",
+  "metrics": {
+    "610": {
+      "candidate": {
+        "after_move": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "between": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "ready": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "restore": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "switched": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "tests": {
+          "failed": 0,
+          "passed": 4
+        }
+      },
+      "original": {
+        "after_move": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "between": {
+          "after_reconnect": "local",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": true,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 0
+        },
+        "ready": {
+          "after_reconnect": "old",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": true,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "restore": {
+          "after_reconnect": "local",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 0
+        },
+        "switched": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "tests": {
+          "failed": 3,
+          "passed": 1
+        }
+      }
+    },
+    "main": {
+      "candidate": {
+        "after_move": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "between": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "ready": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "restore": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "switched": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 1,
+          "retained_pending": true,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "tests": {
+          "failed": 0,
+          "passed": 4
+        }
+      },
+      "original": {
+        "after_move": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "between": {
+          "after_reconnect": "local",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": true,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 0
+        },
+        "ready": {
+          "after_reconnect": "old",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": true,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "restore": {
+          "after_reconnect": "local",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 0
+        },
+        "switched": {
+          "after_reconnect": "new",
+          "fallback": "local",
+          "listed_backups": 0,
+          "retained_pending": false,
+          "staged_library_left": false,
+          "unique_user_files_same_hash": 2,
+          "user_files_at_target": 2
+        },
+        "tests": {
+          "failed": 3,
+          "passed": 1
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat on physical removable storage, including a different drive reusing the path and an interruption during a real copy.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Keep a portable upgrade pending while the drive is unavailable",
+  "updates": [
+    "S10",
+    "S24"
+  ]
+}

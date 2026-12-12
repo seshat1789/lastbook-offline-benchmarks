@@ -1,0 +1,292 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "T24",
+    "T25"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/hot24.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/hot192.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/bench.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/water.py"
+    }
+  ],
+  "finding": "Increasing the cache from 24 to 192 leaves raised raw capacity from 30 to 240 KiB. Requested ranges fell from 12,603,267 to 8,089,651 bytes over two 60-view pans. With 192 leaves, mapped p95 was 2.26 ms in Rhode Island and 2.97 ms in Delaware against 5.02 and 4.49 ms for SQLite.",
+  "id": "T26",
+  "limits": "At 24 leaves the shuffled Rhode Island median was 2.14 ms against 1.20 ms for SQLite. The Windows host had a warm OS file cache. The ranges exclude open-time reads, geometry decoding and rendering. Physical memory use, device reads and battery cost are unknown.",
+  "metrics": {
+    "de": {
+      "large": {
+        "file": {
+          "faster_than_sqlite": 12,
+          "requested": 4276467,
+          "requests": 8212,
+          "thread_ms": 125.0,
+          "wall": {
+            "max_us": 6878.6,
+            "median_us": 1837.9,
+            "n": 60,
+            "p95_us": 4700.9,
+            "total_ms": 131.9
+          }
+        },
+        "mapped": {
+          "faster_than_sqlite": 32,
+          "requested": 4276467,
+          "requests": 8212,
+          "thread_ms": 93.8,
+          "wall": {
+            "max_us": 5709.9,
+            "median_us": 1121.4,
+            "n": 60,
+            "p95_us": 2974.0,
+            "total_ms": 80.3
+          }
+        },
+        "maximum_rows": 218,
+        "rows": 3992,
+        "sqlite": {
+          "thread_ms": 78.1,
+          "wall": {
+            "max_us": 12030.7,
+            "median_us": 1255.5,
+            "n": 60,
+            "p95_us": 4490.6,
+            "total_ms": 115.6
+          }
+        }
+      },
+      "shuffled": {
+        "file": {
+          "faster_than_sqlite": 3,
+          "requested": 6538024,
+          "requests": 11219,
+          "thread_ms": 187.5,
+          "wall": {
+            "max_us": 6061.9,
+            "median_us": 2786.2,
+            "n": 60,
+            "p95_us": 5580.5,
+            "total_ms": 186.7
+          }
+        },
+        "mapped": {
+          "faster_than_sqlite": 15,
+          "requested": 6538024,
+          "requests": 11219,
+          "thread_ms": 140.6,
+          "wall": {
+            "max_us": 7072.5,
+            "median_us": 1998.3,
+            "n": 60,
+            "p95_us": 3327.2,
+            "total_ms": 126.7
+          }
+        },
+        "maximum_rows": 218,
+        "rows": 3992,
+        "sqlite": {
+          "thread_ms": 62.5,
+          "wall": {
+            "max_us": 6701.8,
+            "median_us": 1137.4,
+            "n": 60,
+            "p95_us": 4281.1,
+            "total_ms": 92.5
+          }
+        }
+      },
+      "small": {
+        "file": {
+          "faster_than_sqlite": 3,
+          "requested": 6484737,
+          "requests": 11149,
+          "thread_ms": 140.6,
+          "wall": {
+            "max_us": 6588.0,
+            "median_us": 3167.9,
+            "n": 60,
+            "p95_us": 5357.9,
+            "total_ms": 195.0
+          }
+        },
+        "mapped": {
+          "faster_than_sqlite": 13,
+          "requested": 6484737,
+          "requests": 11149,
+          "thread_ms": 109.4,
+          "wall": {
+            "max_us": 5072.2,
+            "median_us": 2143.3,
+            "n": 60,
+            "p95_us": 3953.6,
+            "total_ms": 133.9
+          }
+        },
+        "maximum_rows": 218,
+        "rows": 3992,
+        "sqlite": {
+          "thread_ms": 140.6,
+          "wall": {
+            "max_us": 3953.2,
+            "median_us": 1260.2,
+            "n": 60,
+            "p95_us": 3589.0,
+            "total_ms": 88.0
+          }
+        }
+      }
+    },
+    "ri": {
+      "large": {
+        "file": {
+          "faster_than_sqlite": 5,
+          "requested": 3813184,
+          "requests": 12200,
+          "thread_ms": 140.6,
+          "wall": {
+            "max_us": 6813.5,
+            "median_us": 1782.3,
+            "n": 60,
+            "p95_us": 5438.2,
+            "total_ms": 132.3
+          }
+        },
+        "mapped": {
+          "faster_than_sqlite": 30,
+          "requested": 3813184,
+          "requests": 12200,
+          "thread_ms": 62.5,
+          "wall": {
+            "max_us": 3330.1,
+            "median_us": 1132.4,
+            "n": 60,
+            "p95_us": 2256.9,
+            "total_ms": 73.1
+          }
+        },
+        "maximum_rows": 311,
+        "rows": 5986,
+        "sqlite": {
+          "thread_ms": 62.5,
+          "wall": {
+            "max_us": 7666.3,
+            "median_us": 1073.4,
+            "n": 60,
+            "p95_us": 5017.7,
+            "total_ms": 100.4
+          }
+        }
+      },
+      "shuffled": {
+        "file": {
+          "faster_than_sqlite": 4,
+          "requested": 6114946,
+          "requests": 15329,
+          "thread_ms": 203.1,
+          "wall": {
+            "max_us": 9787.0,
+            "median_us": 3672.2,
+            "n": 60,
+            "p95_us": 8763.7,
+            "total_ms": 257.9
+          }
+        },
+        "mapped": {
+          "faster_than_sqlite": 17,
+          "requested": 6114946,
+          "requests": 15329,
+          "thread_ms": 109.4,
+          "wall": {
+            "max_us": 8604.6,
+            "median_us": 2137.8,
+            "n": 60,
+            "p95_us": 4528.6,
+            "total_ms": 152.6
+          }
+        },
+        "maximum_rows": 311,
+        "rows": 5986,
+        "sqlite": {
+          "thread_ms": 46.9,
+          "wall": {
+            "max_us": 18628.7,
+            "median_us": 1201.6,
+            "n": 60,
+            "p95_us": 7324.0,
+            "total_ms": 147.7
+          }
+        }
+      },
+      "small": {
+        "file": {
+          "faster_than_sqlite": 0,
+          "requested": 6118530,
+          "requests": 15334,
+          "thread_ms": 156.2,
+          "wall": {
+            "max_us": 7147.8,
+            "median_us": 2651.1,
+            "n": 60,
+            "p95_us": 5900.0,
+            "total_ms": 194.5
+          }
+        },
+        "mapped": {
+          "faster_than_sqlite": 8,
+          "requested": 6118530,
+          "requests": 15334,
+          "thread_ms": 187.5,
+          "wall": {
+            "max_us": 4518.7,
+            "median_us": 2051.6,
+            "n": 60,
+            "p95_us": 3479.1,
+            "total_ms": 128.9
+          }
+        },
+        "maximum_rows": 311,
+        "rows": 5986,
+        "sqlite": {
+          "thread_ms": 62.5,
+          "wall": {
+            "max_us": 4884.4,
+            "median_us": 922.0,
+            "n": 60,
+            "p95_us": 3735.8,
+            "total_ms": 85.2
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check both cache sizes on a constrained device with first-open work, geometry decoding and the point index included.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Trade cache space for fewer outline reads on a pan",
+  "updates": []
+}

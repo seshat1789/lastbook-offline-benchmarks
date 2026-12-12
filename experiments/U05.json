@@ -1,0 +1,77 @@
+{
+  "area": "Upgrades",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/public.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/public_layout.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/windows.tsv"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/repair_one.py"
+    }
+  ],
+  "finding": "All 113,379 entries fit the predicted lengths. The 28 sampled local headers, including two UTF-8 names, matched exactly.",
+  "id": "U05",
+  "limits": "The other local headers and payloads were not hashed in full. Header lengths alone cannot authenticate anything.",
+  "metrics": {
+    "by_edition": {
+      "all": {
+        "directory_bytes": 9257342,
+        "expected_layout_records": 58969,
+        "generated_header_bytes": 7606224,
+        "modeled_blocks": 142403,
+        "modeled_table_bytes": 15358069,
+        "verified_file_headers": 5,
+        "verified_header_bytes": 1513,
+        "verified_local_headers": 15,
+        "verified_utf8": 2,
+        "verified_zip64_size_headers": 1
+      },
+      "medium": {
+        "directory_bytes": 8486105,
+        "expected_layout_records": 53493,
+        "generated_header_bytes": 6988387,
+        "modeled_blocks": 61529,
+        "modeled_table_bytes": 9368391,
+        "verified_file_headers": 3,
+        "verified_header_bytes": 322,
+        "verified_local_headers": 6,
+        "verified_utf8": 0,
+        "verified_zip64_size_headers": 0
+      },
+      "small": {
+        "directory_bytes": 121707,
+        "expected_layout_records": 917,
+        "generated_header_bytes": 97169,
+        "modeled_blocks": 2579,
+        "modeled_table_bytes": 248004,
+        "verified_file_headers": 4,
+        "verified_header_bytes": 494,
+        "verified_local_headers": 7,
+        "verified_utf8": 0,
+        "verified_zip64_size_headers": 0
+      }
+    },
+    "entries": 113379,
+    "samples": 28,
+    "verified_bytes": 2329
+  },
+  "needs": "Stored ZIPs matching the sampled writer profile.",
+  "next_test": "Reconstruct a complete release SHA-256 from a clean installation.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Header prediction"
+}

@@ -1,0 +1,134 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/common.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/cross.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/emit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/fixture.mjs"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/preflight.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/terrain.c"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/readback/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/terrain/ca-build.json"
+    }
+  ],
+  "finding": "All 1,700 coarse grids at zooms 4 through 7 agreed with the California source across 111,411,200 samples and 334,233,600 RGB bytes. The base matched the physical file selected by the California encoder.",
+  "id": "T69",
+  "limits": "This verifies decoded sample identity for the common layer. It does not imply byte-identical PNG carriers or compatibility of higher zooms in another map.",
+  "metrics": {
+    "archive_sha256_from_catalog": "00ce57ce77531e23fa6d9dc6512c3d1678087889062d92f8e31e85be84c9f7dc",
+    "base_sha256": "2da115d3a77e638b84c070329b48bd635e4040a65db0538ea9c0c52a40963b04",
+    "capacity": 160,
+    "coarse_png_bytes": 109634515,
+    "files": [
+      {
+        "limit": 4,
+        "rows": 1700,
+        "scratch": 917504
+      }
+    ],
+    "key_sha256": "34291c1d833ee4c8566727bb9524f97b401d8425d2fb5459a11b8210076d2842",
+    "levels": {
+      "4": {
+        "depth": {
+          "0": 41
+        },
+        "rgb_sha256": "e8138dc2209f97072abf10b0a557bedc8de80cb9475ad54c3d5da2551e46a439",
+        "rows": 41
+      },
+      "5": {
+        "depth": {
+          "0": 13,
+          "1": 99
+        },
+        "rgb_sha256": "8247b4d2b9ce5af911e589782ee5de93dcd53626d96edda69b4edc7a09917112",
+        "rows": 112
+      },
+      "6": {
+        "depth": {
+          "0": 30,
+          "1": 4,
+          "2": 310
+        },
+        "rgb_sha256": "1f4ba3e05186537e448a34e4bce80bc0fcc302c8f48a073db730a461a8cd370a",
+        "rows": 344
+      },
+      "7": {
+        "depth": {
+          "0": 103,
+          "1": 7,
+          "2": 5,
+          "3": 1088
+        },
+        "rgb_sha256": "94f0316f443d06a513399fe570f708b7eaa6a46716e4c18af654a76620ba50a9",
+        "rows": 1203
+      }
+    },
+    "node": "v24.22.1",
+    "rgb_bytes_compared": 334233600,
+    "rgb_sha256": "88c2ec2ce41d63f51ad92189afc89870d2d7c9bfd4b102edac4c9c009a8c7c02",
+    "rows": 1700,
+    "samples": 111411200,
+    "source_sha256": "68e6819a10ff6bd2d01bc0f113297717cb0c38af1fd2301061d549e82b3e88e7"
+  },
+  "needs": "",
+  "next_test": "Verify base identity before sharing across releases and repeat after any revision to the terrain source.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Verify the existing coarse base independently against California terrain",
+  "updates": [
+    "T33",
+    "T38"
+  ]
+}

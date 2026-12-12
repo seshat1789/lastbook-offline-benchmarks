@@ -1,0 +1,335 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/nationwide/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/nationwide/census.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/nationwide/regions.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/nationwide/inventory.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    }
+  ],
+  "finding": "Rhode Island and Delaware account for 1.98% of the original 84.824 GB of US map downloads. They cover 0.73% of terrain and 0.91% of buildings by compressed length. Terrain accounts for 34.648 GB nationally. Alaska covers the most bytes. Texas gives the best minimum coverage across four major layers for one additional test.",
+  "id": "G216",
+  "limits": "These are published November lengths and a choice of sampling criteria. Demand and potential savings remain unknown. Identical lengths and checksums alone do not prove content identity. The partial New York case contributes to verified layers only.",
+  "metrics": {
+    "addresses_installed": 16157999104,
+    "by_signature": {
+      "buildings": {
+        "largest": 1,
+        "signatures": 52
+      },
+      "map-db": {
+        "largest": 52,
+        "signatures": 1
+      },
+      "national": {
+        "largest": 1,
+        "signatures": 52
+      },
+      "places": {
+        "largest": 49,
+        "signatures": 4
+      },
+      "socal-cells": {
+        "largest": 52,
+        "signatures": 1
+      },
+      "terrain": {
+        "largest": 1,
+        "signatures": 52
+      },
+      "water": {
+        "largest": 1,
+        "signatures": 52
+      }
+    },
+    "coverage": {
+      "address": {
+        "share": 0.056395155261017176,
+        "source_bytes": 274085010,
+        "tested": [
+          "RI",
+          "DE",
+          "NY"
+        ]
+      },
+      "buildings": {
+        "share": 0.009112952460504864,
+        "source_bytes": 60467073,
+        "tested": [
+          "RI",
+          "DE"
+        ]
+      },
+      "map": {
+        "share": 0.019755464672921757,
+        "source_bytes": 1675744869,
+        "tested": [
+          "RI",
+          "DE"
+        ]
+      },
+      "national": {
+        "share": 0.05655536005868367,
+        "source_bytes": 2024287937,
+        "tested": [
+          "RI",
+          "DE",
+          "NY"
+        ]
+      },
+      "other": {
+        "share": 0.02646578117141918,
+        "source_bytes": 19192691,
+        "tested": [
+          "RI",
+          "DE"
+        ]
+      },
+      "terrain": {
+        "share": 0.007304628668569172,
+        "source_bytes": 253091840,
+        "tested": [
+          "RI",
+          "DE"
+        ]
+      },
+      "water": {
+        "share": 0.03168988173210333,
+        "source_bytes": 222548951,
+        "tested": [
+          "RI",
+          "DE"
+        ]
+      }
+    },
+    "exclude_largest": {
+      "bytes": 74447146703,
+      "regions": 51,
+      "shares": {
+        "buildings": 0.0890832497376659,
+        "national": 0.47295935139689005,
+        "other": 0.009603891131682396,
+        "terrain": 0.337771635873678,
+        "water": 0.09058187186008372
+      }
+    },
+    "future": {
+      "1": {
+        "balance": {
+          "bytes": 3469355657,
+          "fractions": {
+            "buildings": 0.07255455922738398,
+            "national": 0.028481944676432943,
+            "terrain": 0.04859534556012399,
+            "water": 0.03818729414929
+          },
+          "ids": [
+            "TX"
+          ],
+          "minimum": 0.028481944676432943
+        },
+        "total": {
+          "bytes": 10377224515,
+          "fractions": {
+            "buildings": 0.0004966195160329668,
+            "national": 0.01627579217452587,
+            "terrain": 0.2742429974157763,
+            "water": 0.03974977999699628
+          },
+          "ids": [
+            "AK"
+          ],
+          "minimum": 0.0004966195160329668
+        }
+      },
+      "2": {
+        "balance": {
+          "bytes": 6688112062,
+          "fractions": {
+            "buildings": 0.156933126012506,
+            "national": 0.058446093088308664,
+            "terrain": 0.08823090618062139,
+            "water": 0.056322090947615984
+          },
+          "ids": [
+            "CA",
+            "TX"
+          ],
+          "minimum": 0.056322090947615984
+        },
+        "total": {
+          "bytes": 13846580172,
+          "fractions": {
+            "buildings": 0.07305117874341695,
+            "national": 0.04475773685095881,
+            "terrain": 0.3228383429759003,
+            "water": 0.07793707414628628
+          },
+          "ids": [
+            "AK",
+            "TX"
+          ],
+          "minimum": 0.04475773685095881
+        }
+      },
+      "3": {
+        "balance": {
+          "bytes": 8232671351,
+          "fractions": {
+            "buildings": 0.1960357136976034,
+            "national": 0.0821331411649775,
+            "terrain": 0.0953219167232138,
+            "water": 0.081096586195664
+          },
+          "ids": [
+            "CA",
+            "FL",
+            "TX"
+          ],
+          "minimum": 0.081096586195664
+        },
+        "total": {
+          "bytes": 17065336577,
+          "fractions": {
+            "buildings": 0.15742974552853897,
+            "national": 0.07472188526283453,
+            "terrain": 0.3624739035963977,
+            "water": 0.09607187094461227
+          },
+          "ids": [
+            "AK",
+            "CA",
+            "TX"
+          ],
+          "minimum": 0.07472188526283453
+        }
+      }
+    },
+    "layer_stats": {
+      "buildings": {
+        "bytes": 6635288976,
+        "dominant": 0,
+        "median_region_share": 0.07437195396203602,
+        "same_length": 0,
+        "share": 0.07822385100795148,
+        "top": [
+          "CA",
+          "TX",
+          "NY",
+          "MI",
+          "NC"
+        ]
+      },
+      "national": {
+        "bytes": 35793034204,
+        "dominant": 44,
+        "median_region_share": 0.4928164608231201,
+        "same_length": 0,
+        "share": 0.4219663958605874,
+        "top": [
+          "CA",
+          "TX",
+          "NC",
+          "NY",
+          "MI"
+        ]
+      },
+      "other": {
+        "bytes": 725188910,
+        "dominant": 0,
+        "median_region_share": 0.00818947556338122,
+        "same_length": 0,
+        "share": 0.008549298976072017,
+        "top": [
+          "CA",
+          "NV",
+          "WA",
+          "GA",
+          "OR"
+        ]
+      },
+      "terrain": {
+        "bytes": 34648145920,
+        "dominant": 8,
+        "median_region_share": 0.3232316597712391,
+        "same_length": 52,
+        "share": 0.40846923381198674,
+        "top": [
+          "AK",
+          "TX",
+          "CA",
+          "MT",
+          "ID"
+        ]
+      },
+      "water": {
+        "bytes": 7022713208,
+        "dominant": 0,
+        "median_region_share": 0.09640142209394047,
+        "same_length": 0,
+        "share": 0.08279122034340242,
+        "top": [
+          "AK",
+          "TX",
+          "FL",
+          "MO",
+          "OK"
+        ]
+      }
+    },
+    "maps_installed": 156327264720,
+    "published": "2026-11-13",
+    "rows": 52,
+    "source_sha256": "3f538f2193fa5ed492eb1d4b986288f5b22aa014d5422d9c6de9ea566858e021",
+    "tested_pair": {
+      "bytes": 1675744869,
+      "regions": 2,
+      "shares": {
+        "buildings": 0.03608369872920077,
+        "national": 0.6686246425260575,
+        "other": 0.011453229757733484,
+        "terrain": 0.15103244215871145,
+        "water": 0.13280598682829683
+      }
+    },
+    "totals": {
+      "address": 4860080777,
+      "buildings": 6635288976,
+      "map": 84824371218,
+      "national": 35793034204,
+      "other": 725188910,
+      "terrain": 34648145920,
+      "water": 7022713208
+    }
+  },
+  "needs": "",
+  "next_test": "Test a complete Texas pack and prioritize Alaska for a terrain-heavy comparison. Keep catalog-wide savings conditional until more regions are rebuilt.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Compare regional coverage against all 52 US catalog entries",
+  "updates": [
+    "G24",
+    "G102",
+    "G104"
+  ]
+}

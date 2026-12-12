@@ -1,0 +1,56 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "superseded",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "measurements.json"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "compact.mjs"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "hashes.txt"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "REPLAY.md"
+    }
+  ],
+  "finding": "The first geometry pair reached 2.456 GB from 4.007 GB, but the German uncached Node median doubled from 18.19 to 37.67 ms.",
+  "id": "G01",
+  "limits": "Node timed resident nine-tile views without final delta decoding. Its times cannot be compared directly to Python.",
+  "metrics": {
+    "de_node_cached_median_ms": [
+      8.9177,
+      10.4619
+    ],
+    "de_node_uncached_median_ms": [
+      18.1905,
+      37.6694
+    ],
+    "pair_bytes": {
+      "de": {
+        "original": 4007304400,
+        "packed": 2456122829
+      },
+      "ri": {
+        "original": 455191185,
+        "packed": 345532815
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep as a size reference for selective decoding.",
+  "replaces": [],
+  "round": "A",
+  "superseded_by": [
+    "G04"
+  ],
+  "title": "First geometry encoding"
+}

@@ -1,0 +1,164 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/check.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/contents.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/service.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/build.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/pack.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/validation.json"
+    }
+  ],
+  "finding": "The map capabilities lookup alone read 47,407,904 SQLite bytes in 11,582 calls. Two national point-of-interest queries accounted for 45,637,832 bytes. An 818-byte result with a 169-byte descriptor matched the independent check across six databases and 50 class names. Three invalid inputs fell back to the original scan.",
+  "id": "G97",
+  "limits": "This adds a database cost outside the G75 geometry count. The current handler tolerates some lookup errors. A builder must verify complete source data and associate the result with a specific installed generation. Initial computation is still required.",
+  "metrics": {
+    "controls": [
+      {
+        "matched": true,
+        "mode": "damaged",
+        "reason": "digest"
+      },
+      {
+        "matched": true,
+        "mode": "missing",
+        "reason": "missing"
+      },
+      {
+        "matched": true,
+        "mode": "stale",
+        "reason": "generation"
+      }
+    ],
+    "independent": {
+      "databases": [
+        "map",
+        "national",
+        "water",
+        "crops",
+        "terrain",
+        "atlas"
+      ],
+      "nationalQueryPlan": {
+        "SELECT DISTINCT cls FROM poi": [
+          "SCAN c USING COVERING INDEX sqlite_autoindex_category_1",
+          "SEARCH p USING PRIMARY KEY (k=?)"
+        ],
+        "SELECT MIN(lon),MIN(lat),MAX(lon),MAX(lat) FROM poi": [
+          "SCAN c",
+          "SEARCH p USING PRIMARY KEY (k=?)"
+        ]
+      },
+      "verifiedBytes": 818
+    },
+    "reads": {
+      "atlas": {
+        "bytes": 8292,
+        "calls": 3,
+        "opens": 1
+      },
+      "crops": {
+        "bytes": 1638500,
+        "calls": 401,
+        "opens": 1
+      },
+      "map": {
+        "bytes": 16584,
+        "calls": 6,
+        "opens": 2
+      },
+      "national": {
+        "bytes": 45637832,
+        "calls": 11144,
+        "opens": 2
+      },
+      "terrain": {
+        "bytes": 12388,
+        "calls": 4,
+        "opens": 1
+      },
+      "water": {
+        "bytes": 94308,
+        "calls": 24,
+        "opens": 1
+      }
+    },
+    "receipt": {
+      "bytes": 818,
+      "generation": "49ef791223c06ecd80f642e7506f8795f759ab4aedb7decd436c71927d249f00",
+      "sha256": "38882fcd577d799db14f4b4e644c0db9cd790e2d168a5eb87d20aa3514445f08"
+    },
+    "verification": {
+      "adapterCheckBytes": 33998,
+      "combined": 350192,
+      "metadataFileBytes": 818,
+      "mobileJsSourceFootprint": 63392,
+      "mobileWasmBytes": 38106,
+      "pinBytes": 169,
+      "r12GenerationBytes": 316194
+    }
+  },
+  "needs": "",
+  "next_test": "Test generation changes, interrupted installation, mixed regions and rollback before making the cached result authoritative.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Avoid rescanning map contents on each saved-street launch",
+  "updates": [
+    "G74",
+    "G75"
+  ]
+}

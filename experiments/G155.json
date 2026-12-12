@@ -1,0 +1,150 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/build.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/check.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/container.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/layout.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/layout.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/replay.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/smoke.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/build.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/lookup.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/outlines/holdout.json"
+    }
+  ],
+  "finding": "The physical OG18 file measured 1,305,178,700 bytes against 1,327,166,744 for PG13. Path sections saved 22,147,788 bytes. The larger model cost 159,744, leaving 21,988,044 net bytes saved. This resolves the earlier 21.8 MB sample estimate.",
+  "id": "G155",
+  "limits": "Geometry file only. A complete package can use a different header, compressed member layout and index tree. The earlier G141 projection and this result describe the same change.",
+  "metrics": {
+    "build": {
+      "after": 879700052,
+      "all_sections_verified": true,
+      "before": 901847840,
+      "codec": "OG18",
+      "compact": {
+        "base": 532480,
+        "block": 32,
+        "contexts": 520,
+        "fit": 0,
+        "head": 266240,
+        "lut": 719936,
+        "retained": 1518656
+      },
+      "equal": 0,
+      "grew": 19,
+      "maxGrowth": 167,
+      "mode": "eqprtwnlILFBCSMU",
+      "model": "bff18de0b2066489cc8d2de928fd55ce72a3c03a449d5da2868cb1d2f0c0026d",
+      "modelBytes": 266240,
+      "node": "v24.22.1",
+      "output": {
+        "bytes": 1305178700,
+        "sha256": "c95b8759daf6ec7a8c453b8cd965fdf59042918718392551427fa82a0ff1c97d"
+      },
+      "pages": 509235,
+      "rows": 65182057,
+      "saved": 21988044,
+      "seconds": 925,
+      "sections_sha256": "bcee30b7b9ed9b85b9bca8cd7f32659e60955999cb2d79395d29d7c221fc6ec2",
+      "slotsChecked": 4259840,
+      "source": {
+        "bytes": 1327166744,
+        "sha256": "0659f1288180c842f972987374c9d3c89d3094182722fcb3a1cfdb8576d5adf3"
+      },
+      "streams": 1014899,
+      "training": {
+        "pages": 1536,
+        "sha256": "492d0277db4aa120410b65ad50b36323393d288b9e39fa27ff37845fc7e3b679"
+      }
+    },
+    "components": {
+      "bytes": 879700052,
+      "header": 9159104,
+      "max_page": 98542,
+      "sha256": "00d73fc1193d1a5db06bafda436e21851308a93a4bcbd378bbf8372eee3ad73f",
+      "split_high": 355076740,
+      "split_low": 505239982,
+      "split_pages": 505664,
+      "unsplit": 10224226,
+      "wide_headers": 4
+    }
+  },
+  "needs": "",
+  "next_test": "Measure a complete physical archive, its bound address file and its first visible frame.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Convert the complete German geometry file with the frozen path model",
+  "updates": [
+    "G99",
+    "G140",
+    "G141",
+    "G142"
+  ]
+}

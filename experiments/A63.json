@@ -1,0 +1,460 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "A62"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/avenue-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/avenue-staging.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/avenue-city-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/avenue-city-staging.patch"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/city.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/city-test-main.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/city-test-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/probes.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/regress-main.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/regress-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/diagnostics.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/search/README.md"
+    }
+  ],
+  "finding": "Both snapshots recovered all 320 ZIP-qualified avenue aliases previously missed, including the sampled point in 319 cases. Adding exact city matching recovered 291 further cases with 290 intended points and preserved 1,176 earlier non-city outputs. Both versions passed 23 focused tests per branch.",
+  "id": "A63",
+  "limits": "Each alternative layers on its corresponding A56 proposal. The city variant is independent of the ZIP-only patch. A valid ZIP disambiguates the tested spellings in this census. The change does not resolve the ambiguous unqualified cases.",
+  "metrics": {
+    "city": {
+      "main": {
+        "bridge": {
+          "city_extension": {
+            "attempts": 16,
+            "nonempty": 16,
+            "target_first": 15
+          },
+          "city_prefix": {
+            "attempts": 16,
+            "nonempty": 0,
+            "target_first": 0
+          },
+          "invented_city": {
+            "attempts": 16,
+            "nonempty": 0,
+            "target_first": 0
+          },
+          "wrong_postcode": {
+            "attempts": 16,
+            "nonempty": 0,
+            "target_first": 0
+          }
+        },
+        "groups": {
+          "city_extension": {
+            "changed": 229,
+            "changed_other_detail": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 229,
+            "second_option_nonempty": 229,
+            "target_first": 219,
+            "target_present": 228
+          },
+          "city_prefix": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "city_revisit": {
+            "changed": 62,
+            "changed_other_detail": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 62,
+            "target_first": 59,
+            "target_present": 62
+          },
+          "city_spelled_state": {
+            "changed": 62,
+            "changed_other_detail": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 62,
+            "target_first": 59,
+            "target_present": 62
+          },
+          "city_state_absent": {
+            "changed": 62,
+            "changed_other_detail": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 62,
+            "target_first": 59,
+            "target_present": 62
+          },
+          "invented_city": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "literal_with_city": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 62,
+            "queries": 62,
+            "second_option_nonempty": 62,
+            "target_first": 59,
+            "target_present": 62
+          },
+          "no_postcode": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "prior_city": {
+            "already": 2,
+            "gained": 62,
+            "nonempty": 64,
+            "queries": 64
+          },
+          "prior_other": {
+            "nonempty": 768,
+            "queries": 1176
+          },
+          "unavailable_state": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "unavailable_state_name": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "wrong_postcode": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          }
+        },
+        "unit": {
+          "assertions_failed": 0,
+          "failed_only": [],
+          "tests": 23
+        }
+      },
+      "staging": {
+        "bridge": {
+          "city_extension": {
+            "attempts": 16,
+            "nonempty": 16,
+            "target_first": 16
+          },
+          "city_prefix": {
+            "attempts": 16,
+            "nonempty": 0,
+            "target_first": 0
+          },
+          "invented_city": {
+            "attempts": 16,
+            "nonempty": 0,
+            "target_first": 0
+          },
+          "wrong_postcode": {
+            "attempts": 16,
+            "nonempty": 0,
+            "target_first": 0
+          }
+        },
+        "groups": {
+          "city_extension": {
+            "changed": 229,
+            "changed_other_detail": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 229,
+            "second_option_nonempty": 229,
+            "target_first": 222,
+            "target_present": 228
+          },
+          "city_prefix": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "city_revisit": {
+            "changed": 62,
+            "changed_other_detail": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 62,
+            "target_first": 58,
+            "target_present": 62
+          },
+          "city_spelled_state": {
+            "changed": 62,
+            "changed_other_detail": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 62,
+            "target_first": 58,
+            "target_present": 62
+          },
+          "city_state_absent": {
+            "changed": 62,
+            "changed_other_detail": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 62,
+            "target_first": 58,
+            "target_present": 62
+          },
+          "invented_city": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "literal_with_city": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 62,
+            "queries": 62,
+            "second_option_nonempty": 62,
+            "target_first": 58,
+            "target_present": 62
+          },
+          "no_postcode": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "prior_city": {
+            "already": 2,
+            "gained": 62,
+            "nonempty": 64,
+            "queries": 64
+          },
+          "prior_other": {
+            "nonempty": 768,
+            "queries": 1176
+          },
+          "unavailable_state": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "unavailable_state_name": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          },
+          "wrong_postcode": {
+            "changed": 0,
+            "existing_changed": 0,
+            "first_option_nonempty": 0,
+            "queries": 62,
+            "second_option_nonempty": 0,
+            "target_first": 0,
+            "target_present": 0
+          }
+        },
+        "unit": {
+          "assertions_failed": 0,
+          "failed_only": [],
+          "tests": 23
+        }
+      }
+    },
+    "controls": {
+      "main": {
+        "bridge": {
+          "contradiction": 16,
+          "contradiction_nonempty": 0,
+          "contradiction_target_first": 0,
+          "positive": 16,
+          "positive_nonempty": 16,
+          "positive_target_first": 14
+        },
+        "tests": {
+          "green": {
+            "assertions_failed": 0,
+            "failed_only": [],
+            "tests": 23
+          },
+          "red": {
+            "assertions_failed": 2,
+            "failed_only": [
+              "test_lettered_avenue_abbreviation_only_after_literal_miss_with_zip"
+            ],
+            "tests": 23
+          }
+        }
+      },
+      "staging": {
+        "bridge": {
+          "contradiction": 16,
+          "contradiction_nonempty": 0,
+          "contradiction_target_first": 0,
+          "positive": 16,
+          "positive_nonempty": 16,
+          "positive_target_first": 16
+        },
+        "tests": {
+          "green": {
+            "assertions_failed": 0,
+            "failed_only": [],
+            "tests": 23
+          },
+          "red": {
+            "assertions_failed": 2,
+            "failed_only": [
+              "test_lettered_avenue_abbreviation_only_after_literal_miss_with_zip"
+            ],
+            "tests": 23
+          }
+        }
+      }
+    },
+    "diagnostics": {
+      "absent": 1,
+      "at_256": 1,
+      "city_cases": 64,
+      "city_was_empty": 2,
+      "same_label": 1,
+      "tested": 320
+    },
+    "heldout": {
+      "main": [
+        {
+          "proposed_conflict": 0,
+          "proposed_contains": 127,
+          "proposed_different": 128,
+          "proposed_first": 120,
+          "proposed_hit": 128,
+          "queries": 128
+        },
+        {
+          "proposed_conflict": 0,
+          "proposed_contains": 128,
+          "proposed_different": 128,
+          "proposed_first": 126,
+          "proposed_hit": 128,
+          "queries": 128
+        }
+      ],
+      "staging": [
+        {
+          "proposed_conflict": 0,
+          "proposed_contains": 127,
+          "proposed_different": 128,
+          "proposed_first": 121,
+          "proposed_hit": 128,
+          "queries": 128
+        },
+        {
+          "proposed_conflict": 0,
+          "proposed_contains": 128,
+          "proposed_different": 128,
+          "proposed_first": 128,
+          "proposed_hit": 128,
+          "queries": 128
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Try independent states and duplicate postal labels before extending the spelling rule. Keep the two branch variants separate.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Try a ZIP-qualified spelling fallback after a literal avenue miss",
+  "updates": [
+    "A56",
+    "A61"
+  ]
+}

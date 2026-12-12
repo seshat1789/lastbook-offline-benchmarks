@@ -1,0 +1,303 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G119"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.json"
+    }
+  ],
+  "finding": "Six Find responses returned 19 address results. Across 159 geometry queries, 239,810 ordered hits matched the pinned comparison. The building checks matched 323 routes and the terrain controls matched 21 original PNGs.",
+  "id": "G120",
+  "limits": "Selected routes with custom readers on extracted files. The stock building reader still needs an adapter. No browser, release installer, timing or phone result follows.",
+  "metrics": {
+    "buildings": {
+      "bytes_compared": 9084772,
+      "cache": {
+        "bypasses": 0,
+        "byte_limit": 8388608,
+        "entries": 64,
+        "entry_limit": 64,
+        "hits": 1,
+        "misses": 283,
+        "payload_bytes": 3312605,
+        "peak_payload_bytes": 4336774
+      },
+      "framed_sha256": "7da6e158ee54e050de2c2bdef33a21efb577c1893dc03575540ed99643ebeef5",
+      "linked_zoom14": {
+        "Berlin": {
+          "bytes": 197324,
+          "sha256": "41702932e6552f4d02b5df6e71d5c46f3357665a823f8350e72fc4c9bc85e617",
+          "storage": "coded"
+        },
+        "Cologne": {
+          "bytes": 184148,
+          "sha256": "909571f0e4d1741be850d80ce7d4c8c81cb256f6dd8f238222ed7eb3a12da20e",
+          "storage": "coded"
+        },
+        "Hamburg": {
+          "bytes": 92972,
+          "sha256": "0d2d8381efc61448039786f883bd4b4991d19b58fa6d8376a65d74dfbdef1daf",
+          "storage": "coded"
+        },
+        "Leipzig": {
+          "bytes": 119052,
+          "sha256": "db50dec872c185fb7200033dafa4a78b09a15998f628c05d9c4a8d4416dc501a",
+          "storage": "coded"
+        },
+        "Munich": {
+          "bytes": 126124,
+          "sha256": "2097e4f34ea51bfb3866c5ce93bed517408ac464ca3072679e142661ec56ca84",
+          "storage": "coded"
+        },
+        "Stuttgart": {
+          "bytes": 88604,
+          "sha256": "53683b54a43b24de7e87bb7952207b50bd12eaa748e07b24f9b95a9d3a388bb3",
+          "storage": "coded"
+        }
+      },
+      "matched_3d_routes": 323,
+      "stock_coded_tile_requires_adapter": true,
+      "types": {
+        "coded": 282,
+        "legacy_zlib": 40,
+        "missing": 1
+      }
+    },
+    "places": {
+      "address_response_sha256": "4d674e9d41be45c2a40dc2185d60e13e81575686e6c9b936f18ff2366e82c6c4",
+      "address_results": 19,
+      "cities": {
+        "Berlin": {
+          "address_hits": 3,
+          "geometry_hits": 2940,
+          "pixels_matched": 65536,
+          "terrain_zoom": 10
+        },
+        "Cologne": {
+          "address_hits": 1,
+          "geometry_hits": 748,
+          "pixels_matched": 65536,
+          "terrain_zoom": 10
+        },
+        "Hamburg": {
+          "address_hits": 3,
+          "geometry_hits": 696,
+          "pixels_matched": 65536,
+          "terrain_zoom": 10
+        },
+        "Leipzig": {
+          "address_hits": 2,
+          "geometry_hits": 477,
+          "pixels_matched": 65536,
+          "terrain_zoom": 10
+        },
+        "Munich": {
+          "address_hits": 8,
+          "geometry_hits": 763,
+          "pixels_matched": 65536,
+          "terrain_zoom": 10
+        },
+        "Stuttgart": {
+          "address_hits": 2,
+          "geometry_hits": 671,
+          "pixels_matched": 65536,
+          "terrain_zoom": 10
+        }
+      },
+      "combined_geometry_queries": 159,
+      "combined_geometry_sha256": "55adadf159789feb3be8ecd4526613b9ca4b1fdabbcd526441d8c5466a90e7cf",
+      "combined_ordered_hits": 239810,
+      "exact_place_names": {
+        "Aach": {
+          "legacy_rank_calls": 16,
+          "matched": {
+            "flat": {
+              "matches": 20,
+              "on_map": false,
+              "sha256": "2b95f71f17cc48fc3f6925393f071a5a810aabfb7401c5ace959a5ad11054642"
+            },
+            "flat_near": {
+              "matches": 20,
+              "on_map": false,
+              "sha256": "2b95f71f17cc48fc3f6925393f071a5a810aabfb7401c5ace959a5ad11054642"
+            },
+            "pack_fixture": {
+              "matches": 20,
+              "on_map": true,
+              "sha256": "5405920d513bf775cf8591b8429a64b1de174bb8e0a864afa34d19801b8a1ba1"
+            },
+            "pack_fixture_near": {
+              "matches": 20,
+              "on_map": true,
+              "sha256": "5405920d513bf775cf8591b8429a64b1de174bb8e0a864afa34d19801b8a1ba1"
+            }
+          },
+          "old_residual_error": "no such table: feat_idx",
+          "zoom16_ordered_hits": 270
+        },
+        "Kiel": {
+          "legacy_rank_calls": 4,
+          "matched": {
+            "flat": {
+              "matches": 20,
+              "on_map": false,
+              "sha256": "a1660a8d1dd0ac12768c232d1db23a249e6cf81270d3a2eb0ce607c4c298f3f5"
+            },
+            "flat_near": {
+              "matches": 20,
+              "on_map": false,
+              "sha256": "eb672209cfe0d3bbee546eccde81d62aa5e50c159acc5013e8d32b0410f85d5b"
+            },
+            "pack_fixture": {
+              "matches": 20,
+              "on_map": true,
+              "sha256": "361d6910c894e123adaf53cf2e804ede94bb38eb38b10dc98ba22dd381b385a5"
+            },
+            "pack_fixture_near": {
+              "matches": 20,
+              "on_map": true,
+              "sha256": "cec830d4b082d891a3d75de41c2316449f2c5ac372a3a17a550ec398499d2047"
+            }
+          },
+          "old_residual_error": "no such table: feat_idx",
+          "zoom16_ordered_hits": 390
+        }
+      },
+      "find_responses": 6,
+      "geometry_queries": 157,
+      "geometry_wire_sha256": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+      "matched_pinned_rg04_tg07_replay": true,
+      "ordered_hits": 239150,
+      "pg13_tile_routes": {
+        "all_geometry_queries": 168,
+        "all_geometry_sha256": "c2354ba832f5f01cacd594c60444ba71de46a77eb30ed6969dcde09dfe49d102",
+        "all_ordered_hits": 268561,
+        "cases": [
+          {
+            "bytes": 262753,
+            "emitted_buildings": 0,
+            "emitted_features": 1766,
+            "ordered_geometry_rows": 10006,
+            "sha256": "a589b5a41a6d67c9abb1b9cf165d16ef5838229e84bc74dc8e9803b33f5b72e4",
+            "z": 8
+          },
+          {
+            "bytes": 939883,
+            "emitted_buildings": 0,
+            "emitted_features": 7269,
+            "ordered_geometry_rows": 12103,
+            "sha256": "f92976351ed3cb2d834a355e2bd748fb234589287cdf2c53f6a8123743fd75b4",
+            "z": 10
+          },
+          {
+            "bytes": 487008,
+            "emitted_buildings": 0,
+            "emitted_features": 3376,
+            "ordered_geometry_rows": 3377,
+            "sha256": "b37ff4293fb28cd849be965603cc075459185035527eee37c8410b5d6f8950af",
+            "z": 12
+          },
+          {
+            "bytes": 217708,
+            "emitted_buildings": 0,
+            "emitted_features": 1269,
+            "ordered_geometry_rows": 1270,
+            "sha256": "f9c5037b427445df214739c9d249d725d41425c76bb17b09e9f72e58cc018866",
+            "z": 14
+          },
+          {
+            "bytes": 163539,
+            "emitted_buildings": 176,
+            "emitted_features": 1363,
+            "ordered_geometry_rows": 1363,
+            "sha256": "acf3090120e57728c58b08d80fb67a77fb6ff40ce5c8f3489f0ec3669bebc80e",
+            "z": 15
+          },
+          {
+            "bytes": 58230,
+            "emitted_buildings": 173,
+            "emitted_features": 403,
+            "ordered_geometry_rows": 403,
+            "sha256": "83e86c08d816d0da9be43e3f98a1f46fe3a45255a9332b1c498900a0732a29ec",
+            "z": 16
+          },
+          {
+            "bytes": 17112,
+            "emitted_buildings": 29,
+            "emitted_features": 73,
+            "ordered_geometry_rows": 73,
+            "sha256": "dede72d863ef15a6a9654b24bf14c3bdad305f6419e85b5da641d775270aa17e",
+            "z": 17
+          },
+          {
+            "bytes": 15595,
+            "emitted_buildings": 8,
+            "emitted_features": 156,
+            "ordered_geometry_rows": 156,
+            "sha256": "a36370f47f525bbd34a82a3f34403a8267f91b2f80d5953131d439758f8592b0",
+            "z": 18
+          },
+          {
+            "bytes": 29,
+            "emitted_buildings": 0,
+            "emitted_features": 0,
+            "ordered_geometry_rows": 0,
+            "sha256": "f83f25a4b2a62d830f6a2dbba9b37c11ba80c757e047ec6da5c8fc1ac7393ba4",
+            "z": 16
+          }
+        ],
+        "framed_sha256": "3869a42b28c9935395483632c845d4ea6933509e2e2d121cb26d443286c32059",
+        "matched": 9
+      },
+      "terrain_pixels": 393216
+    },
+    "support": {
+      "address_count_meta": 20397572,
+      "address_layout": "address-page-3",
+      "counts": {
+        "feat": 2320,
+        "feat_idx": 2320,
+        "place": 582465,
+        "place_fts_docsize": 582465,
+        "poi": 611565,
+        "resource": 165039,
+        "tile": 21467
+      },
+      "original_png_matches": 21,
+      "png_digest": "edd273d2e3556a412e6cb7e45e6a779b25da9f0ea9c698b064d2132c6d45ad95",
+      "sqlite": "3.53.1"
+    }
+  },
+  "needs": "",
+  "next_test": "Run the same sequence through a full map session and verify opening and restart on physical devices.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Replay addresses, streets, buildings and terrain from the PG13 pair",
+  "updates": [
+    "G72",
+    "G99"
+  ]
+}

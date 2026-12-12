@@ -1,0 +1,284 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "S55",
+    "G216"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/nationwide/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/nationwide/coverage.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/nationwide/queue.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/coverage.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/checks.json"
+    }
+  ],
+  "finding": "With the national map installed and Germany active, #610 queued regional geometry for all 52 catalog entries. The coverage fix omitted it. For the 49 entries with an address index, the extra map ZIP ranged from 819,785,797 to 10,377,224,515 bytes with a median of 1,409,754,485. Address lengths stayed the same.",
+  "id": "G217",
+  "limits": "The replay intercepted the request before transport. These are conditional lengths with no cache or partial files. It combined a historical US-only catalog with a simulated foreign map and gives no incidence rate. The active national, low-detail, absent, local and update controls did not change.",
+  "metrics": {
+    "available": {
+      "AK": 10377224515,
+      "AL": 1326487700,
+      "AR": 1201919064,
+      "AZ": 1536419242,
+      "CA": 3218756405,
+      "CO": 1545020826,
+      "CT": 970165272,
+      "DC": 821242265,
+      "DE": 855959072,
+      "FL": 1544559289,
+      "GA": 1601807975,
+      "IA": 1321931153,
+      "ID": 1869747960,
+      "IL": 1572137207,
+      "IN": 1301301977,
+      "KS": 1251059122,
+      "KY": 1496580403,
+      "LA": 1194266334,
+      "MA": 1180194616,
+      "MD": 1242790693,
+      "ME": 1106509167,
+      "MI": 1940797942,
+      "MN": 1676488996,
+      "MO": 1687100160,
+      "MS": 1175561681,
+      "MT": 1982181146,
+      "NC": 1770481253,
+      "ND": 1213870174,
+      "NE": 1312366327,
+      "NJ": 1182985032,
+      "NM": 1400710453,
+      "NV": 1735579853,
+      "NY": 2159091949,
+      "OH": 1447676096,
+      "OK": 1408731914,
+      "OR": 1676992406,
+      "PA": 1540689029,
+      "RI": 819785797,
+      "SC": 1280223836,
+      "SD": 1269958133,
+      "TN": 1409754485,
+      "TX": 3469355657,
+      "UT": 1366371310,
+      "VA": 1793909791,
+      "VT": 962789413,
+      "WA": 1686697399,
+      "WI": 1450746308,
+      "WV": 1480998744,
+      "WY": 1398691516
+    },
+    "checksums": {
+      "catalog": "32bd196d4a435dfa7489f82d1f10e24884d27370f35e35babaa86655abfdcff5",
+      "patch": "eb78dbcfda451fcd4042b7b2d37bbd5a33d2340d1cc564219fb399824370890f",
+      "source": "d3537d7c42453b217c142a53de3c9434707f52e632b4f61f5f1a5d3e9ebe7cb5"
+    },
+    "summaries": {
+      "absent": {
+        "changed": 0,
+        "changed_ids": [],
+        "with_address": 0
+      },
+      "base": {
+        "changed": 0,
+        "changed_ids": [],
+        "with_address": 0
+      },
+      "indexed": {
+        "changed": 52,
+        "changed_ids": [
+          "CA",
+          "TX",
+          "FL",
+          "NY",
+          "PA",
+          "IL",
+          "OH",
+          "GA",
+          "NC",
+          "MI",
+          "AK",
+          "AL",
+          "AR",
+          "AZ",
+          "CO",
+          "CT",
+          "DC",
+          "DE",
+          "HI",
+          "IA",
+          "ID",
+          "IN",
+          "KS",
+          "KY",
+          "LA",
+          "MA",
+          "MD",
+          "ME",
+          "MN",
+          "MO",
+          "MS",
+          "MT",
+          "ND",
+          "NE",
+          "NH",
+          "NJ",
+          "NM",
+          "NV",
+          "OK",
+          "OR",
+          "PR",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "UT",
+          "VA",
+          "VT",
+          "WA",
+          "WI",
+          "WV",
+          "WY"
+        ],
+        "max": {
+          "available": true,
+          "id": "AK",
+          "removed": 10377224515,
+          "retainedAddress": 0
+        },
+        "middle": {
+          "available": true,
+          "id": "TN",
+          "removed": 1409754485,
+          "retainedAddress": 0
+        },
+        "min": {
+          "available": true,
+          "id": "RI",
+          "removed": 819785797,
+          "retainedAddress": 0
+        },
+        "with_address": 49
+      },
+      "local": {
+        "changed": 0,
+        "changed_ids": [],
+        "with_address": 0
+      },
+      "national": {
+        "changed": 0,
+        "changed_ids": [],
+        "with_address": 0
+      },
+      "switched": {
+        "changed": 52,
+        "changed_ids": [
+          "CA",
+          "TX",
+          "FL",
+          "NY",
+          "PA",
+          "IL",
+          "OH",
+          "GA",
+          "NC",
+          "MI",
+          "AK",
+          "AL",
+          "AR",
+          "AZ",
+          "CO",
+          "CT",
+          "DC",
+          "DE",
+          "HI",
+          "IA",
+          "ID",
+          "IN",
+          "KS",
+          "KY",
+          "LA",
+          "MA",
+          "MD",
+          "ME",
+          "MN",
+          "MO",
+          "MS",
+          "MT",
+          "ND",
+          "NE",
+          "NH",
+          "NJ",
+          "NM",
+          "NV",
+          "OK",
+          "OR",
+          "PR",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "UT",
+          "VA",
+          "VT",
+          "WA",
+          "WI",
+          "WV",
+          "WY"
+        ],
+        "max": {
+          "available": true,
+          "id": "AK",
+          "removed": 10377224515,
+          "retainedAddress": 12333286
+        },
+        "middle": {
+          "available": true,
+          "id": "TN",
+          "removed": 1409754485,
+          "retainedAddress": 156799364
+        },
+        "min": {
+          "available": true,
+          "id": "RI",
+          "removed": 819785797,
+          "retainedAddress": 15816858
+        },
+        "with_address": 49
+      },
+      "update": {
+        "changed": 0,
+        "changed_ids": [],
+        "with_address": 0
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check a supported multi-country catalog with partial files, a cached state ZIP and an explicit map upgrade.",
+  "replaces": [],
+  "round": "U",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Check the national coverage decision under seven library states",
+  "updates": []
+}

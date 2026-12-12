@@ -1,0 +1,359 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/pair.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/florida.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/physical.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/lifecycle/store.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/stock.json"
+    }
+  ],
+  "finding": "Florida opened 17 verified objects using 920,449,515 bytes. Adding California once brought the ZIP total to 2,835,267,930 bytes. Sharing the common layer avoided 311,028,129 installed bytes and two identical regional members avoided 36,866 more. Together the active maps used 3,081,819,048 unique object bytes. Rollback restored the prior selection. Removing Florida preserved California, and the reverse installation reused cached objects without rewriting them.",
+  "id": "G279",
+  "limits": "This research store uses the original terrain and excludes addresses. Logical removal retains objects on disk. Full digest checks reread files. The experiment does not show production installer integration or physical power-loss tolerance.",
+  "metrics": {
+    "florida": {
+      "after_restart": {
+        "active": "FL",
+        "common_owners": [
+          "FL"
+        ],
+        "extra_identical": [],
+        "logical": {
+          "FL": 609421386,
+          "common": 311028129
+        },
+        "pending": false,
+        "retained": {
+          "bytes": 920449515,
+          "files": 17,
+          "partial_bytes": 0
+        },
+        "rollback": [],
+        "unique_bytes": 920449515,
+        "unreferenced_bytes": 0,
+        "users": [
+          "FL"
+        ]
+      },
+      "confirm": {
+        "verified_object_bytes": 920449515
+      },
+      "install": {
+        "archive_bytes": 865483183,
+        "verified_object_bytes": 920449515,
+        "written_object_bytes": 920449515,
+        "written_objects": 17
+      },
+      "open": {
+        "verified_object_bytes": 920449515
+      },
+      "pending": {
+        "active": "FL",
+        "common_owners": [
+          "FL"
+        ],
+        "extra_identical": [],
+        "logical": {
+          "FL": 609421386,
+          "common": 311028129
+        },
+        "pending": true,
+        "retained": {
+          "bytes": 920449515,
+          "files": 17,
+          "partial_bytes": 0
+        },
+        "rollback": [],
+        "unique_bytes": 920449515,
+        "unreferenced_bytes": 0,
+        "users": [
+          "FL"
+        ]
+      },
+      "pins": {
+        "FL": {
+          "format": "FL24",
+          "marker": {
+            "bytes": 2051,
+            "sha256": "3fe06b2e06ce9a7829778480223c04459fbd28c91ebaf5f7b0f73e2603cb7c48"
+          },
+          "name": "RESEARCH-ONLY-FL-map-24.zip",
+          "outer": {
+            "bytes": 555219769,
+            "sha256": "9d8c0fc73a2f8fc9ce00fa8b52ee7fbb44b0073f0dec60763e93240b9ed04851"
+          },
+          "source": "fcf0a78243e5bd59460cfcc316b7747b0afada1e60a742e02d5659cc49c83f5b"
+        },
+        "common": {
+          "format": "FL24",
+          "marker": {
+            "bytes": 570,
+            "sha256": "1b1e3d4bea5dddc2ceca04a0107708b962a71bbd387386e7b180aef893e046bb"
+          },
+          "name": "RESEARCH-ONLY-common-24.zip",
+          "outer": {
+            "bytes": 310263414,
+            "sha256": "910e418a71bb56737e96455dc502dab380d68c71e003a053311cd9e6789a602f"
+          },
+          "source": "756aaa4ff8f5296f7231a7ddaca6c8e90f29850ecc38d84c8e01f74a59c59fea"
+        }
+      },
+      "separate_layer_namespaces": true
+    },
+    "pair": {
+      "CA_reopen_same_paths": true,
+      "all_retired": {
+        "active": null,
+        "common_owners": [],
+        "extra_identical": [],
+        "logical": {},
+        "pending": false,
+        "retained": {
+          "bytes": 3081819048,
+          "files": 29,
+          "partial_bytes": 0
+        },
+        "rollback": [],
+        "unique_bytes": 0,
+        "unreferenced_bytes": 3081819048,
+        "users": []
+      },
+      "both_maps_use_same_common_paths": true,
+      "candidate": "CA25 stock terrain",
+      "confirmed": {
+        "active": "CA",
+        "common_owners": [
+          "CA",
+          "FL"
+        ],
+        "extra_identical": [
+          {
+            "bytes": 36864,
+            "owners": [
+              [
+                "CA",
+                "derived/geo/map.sqlite"
+              ],
+              [
+                "FL",
+                "derived/geo/map.sqlite"
+              ]
+            ]
+          },
+          {
+            "bytes": 2,
+            "owners": [
+              [
+                "CA",
+                "derived/geo/socal-cells.json"
+              ],
+              [
+                "FL",
+                "derived/geo/socal-cells.json"
+              ]
+            ]
+          }
+        ],
+        "logical": {
+          "CA": 2161406399,
+          "FL": 609421386,
+          "common": 311028129
+        },
+        "pending": false,
+        "retained": {
+          "bytes": 3081819048,
+          "files": 29,
+          "partial_bytes": 0
+        },
+        "rollback": [],
+        "unique_bytes": 3081819048,
+        "unreferenced_bytes": 0,
+        "users": [
+          "CA",
+          "FL"
+        ]
+      },
+      "io": {
+        "added": {
+          "archive_bytes": 1969784747,
+          "verified_object_bytes": 3081819048,
+          "written_object_bytes": 2161369533,
+          "written_objects": 12
+        },
+        "confirm_FL_removal": {
+          "verified_object_bytes": 2472434528
+        },
+        "confirm_pair": {
+          "verified_object_bytes": 3081819048
+        },
+        "open_CA": {
+          "verified_object_bytes": 2472434528
+        },
+        "reopen_CA": {
+          "verified_object_bytes": 2472434528
+        },
+        "restore_pair": {
+          "verified_object_bytes": 3081819048
+        }
+      },
+      "last_pending": {
+        "active": null,
+        "common_owners": [
+          "CA"
+        ],
+        "extra_identical": [],
+        "logical": {
+          "CA": 2161406399,
+          "common": 311028129
+        },
+        "pending": true,
+        "retained": {
+          "bytes": 3081819048,
+          "files": 29,
+          "partial_bytes": 0
+        },
+        "rollback": [
+          "CA"
+        ],
+        "unique_bytes": 2472434528,
+        "unreferenced_bytes": 609384520,
+        "users": []
+      },
+      "pin": {
+        "format": "CA25",
+        "marker": {
+          "bytes": 2055,
+          "sha256": "529823b68486d25d2d79e013367c25ee386d8ee22c95820bb00c86ffdd0c9ab7"
+        },
+        "name": "RESEARCH-ONLY-CA-map-25.zip",
+        "outer": {
+          "bytes": 1969784747,
+          "sha256": "bbb0879cc434932d6c08f3d38c41724146b87ea3c923d1ae6de2fd46c6e51145"
+        },
+        "source": "00ce57ce77531e23fa6d9dc6512c3d1678087889062d92f8e31e85be84c9f7dc"
+      },
+      "regional_layers_distinct": true,
+      "removed_FL": {
+        "active": "CA",
+        "common_owners": [
+          "CA"
+        ],
+        "extra_identical": [],
+        "logical": {
+          "CA": 2161406399,
+          "common": 311028129
+        },
+        "pending": false,
+        "retained": {
+          "bytes": 3081819048,
+          "files": 29,
+          "partial_bytes": 0
+        },
+        "rollback": [],
+        "unique_bytes": 2472434528,
+        "unreferenced_bytes": 609384520,
+        "users": [
+          "CA"
+        ]
+      },
+      "reverse_cached_reinstall": {
+        "active": "FL",
+        "supplied_ZIPs": 0,
+        "written_objects": 0
+      },
+      "staged": {
+        "active": "CA",
+        "common_owners": [
+          "CA",
+          "FL"
+        ],
+        "extra_identical": [
+          {
+            "bytes": 36864,
+            "owners": [
+              [
+                "CA",
+                "derived/geo/map.sqlite"
+              ],
+              [
+                "FL",
+                "derived/geo/map.sqlite"
+              ]
+            ]
+          },
+          {
+            "bytes": 2,
+            "owners": [
+              [
+                "CA",
+                "derived/geo/socal-cells.json"
+              ],
+              [
+                "FL",
+                "derived/geo/socal-cells.json"
+              ]
+            ]
+          }
+        ],
+        "logical": {
+          "CA": 2161406399,
+          "FL": 609421386,
+          "common": 311028129
+        },
+        "pending": true,
+        "retained": {
+          "bytes": 3081819048,
+          "files": 29,
+          "partial_bytes": 0
+        },
+        "rollback": [
+          "FL"
+        ],
+        "unique_bytes": 3081819048,
+        "unreferenced_bytes": 0,
+        "users": [
+          "CA",
+          "FL"
+        ]
+      },
+      "undo_restored_selection": true
+    }
+  },
+  "needs": "",
+  "next_test": "Check safe reclamation while old readers still own objects, then measure restart and verification costs on slow storage.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Reopen Florida and California across rollback and shared-base removal",
+  "updates": [
+    "G37",
+    "G266"
+  ]
+}

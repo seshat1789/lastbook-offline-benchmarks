@@ -1,0 +1,120 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T36"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/check.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/deflate.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/deflate.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/lazy.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/lazy.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/produce.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/views.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txbuildings/views.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    }
+  ],
+  "finding": "The B21 reader accepted a 2,797,300-byte Texas directory beyond the earlier writer limit. Installed storage fell from 597,504,000 to 268,072,595 bytes. At matched DEFLATE level 3, bytes fell from 482,058,841 to 263,584,948. Shuffled verification covered 349,662 tile positions and restored all 169,787 original compressed records exactly. Six 3D request traces and 18 2D views matched.",
+  "id": "G242",
+  "limits": "The published member used 481,420,467 compressed bytes. Its earlier settings differ from this matched comparison. This component requires an experimental reader. The Texas package counts it once.",
+  "metrics": {
+    "deflate": {
+      "candidate": {
+        "crc32": 2973638520,
+        "deflate_bytes": 263584948,
+        "deflate_sha256": "0e447abd92eea186c5427e112961a3047ef23c48a9797d18584fc20a6a6cc846",
+        "raw_bytes": 268072595,
+        "restored_sha256": "569eee1dd0ca3d3f65048a8c8072e7961c5ea46b15f87328e4d0eb5dcc4d7172"
+      },
+      "checked_sha256": "73e874aa5289b0a90b70d1c9170bf0c9f1cf9f6cf5137105315d81d0736bc456",
+      "level": 3,
+      "official_payload": 481420467,
+      "original": {
+        "crc32": 1451246885,
+        "deflate_bytes": 482058841,
+        "deflate_sha256": "14e892ecf1730c4518dc31ef93e9c506b68e7db6439059ce93a063aed97af4ec",
+        "raw_bytes": 597504000,
+        "restored_sha256": "a5aba99237a69fd1472e6e4b68617c09216825a8fd8e15a163bc49de4e0f387f"
+      },
+      "script_sha256": "0c6521a311a5f8a12ab375bec68bc0ab57464b520acd936d9aaf742a1b81c9cf",
+      "source_matches_measured_size": false,
+      "zlib": "1.3.2"
+    },
+    "occupied": 159693,
+    "output": {
+      "bytes": 268072595,
+      "sha256": "569eee1dd0ca3d3f65048a8c8072e7961c5ea46b15f87328e4d0eb5dcc4d7172"
+    },
+    "overlay": {
+      "calls": 18,
+      "nonempty": 12,
+      "rendered_records": 5319,
+      "sha256": "89644a217f3b5e145bd5337d1b1c816c99f734fb3407a79b2d5be8852eae5545"
+    },
+    "records": {
+      "dual_decodes": 156785,
+      "empty": 189969,
+      "expanded_bytes": 935507048,
+      "outside": 4,
+      "rows": 169787,
+      "same_zlib_blob": 169787,
+      "slots": 349662
+    },
+    "source_bytes": 597504000
+  },
+  "needs": "",
+  "next_test": "Test opening, scrolling and missing data on memory-constrained hardware with a full map package.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Adapt the B21 building writer to the Texas directory size",
+  "updates": [
+    "G218"
+  ]
+}

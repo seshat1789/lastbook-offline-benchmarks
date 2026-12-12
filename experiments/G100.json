@@ -1,0 +1,202 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G99"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/speed.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/fresh.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/speed.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/source.mjs"
+    }
+  ],
+  "finding": "Across 1,512 queries the comparison checked 967,901 ordered rows and 42,239,484 words. On the observed section misses, compressed bytes fell 3.64–4.88% across zoom bands. Decoder wall time increased by less than 1% in all four comparisons. Process CPU changes ranged from −2.3% to +7.4%.",
+  "id": "G100",
+  "limits": "JavaScript decoder work on prepared buffers with shared-host contention. This measures neither file access nor viewport latency. No mobile CPU or battery inference.",
+  "metrics": {
+    "fresh": {
+      "above14": {
+        "calls": 7570,
+        "original": {
+          "bytes": 6514048,
+          "cpu_ms": 3043,
+          "main_ms": 3017,
+          "passes_ms": [
+            865.901,
+            772.705,
+            750.821,
+            623.382
+          ],
+          "wall_ms": 3012.809
+        },
+        "revised": {
+          "bytes": 6196154,
+          "cpu_ms": 2973,
+          "main_ms": 2951,
+          "passes_ms": [
+            889.286,
+            765.861,
+            744.035,
+            619.694
+          ],
+          "wall_ms": 3018.876
+        }
+      },
+      "below15": {
+        "calls": 8492,
+        "original": {
+          "bytes": 11551315,
+          "cpu_ms": 4314,
+          "main_ms": 4221,
+          "passes_ms": [
+            947.942,
+            971.264,
+            1194.372,
+            1164.214
+          ],
+          "wall_ms": 4277.792
+        },
+        "revised": {
+          "bytes": 11011510,
+          "cpu_ms": 4342,
+          "main_ms": 4264,
+          "passes_ms": [
+            935.389,
+            983.769,
+            1223.405,
+            1142.307
+          ],
+          "wall_ms": 4284.87
+        }
+      },
+      "checked": {
+        "queries": 864,
+        "rows": 599447,
+        "sha256": "4f899919859a54d305e2ce791b4046f5b216703de31a1050758816d423db73b4",
+        "views": 96,
+        "words": 25950608
+      },
+      "high_sections": 3492,
+      "host_busy_pct": 55.225,
+      "mode": "eqprtwnl",
+      "model": "13580b73c4f07e77358a76dca9c838630eac768f0a2ba4725dca919e5c2fe157",
+      "node": "v24.22.1",
+      "rounds": 4,
+      "sequence": 16062,
+      "trace": "2b936415834fe96980d838f9a79b00d789df846057eb41fa079c2ea0ac68693c",
+      "unique": 6102
+    },
+    "speed": {
+      "above14": {
+        "calls": 5568,
+        "original": {
+          "bytes": 5364931,
+          "cpu_ms": 4130,
+          "main_ms": 4055,
+          "passes_ms": [
+            636.065,
+            911.063,
+            991.514,
+            698.306,
+            527.961,
+            528.817
+          ],
+          "wall_ms": 4293.726
+        },
+        "revised": {
+          "bytes": 5122685,
+          "cpu_ms": 4323,
+          "main_ms": 4180,
+          "passes_ms": [
+            661.242,
+            874.139,
+            1039.882,
+            693.217,
+            518.849,
+            533.428
+          ],
+          "wall_ms": 4320.757
+        }
+      },
+      "below15": {
+        "calls": 3348,
+        "original": {
+          "bytes": 4060505,
+          "cpu_ms": 1959,
+          "main_ms": 1875,
+          "passes_ms": [
+            295.365,
+            355.178,
+            343.536,
+            304.252,
+            343.132,
+            357.73
+          ],
+          "wall_ms": 1999.193
+        },
+        "revised": {
+          "bytes": 3912879,
+          "cpu_ms": 2103,
+          "main_ms": 2077,
+          "passes_ms": [
+            294.359,
+            358.798,
+            345.64,
+            299.826,
+            355.573,
+            349.62
+          ],
+          "wall_ms": 2003.816
+        }
+      },
+      "checked": {
+        "queries": 648,
+        "rows": 368454,
+        "sha256": "7a0a525238770141bd25d38e704ce8493db453701cc312a178499da9ec21846c",
+        "views": 72,
+        "words": 16288876
+      },
+      "high_sections": 2532,
+      "host_busy_pct": 61.386,
+      "mode": "eqprtwnl",
+      "model": "13580b73c4f07e77358a76dca9c838630eac768f0a2ba4725dca919e5c2fe157",
+      "node": "v24.22.1",
+      "rounds": 6,
+      "sequence": 8916,
+      "trace": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8",
+      "unique": 4769
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an equivalent Wasm reader and include cold and warm file access.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Check PG13 decoder cost on both German routes",
+  "updates": [
+    "G64",
+    "G76"
+  ]
+}

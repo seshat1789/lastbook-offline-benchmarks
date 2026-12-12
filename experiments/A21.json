@@ -1,0 +1,188 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "A16"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/build_us.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/check_session.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/compare_us.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/prefix.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/prefix_probe.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/profile.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/profile_us.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/test_session.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/test_us.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/time_us.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_fast.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_reader.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_session.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/indexlab/summary.json"
+    }
+  ],
+  "finding": "Keeping one read transaction per connection cut the page reader median from 12.644 to 7.810 ms fresh and from 7.504 to 3.852 ms warm. Compact SQL reached 11.309 and 5.753 ms. All 396 ordered checks per mode matched.",
+  "id": "A21",
+  "limits": "Three state files in a desktop Python process. Fresh readers can still benefit from OS caches. SQL with the same transaction also improved, reaching 4.696 ms warm and a slightly lower p95 than the page reader.",
+  "metrics": {
+    "checks": {
+      "DE": {
+        "candidates": 1770,
+        "nonempty": 116,
+        "streams": 116
+      },
+      "NY": {
+        "candidates": 17714,
+        "nonempty": 144,
+        "streams": 144
+      },
+      "RI": {
+        "candidates": 1259,
+        "nonempty": 123,
+        "streams": 134
+      },
+      "centered": {
+        "matches": 144,
+        "nonempty": 130
+      },
+      "order_640": {
+        "matches": 144,
+        "nonempty": 130
+      }
+    },
+    "timings": {
+      "fresh": {
+        "compact": {
+          "count": 396,
+          "median_ms": 11.309,
+          "p95_ms": 33.736,
+          "sum_ms": 6257.416
+        },
+        "compact_tx": {
+          "count": 396,
+          "median_ms": 9.786,
+          "p95_ms": 44.569,
+          "sum_ms": 6517.718
+        },
+        "r6": {
+          "count": 396,
+          "median_ms": 12.644,
+          "p95_ms": 44.004,
+          "sum_ms": 7589.738
+        },
+        "r6_tx": {
+          "count": 396,
+          "median_ms": 8.571,
+          "p95_ms": 31.592,
+          "sum_ms": 4727.571
+        },
+        "session": {
+          "count": 396,
+          "median_ms": 7.81,
+          "p95_ms": 29.875,
+          "sum_ms": 4469.889
+        }
+      },
+      "warm": {
+        "compact": {
+          "count": 396,
+          "median_ms": 5.753,
+          "p95_ms": 19.718,
+          "sum_ms": 2994.552
+        },
+        "compact_tx": {
+          "count": 396,
+          "median_ms": 4.696,
+          "p95_ms": 16.617,
+          "sum_ms": 2476.437
+        },
+        "r6": {
+          "count": 396,
+          "median_ms": 7.504,
+          "p95_ms": 28.514,
+          "sum_ms": 4076.721
+        },
+        "r6_tx": {
+          "count": 396,
+          "median_ms": 4.088,
+          "p95_ms": 21.675,
+          "sum_ms": 2604.851
+        },
+        "session": {
+          "count": 396,
+          "median_ms": 3.852,
+          "p95_ms": 17.165,
+          "sum_ms": 2381.178
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat through the actual Find route and verify transaction lifetimes across replacements.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Read US address pages in a shared transaction per connection",
+  "updates": [
+    "A17"
+  ]
+}

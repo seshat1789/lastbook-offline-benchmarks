@@ -1,0 +1,108 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "I06"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/stagebrowser/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/stagebrowser/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/stagebrowser/staged_browser.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/review/staged-tested.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/personal/map_check.cjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geo_fixture.py"
+    }
+  ],
+  "finding": "The standalone reviewed guard preserved both maps through three invalid browser imports. A valid replacement changed only Rhode Island. Both maps remained available after a fresh browser and server started.",
+  "id": "R14",
+  "limits": "Synthetic two-map library, current SQLite features, headless browser and local server. No experimental reader or packaged desktop shell.",
+  "metrics": {
+    "accepted": {
+      "filename": "replacement.zip",
+      "message": "Added.",
+      "status": 200
+    },
+    "patch": {
+      "files": [
+        "engine/setup/geometry_pair.py",
+        "engine/setup/install.py",
+        "packaging/linux/stage_linux.py",
+        "app/tests/geo_fixture.py",
+        "app/tests/test_geometry_pair.py",
+        "CONTRIBUTING.md"
+      ],
+      "name": "staged-tested.patch",
+      "sha256": "ee7e28301ffe93c403741f666683e6dce52d571ec3eabe3ff5067ee633220d46"
+    },
+    "rejected": [
+      {
+        "filename": "crossed.lbix.zip",
+        "message": "The staged map has an invalid geometry pair (Spatial index checksum mismatch).",
+        "status": 400,
+        "unchanged": true
+      },
+      {
+        "filename": "crossed.lbgeom.zip",
+        "message": "The staged map has an invalid geometry pair (Geometry blocks checksum mismatch).",
+        "status": 400,
+        "unchanged": true
+      },
+      {
+        "filename": "oversized.zip",
+        "message": "The staged map has an invalid geometry pair (Oversized inflated geometry block).",
+        "status": 400,
+        "unchanged": true
+      }
+    ],
+    "reopened": true,
+    "reopened_databases": {
+      "DE": {
+        "joined_features": 768,
+        "sha256": "6f1affe77f04b977e934bed21db4277d2f2dbe573d89fa741d30e6c03ffd380c",
+        "sqlite_check": "ok"
+      },
+      "RI": {
+        "joined_features": 768,
+        "sha256": "9d7e0c7201bb83dcbb44d25474654b7a1fddd6983fb1682131d25eb856d9a5b5",
+        "sqlite_check": "ok"
+      }
+    },
+    "same_registry": true,
+    "selected_tests_passed": 8,
+    "updated_rows": 768
+  },
+  "needs": "",
+  "next_test": "Repeat the two-map workflow against the updated upstream base with real release packs.",
+  "replaces": [],
+  "round": "G",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Run the staged validator through the stock SQLite reader",
+  "updates": [
+    "R10",
+    "R11"
+  ]
+}

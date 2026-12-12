@@ -1,0 +1,78 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "G45"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/app.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/exercise.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/projection.json"
+    }
+  ],
+  "finding": "Find failed for Aach and Kiel because the SQL ranking path expected the removed feat_idx table. P9 reproduced both failures and 76 successful responses exactly. A small ranking table restored both lookups. Two compact SQL variants matched all 78 corrected responses.",
+  "id": "G46",
+  "limits": "The failure concerns a stripped research database and the SQL path. The earlier six-query check had narrower coverage. A separate geometry adapter handles ranking independently. This test invokes pinned server functions directly.",
+  "metrics": {
+    "after": {
+      "crop_tile": 28,
+      "pins": 12,
+      "places": 16,
+      "resource_near": 12,
+      "water_places": 10
+    },
+    "before": {
+      "errors": [
+        [
+          "Aach",
+          "no such table: feat_idx"
+        ],
+        [
+          "Kiel",
+          "no such table: feat_idx"
+        ]
+      ],
+      "nonempty": {
+        "crop_tile": 28,
+        "pins": 12,
+        "places": 14,
+        "places_missing_features": 0,
+        "resource_near": 12,
+        "water_places": 10
+      }
+    },
+    "server": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3"
+  },
+  "needs": "",
+  "next_test": "Exercise ambiguous names through the packaged browser and compare ordered results with the geometry adapter.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Recover missing place ranking in experimental German maps",
+  "updates": [
+    "G32",
+    "P04"
+  ]
+}

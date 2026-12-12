@@ -1,0 +1,215 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G27"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/build.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/lifetime.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/memory.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/micro.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/probe.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/rg04.c"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/timings.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/mapscope/wasm.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/trace.json"
+    }
+  ],
+  "finding": "All 65,182,057 feature comparisons passed. Ordered RG04 beat ordinary IX03/GX03 at cold p95, 32.732 vs 47.775 ms. A second run grouped both readers, leaving RG04 8.5% slower at p95 and 14.8% higher in process CPU.",
+  "id": "G30",
+  "limits": "Separate rotations on Windows and Node with 96 index and 24 geometry pages. No native device or rendered frame times. Build from the bundled C source before replay.",
+  "metrics": {
+    "grouped": {
+      "groupix": {
+        "all": {
+          "n": 216,
+          "p50": 4.825,
+          "p95": 22.732,
+          "peak": 30.327,
+          "total": 1697.034
+        },
+        "by_view": {
+          "n": 72,
+          "p50": 4.315,
+          "p95": 22.156,
+          "peak": 29.87,
+          "total": 539.373
+        },
+        "cpu_us": 2027000,
+        "leaves": 19269,
+        "pages": 19008
+      },
+      "lazy": {
+        "all": {
+          "n": 216,
+          "p50": 5.584,
+          "p95": 26.365,
+          "peak": 46.465,
+          "total": 1903.724
+        },
+        "by_view": {
+          "n": 72,
+          "p50": 5.348,
+          "p95": 22.978,
+          "peak": 40.816,
+          "total": 615.115
+        },
+        "cpu_us": 2241000,
+        "leaves": 19269,
+        "pages": 19008
+      },
+      "ordered": {
+        "all": {
+          "n": 216,
+          "p50": 5.455,
+          "p95": 24.665,
+          "peak": 36.373,
+          "total": 1833.438
+        },
+        "by_view": {
+          "n": 72,
+          "p50": 5.255,
+          "p95": 19.266,
+          "peak": 34.55,
+          "total": 583.997
+        },
+        "cpu_us": 2326000,
+        "leaves": 19269,
+        "pages": 19008
+      }
+    },
+    "pointwise": {
+      "escapes": 201555,
+      "fallback_pages": 0,
+      "names": 5541407,
+      "other_parts": 168528,
+      "pages": 509235,
+      "rejected_wrong_binding": true,
+      "rg04": "d90ae151a8e60550176e48a48c572784935bb7714c15567a3a5ffd9c94deab35",
+      "rows": 65182057,
+      "seconds": 109.69432450000001,
+      "stride": 1,
+      "wasm_bytes": 1179648,
+      "wasm_sha256": "eb10933ffee8a58f217bab7ccf58c4eb05bd3c0f76cdc1fae51c8ca6befe0340",
+      "words": 1238381167
+    },
+    "single_tile_control": {
+      "ix": {
+        "all": {
+          "n": 216,
+          "p50": 11.354,
+          "p95": 47.775,
+          "peak": 75.797,
+          "total": 3429.575
+        },
+        "by_view": {
+          "n": 72,
+          "p50": 10.738,
+          "p95": 41.681,
+          "peak": 52.271,
+          "total": 1077.986
+        },
+        "cpu_us": 4125000,
+        "leaves": 20565,
+        "pages": 28242
+      },
+      "lazy": {
+        "all": {
+          "n": 216,
+          "p50": 7.17,
+          "p95": 32.21,
+          "peak": 45.148,
+          "total": 2358.689
+        },
+        "by_view": {
+          "n": 72,
+          "p50": 7.323,
+          "p95": 26.345,
+          "peak": 38.797,
+          "total": 764.554
+        },
+        "cpu_us": 2611000,
+        "leaves": 19269,
+        "pages": 19008
+      },
+      "ordered": {
+        "all": {
+          "n": 216,
+          "p50": 6.716,
+          "p95": 32.732,
+          "peak": 63.449,
+          "total": 2305.065
+        },
+        "by_view": {
+          "n": 72,
+          "p50": 6.396,
+          "p95": 30.012,
+          "peak": 37.912,
+          "total": 710.769
+        },
+        "cpu_us": 2669000,
+        "leaves": 19269,
+        "pages": 19008
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the same grouped traversals on slower CPUs and include the first module load.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Decode RG04 in WebAssembly and compare matched traversals",
+  "updates": [
+    "G11",
+    "G13"
+  ]
+}

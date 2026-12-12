@@ -1,0 +1,81 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G194",
+    "G196"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/costs.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/plans.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/result.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/v2.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/v3.json"
+    }
+  ],
+  "finding": "Five of seven base members matched the previous revision by length and digest. They total 196,063,234 installed bytes. In 31 nonempty damage subsets an independently intact earlier base could supply every required member. The whole-package repair needs a 409,194,875-byte download. A Rhode Island address-only replacement needs 2,590,452 bytes.",
+  "id": "G199",
+  "limits": "The planner enumerated 128 subsets including the undamaged case. It performed no range transfer or physical member repair. These potential local replacements require a second verified copy and do not reduce the fresh download.",
+  "metrics": {
+    "exact_v2_members": [
+      "derived/geo/map.sqlite",
+      "derived/geo/places.sqlite",
+      "derived/geo/socal-cells.json",
+      "terrain-lbt2.sqlite",
+      "water-ring.sqlite"
+    ],
+    "local_only_nonempty_subsets": 31,
+    "local_reuse": 196063234,
+    "packed_members": {
+      "EXPERIMENTAL-integrated.json": 727,
+      "derived/geo/map.sqlite": 622,
+      "derived/geo/places.sqlite": 9097940,
+      "derived/geo/socal-cells.json": 4,
+      "rg/national.us17": 245822910,
+      "terrain-lbt2.sqlite": 81522241,
+      "water-ring.sqlite": 72749441
+    },
+    "planner_only": true,
+    "remaining_if_all_lost": {
+      "packed_members": 245823637,
+      "unavailable": [
+        "EXPERIMENTAL-integrated.json",
+        "rg/national.us17"
+      ]
+    },
+    "requires_independent_verified_source": true,
+    "subsets": 128
+  },
+  "needs": "",
+  "next_test": "Test a physical repair and the cost of verifying and retaining an older base before adopting individual member replacement.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check how much of a damaged shared base an older copy could supply",
+  "updates": [
+    "G159",
+    "G160",
+    "G161",
+    "G175"
+  ]
+}

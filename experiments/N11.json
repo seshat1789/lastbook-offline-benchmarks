@@ -1,0 +1,183 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "N10"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/results.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/confirmation.mjs"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/conflict.png"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/notes-confirmed.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/confirmed-after-r7.patch"
+    }
+  ],
+  "finding": "Main and N03 erased an unseen note after another writer appended it or replaced the only note. The revised desktop bridge checked the confirmed IDs under the lock. Both bridge modes returned 409 after a busy retry and preserved the file until a fresh review. Nineteen focused tests passed.",
+  "id": "N11",
+  "limits": "Offline Chromium, real bridge and generated notes. Legacy delete-all remains unconditional. Ship both client and engine together. Use notes-confirmed.patch on the original or confirmed-after-r7.patch over the exact N03 change.",
+  "metrics": {
+    "candidate": {
+      "append": {
+        "bridge": "buffer",
+        "forced_exit": null,
+        "fresh_review": true,
+        "post_statuses": [
+          409,
+          200
+        ],
+        "present_before_click": 2,
+        "shown": 1,
+        "unchanged_after_conflict": true,
+        "unseen_notes_lost": 0
+      },
+      "browser": {
+        "bridge": "buffer",
+        "chromium": "151.0.7922.34",
+        "forced_exit": 74,
+        "fresh_review": true,
+        "http_requests": 0,
+        "post_statuses": [
+          503,
+          409,
+          200
+        ],
+        "present_before_click": 1,
+        "shown": 1,
+        "unchanged_after_conflict": true,
+        "unseen_notes_lost": 0
+      },
+      "replace": {
+        "bridge": "buffer",
+        "forced_exit": 74,
+        "fresh_review": true,
+        "post_statuses": [
+          409,
+          200
+        ],
+        "present_before_click": 1,
+        "shown": 1,
+        "unchanged_after_conflict": true,
+        "unseen_notes_lost": 0
+      },
+      "tests": 19
+    },
+    "r7": {
+      "append": {
+        "bridge": "buffer",
+        "deleted_by_stale_confirmation": 2,
+        "forced_exit": null,
+        "post_statuses": [
+          200
+        ],
+        "present_before_click": 2,
+        "shown": 1,
+        "unseen_notes_lost": 1
+      },
+      "browser": {
+        "bridge": "buffer",
+        "chromium": "151.0.7922.34",
+        "deleted_by_stale_confirmation": 1,
+        "forced_exit": 74,
+        "http_requests": 0,
+        "post_statuses": [
+          503,
+          200
+        ],
+        "present_before_click": 1,
+        "shown": 1,
+        "unseen_notes_lost": 1
+      },
+      "replace": {
+        "bridge": "buffer",
+        "deleted_by_stale_confirmation": 1,
+        "forced_exit": 74,
+        "post_statuses": [
+          200
+        ],
+        "present_before_click": 1,
+        "shown": 1,
+        "unseen_notes_lost": 1
+      },
+      "tests": 16
+    },
+    "stock": {
+      "append": {
+        "bridge": "buffer",
+        "deleted_by_stale_confirmation": 2,
+        "forced_exit": null,
+        "post_statuses": [
+          200
+        ],
+        "present_before_click": 2,
+        "shown": 1,
+        "unseen_notes_lost": 1
+      },
+      "browser": {
+        "bridge": "buffer",
+        "chromium": "151.0.7922.34",
+        "deleted_by_stale_confirmation": 1,
+        "forced_exit": 74,
+        "http_requests": 0,
+        "post_statuses": [
+          200
+        ],
+        "present_before_click": 1,
+        "shown": 1,
+        "unseen_notes_lost": 1
+      },
+      "replace": {
+        "bridge": "buffer",
+        "deleted_by_stale_confirmation": 1,
+        "forced_exit": 74,
+        "post_statuses": [
+          200
+        ],
+        "present_before_click": 1,
+        "shown": 1,
+        "unseen_notes_lost": 1
+      },
+      "tests": 8
+    }
+  },
+  "needs": "",
+  "next_test": "Check mixed old and new windows across an upgrade and verify the review prompt shows every changed note.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Require fresh confirmation before deleting notes changed in another window",
+  "updates": [
+    "N03"
+  ]
+}

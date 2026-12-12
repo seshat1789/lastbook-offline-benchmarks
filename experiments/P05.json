@@ -1,0 +1,236 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "P02"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/bench-reversed.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/bench.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/bench_native.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/build_tiles.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/native.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/roof_kernel.c"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/roofs.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/sample.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/test_tiles.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/indexlab/verify_native.py"
+    }
+  ],
+  "finding": "On 54 dense tiles, first-visit medians fell from 6.70 to 0.896 ms and 9.02 to 1.145 ms in two runs against Python. The native decoder reproduced all 54,657 server responses with caching disabled.",
+  "id": "P05",
+  "limits": "Windows x64, experimental C decoder. On one pass stock first-visit p95 remained below the native candidate. No shipping binary or device results.",
+  "metrics": {
+    "checks": {
+      "cases": [
+        "test_tiles.Cases.test_bad_tile",
+        "test_tiles.Cases.test_bounds",
+        "test_tiles.Cases.test_cache_identity_and_bound",
+        "test_tiles.Cases.test_extremes",
+        "test_tiles.Cases.test_random_and_concurrent",
+        "test_tiles.Cases.test_rounding",
+        "test_tiles.Cases.test_roundtrip",
+        "test_tiles.Cases.test_server"
+      ],
+      "passed": 8
+    },
+    "first_large": [
+      {
+        "layout": {
+          "calls": 54,
+          "max_ms": 9.2576,
+          "median_ms": 1.9495,
+          "p95_ms": 2.7308,
+          "sum_ms": 108.18
+        },
+        "native0": {
+          "calls": 54,
+          "max_ms": 5.7398,
+          "median_ms": 0.9741,
+          "p95_ms": 2.6187,
+          "sum_ms": 66.838
+        },
+        "native8": {
+          "calls": 54,
+          "max_ms": 3.0186,
+          "median_ms": 0.8958,
+          "p95_ms": 2.7705,
+          "sum_ms": 58.394
+        },
+        "python": {
+          "calls": 54,
+          "max_ms": 40.8672,
+          "median_ms": 6.7002,
+          "p95_ms": 16.2459,
+          "sum_ms": 452.065
+        },
+        "stock": {
+          "calls": 54,
+          "max_ms": 2.0795,
+          "median_ms": 1.0413,
+          "p95_ms": 1.7793,
+          "sum_ms": 56.972
+        }
+      },
+      {
+        "layout": {
+          "calls": 54,
+          "max_ms": 2.5775,
+          "median_ms": 1.2733,
+          "p95_ms": 2.1054,
+          "sum_ms": 69.742
+        },
+        "native0": {
+          "calls": 54,
+          "max_ms": 4.2024,
+          "median_ms": 1.2367,
+          "p95_ms": 3.2216,
+          "sum_ms": 71.104
+        },
+        "native8": {
+          "calls": 54,
+          "max_ms": 3.7983,
+          "median_ms": 1.1452,
+          "p95_ms": 2.298,
+          "sum_ms": 68.076
+        },
+        "python": {
+          "calls": 54,
+          "max_ms": 26.4318,
+          "median_ms": 9.0165,
+          "p95_ms": 19.5546,
+          "sum_ms": 538.196
+        },
+        "stock": {
+          "calls": 54,
+          "max_ms": 2.5587,
+          "median_ms": 1.4708,
+          "p95_ms": 2.4099,
+          "sum_ms": 80.269
+        }
+      }
+    ],
+    "verification": {
+      "cache": {
+        "bypasses": 47611,
+        "byte_limit": 0,
+        "entries": 0,
+        "entry_limit": 64,
+        "hits": 0,
+        "misses": 47611,
+        "payload_bytes": 0,
+        "peak_payload_bytes": 0
+      },
+      "direct_decode_traced_peak_bytes": 1313412,
+      "direct_decode_traced_return_bytes": 439744,
+      "exact_response_bytes": 286627204,
+      "exact_server_responses": 54657,
+      "files": {
+        "kernel": {
+          "bytes": 3156,
+          "sha256": "15c6a5106ad5cf9c8618ceed9c97f9f1d5c7e4f6d7be98866cb4b9390372c8d3"
+        },
+        "library": {
+          "bytes": 4096,
+          "deflate3": 1675,
+          "sha256": "906646d9ac7f88b3d6a6030fb46b5b30cf710aa3c3a13f71aff9cf1a9a409fc8"
+        },
+        "server": {
+          "bytes": 117195,
+          "sha256": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3"
+        },
+        "wrapper": {
+          "bytes": 1295,
+          "sha256": "882099c656442cc5516c4c6dd076076e2a4d08393ea85d737c5fd57519c888ee"
+        }
+      },
+      "inputs": {
+        "coded": {
+          "bytes": 83746816,
+          "sha256": "a380efd376c1362fa03839b40631bd9cf3b3fa601b02bac40505ba806221a2b1"
+        },
+        "layout": {
+          "bytes": 128262144,
+          "sha256": "333d17178e6a4dce9ce0b3ef82a274eb7064a1d980423ce6dd2ad8e05274e62d"
+        },
+        "original": {
+          "bytes": 160575488,
+          "sha256": "57a2c05cbe99fc6c48ef841d3afa14a45e1ad8dff94c06ce9e2a6ee80f75749e"
+        }
+      },
+      "largest_key": [
+        8517,
+        5498
+      ],
+      "largest_key_stored": 108404,
+      "largest_payload_inflated": 436712,
+      "largest_payload_stored": 122447,
+      "legacy": 7046,
+      "ordered_sha256_x_y_size_le32_then_response": "58a8ccb99751bc886d7c98e30fa9f235cb2a2d573ed6a73e06d978d400ba37ec",
+      "python": "3.12.14",
+      "sqlite": "3.53.1",
+      "transformed": 47611,
+      "zlib": "1.3.2"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat performance and packaging checks on a slower processor with an explicit Python fallback.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Decode German building tiles in a native desktop reader",
+  "updates": [
+    "P03"
+  ]
+}

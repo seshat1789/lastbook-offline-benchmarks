@@ -1,0 +1,129 @@
+{
+  "area": "Personal data",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "N05"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/cost.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/results.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/userfiles/chat-storage.patch"
+    }
+  ],
+  "finding": "In eight main-snapshot samples the first rewrite increased median time from 14.6 to 28.2 ms. The next save fell from 14.8 to 8.3 ms. Histories with longer answers showed smaller storage reductions.",
+  "id": "N06",
+  "limits": "Node CPU proxy for generated histories. Browser storage I/O and low-end device energy use require separate measurements.",
+  "metrics": {
+    "main": {
+      "cpu_proxy_ms": {
+        "candidate_first": {
+          "max": 32.514,
+          "median": 28.176,
+          "min": 26.919
+        },
+        "candidate_next": {
+          "max": 8.661,
+          "median": 8.286,
+          "min": 6.558
+        },
+        "original_first": {
+          "max": 15.833,
+          "median": 14.608,
+          "min": 11.824
+        },
+        "original_next": {
+          "max": 15.91,
+          "median": 14.784,
+          "min": 13.409
+        },
+        "samples": 8
+      },
+      "long_with_sources": {
+        "compact_units": 552441,
+        "original_units": 834391,
+        "reduction_pct": 33.791,
+        "turns": 50
+      },
+      "no_sources": {
+        "compact_units": 9491,
+        "original_units": 10141,
+        "reduction_pct": 6.41,
+        "turns": 50
+      },
+      "short_with_sources": {
+        "compact_units": 2622841,
+        "original_units": 5160391,
+        "reduction_pct": 49.174,
+        "turns": 450
+      }
+    },
+    "pr610": {
+      "cpu_proxy_ms": {
+        "candidate_first": {
+          "max": 32.225,
+          "median": 28.035,
+          "min": 25.874
+        },
+        "candidate_next": {
+          "max": 8.871,
+          "median": 8.133,
+          "min": 7.701
+        },
+        "original_first": {
+          "max": 17.205,
+          "median": 15.29,
+          "min": 14.403
+        },
+        "original_next": {
+          "max": 15.868,
+          "median": 15.158,
+          "min": 13.793
+        },
+        "samples": 8
+      },
+      "long_with_sources": {
+        "compact_units": 552441,
+        "original_units": 834391,
+        "reduction_pct": 33.791,
+        "turns": 50
+      },
+      "no_sources": {
+        "compact_units": 9491,
+        "original_units": 10141,
+        "reduction_pct": 6.41,
+        "turns": 50
+      },
+      "short_with_sources": {
+        "compact_units": 2622841,
+        "original_units": 5160391,
+        "reduction_pct": 49.174,
+        "turns": 450
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Time the first live save after migration and compare a quota retry with eager removal of duplicate preview data.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Measure the first chat rewrite and subsequent saves",
+  "updates": []
+}

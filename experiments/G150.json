@@ -1,0 +1,198 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G149"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/trial.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/worker.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/reopen.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/review.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/replay.py"
+    }
+  ],
+  "finding": "Across six controlled process kills and 17 fresh openings, the expected library reopened. An existing PP14 reader finished its last 151 queries while a new reader saw LP12. Retry after an injected space failure checked 158,590,994 existing bytes before continuing. Three mismatch cases stopped with zero worker writes.",
+  "id": "G150",
+  "limits": "One writer, generated failure points and a same-volume pointer switch. No physical power loss or torn-media test. Both generations depend on shared files. Full switch verification reads the entire selected generation.",
+  "metrics": {
+    "held": {
+      "activeAfter": "PP14",
+      "completed": {
+        "digest": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+        "queries": 157,
+        "rows": 239150,
+        "start": {
+          "indexBytes": 0,
+          "indexCalls": 0,
+          "payloadBytes": 108255,
+          "payloadCalls": 2,
+          "readBytes": 140095,
+          "readCalls": 3,
+          "requestedBytes": 108255,
+          "requests": 2,
+          "tableBytes": 31840,
+          "tableCalls": 1
+        },
+        "total": {
+          "indexBytes": 35862069,
+          "indexCalls": 17744,
+          "payloadBytes": 82962549,
+          "payloadCalls": 22577,
+          "readBytes": 118856458,
+          "readCalls": 40322,
+          "requestedBytes": 114749072,
+          "requests": 20418,
+          "tableBytes": 31840,
+          "tableCalls": 1
+        }
+      },
+      "prefix": {
+        "digest": "d972c102a2a4110f6f5d0376f3d7a4763326b6573c07cc2bdf7fbb01523245c7",
+        "queries": 6,
+        "rows": 6295
+      },
+      "tag": "PP14",
+      "whileHeld": "LP12"
+    },
+    "steps": {
+      "after": {
+        "event": "after-switch",
+        "expected": "PP14",
+        "osKilled": true,
+        "written": 0
+      },
+      "again": {
+        "event": "complete",
+        "expected": "PP14",
+        "osKilled": false,
+        "written": 88
+      },
+      "audit": {
+        "event": "audited",
+        "expected": "PP14",
+        "osKilled": false,
+        "written": 0
+      },
+      "bad": {
+        "event": "prefix mismatch",
+        "expected": "LP12",
+        "osKilled": false,
+        "written": 0
+      },
+      "bad-retained": {
+        "event": "member digest derived/geo/national.lp12",
+        "expected": "PP14",
+        "osKilled": false,
+        "written": 0
+      },
+      "before": {
+        "event": "before-switch",
+        "expected": "LP12",
+        "osKilled": true,
+        "written": 738535673
+      },
+      "confirmed": {
+        "event": "audited",
+        "expected": "PP14",
+        "osKilled": false,
+        "written": 0
+      },
+      "cross": {
+        "event": "shared mismatch",
+        "expected": "LP12",
+        "osKilled": false,
+        "written": 0
+      },
+      "full": {
+        "event": "no-space",
+        "expected": "LP12",
+        "osKilled": false,
+        "written": 88897549
+      },
+      "live-cut": {
+        "event": "after-switch",
+        "expected": "LP12",
+        "osKilled": true,
+        "written": 88
+      },
+      "live-new": {
+        "event": "complete",
+        "expected": "PP14",
+        "osKilled": false,
+        "written": 88
+      },
+      "local-reapply": {
+        "event": "complete",
+        "expected": "PP14",
+        "osKilled": false,
+        "written": 88
+      },
+      "partial": {
+        "event": "killed-mid-group",
+        "expected": "LP12",
+        "osKilled": true,
+        "written": 69693445
+      },
+      "rollback": {
+        "event": "complete",
+        "expected": "LP12",
+        "osKilled": false,
+        "written": 88
+      },
+      "rollback-cut1": {
+        "event": "before-switch",
+        "expected": "PP14",
+        "osKilled": true,
+        "written": 88
+      },
+      "rollback-cut2": {
+        "event": "after-switch",
+        "expected": "LP12",
+        "osKilled": true,
+        "written": 0
+      },
+      "seed": {
+        "event": "complete",
+        "expected": "LP12",
+        "osKilled": false,
+        "written": 1884155338
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with in-flight navigation and an unplugged device, then test recovery from damage to a shared file.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Interrupt both switch directions while a map reader stays open",
+  "updates": [
+    "G107",
+    "G108",
+    "G109"
+  ]
+}

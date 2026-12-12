@@ -1,0 +1,182 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G10"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/bench.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/build.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/container.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/profile.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/profile.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/trial.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    }
+  ],
+  "finding": "TG07 saved 269,826,179 bytes beyond RG04, including the compact tree. All 509,235 pages and both earlier stream digests matched. The empty-cache median rose from 8.257 to 17.334 ms and p95 from 31.859 to 73.586 ms.",
+  "id": "G31",
+  "limits": "Geometry container only. Includes G18 savings. Timed under a warm OS file cache on shared Windows. The new decoder used more than twice the CPU across 216 views.",
+  "metrics": {
+    "build": {
+      "all_geometry_pages_restored": true,
+      "codec": "TG07",
+      "fixed_bytes": 33461746,
+      "geometry_pages_larger": 0,
+      "geometry_pct_smaller": 20.5145,
+      "geometry_stream_bytes": 955719334,
+      "index_stream_bytes": 456439651,
+      "maximum_geometry_page": 101632,
+      "model_bytes": 106496,
+      "model_sha256": "0d4c53e2dd462ed34a82ff35af2e792744b631fe65399c2f995612e6a0436bf3",
+      "node": "v24.22.1",
+      "original_rg04": {
+        "bytes": 1715446910,
+        "sha256": "d90ae151a8e60550176e48a48c572784935bb7714c15567a3a5ffd9c94deab35"
+      },
+      "output": {
+        "bytes": 1445620731,
+        "sha256": "f209776e305e676c4fc80bd568c4ab220ded030361bb6c9562fc9dfa40297543"
+      },
+      "pages": 509235,
+      "pct_smaller": 15.7292,
+      "prior_geometry_bytes": 1202382707,
+      "restored_ix03_sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03",
+      "rows": 65182057,
+      "saved_bytes": 269826179,
+      "total_seconds": 668.153,
+      "training_pages": 1210
+    },
+    "reopen": {
+      "all_page_bindings_passed": true,
+      "node": "v24.22.1",
+      "pages": 509235,
+      "restored_gx03": {
+        "bytes": 1753143808,
+        "sha256": "c53fb4586b791a4b9fe91958155932e8064e9308fc2be0af23b96a439708a060"
+      },
+      "restored_ix03": {
+        "bytes": 988643674,
+        "sha256": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03"
+      },
+      "rows": 65182057,
+      "seconds": 295.474,
+      "tg07_sha256": "f209776e305e676c4fc80bd568c4ab220ded030361bb6c9562fc9dfa40297543",
+      "zlib": "1.3.2.1-motley-285e94b"
+    },
+    "trace": {
+      "node": "v24.22.1",
+      "queries": 648,
+      "rg04": {
+        "cpu_ms": 2938,
+        "geometry_pages": 19266,
+        "index_pages": 19269,
+        "median_ms": 8.257,
+        "p95_ms": 31.859,
+        "read_bytes": 68626290,
+        "reads": 20244,
+        "round_totals_ms": [
+          845.806,
+          727.508,
+          970.832
+        ],
+        "startup_once_ms": 40.587,
+        "total_ms": 2544.146,
+        "views": 216
+      },
+      "rounds": 3,
+      "rows": 368454,
+      "tg07": {
+        "cpu_ms": 6250,
+        "geometry_pages": 19266,
+        "index_pages": 19269,
+        "median_ms": 17.334,
+        "p95_ms": 73.586,
+        "read_bytes": 58417653,
+        "reads": 20145,
+        "round_totals_ms": [
+          1737.817,
+          1533.044,
+          2094.47
+        ],
+        "startup_once_ms": 158.579,
+        "total_ms": 5365.331,
+        "views": 216
+      },
+      "trace_sha256": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8",
+      "views": 72,
+      "words": 16288876
+    }
+  },
+  "needs": "",
+  "next_test": "Measure a lower-complexity decoder on the same pages and test on constrained CPUs before adoption.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Re-encode the German geometry stream in TG07",
+  "updates": [
+    "G18"
+  ]
+}

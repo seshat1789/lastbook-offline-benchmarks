@@ -1,0 +1,107 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/detached-transcript.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/host.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/late.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/late.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/late.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/main-guard.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/main-stock.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/pr610-guard.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/pr610-stock.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/transition-guard.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/window/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/results.json"
+    }
+  ],
+  "finding": "Main and #610 both appeared empty after a same-folder upgrade. Opening the retired library directly recovered the saved page, video, named moment, chat and play position. Removing that old library through Setup removed this copy. Rollback of a later upgrade preserved newly created progress on stock but did not recover the original records.",
+  "id": "N30",
+  "limits": "This extends S44 with real persistent Chromium data created through the application using synthetic libraries and a scripted chat response. The actual Windows bridge ran over pipes in place of native WebView2 callbacks. No user library or native browser database migration was tested.",
+  "metrics": {
+    "main-stock": {
+      "backup_profile": true,
+      "browser": "151.0.7922.34",
+      "confirmed": true,
+      "late": 3,
+      "launches": 14,
+      "progress": 39.115349,
+      "resumed": 39.21449,
+      "retained": false
+    },
+    "pr610-stock": {
+      "backup_profile": true,
+      "browser": "151.0.7922.34",
+      "confirmed": true,
+      "late": 3,
+      "launches": 14,
+      "progress": 39.117513,
+      "resumed": 39.207825,
+      "retained": false
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with WebView2 and the installer in a disposable Windows account, checking the same visible items and playback after restart.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Track Saved, Chat and video progress in an actual browser profile through upgrade",
+  "updates": [
+    "S44",
+    "S45",
+    "N20",
+    "N21",
+    "N22"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/ranked-passage.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/main.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/holdout.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/reach/replay.py"
+    }
+  ],
+  "finding": "For a repeated result the best passage supplied the rank but a later passage replaced its excerpt. The revised excerpt restored the matching words in the card prefix, search tool, first Chat request and citation. Of 144 response comparisons, 20 changed only their excerpt and 124 matched completely, including all 72 keyword-only responses.",
+  "id": "V09",
+  "limits": "Generated semantic controls. Choosing a literal keyword excerpt when the leading semantic passage only paraphrases the question is a product choice. The replay does not measure overall search relevance.",
+  "metrics": {
+    "coverage": {
+      "changed_excerpts_only": 20,
+      "nonempty": 76,
+      "ordered_responses": 144,
+      "rows": 84,
+      "unchanged": 124,
+      "unchanged_keyword_responses": 72
+    },
+    "example": {
+      "ranked": {
+        "card_prefix_has_match": true,
+        "cited_source_has_match": true,
+        "document": "cards",
+        "excerpt_has_match": true,
+        "initial_prompt_has_match": true,
+        "initial_prompt_length": 900,
+        "page": null,
+        "ranks": {
+          "keyword": 1,
+          "meaning": 1
+        },
+        "score": 32.79,
+        "tool_has_match": true
+      },
+      "stock": {
+        "card_prefix_has_match": false,
+        "cited_source_has_match": false,
+        "document": "cards",
+        "excerpt_has_match": false,
+        "initial_prompt_has_match": false,
+        "initial_prompt_length": 762,
+        "page": null,
+        "ranks": {
+          "keyword": 1,
+          "meaning": 1
+        },
+        "score": 32.79,
+        "tool_has_match": false
+      }
+    },
+    "scores": [
+      0.9999,
+      0.7071,
+      0.7071,
+      0.7071
+    ]
+  },
+  "needs": "",
+  "next_test": "Compare excerpt readability with real paraphrases and multi-part questions before choosing a fallback.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Keep the passage that earned the result rank",
+  "updates": [
+    "Q13",
+    "Q17"
+  ]
+}

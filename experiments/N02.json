@@ -1,0 +1,487 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/check_notes.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/client_probe.mjs"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/preserve-notes.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/browser_smoke.cjs"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/personal/preserve-notes.patch"
+    }
+  ],
+  "finding": "The earlier engine fix still hid failed reads and deletes. The combined patch retained 499 notes, preserved the search and guide, and saved entry 500 after retry.",
+  "id": "N02",
+  "limits": "Two OS read failures. Sixteen browser cases used mocked replies, with separate Python tests. No screen-reader check or estimate of real-world prevalence.",
+  "metrics": {
+    "browser": {
+      "results": [
+        {
+          "deleteAll": {
+            "contrast": 16.36,
+            "focus": true,
+            "visible": true
+          },
+          "deleteOne": {
+            "contrast": 6.58,
+            "focus": true,
+            "visible": true
+          },
+          "keep": {
+            "contrast": 6.25,
+            "focus": true,
+            "visible": true
+          },
+          "list": {
+            "contrast": 15.06,
+            "focus": true,
+            "visible": true
+          },
+          "theme": "light",
+          "width": 390
+        },
+        {
+          "deleteAll": {
+            "contrast": 14.94,
+            "focus": true,
+            "visible": true
+          },
+          "deleteOne": {
+            "contrast": 8.84,
+            "focus": true,
+            "visible": true
+          },
+          "keep": {
+            "contrast": 9.59,
+            "focus": true,
+            "visible": true
+          },
+          "list": {
+            "contrast": 15.66,
+            "focus": true,
+            "visible": true
+          },
+          "theme": "dark",
+          "width": 390
+        },
+        {
+          "deleteAll": {
+            "contrast": 15.52,
+            "focus": true,
+            "visible": true
+          },
+          "deleteOne": {
+            "contrast": 6.58,
+            "focus": true,
+            "visible": true
+          },
+          "keep": {
+            "contrast": 5.93,
+            "focus": true,
+            "visible": true
+          },
+          "list": {
+            "contrast": 15.06,
+            "focus": true,
+            "visible": true
+          },
+          "theme": "light",
+          "width": 1280
+        },
+        {
+          "deleteAll": {
+            "contrast": 16.29,
+            "focus": true,
+            "visible": true
+          },
+          "deleteOne": {
+            "contrast": 8.84,
+            "focus": true,
+            "visible": true
+          },
+          "keep": {
+            "contrast": 10.46,
+            "focus": true,
+            "visible": true
+          },
+          "list": {
+            "contrast": 15.66,
+            "focus": true,
+            "visible": true
+          },
+          "theme": "dark",
+          "width": 1280
+        }
+      ],
+      "version": "151.0.7922.34"
+    },
+    "patched": {
+      "client": {
+        "cancel": {
+          "alert": true,
+          "problem": null
+        },
+        "card": {
+          "calls": [
+            {
+              "count": 2,
+              "method": "GET",
+              "status": 503
+            }
+          ],
+          "hidden": false,
+          "warning": true
+        },
+        "confirm": {
+          "alert": true,
+          "problem": null
+        },
+        "deleteAll": {
+          "alerts": 1,
+          "fail": {
+            "count": 2,
+            "method": "POST",
+            "status": 503
+          },
+          "finalCount": 0,
+          "refreshed": false,
+          "retryable": true
+        },
+        "deleteOne": {
+          "alerts": 1,
+          "fail": {
+            "count": 2,
+            "method": "POST",
+            "status": 503
+          },
+          "finalCount": 1,
+          "refreshed": false,
+          "retryable": true
+        },
+        "keep": {
+          "alerts": 1,
+          "fail": {
+            "count": 2,
+            "method": "POST",
+            "status": 503
+          },
+          "finalCount": 3,
+          "retained": true,
+          "sameDraft": true
+        },
+        "lateDeleteAll": {
+          "replacedView": false
+        },
+        "lateDeleteOne": {
+          "replacedView": false
+        },
+        "lateOffer": {
+          "originalDetached": true,
+          "replacedOffer": false
+        },
+        "list": {
+          "alert": true,
+          "fail": {
+            "count": 2,
+            "method": "GET",
+            "status": 503
+          },
+          "falseEmpty": false,
+          "recoveredRows": 2
+        },
+        "remote": {
+          "hidden": true,
+          "offered": false,
+          "status": [
+            403,
+            403
+          ]
+        }
+      },
+      "tests": 14,
+      "windows_lock": {
+        "after": 42829,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true,
+        "winerror": null
+      },
+      "windows_share": {
+        "after": 42829,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true,
+        "winerror": null
+      }
+    },
+    "prior": {
+      "client": {
+        "cancel": {
+          "alert": false,
+          "problem": "TypeError"
+        },
+        "card": {
+          "calls": [
+            {
+              "count": 2,
+              "method": "GET",
+              "status": 200
+            },
+            {
+              "count": 2,
+              "method": "GET",
+              "status": 200
+            }
+          ],
+          "hidden": false,
+          "warning": false
+        },
+        "confirm": {
+          "alert": false,
+          "problem": "TypeError"
+        },
+        "deleteAll": {
+          "alerts": 0,
+          "fail": {
+            "count": 2,
+            "method": "POST",
+            "status": 503
+          },
+          "finalCount": 2,
+          "refreshed": true,
+          "retryable": false
+        },
+        "deleteOne": {
+          "alerts": 0,
+          "fail": {
+            "count": 2,
+            "method": "POST",
+            "status": 503
+          },
+          "finalCount": 2,
+          "refreshed": true,
+          "retryable": false
+        },
+        "keep": {
+          "alerts": 2,
+          "fail": {
+            "count": 2,
+            "method": "POST",
+            "status": 503
+          },
+          "finalCount": 3,
+          "retained": true,
+          "sameDraft": true
+        },
+        "lateDeleteAll": {
+          "replacedView": true
+        },
+        "lateDeleteOne": {
+          "replacedView": true
+        },
+        "lateOffer": {
+          "originalDetached": true,
+          "replacedOffer": true
+        },
+        "list": {
+          "alert": false,
+          "fail": {
+            "count": 2,
+            "method": "GET",
+            "status": 200
+          },
+          "falseEmpty": true,
+          "recoveredRows": 0
+        },
+        "remote": {
+          "hidden": true,
+          "offered": false,
+          "status": [
+            403,
+            403
+          ]
+        }
+      },
+      "tests": 12,
+      "windows_lock": {
+        "after": 42829,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true,
+        "winerror": null
+      },
+      "windows_share": {
+        "after": 42829,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 499,
+        "retry_count": 500,
+        "retry_preserved_all": true,
+        "status": 503,
+        "unchanged": true,
+        "winerror": null
+      }
+    },
+    "upstream": {
+      "client": {
+        "cancel": {
+          "alert": false,
+          "problem": "TypeError"
+        },
+        "card": {
+          "calls": [
+            {
+              "count": 2,
+              "method": "GET",
+              "status": 200
+            },
+            {
+              "count": 2,
+              "method": "GET",
+              "status": 200
+            }
+          ],
+          "hidden": false,
+          "warning": false
+        },
+        "confirm": {
+          "alert": false,
+          "problem": "TypeError"
+        },
+        "deleteAll": {
+          "alerts": 0,
+          "fail": {
+            "count": 0,
+            "method": "POST",
+            "status": 200
+          },
+          "finalCount": 0,
+          "refreshed": true,
+          "retryable": false
+        },
+        "deleteOne": {
+          "alerts": 0,
+          "fail": {
+            "count": 2,
+            "method": "POST",
+            "status": 200
+          },
+          "finalCount": 2,
+          "refreshed": true,
+          "retryable": false
+        },
+        "keep": {
+          "alerts": 0,
+          "fail": {
+            "count": 1,
+            "method": "POST",
+            "status": 200
+          },
+          "finalCount": 1,
+          "retained": false,
+          "sameDraft": false
+        },
+        "lateDeleteAll": {
+          "replacedView": true
+        },
+        "lateDeleteOne": {
+          "replacedView": true
+        },
+        "lateOffer": {
+          "originalDetached": true,
+          "replacedOffer": true
+        },
+        "list": {
+          "alert": false,
+          "fail": {
+            "count": 2,
+            "method": "GET",
+            "status": 200
+          },
+          "falseEmpty": true,
+          "recoveredRows": 0
+        },
+        "remote": {
+          "hidden": true,
+          "offered": false,
+          "status": [
+            403,
+            403
+          ]
+        }
+      },
+      "tests": 8,
+      "windows_lock": {
+        "after": 140,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 0,
+        "retry_count": 2,
+        "retry_preserved_all": false,
+        "status": 200,
+        "unchanged": false,
+        "winerror": null
+      },
+      "windows_share": {
+        "after": 140,
+        "before": 42829,
+        "errno": 13,
+        "original_ids_retained": 0,
+        "retry_count": 2,
+        "retry_preserved_all": false,
+        "status": 200,
+        "unchanged": false,
+        "winerror": null
+      }
+    }
+  },
+  "needs": "Use Lastbook-notes-retry.patch alone. It includes the earlier engine fix and client changes.",
+  "next_test": "Test retry, navigation and accessibility in the packaged app.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Preserve notes through visible retry",
+  "updates": [
+    "N01"
+  ]
+}

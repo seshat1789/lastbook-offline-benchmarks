@@ -1,0 +1,293 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "I05",
+    "N03",
+    "B06"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/review/check.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/review/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/review/pending-tested.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/review/staged-tested.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geographic-pair-with-tests.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/pending-io.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/retry/windows-map-fixtures.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/preserve/notes-safe-edits.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/bounded-build.patch"
+    }
+  ],
+  "finding": "Listing the new tests in CONTRIBUTING resolved the staging and upgrade test-list failures. Staging passed eight checks alone and 52 with fixture cleanup. Upgrade recovery, bounded extraction and notes together passed 54.",
+  "id": "I06",
+  "limits": "Focused Python runs. Staging and fixture changes target #610. Upgrade recovery, bounded extraction and notes target fd72652 and passed 9, 32 and 19 checks individually.",
+  "metrics": {
+    "platform": "win32",
+    "python": "3.12.14",
+    "runs": {
+      "bounded": {
+        "counts": {
+          "test_library_extract": 29,
+          "test_test_list": 3
+        },
+        "failures": [],
+        "patches": [
+          {
+            "files": [
+              "engine/library.py",
+              "app/tests/test_library_extract.py"
+            ],
+            "name": "bounded-build.patch",
+            "sha256": "0c597fd7c74bb76fd431cc6cb14e707ac571a0178db9264647336de0c0f601db"
+          }
+        ],
+        "status": "OK",
+        "total": 32
+      },
+      "combined": {
+        "counts": {
+          "test_library_extract": 29,
+          "test_notes": 16,
+          "test_pending_io": 6,
+          "test_test_list": 3
+        },
+        "failures": [],
+        "patches": [
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_pending_io.py",
+              "CONTRIBUTING.md"
+            ],
+            "name": "pending-tested.patch",
+            "sha256": "18ba8db4dc10a6dc4264f4ff628cf181fd514825aae2a812ec97266d78215b7f"
+          },
+          {
+            "files": [
+              "engine/library.py",
+              "app/tests/test_library_extract.py"
+            ],
+            "name": "bounded-build.patch",
+            "sha256": "0c597fd7c74bb76fd431cc6cb14e707ac571a0178db9264647336de0c0f601db"
+          },
+          {
+            "files": [
+              "engine/notes.py",
+              "web/app.js",
+              "app/tests/test_notes.py",
+              "app/tests/notes_test.mjs"
+            ],
+            "name": "notes-safe-edits.patch",
+            "sha256": "c25193ba97bab910f07b69e079825be42f87f69e1b77d4bf550b5f1cbb458884"
+          }
+        ],
+        "status": "OK",
+        "total": 54
+      },
+      "guard": {
+        "counts": {
+          "test_geometry_pair": 5,
+          "test_test_list": 3
+        },
+        "failures": [],
+        "patches": [
+          {
+            "files": [
+              "engine/setup/geometry_pair.py",
+              "engine/setup/install.py",
+              "packaging/linux/stage_linux.py",
+              "app/tests/geo_fixture.py",
+              "app/tests/test_geometry_pair.py",
+              "CONTRIBUTING.md"
+            ],
+            "name": "staged-tested.patch",
+            "sha256": "ee7e28301ffe93c403741f666683e6dce52d571ec3eabe3ff5067ee633220d46"
+          }
+        ],
+        "status": "OK",
+        "total": 8
+      },
+      "guard_with_fixture_fix": {
+        "counts": {
+          "test_geometry_pair": 5,
+          "test_multi_map": 34,
+          "test_stage_linux": 10,
+          "test_test_list": 3
+        },
+        "failures": [],
+        "patches": [
+          {
+            "files": [
+              "engine/setup/geometry_pair.py",
+              "engine/setup/install.py",
+              "packaging/linux/stage_linux.py",
+              "app/tests/geo_fixture.py",
+              "app/tests/test_geometry_pair.py",
+              "CONTRIBUTING.md"
+            ],
+            "name": "staged-tested.patch",
+            "sha256": "ee7e28301ffe93c403741f666683e6dce52d571ec3eabe3ff5067ee633220d46"
+          },
+          {
+            "files": [
+              "app/tests/test_map_sets.py",
+              "app/tests/test_multi_map.py"
+            ],
+            "name": "windows-map-fixtures.patch",
+            "sha256": "10c5ba0753ba4ab976d65d2966cad494780176855e9e83edbfd0124decf6ed05"
+          }
+        ],
+        "status": "OK",
+        "total": 52
+      },
+      "notes": {
+        "counts": {
+          "test_notes": 16,
+          "test_test_list": 3
+        },
+        "failures": [],
+        "patches": [
+          {
+            "files": [
+              "engine/notes.py",
+              "web/app.js",
+              "app/tests/test_notes.py",
+              "app/tests/notes_test.mjs"
+            ],
+            "name": "notes-safe-edits.patch",
+            "sha256": "c25193ba97bab910f07b69e079825be42f87f69e1b77d4bf550b5f1cbb458884"
+          }
+        ],
+        "status": "OK",
+        "total": 19
+      },
+      "pending": {
+        "counts": {
+          "test_pending_io": 6,
+          "test_test_list": 3
+        },
+        "failures": [],
+        "patches": [
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_pending_io.py",
+              "CONTRIBUTING.md"
+            ],
+            "name": "pending-tested.patch",
+            "sha256": "18ba8db4dc10a6dc4264f4ff628cf181fd514825aae2a812ec97266d78215b7f"
+          }
+        ],
+        "status": "OK",
+        "total": 9
+      },
+      "prior_guard": {
+        "counts": {
+          "test_test_list": 3
+        },
+        "failures": [
+          "test_every_test_module_is_in_the_contributing_command (app.tests.test_test_list.TestList.test_every_test_module_is_in_the_contributing_command)"
+        ],
+        "patches": [
+          {
+            "files": [
+              "engine/setup/geometry_pair.py",
+              "engine/setup/install.py",
+              "packaging/linux/stage_linux.py",
+              "app/tests/geo_fixture.py",
+              "app/tests/test_geometry_pair.py"
+            ],
+            "name": "geographic-pair-with-tests.patch",
+            "sha256": "aeac472efde013be89ab56620212599175b33b8f03b7c13493bd22a4984d5a3e"
+          }
+        ],
+        "status": "FAILED (failures=1)",
+        "total": 3
+      },
+      "prior_pending": {
+        "counts": {
+          "test_test_list": 3
+        },
+        "failures": [
+          "test_every_test_module_is_in_the_contributing_command (app.tests.test_test_list.TestList.test_every_test_module_is_in_the_contributing_command)"
+        ],
+        "patches": [
+          {
+            "files": [
+              "engine/setup/api.py",
+              "app/tests/test_pending_io.py"
+            ],
+            "name": "pending-io.patch",
+            "sha256": "ee2b03223c8d79e660d2e3ff1225368b665c74b667bf9bc84a5da47294d9dfa2"
+          }
+        ],
+        "status": "FAILED (failures=1)",
+        "total": 3
+      },
+      "stock_610": {
+        "counts": {
+          "test_test_list": 3
+        },
+        "failures": [],
+        "patches": [],
+        "status": "OK",
+        "total": 3
+      },
+      "stock_main": {
+        "counts": {
+          "test_test_list": 3
+        },
+        "failures": [],
+        "patches": [],
+        "status": "OK",
+        "total": 3
+      }
+    },
+    "sources": {
+      "branch": "e245f2a975299e3ef148b315101c286a9f52174c",
+      "main": "fd72652e15613b083bf63d1e96d0c347435d93e8"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the upstream command on each updated base before proposing the patches separately.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Register additional test modules in the project test command",
+  "updates": [
+    "R10",
+    "S10"
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/check.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/combined-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/combined-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/de.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/guard-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/guard-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ordering.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ordering.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/ri.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/stale.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/terrain.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/timed.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/viewport/transport.py"
+    }
+  ],
+  "finding": "At two map boundaries the original stopped after six empty replies in four browser comparisons. An extra paint loaded three available tiles. The patch requested all nine tiles automatically and reached the exact recovered canvas in each run. The available PNGs added 188,407 bytes in Rhode Island and 209,468 in Delaware.",
+  "id": "P41",
+  "limits": "The held empty replies arrived after the rest of the map had settled. Another repaint can hide the bug. The additional image requests involve real reads and decoding. The six-request cap remained in place in the isolated checks.",
+  "metrics": {
+    "observations": [
+      {
+        "after_extra_draw": {
+          "cached": 9,
+          "camera": [
+            42.199224389061115,
+            -71.5869140625,
+            12
+          ],
+          "canvas": "423cd3a14847ff9ed3040858162626357e3fedcd61a86b20b9fff5e781182af7",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 17,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "auto": {
+          "cached": 6,
+          "camera": [
+            42.199224389061115,
+            -71.5869140625,
+            12
+          ],
+          "canvas": "db511cbbf0a864d7555fc8d8388cdff953385454a670a4e47132b33ffc52a7cc",
+          "drawn": 0,
+          "loading": 0,
+          "paints": 14,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "autoRequests": 6,
+        "mode": "stock",
+        "state": "ri",
+        "tag": "main"
+      },
+      {
+        "after_extra_draw": {
+          "cached": 9,
+          "camera": [
+            42.199224389061115,
+            -71.5869140625,
+            12
+          ],
+          "canvas": "423cd3a14847ff9ed3040858162626357e3fedcd61a86b20b9fff5e781182af7",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 18,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "auto": {
+          "cached": 9,
+          "camera": [
+            42.199224389061115,
+            -71.5869140625,
+            12
+          ],
+          "canvas": "423cd3a14847ff9ed3040858162626357e3fedcd61a86b20b9fff5e781182af7",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 17,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "autoRequests": 9,
+        "mode": "patched",
+        "state": "ri",
+        "tag": "main"
+      },
+      {
+        "after_extra_draw": {
+          "cached": 9,
+          "camera": [
+            40.014152931841146,
+            -75.3662109375,
+            12
+          ],
+          "canvas": "186b2c5759a2ab38ba9ad62652e522d6c488745343159b33503830ba9d85346b",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 18,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "auto": {
+          "cached": 6,
+          "camera": [
+            40.014152931841146,
+            -75.3662109375,
+            12
+          ],
+          "canvas": "94173c00b89bd4998921493af97e6d6f1ab46215c0e46ab5eaa80303e8ce82d0",
+          "drawn": 0,
+          "loading": 0,
+          "paints": 15,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "autoRequests": 6,
+        "mode": "stock",
+        "state": "de",
+        "tag": "610"
+      },
+      {
+        "after_extra_draw": {
+          "cached": 9,
+          "camera": [
+            40.014152931841146,
+            -75.3662109375,
+            12
+          ],
+          "canvas": "186b2c5759a2ab38ba9ad62652e522d6c488745343159b33503830ba9d85346b",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 21,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "auto": {
+          "cached": 9,
+          "camera": [
+            40.014152931841146,
+            -75.3662109375,
+            12
+          ],
+          "canvas": "186b2c5759a2ab38ba9ad62652e522d6c488745343159b33503830ba9d85346b",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 20,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "autoRequests": 9,
+        "mode": "patched",
+        "state": "de",
+        "tag": "610"
+      },
+      {
+        "after_extra_draw": {
+          "cached": 9,
+          "camera": [
+            40.014152931841146,
+            -75.3662109375,
+            12
+          ],
+          "canvas": "186b2c5759a2ab38ba9ad62652e522d6c488745343159b33503830ba9d85346b",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 18,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "auto": {
+          "cached": 6,
+          "camera": [
+            40.014152931841146,
+            -75.3662109375,
+            12
+          ],
+          "canvas": "94173c00b89bd4998921493af97e6d6f1ab46215c0e46ab5eaa80303e8ce82d0",
+          "drawn": 0,
+          "loading": 0,
+          "paints": 15,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "autoRequests": 6,
+        "mode": "stock",
+        "state": "de",
+        "tag": "main"
+      },
+      {
+        "after_extra_draw": {
+          "cached": 9,
+          "camera": [
+            40.014152931841146,
+            -75.3662109375,
+            12
+          ],
+          "canvas": "186b2c5759a2ab38ba9ad62652e522d6c488745343159b33503830ba9d85346b",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 19,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "auto": {
+          "cached": 9,
+          "camera": [
+            40.014152931841146,
+            -75.3662109375,
+            12
+          ],
+          "canvas": "186b2c5759a2ab38ba9ad62652e522d6c488745343159b33503830ba9d85346b",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 18,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "autoRequests": 9,
+        "mode": "patched",
+        "state": "de",
+        "tag": "main"
+      },
+      {
+        "after_extra_draw": {
+          "cached": 9,
+          "camera": [
+            42.199224389061115,
+            -71.5869140625,
+            12
+          ],
+          "canvas": "423cd3a14847ff9ed3040858162626357e3fedcd61a86b20b9fff5e781182af7",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 16,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "auto": {
+          "cached": 6,
+          "camera": [
+            42.199224389061115,
+            -71.5869140625,
+            12
+          ],
+          "canvas": "db511cbbf0a864d7555fc8d8388cdff953385454a670a4e47132b33ffc52a7cc",
+          "drawn": 0,
+          "loading": 0,
+          "paints": 14,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "autoRequests": 6,
+        "mode": "stock",
+        "state": "ri",
+        "tag": "610"
+      },
+      {
+        "after_extra_draw": {
+          "cached": 9,
+          "camera": [
+            42.199224389061115,
+            -71.5869140625,
+            12
+          ],
+          "canvas": "423cd3a14847ff9ed3040858162626357e3fedcd61a86b20b9fff5e781182af7",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 18,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "auto": {
+          "cached": 9,
+          "camera": [
+            42.199224389061115,
+            -71.5869140625,
+            12
+          ],
+          "canvas": "423cd3a14847ff9ed3040858162626357e3fedcd61a86b20b9fff5e781182af7",
+          "drawn": 3,
+          "loading": 0,
+          "paints": 17,
+          "pending": 0,
+          "ready": true,
+          "size": [
+            626,
+            523
+          ]
+        },
+        "autoRequests": 9,
+        "mode": "patched",
+        "state": "ri",
+        "tag": "610"
+      }
+    ],
+    "ordering": {
+      "empty": {
+        "cached": 9,
+        "calls": 9,
+        "paints": 2,
+        "peak": 6
+      },
+      "failed": {
+        "cached": 9,
+        "calls": 9,
+        "paints": 2,
+        "peak": 6
+      },
+      "one": {
+        "cached": 1,
+        "calls": 1,
+        "paints": 1,
+        "peak": 1
+      },
+      "replaced": {
+        "cached": 0,
+        "calls": 6,
+        "paints": 1,
+        "peak": 6
+      }
+    },
+    "png_bytes": {
+      "de": 209468,
+      "ri": 188407
+    }
+  },
+  "needs": "",
+  "next_test": "Check transitions between two installed regions and late failures while leaving the map.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Resume terrain requests when all six responses are empty",
+  "updates": [
+    "T16",
+    "G112"
+  ]
+}

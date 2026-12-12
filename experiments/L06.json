@@ -1,0 +1,203 @@
+{
+  "area": "Startup and guide loading",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/catalog.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/catalog_reads.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/skip-unused-catalog.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/reopen-saved.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/README.md"
+    }
+  ],
+  "finding": "Seven opens of a page without links avoided 10,971,191 logical catalog bytes per bridge mode. The replies and refreshes matched. Linked pages still read the catalog and showed slower controls.",
+  "id": "L06",
+  "limits": "Generated catalog, short timing runs and warm filesystem caches. Keep this optimization independent of the page-recovery fixes.",
+  "metrics": {
+    "combined": {
+      "buffer": {
+        "linked": {
+          "catalog_bytes": 10971191,
+          "catalog_reads": 7,
+          "median_ms": 23.151,
+          "milliseconds": [
+            23.71,
+            24.528,
+            23.151,
+            22.963,
+            22.571,
+            28.485,
+            19.928
+          ],
+          "opens": 7,
+          "refreshed_sha256": "53ca60d2820dd7b879c1fe10dcfc26f581aeb1593b0748af3bb5f3380e6abe53",
+          "reply_sha256": "1c590c71b4e6b2201ec8f06e5ae97b5f065b03e62f79a008ffffb7b9c89ed263"
+        },
+        "plain": {
+          "catalog_bytes": 0,
+          "catalog_reads": 0,
+          "median_ms": 10.497,
+          "milliseconds": [
+            9.444,
+            11.028,
+            11.194,
+            10.514,
+            7.614,
+            10.497,
+            9.985
+          ],
+          "opens": 7,
+          "refreshed_sha256": "debc387e7607df2e3bd072156f4b0a0b0b802fa8c1e04ff4a0ecb95efb8ac256",
+          "reply_sha256": "03e0e3d0d75c4f4b4425827f2233dd407c48ee57030c72ef0a656cf06aadac5f"
+        }
+      },
+      "catalog_bytes": 1567313,
+      "catalog_rows": 8192,
+      "parser": "4.15.0",
+      "platform": "win32",
+      "python": "3.12.14",
+      "stream": {
+        "linked": {
+          "catalog_bytes": 10971191,
+          "catalog_reads": 7,
+          "median_ms": 22.646,
+          "milliseconds": [
+            20.132,
+            19.016,
+            24.044,
+            20.475,
+            22.646,
+            29.384,
+            27.015
+          ],
+          "opens": 7,
+          "refreshed_sha256": "53ca60d2820dd7b879c1fe10dcfc26f581aeb1593b0748af3bb5f3380e6abe53",
+          "reply_sha256": "1c590c71b4e6b2201ec8f06e5ae97b5f065b03e62f79a008ffffb7b9c89ed263"
+        },
+        "plain": {
+          "catalog_bytes": 0,
+          "catalog_reads": 0,
+          "median_ms": 7.716,
+          "milliseconds": [
+            7.239,
+            7.716,
+            6.756,
+            8.787,
+            11.099,
+            8.276,
+            7.0
+          ],
+          "opens": 7,
+          "refreshed_sha256": "debc387e7607df2e3bd072156f4b0a0b0b802fa8c1e04ff4a0ecb95efb8ac256",
+          "reply_sha256": "03e0e3d0d75c4f4b4425827f2233dd407c48ee57030c72ef0a656cf06aadac5f"
+        }
+      },
+      "tests": 8
+    },
+    "stock": {
+      "buffer": {
+        "linked": {
+          "catalog_bytes": 10971191,
+          "catalog_reads": 7,
+          "median_ms": 21.657,
+          "milliseconds": [
+            17.662,
+            23.698,
+            22.07,
+            17.41,
+            22.081,
+            17.924,
+            21.657
+          ],
+          "opens": 7,
+          "refreshed_sha256": "53ca60d2820dd7b879c1fe10dcfc26f581aeb1593b0748af3bb5f3380e6abe53",
+          "reply_sha256": "1c590c71b4e6b2201ec8f06e5ae97b5f065b03e62f79a008ffffb7b9c89ed263"
+        },
+        "plain": {
+          "catalog_bytes": 10971191,
+          "catalog_reads": 7,
+          "median_ms": 19.059,
+          "milliseconds": [
+            21.538,
+            18.353,
+            19.059,
+            18.209,
+            19.001,
+            19.39,
+            19.501
+          ],
+          "opens": 7,
+          "refreshed_sha256": "debc387e7607df2e3bd072156f4b0a0b0b802fa8c1e04ff4a0ecb95efb8ac256",
+          "reply_sha256": "03e0e3d0d75c4f4b4425827f2233dd407c48ee57030c72ef0a656cf06aadac5f"
+        }
+      },
+      "catalog_bytes": 1567313,
+      "catalog_rows": 8192,
+      "parser": "4.15.0",
+      "platform": "win32",
+      "python": "3.12.14",
+      "stream": {
+        "linked": {
+          "catalog_bytes": 10971191,
+          "catalog_reads": 7,
+          "median_ms": 20.114,
+          "milliseconds": [
+            18.886,
+            20.516,
+            18.253,
+            20.263,
+            20.114,
+            18.341,
+            23.049
+          ],
+          "opens": 7,
+          "refreshed_sha256": "53ca60d2820dd7b879c1fe10dcfc26f581aeb1593b0748af3bb5f3380e6abe53",
+          "reply_sha256": "1c590c71b4e6b2201ec8f06e5ae97b5f065b03e62f79a008ffffb7b9c89ed263"
+        },
+        "plain": {
+          "catalog_bytes": 10971191,
+          "catalog_reads": 7,
+          "median_ms": 17.865,
+          "milliseconds": [
+            17.289,
+            17.706,
+            17.727,
+            19.455,
+            20.355,
+            17.865,
+            19.69
+          ],
+          "opens": 7,
+          "refreshed_sha256": "debc387e7607df2e3bd072156f4b0a0b0b802fa8c1e04ff4a0ecb95efb8ac256",
+          "reply_sha256": "03e0e3d0d75c4f4b4425827f2233dd407c48ee57030c72ef0a656cf06aadac5f"
+        }
+      },
+      "tests": 2
+    }
+  },
+  "needs": "",
+  "next_test": "Sample the share of linkless saved pages and repeat on lower-end hardware.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Skip the catalog for linkless saved pages",
+  "updates": [
+    "L01"
+  ]
+}

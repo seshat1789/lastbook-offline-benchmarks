@@ -1,0 +1,387 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [
+    "A06"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/counters.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/counts.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/metrics.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/near_fast.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/test_fast.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/prior/address_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/prior/compare_search.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/prior/exact_index.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/prior/read_v2.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/prior/repack.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/indexlab/prior/search_pages.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/read_v2.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/near_check.py"
+    }
+  ],
+  "finding": "All 1,452 ordered responses matched the corrected reader. Median crowded lookup fell 22.27 → 5.49 ms. Filtered cases rose 30.62 → 33.97 ms. Both corrected readers found 120/120 targets.",
+  "id": "A09",
+  "limits": "Separate v2 prototype. Repeated probes use a shared cache and selected difficult cases. Broad prefixes dropped from 6,554 to 270 block queries. G09 uses legacy ranking.",
+  "metrics": {
+    "database_bytes": 347267072,
+    "exact_first": {
+      "corrected": {
+        "1": 24,
+        "499": 24,
+        "500": 24,
+        "501": 24,
+        "last": 24
+      },
+      "legacy_cap": {
+        "1": 24,
+        "499": 24,
+        "500": 24,
+        "501": 0,
+        "last": 0
+      },
+      "shortlist": {
+        "1": 24,
+        "499": 24,
+        "500": 24,
+        "501": 24,
+        "last": 24
+      }
+    },
+    "groups": {
+      "broad_prefix": {
+        "corrected": {
+          "max_ms": 788.364,
+          "median_ms": 155.504,
+          "p95_ms": 602.367,
+          "sum_ms": 13885.35
+        },
+        "legacy_cap": {
+          "max_ms": 651.72,
+          "median_ms": 132.832,
+          "p95_ms": 546.216,
+          "sum_ms": 12239.27
+        },
+        "legacy_differences": 0,
+        "nonempty": 24,
+        "queries": 24,
+        "shortlist": {
+          "max_ms": 78.722,
+          "median_ms": 8.815,
+          "p95_ms": 27.361,
+          "sum_ms": 803.9
+        },
+        "shortlist_differences": 0
+      },
+      "crowded_filter": {
+        "corrected": {
+          "max_ms": 126.972,
+          "median_ms": 30.622,
+          "p95_ms": 111.793,
+          "sum_ms": 1642.91
+        },
+        "legacy_cap": {
+          "max_ms": 131.147,
+          "median_ms": 39.51,
+          "p95_ms": 126.324,
+          "sum_ms": 1790.24
+        },
+        "legacy_differences": 0,
+        "nonempty": 12,
+        "queries": 12,
+        "shortlist": {
+          "max_ms": 123.824,
+          "median_ms": 33.972,
+          "p95_ms": 113.933,
+          "sum_ms": 1719.18
+        },
+        "shortlist_differences": 0
+      },
+      "crowded_number_first": {
+        "corrected": {
+          "max_ms": 81.927,
+          "median_ms": 24.64,
+          "p95_ms": 56.676,
+          "sum_ms": 2081.72
+        },
+        "legacy_cap": {
+          "max_ms": 104.797,
+          "median_ms": 9.868,
+          "p95_ms": 25.152,
+          "sum_ms": 909.42
+        },
+        "legacy_differences": 24,
+        "nonempty": 24,
+        "queries": 24,
+        "shortlist": {
+          "max_ms": 42.586,
+          "median_ms": 7.116,
+          "p95_ms": 14.917,
+          "sum_ms": 599.6
+        },
+        "shortlist_differences": 0
+      },
+      "crowded_prefix": {
+        "corrected": {
+          "max_ms": 381.121,
+          "median_ms": 46.546,
+          "p95_ms": 248.738,
+          "sum_ms": 9016.79
+        },
+        "legacy_cap": {
+          "max_ms": 333.705,
+          "median_ms": 19.485,
+          "p95_ms": 200.853,
+          "sum_ms": 5263.01
+        },
+        "legacy_differences": 13,
+        "nonempty": 48,
+        "queries": 48,
+        "shortlist": {
+          "max_ms": 38.906,
+          "median_ms": 5.715,
+          "p95_ms": 21.571,
+          "sum_ms": 1173.73
+        },
+        "shortlist_differences": 0
+      },
+      "crowded_top1": {
+        "corrected": {
+          "max_ms": 85.021,
+          "median_ms": 22.273,
+          "p95_ms": 60.078,
+          "sum_ms": 9799.45
+        },
+        "legacy_cap": {
+          "max_ms": 78.939,
+          "median_ms": 8.976,
+          "p95_ms": 16.642,
+          "sum_ms": 3733.26
+        },
+        "legacy_differences": 48,
+        "nonempty": 120,
+        "queries": 120,
+        "shortlist": {
+          "max_ms": 49.682,
+          "median_ms": 5.493,
+          "p95_ms": 13.092,
+          "sum_ms": 2434.61
+        },
+        "shortlist_differences": 0
+      },
+      "crowded_top8": {
+        "corrected": {
+          "max_ms": 94.933,
+          "median_ms": 23.442,
+          "p95_ms": 58.048,
+          "sum_ms": 1972.55
+        },
+        "legacy_cap": {
+          "max_ms": 38.613,
+          "median_ms": 9.413,
+          "p95_ms": 18.383,
+          "sum_ms": 777.76
+        },
+        "legacy_differences": 24,
+        "nonempty": 24,
+        "queries": 24,
+        "shortlist": {
+          "max_ms": 16.366,
+          "median_ms": 5.514,
+          "p95_ms": 12.879,
+          "sum_ms": 473.96
+        },
+        "shortlist_differences": 0
+      },
+      "mixed": {
+        "corrected": {
+          "max_ms": 832.479,
+          "median_ms": 4.002,
+          "p95_ms": 37.244,
+          "sum_ms": 9498.04
+        },
+        "legacy_cap": {
+          "max_ms": 562.888,
+          "median_ms": 4.053,
+          "p95_ms": 22.851,
+          "sum_ms": 8311.58
+        },
+        "legacy_differences": 7,
+        "nonempty": 202,
+        "queries": 232,
+        "shortlist": {
+          "max_ms": 505.178,
+          "median_ms": 3.78,
+          "p95_ms": 25.42,
+          "sum_ms": 6863.53
+        },
+        "shortlist_differences": 0
+      }
+    },
+    "per_reader": 1452,
+    "runs": 3,
+    "sql_counts": {
+      "broad_prefix": {
+        "corrected": {
+          "block_queries": 6554,
+          "locality_ids": 37654,
+          "locality_queries": 4334,
+          "probes": 24
+        },
+        "legacy_cap": {
+          "block_queries": 4610,
+          "locality_ids": 10228,
+          "locality_queries": 2976,
+          "probes": 24
+        },
+        "shortlist": {
+          "block_queries": 270,
+          "late_spelling_ids": 60,
+          "late_spelling_queries": 24,
+          "locality_ids": 102,
+          "locality_queries": 24,
+          "probes": 24
+        }
+      },
+      "crowded_number_first": {
+        "corrected": {
+          "block_queries": 62,
+          "locality_ids": 40667,
+          "locality_queries": 94,
+          "probes": 24
+        },
+        "legacy_cap": {
+          "block_queries": 24,
+          "locality_ids": 11110,
+          "locality_queries": 24,
+          "probes": 24
+        },
+        "shortlist": {
+          "block_queries": 62,
+          "locality_ids": 179,
+          "locality_queries": 24,
+          "probes": 24
+        }
+      },
+      "crowded_prefix": {
+        "corrected": {
+          "block_queries": 2664,
+          "locality_ids": 103193,
+          "locality_queries": 2011,
+          "probes": 48
+        },
+        "legacy_cap": {
+          "block_queries": 2002,
+          "locality_ids": 22126,
+          "locality_queries": 1461,
+          "probes": 48
+        },
+        "shortlist": {
+          "block_queries": 353,
+          "late_spelling_ids": 55,
+          "late_spelling_queries": 35,
+          "locality_ids": 201,
+          "locality_queries": 48,
+          "probes": 48
+        }
+      },
+      "crowded_top1": {
+        "corrected": {
+          "block_queries": 310,
+          "locality_ids": 203335,
+          "locality_queries": 470,
+          "probes": 120
+        },
+        "legacy_cap": {
+          "block_queries": 120,
+          "locality_ids": 55550,
+          "locality_queries": 120,
+          "probes": 120
+        },
+        "shortlist": {
+          "block_queries": 310,
+          "locality_ids": 120,
+          "locality_queries": 120,
+          "probes": 120
+        }
+      },
+      "crowded_top8": {
+        "corrected": {
+          "block_queries": 62,
+          "locality_ids": 40667,
+          "locality_queries": 94,
+          "probes": 24
+        },
+        "legacy_cap": {
+          "block_queries": 24,
+          "locality_ids": 11110,
+          "locality_queries": 24,
+          "probes": 24
+        },
+        "shortlist": {
+          "block_queries": 62,
+          "locality_ids": 179,
+          "locality_queries": 24,
+          "probes": 24
+        }
+      }
+    }
+  },
+  "needs": "The 347,267,072-byte v2 database and round D helpers.",
+  "next_test": "Check the duplicate fix in A14 and time mixed queries on cold caches.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Defer locality lookups on tight v2",
+  "updates": [
+    "A07"
+  ]
+}

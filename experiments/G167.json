@@ -1,0 +1,140 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/apply.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/catalog.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/lp12.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/native.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/next.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/next.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/op18.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/pp14.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/review.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/run.ps1"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/wholezip.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/zipmeter.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/archives.json"
+    }
+  ],
+  "finding": "Keeping LP12 intact and sharing eleven files with PP14 required 1,327,492,277 extra logical bytes, saving 495,920,470 over writing all 16 members. Staging both generations peaked at 3,211,615,271 logical and 3,213,201,496 allocated bytes. The old files kept only for rollback occupy 1,388,199,717 logical bytes.",
+  "id": "G167",
+  "limits": "G149 assumed a previously split installation. This test instead kept the existing research extraction. The resolver changes how a file is selected. The measured staging peak excludes source ZIPs and filesystem bookkeeping. A later pointer swap briefly adds 66 bytes.",
+  "metrics": {
+    "additionalSpaceToDetach": 495923343,
+    "archive": {
+      "distinct": 1326866476,
+      "distinctSkipped": 426105793,
+      "pairDistinct": 1752972269,
+      "pairRequested": 1753103291,
+      "requested": 1326931987
+    },
+    "bothPeak": [
+      3211615271,
+      3213201496
+    ],
+    "changed": 1327489470,
+    "controlBytes": 2807,
+    "detachedPeak": [
+      1823415620,
+      1825841312
+    ],
+    "old": [
+      1884122994,
+      1884131416
+    ],
+    "order": [
+      "logical",
+      "allocated"
+    ],
+    "percentVsFullExtraction": 27.1974,
+    "pointerWrite": 66,
+    "rollbackCost": 1388199717,
+    "savingVsFullExtraction": 495920470,
+    "shared": 495923277,
+    "stagingPeak": [
+      1327492277,
+      1329070080
+    ],
+    "standaloneSettled": [
+      1823415554,
+      1823424672
+    ],
+    "verification": {
+      "legacy": 495923277,
+      "standalone": 1327489470
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an updated geography and lower free space, and check interruption of the initial writes.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Upgrade Germany while retaining the existing single-file map",
+  "updates": [
+    "G126",
+    "G149",
+    "G151"
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G126",
+    "G127"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/capture.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/cross.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/guards.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/trip.cjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/overlays/trip.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/capture.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/assemble.json"
+    }
+  ],
+  "finding": "The optional PP14 file measured 9,052 bytes plus a 209-byte descriptor. Selected opening reads fell from 8,339,451 to 731,228 bytes on the smaller desktop and from 8,361,715 to 802,644 on tablet. Each of the five reference layouts used 17 SQLite calls. The LP12 answers were identical but the file generation differed. Six attempts to mix the two generations failed as expected.",
+  "id": "G134",
+  "limits": "This side file and descriptor are separate from the G126 ZIP totals. The measurements include verification and SQLite requests on desktop Chromium. Eight early resize events remained across 37 opening and layer sessions. Device timing and power use remain open.",
+  "metrics": {
+    "cache": {
+      "bytes": 9052,
+      "center": [
+        51.3263645940425,
+        10.4575162
+      ],
+      "generation": "6c490eacee1379af54aef7415ca1ffa0229020b04aba501e0011921dc50989f5",
+      "sha256": "d13ded2d47f79ff77f3b012d7919ecd657b02b852ab3254fe0f3a7ef4b085177"
+    },
+    "controls": [
+      {
+        "expected": "6c490eacee1379af54aef7415ca1ffa0229020b04aba501e0011921dc50989f5",
+        "file": "previous.bin",
+        "read": 0,
+        "reason": "generation"
+      },
+      {
+        "expected": "3296f1c35666c2d3990e87d1ed19dc375f8ccc3998b84e498a6280089ff392d8",
+        "file": "bundle.bin",
+        "read": 0,
+        "reason": "generation"
+      },
+      {
+        "expected": "6c490eacee1379af54aef7415ca1ffa0229020b04aba501e0011921dc50989f5",
+        "file": "previous.bin",
+        "read": 9049,
+        "reason": "digest"
+      },
+      {
+        "expected": "3296f1c35666c2d3990e87d1ed19dc375f8ccc3998b84e498a6280089ff392d8",
+        "file": "bundle.bin",
+        "read": 9050,
+        "reason": "digest"
+      },
+      {
+        "expected": "6c490eacee1379af54aef7415ca1ffa0229020b04aba501e0011921dc50989f5",
+        "file": "previous.bin",
+        "read": 9049,
+        "reason": "generation"
+      },
+      {
+        "expected": "3296f1c35666c2d3990e87d1ed19dc375f8ccc3998b84e498a6280089ff392d8",
+        "file": "bundle.bin",
+        "read": 9052,
+        "reason": "generation"
+      }
+    ],
+    "descriptor": 209,
+    "early_resize": 8,
+    "reference": {
+      "desktop": {
+        "bundle": {
+          "cache": {
+            "bytes": 9052,
+            "hits": 3,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 802644,
+          "sqlCalls": 17
+        },
+        "cached": {
+          "cache": {
+            "bytes": 7674,
+            "hits": 2,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 1305335,
+          "sqlCalls": 143
+        },
+        "control": {
+          "cache": {},
+          "selectedReadBytes": 8361715,
+          "sqlCalls": 1871
+        }
+      },
+      "phone360": {
+        "bundle": {
+          "cache": {
+            "bytes": 9052,
+            "hits": 2,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 731228,
+          "sqlCalls": 17
+        },
+        "cached": {
+          "cache": {
+            "bytes": 7674,
+            "hits": 2,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 1233919,
+          "sqlCalls": 143
+        },
+        "control": {
+          "cache": {},
+          "selectedReadBytes": 8290299,
+          "sqlCalls": 1871
+        }
+      },
+      "phone390": {
+        "bundle": {
+          "cache": {
+            "bytes": 9052,
+            "hits": 3,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 731228,
+          "sqlCalls": 17
+        },
+        "cached": {
+          "cache": {
+            "bytes": 7674,
+            "hits": 1,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 1233919,
+          "sqlCalls": 143
+        },
+        "control": {
+          "cache": {},
+          "selectedReadBytes": 8290299,
+          "sqlCalls": 1871
+        }
+      },
+      "smallDesktop": {
+        "bundle": {
+          "cache": {
+            "bytes": 9052,
+            "hits": 3,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 731228,
+          "sqlCalls": 17
+        },
+        "cached": {
+          "cache": {
+            "bytes": 7674,
+            "hits": 1,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 1233919,
+          "sqlCalls": 143
+        },
+        "control": {
+          "cache": {},
+          "selectedReadBytes": 8339451,
+          "sqlCalls": 1883
+        },
+        "late": {
+          "cache": {
+            "bytes": 7674,
+            "hits": 1,
+            "misses": 1,
+            "state": "verified"
+          },
+          "selectedReadBytes": 1299655,
+          "sqlCalls": 161
+        },
+        "lateplus": {
+          "cache": {
+            "bytes": 9052,
+            "hits": 2,
+            "misses": 1,
+            "state": "verified"
+          },
+          "selectedReadBytes": 829832,
+          "sqlCalls": 44
+        },
+        "stale": {
+          "cache": {
+            "bytes": 0,
+            "hits": 0,
+            "misses": 3,
+            "state": "generation"
+          },
+          "selectedReadBytes": 8300176,
+          "sqlCalls": 1871
+        }
+      },
+      "tablet": {
+        "bundle": {
+          "cache": {
+            "bytes": 9052,
+            "hits": 2,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 802644,
+          "sqlCalls": 17
+        },
+        "cached": {
+          "cache": {
+            "bytes": 7674,
+            "hits": 1,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 1305335,
+          "sqlCalls": 143
+        },
+        "control": {
+          "cache": {},
+          "selectedReadBytes": 8361715,
+          "sqlCalls": 1871
+        },
+        "late": {
+          "cache": {
+            "bytes": 7674,
+            "hits": 1,
+            "misses": 1,
+            "state": "verified"
+          },
+          "selectedReadBytes": 1371071,
+          "sqlCalls": 161
+        },
+        "lateplus": {
+          "cache": {
+            "bytes": 9052,
+            "hits": 2,
+            "misses": 1,
+            "state": "verified"
+          },
+          "selectedReadBytes": 901248,
+          "sqlCalls": 44
+        },
+        "stale": {
+          "cache": {
+            "bytes": 0,
+            "hits": 0,
+            "misses": 3,
+            "state": "generation"
+          },
+          "selectedReadBytes": 8371592,
+          "sqlCalls": 1871
+        }
+      }
+    },
+    "sessions": 37
+  },
+  "needs": "",
+  "next_test": "Measure the whole opening path on a constrained device, including verification cost and layer changes.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Open the physical PP14 pair with a separate pin and Nearby cache",
+  "updates": [
+    "G121",
+    "G123"
+  ]
+}

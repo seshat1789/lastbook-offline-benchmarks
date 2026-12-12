@@ -1,0 +1,333 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/map-space.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/resume-map.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/space.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/u10.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/u11.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/transfer/worker.py"
+    }
+  ],
+  "finding": "After an address failure and a catalog change, both snapshots installed the old staged Rhode Island map. On #610 the receipt named the new ZIP hash and no update was shown. The candidate fetched the changed map, kept the other state and reused the staged map when only addresses changed. An interrupted replacement preserved the original library and succeeded on retry.",
+  "id": "U10",
+  "limits": "The replay used local fixtures including two different 74,270-byte map ZIPs. These checks cover catalog revisions around a restart. They do not measure exposure across existing libraries or show how to repair a false receipt already written.",
+  "metrics": {
+    "610": {
+      "candidate": {
+        "CTretained": true,
+        "address": "18ba527153c894aabc9468f7780f50e9e88421be6d3bd69b56f2fa740ed21c34",
+        "delivered": {
+          "address": 8352,
+          "map": 74270
+        },
+        "installed": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+        "items": [
+          "done",
+          "done"
+        ],
+        "originalUnchanged": false,
+        "pending": true,
+        "receipt": {
+          "Lastbook-Map-RI.zip": "e9b02ea1ef3baf0bc6757424371a6f11034e48e1430c35600ee665e9e8dd38b0"
+        },
+        "reopened": [
+          "waiting",
+          "failed"
+        ],
+        "requests": {
+          "address": 1,
+          "map": 1
+        },
+        "stage": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+        "state": "done",
+        "updateAvailable": false
+      },
+      "fixtures": {
+        "A": {
+          "bytes": 74270,
+          "installed": 73822,
+          "memberSHA": "156c38442089c1323d3e3ba549a6ac24341c47e8b6367bec4740c9b8c865826e",
+          "zipSHA": "e201bcb7fb749da68a3f45bf74e7ee7b3cceec06d1cb5bcb30fd0db52382e1a4"
+        },
+        "B": {
+          "bytes": 74270,
+          "installed": 73822,
+          "memberSHA": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+          "zipSHA": "e9b02ea1ef3baf0bc6757424371a6f11034e48e1430c35600ee665e9e8dd38b0"
+        },
+        "X": {
+          "bytes": 8352,
+          "installed": 8192,
+          "memberSHA": "18ba527153c894aabc9468f7780f50e9e88421be6d3bd69b56f2fa740ed21c34",
+          "zipSHA": "d7e0a68f1264e556e2ac09b5479aaa19ce931e80d9caed26607b115f304d038c"
+        },
+        "Y": {
+          "bytes": 8352,
+          "installed": 8192,
+          "memberSHA": "f44b7642f0c3dd3144eebd6f335f7ae9964d83d9736ea4b4fa879785442299f9",
+          "zipSHA": "21cc7981b80f98d34400f4439e731f5ee4b31a098a1a57a92dadd1f0b55d70d3"
+        }
+      },
+      "outage": {
+        "delivered": {
+          "address": 0,
+          "map": 0
+        },
+        "items": [
+          "failed",
+          "waiting"
+        ],
+        "originalUnchanged": true,
+        "pending": false,
+        "reopened": [
+          "waiting",
+          "failed"
+        ],
+        "requests": {
+          "address": 0,
+          "map": 1
+        },
+        "stage": null,
+        "state": "failed"
+      },
+      "restored": {
+        "CTretained": true,
+        "address": "18ba527153c894aabc9468f7780f50e9e88421be6d3bd69b56f2fa740ed21c34",
+        "delivered": {
+          "address": 8352,
+          "map": 74270
+        },
+        "installed": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+        "items": [
+          "done",
+          "done"
+        ],
+        "originalUnchanged": false,
+        "pending": true,
+        "receipt": {
+          "Lastbook-Map-RI.zip": "e9b02ea1ef3baf0bc6757424371a6f11034e48e1430c35600ee665e9e8dd38b0"
+        },
+        "reopened": [
+          "failed",
+          "waiting"
+        ],
+        "requests": {
+          "address": 1,
+          "map": 1
+        },
+        "stage": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+        "state": "done",
+        "updateAvailable": false
+      },
+      "stock": {
+        "CTretained": true,
+        "address": "18ba527153c894aabc9468f7780f50e9e88421be6d3bd69b56f2fa740ed21c34",
+        "delivered": {
+          "address": 8352,
+          "map": 0
+        },
+        "installed": "156c38442089c1323d3e3ba549a6ac24341c47e8b6367bec4740c9b8c865826e",
+        "items": [
+          "done",
+          "done"
+        ],
+        "originalUnchanged": false,
+        "pending": true,
+        "receipt": {
+          "Lastbook-Map-RI.zip": "e9b02ea1ef3baf0bc6757424371a6f11034e48e1430c35600ee665e9e8dd38b0"
+        },
+        "reopened": [
+          "done",
+          "failed"
+        ],
+        "requests": {
+          "address": 1,
+          "map": 0
+        },
+        "stage": "156c38442089c1323d3e3ba549a6ac24341c47e8b6367bec4740c9b8c865826e",
+        "state": "done",
+        "updateAvailable": false
+      },
+      "tests": {
+        "count": 3,
+        "errors": [],
+        "failed": [],
+        "testList": 3
+      }
+    },
+    "main": {
+      "candidate": {
+        "CTretained": true,
+        "address": "18ba527153c894aabc9468f7780f50e9e88421be6d3bd69b56f2fa740ed21c34",
+        "delivered": {
+          "address": 8352,
+          "map": 74270
+        },
+        "installed": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+        "items": [
+          "done",
+          "done"
+        ],
+        "originalUnchanged": false,
+        "pending": true,
+        "reopened": [
+          "waiting",
+          "failed"
+        ],
+        "requests": {
+          "address": 1,
+          "map": 1
+        },
+        "stage": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+        "state": "done"
+      },
+      "fixtures": {
+        "A": {
+          "bytes": 74270,
+          "installed": 73822,
+          "memberSHA": "156c38442089c1323d3e3ba549a6ac24341c47e8b6367bec4740c9b8c865826e",
+          "zipSHA": "e201bcb7fb749da68a3f45bf74e7ee7b3cceec06d1cb5bcb30fd0db52382e1a4"
+        },
+        "B": {
+          "bytes": 74270,
+          "installed": 73822,
+          "memberSHA": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+          "zipSHA": "e9b02ea1ef3baf0bc6757424371a6f11034e48e1430c35600ee665e9e8dd38b0"
+        },
+        "X": {
+          "bytes": 8352,
+          "installed": 8192,
+          "memberSHA": "18ba527153c894aabc9468f7780f50e9e88421be6d3bd69b56f2fa740ed21c34",
+          "zipSHA": "d7e0a68f1264e556e2ac09b5479aaa19ce931e80d9caed26607b115f304d038c"
+        },
+        "Y": {
+          "bytes": 8352,
+          "installed": 8192,
+          "memberSHA": "f44b7642f0c3dd3144eebd6f335f7ae9964d83d9736ea4b4fa879785442299f9",
+          "zipSHA": "21cc7981b80f98d34400f4439e731f5ee4b31a098a1a57a92dadd1f0b55d70d3"
+        }
+      },
+      "outage": {
+        "delivered": {
+          "address": 0,
+          "map": 0
+        },
+        "items": [
+          "failed",
+          "waiting"
+        ],
+        "originalUnchanged": true,
+        "pending": false,
+        "reopened": [
+          "waiting",
+          "failed"
+        ],
+        "requests": {
+          "address": 0,
+          "map": 1
+        },
+        "stage": "156c38442089c1323d3e3ba549a6ac24341c47e8b6367bec4740c9b8c865826e",
+        "state": "failed"
+      },
+      "restored": {
+        "CTretained": true,
+        "address": "18ba527153c894aabc9468f7780f50e9e88421be6d3bd69b56f2fa740ed21c34",
+        "delivered": {
+          "address": 8352,
+          "map": 74270
+        },
+        "installed": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+        "items": [
+          "done",
+          "done"
+        ],
+        "originalUnchanged": false,
+        "pending": true,
+        "reopened": [
+          "failed",
+          "waiting"
+        ],
+        "requests": {
+          "address": 1,
+          "map": 1
+        },
+        "stage": "fee47b1f0d7685a226fd5f2b9dd8f525038bbb05fe9d89a5d75c249edac868e3",
+        "state": "done"
+      },
+      "stock": {
+        "CTretained": true,
+        "address": "18ba527153c894aabc9468f7780f50e9e88421be6d3bd69b56f2fa740ed21c34",
+        "delivered": {
+          "address": 8352,
+          "map": 0
+        },
+        "installed": "156c38442089c1323d3e3ba549a6ac24341c47e8b6367bec4740c9b8c865826e",
+        "items": [
+          "done",
+          "done"
+        ],
+        "originalUnchanged": false,
+        "pending": true,
+        "reopened": [
+          "done",
+          "failed"
+        ],
+        "requests": {
+          "address": 1,
+          "map": 0
+        },
+        "stage": "156c38442089c1323d3e3ba549a6ac24341c47e8b6367bec4740c9b8c865826e",
+        "state": "done"
+      },
+      "tests": {
+        "count": 3,
+        "errors": [],
+        "failed": [],
+        "testList": 3
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a preexisting mismatched receipt and a second interruption during replacement. Check compatibility with the final ZIP validation change before combining them.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Check the map release again after an interrupted address download",
+  "updates": [
+    "S53"
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G269",
+    "G270",
+    "G272",
+    "T67",
+    "T69",
+    "T70",
+    "A64"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/address-output.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/addresses.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/bounded.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/ca.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/ca.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/combinations.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/freeze.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/frozen.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/package.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-extra.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-physical.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-predictions.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-scenario.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/r24-terrain.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/scenario.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/catalog/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/catalog/physical.json"
+    }
+  ],
+  "finding": "California originally required 3,218,756,405 download bytes. Replacing three layers gave 2,280,048,161. With compact terrain the total was 1,496,244,383 downloaded and 1,688,630,695 extracted. Florida and California require exactly the same 310,263,414-byte common ZIP. Optional addresses are separate.",
+  "id": "G281",
+  "limits": "All required archives are included in each total. These are stored file lengths. Application support, temporary staging, fallback costs and device latency are separate concerns. The one-parent rule applies only to regional terrain.",
+  "metrics": {
+    "combinations": {
+      "FL_CA_bounded": {
+        "first": [
+          2298052081,
+          2051464152
+        ],
+        "original": [
+          8688587879,
+          4763315694
+        ],
+        "reuse": [
+          311028129,
+          310263414
+        ],
+        "saved": [
+          6390535798,
+          2711851542
+        ],
+        "selection": [
+          "bounded",
+          "r24-physical"
+        ]
+      },
+      "FL_CA_stock": {
+        "first": [
+          3081855914,
+          2835267930
+        ],
+        "original": [
+          8688587879,
+          4763315694
+        ],
+        "reuse": [
+          311028129,
+          310263414
+        ],
+        "saved": [
+          5606731965,
+          1928047764
+        ],
+        "selection": [
+          "stock",
+          "r24-physical"
+        ]
+      },
+      "addresses": {
+        "first": [
+          92700672,
+          83747705
+        ],
+        "original": [
+          1720041472,
+          526161211
+        ],
+        "reuse": [
+          0,
+          0
+        ],
+        "saved": [
+          1627340800,
+          442413506
+        ],
+        "selection": [
+          "address-output"
+        ]
+      },
+      "bounded": {
+        "first": [
+          1688630695,
+          1496244383
+        ],
+        "original": [
+          5404574262,
+          3218756405
+        ],
+        "reuse": [
+          0,
+          0
+        ],
+        "saved": [
+          3715943567,
+          1722512022
+        ],
+        "selection": [
+          "bounded"
+        ]
+      },
+      "map_and_addresses": {
+        "first": [
+          1781331367,
+          1579992088
+        ],
+        "original": [
+          7124615734,
+          3744917616
+        ],
+        "reuse": [
+          0,
+          0
+        ],
+        "saved": [
+          5343284367,
+          2164925528
+        ],
+        "selection": [
+          "bounded",
+          "address-output"
+        ]
+      },
+      "stock": {
+        "first": [
+          2472434528,
+          2280048161
+        ],
+        "original": [
+          5404574262,
+          3218756405
+        ],
+        "reuse": [
+          0,
+          0
+        ],
+        "saved": [
+          2932139734,
+          938708244
+        ],
+        "selection": [
+          "stock"
+        ]
+      }
+    },
+    "controls": [
+      12,
+      18
+    ],
+    "stock": {
+      "buildings": {
+        "base": [
+          0,
+          0
+        ],
+        "first": [
+          307875821,
+          304257100
+        ],
+        "published": [
+          609193984,
+          559876174
+        ],
+        "regional": [
+          307875821,
+          304257100
+        ]
+      },
+      "national": {
+        "base": [
+          238853959,
+          238926069
+        ],
+        "first": [
+          437589321,
+          433170147
+        ],
+        "published": [
+          2877300796,
+          1072507841
+        ],
+        "regional": [
+          198735362,
+          194244078
+        ]
+      },
+      "terrain": {
+        "base": [
+          0,
+          0
+        ],
+        "first": [
+          1373298688,
+          1373298688
+        ],
+        "published": [
+          1373298688,
+          1373298688
+        ],
+        "regional": [
+          1373298688,
+          1373298688
+        ]
+      },
+      "water": {
+        "base": [
+          72173600,
+          71336597
+        ],
+        "first": [
+          93133295,
+          83602150
+        ],
+        "published": [
+          284246016,
+          127355477
+        ],
+        "regional": [
+          20959695,
+          12265553
+        ]
+      }
+    },
+    "terrain": {
+      "base": [
+        54725632,
+        54725632
+      ],
+      "first": [
+        589494272,
+        589494272
+      ],
+      "published": [
+        1373298688,
+        1373298688
+      ],
+      "regional": [
+        534768640,
+        534768640
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Test a full map session and interruption recovery from these archives in an isolated client before proposing an installer change.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Reopen California with two terrain choices and a shared Florida base",
+  "updates": [
+    "G266"
+  ]
+}

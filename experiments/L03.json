@@ -1,0 +1,290 @@
+{
+  "area": "Startup and guide loading",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/measurements.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/launch.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/optional-index.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/no-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/topics.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/video-order.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/startup/separate.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/encyclopedia/reader.patch"
+    }
+  ],
+  "finding": "A damaged semantic database or blocked index folder prevented startup despite a working catalog. The optional-index patch preserved both fixtures and returned the five expected responses.",
+  "id": "L03",
+  "limits": "Generated Windows libraries without a model. Enabled semantic search retains normal initialization. This does not repair corrupt files.",
+  "metrics": {
+    "faults": {
+      "blocked": {
+        "both": {
+          "cpu_ms": 625.0,
+          "index_size": 0,
+          "index_unchanged": true,
+          "launch_ms": 1204.762,
+          "memory": {
+            "peak_working_set": 43114496,
+            "private": 27549696,
+            "working_set": 39542784
+          },
+          "numpy": false,
+          "ready_ms": 1068.434,
+          "responses": 5,
+          "routes_ms": {
+            "/": 68.153,
+            "/api/topics": 24.3,
+            "/api/videos": 30.383,
+            "/ui/app.js": 13.491
+          },
+          "sha256": "5fa1a91ee1dfad8ddf46c4ceecf4cf6ae1ff0cc2833cde1fa026a20064a0728b"
+        },
+        "prior": {
+          "blocked_by": "FileExistsError",
+          "index_size": 0,
+          "index_unchanged": true,
+          "sqlite_error": null
+        },
+        "stock": {
+          "blocked_by": "FileExistsError",
+          "index_size": 0,
+          "index_unchanged": true,
+          "sqlite_error": null
+        }
+      },
+      "broken": {
+        "both": {
+          "cpu_ms": 546.875,
+          "index_size": 1024,
+          "index_unchanged": true,
+          "launch_ms": 1152.761,
+          "memory": {
+            "peak_working_set": 42246144,
+            "private": 29782016,
+            "working_set": 41771008
+          },
+          "numpy": false,
+          "ready_ms": 1110.979,
+          "responses": 5,
+          "routes_ms": {
+            "/": 6.474,
+            "/api/topics": 22.089,
+            "/api/videos": 11.651,
+            "/ui/app.js": 1.566
+          },
+          "sha256": "5fa1a91ee1dfad8ddf46c4ceecf4cf6ae1ff0cc2833cde1fa026a20064a0728b"
+        },
+        "prior": {
+          "blocked_by": "DatabaseError",
+          "index_size": 1024,
+          "index_unchanged": true,
+          "sqlite_error": "SQLITE_NOTADB"
+        },
+        "stock": {
+          "blocked_by": "DatabaseError",
+          "index_size": 1024,
+          "index_unchanged": true,
+          "sqlite_error": "SQLITE_NOTADB"
+        }
+      },
+      "existing": {
+        "both": {
+          "cpu_ms": 609.375,
+          "index_size": 12288,
+          "index_unchanged": true,
+          "launch_ms": 2372.895,
+          "memory": {
+            "peak_working_set": 42819584,
+            "private": 27324416,
+            "working_set": 39321600
+          },
+          "numpy": false,
+          "ready_ms": 2253.815,
+          "responses": 5,
+          "routes_ms": {
+            "/": 34.336,
+            "/api/topics": 50.315,
+            "/api/videos": 32.828,
+            "/ui/app.js": 1.603
+          },
+          "sha256": "5fa1a91ee1dfad8ddf46c4ceecf4cf6ae1ff0cc2833cde1fa026a20064a0728b"
+        },
+        "prior": {
+          "cpu_ms": 546.875,
+          "index_size": 28672,
+          "index_unchanged": false,
+          "launch_ms": 2075.838,
+          "memory": {
+            "peak_working_set": 44359680,
+            "private": 31645696,
+            "working_set": 44359680
+          },
+          "numpy": false,
+          "ready_ms": 1910.792,
+          "responses": 5,
+          "routes_ms": {
+            "/": 68.34,
+            "/api/topics": 25.425,
+            "/api/videos": 52.139,
+            "/ui/app.js": 19.142
+          },
+          "sha256": "5fa1a91ee1dfad8ddf46c4ceecf4cf6ae1ff0cc2833cde1fa026a20064a0728b"
+        },
+        "stock": {
+          "cpu_ms": 828.125,
+          "index_size": 28672,
+          "index_unchanged": false,
+          "launch_ms": 4259.149,
+          "memory": {
+            "peak_working_set": 52682752,
+            "private": 307470336,
+            "working_set": 52682752
+          },
+          "numpy": true,
+          "ready_ms": 3941.225,
+          "responses": 5,
+          "routes_ms": {
+            "/": 10.758,
+            "/api/topics": 265.848,
+            "/api/videos": 39.198,
+            "/ui/app.js": 2.12
+          },
+          "sha256": "5fa1a91ee1dfad8ddf46c4ceecf4cf6ae1ff0cc2833cde1fa026a20064a0728b"
+        }
+      }
+    },
+    "patches": {
+      "no-model.patch": "aa326127f835426c39350c8bef3df97fb7bb3dd312fbeffd6afe2077c385c29d",
+      "optional-index.patch": "91d5cfa3623bff9330ed55fc0641f59e0958d4f7df2ab8ec04f67e7bea9dd689",
+      "topics.patch": "4389a8eb6446f851ace58e45cd9a07bbf25d22480775bd7c8205f18ac108ca96",
+      "video-order.patch": "4895da380c3d51eab684f1cca5a7a9360aea6df3a73877b214efa1c2fa8baa23"
+    },
+    "separate": {
+      "optional-index": {
+        "response_count": 5,
+        "sha256": "5fa1a91ee1dfad8ddf46c4ceecf4cf6ae1ff0cc2833cde1fa026a20064a0728b",
+        "tests": [
+          {
+            "passed": 48,
+            "suites": [
+              "test_what_ships.Guides",
+              "test_retrieval",
+              "test_video_transcripts"
+            ]
+          },
+          {
+            "passed": 3,
+            "suites": [
+              "test_videos_speed",
+              "test_videos_search"
+            ]
+          }
+        ]
+      },
+      "video-order": {
+        "response_count": 5,
+        "sha256": "5fa1a91ee1dfad8ddf46c4ceecf4cf6ae1ff0cc2833cde1fa026a20064a0728b",
+        "tests": [
+          {
+            "passed": 46,
+            "suites": [
+              "test_what_ships.Guides",
+              "test_retrieval",
+              "test_video_transcripts"
+            ]
+          },
+          {
+            "passed": 4,
+            "suites": [
+              "test_videos_speed",
+              "test_videos_search"
+            ]
+          }
+        ]
+      },
+      "with-reader": {
+        "response_count": 5,
+        "sha256": "5fa1a91ee1dfad8ddf46c4ceecf4cf6ae1ff0cc2833cde1fa026a20064a0728b",
+        "tests": [
+          {
+            "passed": 48,
+            "suites": [
+              "test_what_ships.Guides",
+              "test_retrieval",
+              "test_video_transcripts"
+            ]
+          },
+          {
+            "passed": 3,
+            "suites": [
+              "test_videos_speed",
+              "test_videos_search"
+            ]
+          }
+        ]
+      }
+    },
+    "tests": [
+      {
+        "passed": 50,
+        "suites": [
+          "test_what_ships.Guides",
+          "test_retrieval",
+          "test_video_transcripts"
+        ]
+      },
+      {
+        "passed": 4,
+        "suites": [
+          "test_videos_speed",
+          "test_videos_search"
+        ]
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Test a packaged client with a real model and verify earlier gap records stay readable.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Start when semantic search is disabled",
+  "updates": []
+}

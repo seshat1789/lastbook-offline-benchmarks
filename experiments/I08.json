@@ -1,0 +1,97 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/focus.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/focus.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/suite.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/trio.json"
+    }
+  ],
+  "finding": "The main contributor suite passed 1,113 of 1,144 tests before the three changes and 1,128 of 1,159 afterward. Both runs had 19 skips, 11 expected failures and the same test_roots_only failure. Both exited 1.",
+  "id": "I08",
+  "limits": "Windows on pinned main only. The combination covers recovery, bounded extraction and serialized notes. It excludes #610 staging. The root count was 12 where the test expected 11. Its cause is still open.",
+  "metrics": {
+    "after": {
+      "errors": 0,
+      "expected_failures": 11,
+      "failures": 1,
+      "skips": 19,
+      "total": 1159,
+      "unexpected_successes": 0
+    },
+    "before": {
+      "errors": 0,
+      "expected_failures": 11,
+      "failures": 1,
+      "skips": 19,
+      "total": 1144,
+      "unexpected_successes": 0
+    },
+    "patches": [
+      {
+        "files": [
+          "engine/setup/api.py",
+          "app/tests/test_pending_io.py",
+          "CONTRIBUTING.md"
+        ],
+        "name": "Lastbook-upgrade-recovery.patch",
+        "sha256": "18ba8db4dc10a6dc4264f4ff628cf181fd514825aae2a812ec97266d78215b7f"
+      },
+      {
+        "files": [
+          "engine/library.py",
+          "app/tests/test_library_extract.py"
+        ],
+        "name": "Lastbook-bounded-extraction.patch",
+        "sha256": "0c597fd7c74bb76fd431cc6cb14e707ac571a0178db9264647336de0c0f601db"
+      },
+      {
+        "files": [
+          "engine/notes.py",
+          "web/app.js",
+          "app/tests/test_notes.py",
+          "app/tests/notes_test.mjs"
+        ],
+        "name": "Lastbook-notes-serialized.patch",
+        "sha256": "c25193ba97bab910f07b69e079825be42f87f69e1b77d4bf550b5f1cbb458884"
+      }
+    ],
+    "problems": [
+      "test_roots_only (app.tests.test_setup.Downloads.test_roots_only)"
+    ]
+  },
+  "needs": "",
+  "next_test": "Isolate the root-count discrepancy independently and repeat the three candidates on a second platform.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Run all contributor modules on the pinned main snapshot",
+  "updates": [
+    "I03",
+    "I06",
+    "N03"
+  ]
+}

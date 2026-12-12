@@ -1,0 +1,132 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G143",
+    "G144"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/measure.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/io.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/io.json"
+    }
+  ],
+  "finding": "US17 requested fewer bytes in each of 24 empty-cache views, falling from 2,963,955 to 2,868,653 across 216 tiles with 98,601 ordered records. Immediate repeats needed zero additional payload bytes. Simulated distinct 4 KiB blocks fell from 953 to 930 overall, but six views needed more.",
+  "id": "G145",
+  "limits": "Observed reader requests with equal retention settings. Distinct blocks use the calculated file offsets. There was no OS-cache flush, device timing or power measurement.",
+  "metrics": {
+    "blocks_delta": [
+      -5,
+      -5,
+      -3,
+      -1,
+      -2,
+      0,
+      2,
+      2,
+      -1,
+      -3,
+      -2,
+      0,
+      -1,
+      -2,
+      0,
+      -4,
+      -3,
+      -1,
+      -1,
+      1,
+      -1,
+      3,
+      2,
+      2
+    ],
+    "reads": {
+      "UG11": {
+        "disabled": {
+          "bytes": 9402468,
+          "geometry_pages": 2675,
+          "index_pages": 3065,
+          "requests": 3140,
+          "sum_4k_blocks_per_read": 5372,
+          "sum_distinct_4k_blocks_per_view": 953,
+          "views": 24
+        },
+        "empty": {
+          "bytes": 2963955,
+          "geometry_pages": 1066,
+          "index_pages": 1108,
+          "requests": 1164,
+          "sum_4k_blocks_per_read": 1880,
+          "sum_distinct_4k_blocks_per_view": 953,
+          "views": 24
+        },
+        "immediate_repeat": {
+          "bytes": 0,
+          "geometry_pages": 0,
+          "index_pages": 0,
+          "requests": 0,
+          "sum_4k_blocks_per_read": 0,
+          "sum_distinct_4k_blocks_per_view": 0,
+          "views": 24
+        }
+      },
+      "US17": {
+        "disabled": {
+          "bytes": 9072020,
+          "geometry_pages": 2675,
+          "index_pages": 3065,
+          "requests": 3096,
+          "sum_4k_blocks_per_read": 5306,
+          "sum_distinct_4k_blocks_per_view": 930,
+          "views": 24
+        },
+        "empty": {
+          "bytes": 2868653,
+          "geometry_pages": 1066,
+          "index_pages": 1108,
+          "requests": 1158,
+          "sum_4k_blocks_per_read": 1857,
+          "sum_distinct_4k_blocks_per_view": 930,
+          "views": 24
+        },
+        "immediate_repeat": {
+          "bytes": 0,
+          "geometry_pages": 0,
+          "index_pages": 0,
+          "requests": 0,
+          "sum_4k_blocks_per_read": 0,
+          "sum_distinct_4k_blocks_per_view": 0,
+          "views": 24
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Replay the six adverse views on real storage and include initialization in the same comparison.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Check file alignment on 24 US map views with empty and warm caches",
+  "updates": [
+    "G90"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "open",
+  "depends_on": [
+    "B03"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/current-files.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/results.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/clone-report.json"
+    }
+  ],
+  "finding": "A missing caption left a broken video link despite a successful build. Late rejection of a video left transcript and thumbnail links pointing to it, even on a clean build.",
+  "id": "B05",
+  "limits": "B03 covers individual file placement. These references survive in dependent records. The rejected-video case does report failure.",
+  "metrics": {
+    "caption_list": {
+      "clean_stock": {
+        "bad_manifest": [],
+        "code": 0,
+        "dangling": [
+          "transcripts/words.vtt"
+        ],
+        "ids": [
+          "bed",
+          "film",
+          "still",
+          "words"
+        ],
+        "incomplete": 0,
+        "indexed": [
+          "bed",
+          "film",
+          "words"
+        ],
+        "problems": 1,
+        "unreferenced": []
+      },
+      "repeat_candidate": {
+        "bad_manifest": [],
+        "code": 0,
+        "dangling": [
+          "transcripts/words.vtt"
+        ],
+        "ids": [
+          "bed",
+          "film",
+          "still",
+          "words"
+        ],
+        "incomplete": 0,
+        "indexed": [
+          "bed",
+          "film",
+          "words"
+        ],
+        "problems": 1,
+        "unreferenced": []
+      },
+      "repeat_stock": {
+        "bad_manifest": [],
+        "code": 0,
+        "dangling": [
+          "transcripts/words.vtt"
+        ],
+        "ids": [
+          "bed",
+          "film",
+          "still",
+          "words"
+        ],
+        "incomplete": 0,
+        "indexed": [
+          "bed",
+          "film",
+          "words"
+        ],
+        "problems": 1,
+        "unreferenced": []
+      }
+    },
+    "video_digest": {
+      "clean_stock": {
+        "bad_manifest": [],
+        "code": 1,
+        "dangling": [
+          "videos/film.mp4"
+        ],
+        "ids": [
+          "bed",
+          "still",
+          "words"
+        ],
+        "incomplete": 1,
+        "indexed": [
+          "bed",
+          "words"
+        ],
+        "problems": 0,
+        "unreferenced": []
+      },
+      "repeat_candidate": {
+        "bad_manifest": [],
+        "code": 1,
+        "dangling": [
+          "videos/film.mp4"
+        ],
+        "ids": [
+          "bed",
+          "still",
+          "words"
+        ],
+        "incomplete": 1,
+        "indexed": [
+          "bed",
+          "words"
+        ],
+        "problems": 0,
+        "unreferenced": []
+      },
+      "repeat_stock": {
+        "bad_manifest": [],
+        "code": 1,
+        "dangling": [
+          "videos/film.mp4"
+        ],
+        "ids": [
+          "bed",
+          "still",
+          "words"
+        ],
+        "incomplete": 1,
+        "indexed": [
+          "bed",
+          "words"
+        ],
+        "problems": 0,
+        "unreferenced": []
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Remove broken caption entries, reconcile dependent records and verify every shipped link.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Dependent video links can still break",
+  "updates": []
+}

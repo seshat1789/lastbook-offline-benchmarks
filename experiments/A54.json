@@ -1,0 +1,197 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "A53"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/counts.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/lookup/tails.json"
+    }
+  ],
+  "finding": "For 56 crowded German queries, checking locality IDs first reduced coordinate conversions from 41,122 to 10,736. Median batch CPU fell from 625 to 461 ms and pooled p95 from 88.4 to 46.0 ms. Centered stress p95 fell from 102.3 to 60.2 ms. A separate 46-call trace reduced peak Python allocations from 3,219,204 to 832,641 bytes while SQLite peak grew by 2,336 bytes.",
+  "id": "A54",
+  "limits": "Six stress rotations ran on a busy Windows host. Median ordinary calls rose from 2.88 to 2.94 ms and from 3.84 to 4.03 ms centered. Ordinary centered p95 rose from 21.88 to 23.18 ms. Incremental allocation counters do not measure total process memory.",
+  "metrics": {
+    "allocations": {
+      "origin": {
+        "after_4": {
+          "idle_handles": 0,
+          "python_live": 2677,
+          "python_peak": 400611,
+          "sqlite_live": 0,
+          "sqlite_peak": 393672
+        },
+        "after_46": {
+          "idle_handles": 0,
+          "python_live": 3117,
+          "python_peak": 3219204,
+          "sqlite_live": 0,
+          "sqlite_peak": 518216
+        },
+        "after_close": {
+          "idle_handles": 0,
+          "python_live": 1281,
+          "python_peak": 3219204,
+          "sqlite_live": 0,
+          "sqlite_peak": 518216
+        }
+      },
+      "trial": {
+        "after_4": {
+          "idle_handles": 0,
+          "python_live": 2677,
+          "python_peak": 401123,
+          "sqlite_live": 0,
+          "sqlite_peak": 393672
+        },
+        "after_46": {
+          "idle_handles": 0,
+          "python_live": 3117,
+          "python_peak": 832641,
+          "sqlite_live": 0,
+          "sqlite_peak": 520552
+        },
+        "after_close": {
+          "idle_handles": 0,
+          "python_live": 1281,
+          "python_peak": 832641,
+          "sqlite_live": 0,
+          "sqlite_peak": 520552
+        }
+      },
+      "width": {
+        "after_4": {
+          "idle_handles": 0,
+          "python_live": 2692,
+          "python_peak": 171873,
+          "sqlite_live": 0,
+          "sqlite_peak": 342512
+        },
+        "after_46": {
+          "idle_handles": 0,
+          "python_live": 3132,
+          "python_peak": 2407576,
+          "sqlite_live": 0,
+          "sqlite_peak": 516816
+        },
+        "after_close": {
+          "idle_handles": 0,
+          "python_live": 1281,
+          "python_peak": 2407576,
+          "sqlite_live": 0,
+          "sqlite_peak": 516816
+        }
+      }
+    },
+    "counters": {
+      "origin": {
+        "binary64_conversions": 41122,
+        "calls": 56,
+        "normalizations": 17516,
+        "packet_rows_emitted": 50872
+      },
+      "trial": {
+        "binary64_conversions": 10736,
+        "calls": 56,
+        "locality_ids_projected": 30438,
+        "normalizations": 13688,
+        "packet_rows_emitted": 20470,
+        "selected_without_id": 16
+      }
+    },
+    "timing": {
+      "de_centered": {
+        "origin": {
+          "public_median": 3.8374,
+          "public_p95": 21.883,
+          "r18_cpu": 687.5,
+          "stress_cpu": 437.5,
+          "stress_median": 17.7016,
+          "stress_p95": 102.3029
+        },
+        "trial": {
+          "public_median": 4.0308,
+          "public_p95": 23.1755,
+          "r18_cpu": 570.3125,
+          "stress_cpu": 289.0625,
+          "stress_median": 19.0095,
+          "stress_p95": 60.2108
+        },
+        "width": {
+          "public_median": 3.491,
+          "public_p95": 23.4118,
+          "r18_cpu": 625.0,
+          "stress_cpu": 390.625,
+          "stress_median": 15.6257,
+          "stress_p95": 80.1697
+        }
+      },
+      "de_stock_order": {
+        "origin": {
+          "public_median": 2.8837,
+          "public_p95": 13.068,
+          "r18_cpu": 726.5625,
+          "stress_cpu": 625.0,
+          "stress_median": 8.5117,
+          "stress_p95": 88.3591
+        },
+        "trial": {
+          "public_median": 2.9445,
+          "public_p95": 12.3748,
+          "r18_cpu": 617.1875,
+          "stress_cpu": 460.9375,
+          "stress_median": 7.885,
+          "stress_p95": 45.9861
+        },
+        "width": {
+          "public_median": 3.0316,
+          "public_p95": 17.0964,
+          "r18_cpu": 718.75,
+          "stress_cpu": 546.875,
+          "stress_median": 7.2443,
+          "stress_p95": 72.9948
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Preserve the exact ranking and repeat both ordinary and dense workloads on a slower device before changing the default.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Separate German address stress tests from ordinary Find performance",
+  "updates": [
+    "A48",
+    "A50",
+    "A51",
+    "A52"
+  ]
+}

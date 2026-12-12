@@ -1,0 +1,130 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/contract.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/geometry.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/integrate.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/recheck.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/recheck.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/build.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/verify.json"
+    }
+  ],
+  "finding": "The two physical ZIPs totaled 1,752,434,735 bytes and the 13 extracted files totaled 1,823,095,951. The reduction from the HG11 pair was 60,731,822 ZIP bytes and 60,720,129 extracted bytes. Eleven members were unchanged. A second check streamed both archives, rehashed all extracted files and rejected eleven altered package descriptions.",
+  "id": "G119",
+  "limits": "Research only. Never install on a released client. This is plain PG13 without the G105 overviews and contents file or G114 tree. Keeping both ZIPs and extracted data requires 3,575,530,686 logical bytes before temporary copies and filesystem overhead.",
+  "metrics": {
+    "archives": {
+      "RESEARCH-ONLY-germany-pg13-native-map.zip": {
+        "bytes": 1494959472,
+        "sha256": "12e8e9783402b714b59a5c882314c9518b9a22d855fcf5925e2d21fccd3a5271"
+      },
+      "RESEARCH-ONLY-germany-v3-addresses.zip": {
+        "bytes": 257475263,
+        "sha256": "9dad8402989a937ad4a3cd4f96fa1381458d0fef410e88db56213f08f8efc9f8"
+      }
+    },
+    "check": {
+      "extracted_sha256_rechecked": 13,
+      "member_records": 13,
+      "physical_zip_files_streamed": 2,
+      "receipt": {
+        "bytes": 4442,
+        "sha256": "b06dfc28010888b8497ba382ca92ff350dff828a0a3052bede823e0de0afa41a"
+      },
+      "rejected_modified_contracts": [
+        "prior schema",
+        "prior reader",
+        "false release",
+        "missing warning",
+        "missing source credit",
+        "missing terrain credit",
+        "address ZIP mismatch",
+        "address member mismatch",
+        "geometry member mismatch",
+        "missing support layer",
+        "unexpected release marker"
+      ],
+      "totals": {
+        "extracted_bytes": 1823095951,
+        "zip_bytes": 1752434735
+      }
+    },
+    "coexistence": 3575530686,
+    "saving": {
+      "extracted_bytes": 60720129,
+      "zip_bytes": 60731822
+    },
+    "totals": {
+      "extracted_bytes": 1823095951,
+      "zip_bytes": 1752434735
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the PP14 variation with the same support files and verify what changes when the optional opening files are restored.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Build and reopen the PG13 map and v3 address pair for Germany",
+  "updates": [
+    "G72",
+    "G99",
+    "G105"
+  ]
+}

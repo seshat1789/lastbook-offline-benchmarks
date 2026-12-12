@@ -1,0 +1,170 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G89"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/package.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/usgeo/packages.json"
+    }
+  ],
+  "finding": "Three states with one base used 402,210,545 bytes of geometry. Compared with already shared RG04 this saved 56,665,686 installed and 53,741,616 compressed member bytes. The four physical UG11 ZIPs totaled 401,756,602 bytes, including 2,137 for headers and markers.",
+  "id": "G90",
+  "limits": "The comparison uses physical member payloads. Complete package sizes would also include other layers and their dependencies. The gains already include the second-stage savings on Rhode Island and Delaware.",
+  "metrics": {
+    "first_install": {
+      "de": {
+        "actual_member": 263160663,
+        "installed": 263401323,
+        "installed_saved": 36858815,
+        "original": 300260138,
+        "original_member": 298646781,
+        "zip_bytes": 263161708,
+        "zip_member_saved": 35486118
+      },
+      "ny": {
+        "actual_member": 381181080,
+        "installed": 381421470,
+        "installed_saved": 53804257,
+        "original": 435225727,
+        "original_member": 432126238,
+        "zip_bytes": 381182127,
+        "zip_member_saved": 50945158
+      },
+      "ri": {
+        "actual_member": 260359686,
+        "installed": 260599846,
+        "installed_saved": 36232394,
+        "original": 296832240,
+        "original_member": 295277564,
+        "zip_bytes": 260360731,
+        "zip_member_saved": 34917878
+      }
+    },
+    "layers": {
+      "base": {
+        "actual_member": 251473482,
+        "installed": 251606047,
+        "installed_saved": 35114890,
+        "original": 286720937,
+        "original_member": 285277251,
+        "zip_bytes": 251473982,
+        "zip_member_saved": 33803769,
+        "zip_sha256": "04e38c076a6e28fa6fa5924fe12318cade0029b2a00c167e4967eb563fca3ca0"
+      },
+      "de": {
+        "actual_member": 11687181,
+        "installed": 11795276,
+        "installed_saved": 1743925,
+        "original": 13539201,
+        "original_member": 13369530,
+        "zip_bytes": 11687726,
+        "zip_member_saved": 1682349,
+        "zip_sha256": "5ac66d2cc2a38cc1a477ffe38d0ba572b43a43db17b639861cd7a46dadbead0b"
+      },
+      "ny": {
+        "actual_member": 129707598,
+        "installed": 129815423,
+        "installed_saved": 18689367,
+        "original": 148504790,
+        "original_member": 146848987,
+        "zip_bytes": 129708145,
+        "zip_member_saved": 17141389,
+        "zip_sha256": "2fb4c1e0ce88c2b37cb3a968b76a4846a4394816d44ef9b6230abb67491fb008"
+      },
+      "ri": {
+        "actual_member": 8886204,
+        "installed": 8993799,
+        "installed_saved": 1117504,
+        "original": 10111303,
+        "original_member": 10000313,
+        "zip_bytes": 8886749,
+        "zip_member_saved": 1114109,
+        "zip_sha256": "179c2dd6103786eaec5ee7f293a1f2d9c15b6806f3ff97b7fc2d8968b19b3619"
+      }
+    },
+    "method": "DEFLATE-3",
+    "ny_rg04_zip": {
+      "member": 146848987,
+      "zip_bytes": 146849483,
+      "zip_sha256": "cb494ee9bfc69a82bd8866e886cf2559636597bc0fc3068bc5665628ff75432e"
+    },
+    "ny_zlib": "1.3.2",
+    "page_count": 71564,
+    "pair_install": {
+      "de_ny": {
+        "actual_member": 392868261,
+        "installed": 393216746,
+        "installed_saved": 55548182,
+        "original": 448764928,
+        "original_member": 445495768,
+        "zip_bytes": 392869853,
+        "zip_member_saved": 52627507
+      },
+      "ri_de": {
+        "actual_member": 272046867,
+        "installed": 272395122,
+        "installed_saved": 37976319,
+        "original": 310371441,
+        "original_member": 308647094,
+        "zip_bytes": 272048457,
+        "zip_member_saved": 36600227
+      },
+      "ri_ny": {
+        "actual_member": 390067284,
+        "installed": 390415269,
+        "installed_saved": 54921761,
+        "original": 445337030,
+        "original_member": 442126551,
+        "zip_bytes": 390068876,
+        "zip_member_saved": 52059267
+      }
+    },
+    "standalone_rg04_bytes": 1037419633,
+    "stored_features": 9159945,
+    "totals": {
+      "actual_member": 401754465,
+      "installed": 402210545,
+      "installed_saved": 56665686,
+      "original": 458876231,
+      "original_member": 455496081,
+      "zip_bytes": 401756602,
+      "zip_member_saved": 53741616
+    },
+    "zlib": "1.3.2"
+  },
+  "needs": "",
+  "next_test": "Compare the marginal cost of a new state after updating a shared base and keeping an older reader alive.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Compare all four shared geometry files on disk and in ZIPs",
+  "updates": [
+    "G36",
+    "G68"
+  ]
+}

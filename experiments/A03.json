@@ -1,0 +1,147 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "superseded",
+  "depends_on": [
+    "A02"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/results.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/desktop-address-pages.patch"
+    }
+  ],
+  "finding": "Both readers agreed on 376 queries but missed all 24 targets at rank 501. With a matching house about 11 m away, first hits were a median 9.952 km away.",
+  "id": "A03",
+  "limits": "Deliberately crowded names from the full German files. The 500-row cutoff precedes proximity sorting. This test cannot estimate how often people encounter it.",
+  "metrics": {
+    "categories": {
+      "city": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "district": {
+        "differing_results": 0,
+        "nonempty": 1,
+        "queries": 1
+      },
+      "limit_499": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "limit_500": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "limit_501": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "offset_11m": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "position_1": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "position_499": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "position_500": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "position_501": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "position_last": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "postcode": {
+        "differing_results": 0,
+        "nonempty": 21,
+        "queries": 21
+      },
+      "prefix": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "prefix_postcode": {
+        "differing_results": 0,
+        "nonempty": 21,
+        "queries": 21
+      },
+      "rank_without_point": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "reversed_number": {
+        "differing_results": 0,
+        "nonempty": 24,
+        "queries": 24
+      },
+      "reversed_postcode": {
+        "differing_results": 0,
+        "nonempty": 21,
+        "queries": 21
+      }
+    },
+    "comparisons": 376,
+    "matching_rows_range": [
+      608,
+      4853
+    ],
+    "multiple_spellings": 8,
+    "nonempty": 376,
+    "patch_sha256": "f6c62fd1e584abc04629662836827504011d81a3e368bc20ae9969bc62100bae",
+    "reference_distance_for_11m_offset_km": {
+      "farther_than_one_km": 23,
+      "maximum": 74.059,
+      "median": 9.952
+    },
+    "reference_omitted_exact_target_at_rank_one": {
+      "position_501": 24,
+      "position_last": 24,
+      "reversed_number": 24
+    },
+    "selected_names": 24,
+    "unequal": 0
+  },
+  "needs": "The reference and page-compressed German databases.",
+  "next_test": "Consider ties before truncation and check broad prefixes and searches without a center.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [
+    "A04"
+  ],
+  "title": "Proximity after truncation"
+}

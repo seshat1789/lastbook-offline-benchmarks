@@ -1,0 +1,206 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/build.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/memory.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/profile.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/selective.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/tg07.c"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/tg07.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/timings.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/build.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    }
+  ],
+  "finding": "Without changing the file, WebAssembly cut TG07 cold-view median from 24.316 to 14.445 ms, p95 from 113.1 to 57.283 ms and CPU by 40%. RG04 JavaScript remained faster. All 509,235 pages matched.",
+  "id": "G38",
+  "limits": "Desktop Node, 216 timed views per variant and 2,752,512 bytes of WebAssembly linear memory. Reader caches were cleared. Separate from the bounded-reader comparison on the second route.",
+  "metrics": {
+    "comparison": {
+      "js": {
+        "all": {
+          "max": 169.495,
+          "n": 216,
+          "p50": 24.316,
+          "p95": 113.1,
+          "total": 7299.737
+        },
+        "cpu_us": 7759000,
+        "geo": 19266,
+        "idx": 19269,
+        "peakMemo": 2533728,
+        "peakVector": 3148768,
+        "read_bytes": 58417653,
+        "reads": 20145,
+        "viewMedian": {
+          "max": 162.225,
+          "n": 72,
+          "p50": 25.444,
+          "p95": 76.074,
+          "total": 2279.266
+        }
+      },
+      "mode": "cold",
+      "node": "v24.22.1",
+      "queries": 648,
+      "rg": {
+        "all": {
+          "max": 77.826,
+          "n": 216,
+          "p50": 11.519,
+          "p95": 38.879,
+          "total": 3356.844
+        },
+        "cpu_us": 3709000,
+        "geo": 19266,
+        "idx": 19269,
+        "peakMemo": 2533728,
+        "peakVector": 3039348,
+        "read_bytes": 68626290,
+        "reads": 20244,
+        "viewMedian": {
+          "max": 63.15,
+          "n": 72,
+          "p50": 10.845,
+          "p95": 35.642,
+          "total": 1084.889
+        }
+      },
+      "rounds": 3,
+      "rows": 368454,
+      "trace": "e802ecb85ad039803642ad907ec949eadee03b6865efece0aa925b902fbd43a8",
+      "views": 72,
+      "wasm": {
+        "all": {
+          "max": 106.733,
+          "n": 216,
+          "p50": 14.445,
+          "p95": 57.283,
+          "total": 4391.423
+        },
+        "cpu_us": 4657000,
+        "geo": 19266,
+        "idx": 19269,
+        "peakMemo": 2533728,
+        "peakVector": 2271164,
+        "read_bytes": 58417653,
+        "reads": 20145,
+        "viewMedian": {
+          "max": 79.465,
+          "n": 72,
+          "p50": 14.572,
+          "p95": 45.282,
+          "total": 1349.301
+        }
+      },
+      "words": 16288876
+    },
+    "full": {
+      "largePages": 5,
+      "linear_bytes": 2752512,
+      "maxCompressedGeometry": 101632,
+      "maxInflatedBytes": 147367,
+      "names": 5541407,
+      "pages": 509235,
+      "payload_bytes": 2374387669,
+      "rejected_bad_binding": true,
+      "rows": 65182057,
+      "seconds": 91.7583345,
+      "stride": 1,
+      "tg07_sha256": "f209776e305e676c4fc80bd568c4ab220ded030361bb6c9562fc9dfa40297543",
+      "wasm_sha256": "63848c0772b72ef30dbd05fd3eee115fc27858dc0abf68b60497a3cf10157fa3"
+    },
+    "selective": {
+      "copy": {
+        "pages": 256,
+        "selectedWords": 254579,
+        "selected_ms": [
+          2.1008000000000493,
+          1.9419000000000324,
+          2.547900000000027,
+          2.38880000000006,
+          3.094600000000014,
+          2.654700000000048
+        ],
+        "wholeWords": 546638,
+        "whole_ms": [
+          0.915300000000002,
+          1.047900000000027,
+          1.4936999999999898,
+          1.9539000000000897,
+          1.9815999999999576,
+          2.2063000000000557
+        ]
+      },
+      "fullRows": 151040,
+      "fullWords": 2703737,
+      "pages": 1180,
+      "prefixRows": 130097,
+      "prefixWords": 2330751,
+      "selectedRows": 55909,
+      "selectedWords": 1155198,
+      "shortened": 729,
+      "tiles": 117,
+      "views": 13
+    }
+  },
+  "needs": "",
+  "next_test": "Combine this decoder with the split zoom streams and retest cold and warm behavior on actual mobile hardware.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Decode TG07 geometry using WebAssembly",
+  "updates": [
+    "G31"
+  ]
+}

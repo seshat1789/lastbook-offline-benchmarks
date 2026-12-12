@@ -1,0 +1,105 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "I19"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/build.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/capacity-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/capacity-610.patch"
+    }
+  ],
+  "finding": "Simulating 11.5 GB free on a 1 TB disk broke the three existing tests on main and #610. At 25 GB all passed. A test-only change gives the recommendation checks 30 GB free and preserves the 1 GB map check. It adds an explicit check for no recommendation. All three methods then passed under both outer disk simulations on both snapshots.",
+  "id": "I20",
+  "limits": "Only the three affected methods were rerun with these changes. I17 records the full runs before this adjustment. The root-count failure remains separate.",
+  "metrics": {
+    "610": {
+      "candidate": {
+        "11500000000": {
+          "AddressIndexes": "pass",
+          "Jobs": "pass",
+          "Maps": "pass"
+        },
+        "25000000000": {
+          "AddressIndexes": "pass",
+          "Jobs": "pass",
+          "Maps": "pass"
+        }
+      },
+      "original": {
+        "11500000000": {
+          "AddressIndexes": "KeyError: 'map_need_bytes'",
+          "Jobs": "AssertionError: None != 'small'",
+          "Maps": "KeyError: 'map_need_bytes'"
+        },
+        "25000000000": {
+          "AddressIndexes": "pass",
+          "Jobs": "pass",
+          "Maps": "pass"
+        }
+      },
+      "patch": "53b8e10364f01f9f02c17cddb3455b108d5576ab7f77a9472fdfc71ba9a9bf54"
+    },
+    "main": {
+      "candidate": {
+        "11500000000": {
+          "AddressIndexes": "pass",
+          "Jobs": "pass",
+          "Maps": "pass"
+        },
+        "25000000000": {
+          "AddressIndexes": "pass",
+          "Jobs": "pass",
+          "Maps": "pass"
+        }
+      },
+      "original": {
+        "11500000000": {
+          "AddressIndexes": "KeyError: 'map_need_bytes'",
+          "Jobs": "AssertionError: None != 'small'",
+          "Maps": "KeyError: 'map_need_bytes'"
+        },
+        "25000000000": {
+          "AddressIndexes": "pass",
+          "Jobs": "pass",
+          "Maps": "pass"
+        }
+      },
+      "patch": "6dbc4b05bf8e79cc0a7cb054c64fea7db7be913a0931b5688c1db3e9953e7442"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the complete contributor command on both snapshots with the test-only patches and keep the original controls.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Give the three space-sensitive Setup tests deterministic disk readings",
+  "updates": []
+}

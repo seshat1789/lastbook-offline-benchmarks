@@ -1,0 +1,247 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/base-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/base-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/live-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/repair-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/repair-stock.patch"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/startup/results.json"
+    }
+  ],
+  "finding": "Canceling a paused repair after the worker exited deleted the only copy of a verified 65,536-byte model. Deferring the move until activation, or copying when needed, preserved it on both branches.",
+  "id": "S15",
+  "limits": "Real child exit and temporary libraries. The cancel action ran through the Python API. The paused-job control was checked in source only. The patch layers on the earlier model change.",
+  "metrics": {
+    "pr610": {
+      "baseline": {
+        "model_cancel": {
+          "complete_after_cancel": false,
+          "job_before_cancel": "done",
+          "live_before_cancel": false,
+          "model_survives": false
+        },
+        "model_full": {
+          "complete_after_cancel": false,
+          "job_before_cancel": "failed",
+          "live_before_cancel": false,
+          "model_survives": false
+        },
+        "model_interrupt": {
+          "complete_after_cancel": false,
+          "job_before_cancel": "paused",
+          "live_before_cancel": false,
+          "model_survives": false
+        },
+        "model_missing": {
+          "complete_after_cancel": false,
+          "job_before_cancel": "done",
+          "live_before_cancel": false,
+          "model_survives": false
+        },
+        "model_missing_low": {
+          "first": "done",
+          "model_restored": true
+        },
+        "model_occupied": {
+          "complete_after_restart": true,
+          "live_before_restart": false
+        },
+        "model_retry": {
+          "complete_after_restart": true,
+          "live_before_restart": false
+        },
+        "model_rollback": {
+          "complete_after_restart": true,
+          "live_before_restart": false
+        },
+        "model_success": {
+          "complete_after_restart": true,
+          "live_before_restart": false
+        }
+      },
+      "candidate": {
+        "model_cancel": {
+          "complete_after_cancel": true,
+          "job_before_cancel": "done",
+          "live_before_cancel": true,
+          "model_survives": true
+        },
+        "model_full": {
+          "complete_after_cancel": true,
+          "job_before_cancel": "failed",
+          "live_before_cancel": true,
+          "model_survives": true
+        },
+        "model_interrupt": {
+          "complete_after_cancel": true,
+          "job_before_cancel": "paused",
+          "live_before_cancel": true,
+          "model_survives": true
+        },
+        "model_missing": {
+          "complete_after_cancel": true,
+          "job_before_cancel": "done",
+          "live_before_cancel": true,
+          "model_survives": true
+        },
+        "model_missing_low": {
+          "first": "no_space",
+          "model_restored": true
+        },
+        "model_occupied": {
+          "complete_after_restart": true,
+          "live_before_restart": true
+        },
+        "model_retry": {
+          "complete_after_restart": true,
+          "live_before_restart": true
+        },
+        "model_rollback": {
+          "complete_after_restart": true,
+          "live_before_restart": true
+        },
+        "model_success": {
+          "complete_after_restart": true,
+          "live_before_restart": true
+        }
+      }
+    },
+    "stock": {
+      "baseline": {
+        "model_cancel": {
+          "complete_after_cancel": false,
+          "job_before_cancel": "done",
+          "live_before_cancel": false,
+          "model_survives": false
+        },
+        "model_full": {
+          "complete_after_cancel": false,
+          "job_before_cancel": "failed",
+          "live_before_cancel": false,
+          "model_survives": false
+        },
+        "model_interrupt": {
+          "complete_after_cancel": false,
+          "job_before_cancel": "paused",
+          "live_before_cancel": false,
+          "model_survives": false
+        },
+        "model_missing": {
+          "complete_after_cancel": false,
+          "job_before_cancel": "done",
+          "live_before_cancel": false,
+          "model_survives": false
+        },
+        "model_missing_low": {
+          "first": "done",
+          "model_restored": true
+        },
+        "model_occupied": {
+          "complete_after_restart": true,
+          "live_before_restart": false
+        },
+        "model_retry": {
+          "complete_after_restart": true,
+          "live_before_restart": false
+        },
+        "model_rollback": {
+          "complete_after_restart": true,
+          "live_before_restart": false
+        },
+        "model_success": {
+          "complete_after_restart": true,
+          "live_before_restart": false
+        }
+      },
+      "candidate": {
+        "model_cancel": {
+          "complete_after_cancel": true,
+          "job_before_cancel": "done",
+          "live_before_cancel": true,
+          "model_survives": true
+        },
+        "model_full": {
+          "complete_after_cancel": true,
+          "job_before_cancel": "failed",
+          "live_before_cancel": true,
+          "model_survives": true
+        },
+        "model_interrupt": {
+          "complete_after_cancel": true,
+          "job_before_cancel": "paused",
+          "live_before_cancel": true,
+          "model_survives": true
+        },
+        "model_missing": {
+          "complete_after_cancel": true,
+          "job_before_cancel": "done",
+          "live_before_cancel": true,
+          "model_survives": true
+        },
+        "model_missing_low": {
+          "first": "no_space",
+          "model_restored": true
+        },
+        "model_occupied": {
+          "complete_after_restart": true,
+          "live_before_restart": true
+        },
+        "model_retry": {
+          "complete_after_restart": true,
+          "live_before_restart": true
+        },
+        "model_rollback": {
+          "complete_after_restart": true,
+          "live_before_restart": true
+        },
+        "model_success": {
+          "complete_after_restart": true,
+          "live_before_restart": true
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise a physical interruption and a failed pending switch with the earlier upgrade-recovery guard.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Keep the live model during a canceled repair",
+  "updates": [
+    "S12"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G20",
+    "G22"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/check_residual.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/inspect_poi.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/measurements.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/omit-live-poi.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/proposal.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/residual.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/residual_candidate.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/test_proposal.py"
+    }
+  ],
+  "finding": "Two redundant point indexes occupied 4,268,032 bytes in three national databases. Omitting them from the smaller RG04 companion files instead saved 3,784,704 installed bytes and 1,853,772 deflated bytes.",
+  "id": "G26",
+  "limits": "Two alternative baselines. Same tested query plans in the three regions, with possible dependencies on index names outside the tested code.",
+  "metrics": {
+    "duplicate_tree_bytes": {
+      "de": 335872,
+      "ny": 3760128,
+      "ri": 172032
+    },
+    "new": {
+      "de": {
+        "trial": {
+          "deflate6": 339256,
+          "installed": 659456,
+          "sha256": "3aed7d7feb7b113e93cb20ba7b64244c07a1faf6d5801b1b68c292b4159eb73b"
+        },
+        "verified": {
+          "indexes": [
+            "CREATE INDEX poi_lonlat ON poi(lon,lat)",
+            "CREATE INDEX poi_cls ON poi(cls)"
+          ],
+          "rows": {
+            "meta": 1,
+            "poi": 6603
+          }
+        }
+      },
+      "ny": {
+        "trial": {
+          "deflate6": 3893914,
+          "installed": 7409664,
+          "sha256": "15b247f157ae0ea51fb58ac879432d46ce9198dc7f058ea7fc4493bb6d60e69f"
+        },
+        "verified": {
+          "indexes": [
+            "CREATE INDEX poi_lonlat ON poi(lon,lat)",
+            "CREATE INDEX poi_cls ON poi(cls)"
+          ],
+          "rows": {
+            "meta": 1,
+            "poi": 77047
+          }
+        }
+      },
+      "ri": {
+        "trial": {
+          "deflate6": 184321,
+          "installed": 364544,
+          "sha256": "f8f1532ec3a593cb65e86556ebe3e50096e58eb5bd574e3797202fc64dabcd4b"
+        },
+        "verified": {
+          "indexes": [
+            "CREATE INDEX poi_lonlat ON poi(lon,lat)",
+            "CREATE INDEX poi_cls ON poi(cls)"
+          ],
+          "rows": {
+            "meta": 1,
+            "poi": 3471
+          }
+        }
+      }
+    },
+    "old": {
+      "de": {
+        "deflate6": 487970,
+        "installed": 954368,
+        "sha256": "137e11e3ca6cf6f2ab5eacc048b7b3c16412414a7ff62e0f09e7f78a05d1d684"
+      },
+      "ny": {
+        "deflate6": 5517538,
+        "installed": 10743808,
+        "sha256": "c2f7314b6cf2c623f39f38f8e56bce3e7ab1c3d7c4f5a163894e3c072d1debd5"
+      },
+      "ri": {
+        "deflate6": 265755,
+        "installed": 520192,
+        "sha256": "6eb96081ca9e8e37cb7cde54b6656a3cae250517a910b95c85a202d361e6d8d4"
+      }
+    },
+    "saved_residual": {
+      "deflate6": 1853772,
+      "installed": 3784704
+    }
+  },
+  "needs": "",
+  "next_test": "Check rebuild and lookup behavior after a publisher update and validate the smaller Find companion.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Avoid building duplicate point-of-interest indexes",
+  "updates": []
+}

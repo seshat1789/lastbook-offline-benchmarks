@@ -1,0 +1,224 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/bridge.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/build.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/check.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/choices.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/edges.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/halfTrim.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/pairs.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/reversals.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/sections.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/timing.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/total.csv"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/requests/validation.json"
+    }
+  ],
+  "finding": "Across 115 views, joining scheduled directory reads cut whole-group calls from 6,261 to 5,613 and bytes from 82,715,347 to 78,935,788. The earlier 1 KiB cache needed 6,376 calls but read 59,392 fewer bytes than the new option. All four schedules reduced aggregate calls and bytes while matching ordered results.",
+  "id": "G171",
+  "limits": "Unchanged PP14, excluding the common opening. The 64 KiB cache budget excludes 4 KiB scratch space and wrappers. The same routes helped select the policy. Whole-group calls rose on 14 views. No timing improvement is established.",
+  "metrics": {
+    "edges": {
+      "directorySHA": "85307bdb17eb420fbe7c4443244caf8e5ea27eaa6ee1bead008b69c3c7deae29",
+      "discarded": {
+        "dropped": 4,
+        "idleReads": 0,
+        "returnSHA": "c415fa3acc9ade5bf0239201049cc64a7db42ca28dbea30f74c54c6b91c6dd26"
+      },
+      "maxPayload": 65536,
+      "maxSlots": 128,
+      "strides": [
+        {
+          "checked": 509235,
+          "phases": 1,
+          "stride": 1
+        },
+        {
+          "checked": 509235,
+          "phases": 17,
+          "stride": 17
+        },
+        {
+          "checked": 14416,
+          "phases": 17,
+          "stride": 601
+        }
+      ]
+    },
+    "order": [
+      "calls",
+      "bytes",
+      "modeled_4_KiB_blocks"
+    ],
+    "schedules": {
+      "group": {
+        "halfTrim": [
+          5613,
+          78935788,
+          22546
+        ],
+        "old": [
+          6261,
+          82715347,
+          23635
+        ]
+      },
+      "single": {
+        "halfTrim": [
+          7215,
+          92659665,
+          22618
+        ],
+        "old": [
+          8093,
+          97676216,
+          23680
+        ]
+      },
+      "tile": {
+        "halfTrim": [
+          19027,
+          170480093,
+          22489
+        ],
+        "old": [
+          22324,
+          185819076,
+          23458
+        ]
+      },
+      "viewport": {
+        "halfTrim": [
+          6719,
+          79730582,
+          22610
+        ],
+        "old": [
+          7491,
+          84250493,
+          23696
+        ]
+      }
+    },
+    "validation": {
+      "one-halfTrim": {
+        "metadata": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59",
+        "node": "v24.22.1",
+        "outputSHA": "7dd59a6149ab5cf8127be25b561e8f490ecd678e4458e19891600bf8b8aa4b2e",
+        "patchSHA": "b1e22ff7d151bac8222fcd902ad1cc9fa2a8042b42ecc1add1f07355736e4b43",
+        "peakKiB": 163972,
+        "rangeSHA": "96ba2345b703186ac130a6b7fe1d74824f05253f3612f0e02f3b96176957406e",
+        "slots": 128,
+        "views": 865
+      },
+      "one-old": {
+        "metadata": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59",
+        "node": "v24.22.1",
+        "outputSHA": "7dd59a6149ab5cf8127be25b561e8f490ecd678e4458e19891600bf8b8aa4b2e",
+        "patchSHA": null,
+        "peakKiB": 177628,
+        "rangeSHA": "c6a9357045063b87a0ce04eacd5a6b18bf684116ee6e0ac02ae2b597c496aa02",
+        "slots": 16,
+        "views": 865
+      },
+      "one-r17": {
+        "metadata": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59",
+        "node": "v24.22.1",
+        "outputSHA": "7dd59a6149ab5cf8127be25b561e8f490ecd678e4458e19891600bf8b8aa4b2e",
+        "patchSHA": "0b66fc96ada8d9398c4cf8844258eef9ea8868e2b1fe968be2771020dad50fdf",
+        "peakKiB": 165380,
+        "rangeSHA": "c5ae8e28bd61a6d5d438d4eb3b23fa2f183278bb6e69f1acadbc332f4fc6bb12",
+        "slots": 64,
+        "views": 865
+      },
+      "two-halfTrim": {
+        "metadata": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59",
+        "node": "v24.22.1",
+        "outputSHA": "7dd59a6149ab5cf8127be25b561e8f490ecd678e4458e19891600bf8b8aa4b2e",
+        "patchSHA": "b1e22ff7d151bac8222fcd902ad1cc9fa2a8042b42ecc1add1f07355736e4b43",
+        "peakKiB": 165996,
+        "rangeSHA": "96ba2345b703186ac130a6b7fe1d74824f05253f3612f0e02f3b96176957406e",
+        "slots": 128,
+        "views": 865
+      },
+      "two-old": {
+        "metadata": "6282658bbbe300eaaf24eb0267b61e12e3ad62413ad8628390e28dc19fb5ab59",
+        "node": "v24.22.1",
+        "outputSHA": "7dd59a6149ab5cf8127be25b561e8f490ecd678e4458e19891600bf8b8aa4b2e",
+        "patchSHA": null,
+        "peakKiB": 166572,
+        "rangeSHA": "c6a9357045063b87a0ce04eacd5a6b18bf684116ee6e0ac02ae2b597c496aa02",
+        "slots": 16,
+        "views": 865
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an unseen route on OP18 and regenerate its reader identity before using these scripts in the combined package.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Join nearby PP14 directory reads with a bounded metadata cache",
+  "updates": [
+    "G125",
+    "G137",
+    "G138",
+    "G146"
+  ]
+}

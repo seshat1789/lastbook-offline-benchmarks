@@ -1,0 +1,169 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G189"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/capture.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/samples.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/summary.json"
+    }
+  ],
+  "finding": "In 17 controls, leaving before first paint cost 248,324 geometry bytes for ordinary requests, 73,669 with just the first tile dispatched and 286,966 with all queued groups already sent. Six jump tests settled on the same canvas. Both grouped clients rejected obsolete requests with zero additional geometry reads, discarded late replies and fell back after a malformed response.",
+  "id": "G191",
+  "limits": "The harness held delivery at specific points. Cancellation prevented obsolete results from committing but could not undo synchronous reads. The three policies run only in the experimental handler.",
+  "metrics": {
+    "bad-immediate": {
+      "accepted": 0,
+      "demand": 373307,
+      "estimatedBytes": 4849664,
+      "items": 13,
+      "requests": 13
+    },
+    "bad-queued": {
+      "accepted": 0,
+      "demand": 286966,
+      "estimatedBytes": 4521984,
+      "items": 24,
+      "requests": 15
+    },
+    "jump-immediate": {
+      "accepted": 12,
+      "demand": 226995,
+      "estimatedBytes": 6488064,
+      "items": 13,
+      "requests": 3
+    },
+    "jump-individual": {
+      "accepted": 0,
+      "demand": 495090,
+      "estimatedBytes": 7405568,
+      "items": 20,
+      "requests": 20
+    },
+    "jump-queued": {
+      "accepted": 12,
+      "demand": 487544,
+      "estimatedBytes": 7077888,
+      "items": 24,
+      "requests": 6
+    },
+    "jumpAfter-immediate": {
+      "accepted": 13,
+      "demand": 369612,
+      "estimatedBytes": 7012352,
+      "items": 24,
+      "requests": 4
+    },
+    "jumpAfter-individual": {
+      "accepted": 0,
+      "demand": 524404,
+      "estimatedBytes": 7995392,
+      "items": 21,
+      "requests": 21
+    },
+    "jumpAfter-queued": {
+      "accepted": 13,
+      "demand": 487544,
+      "estimatedBytes": 7077888,
+      "items": 24,
+      "requests": 6
+    },
+    "late-immediate": {
+      "accepted": 12,
+      "demand": 289265,
+      "estimatedBytes": 5177344,
+      "items": 13,
+      "requests": 3
+    },
+    "late-queued": {
+      "accepted": 12,
+      "demand": 531452,
+      "estimatedBytes": 5636096,
+      "items": 24,
+      "requests": 6
+    },
+    "leave-immediate": {
+      "accepted": 0,
+      "demand": 73669,
+      "estimatedBytes": 3932160,
+      "items": 1,
+      "requests": 1
+    },
+    "leave-individual": {
+      "accepted": 0,
+      "demand": 248324,
+      "estimatedBytes": 4456448,
+      "items": 8,
+      "requests": 8
+    },
+    "leave-queued": {
+      "accepted": 0,
+      "demand": 286966,
+      "estimatedBytes": 4390912,
+      "items": 12,
+      "requests": 3
+    },
+    "leaveAfter-immediate": {
+      "accepted": 1,
+      "demand": 244780,
+      "estimatedBytes": 4849664,
+      "items": 12,
+      "requests": 2
+    },
+    "leaveAfter-individual": {
+      "accepted": 0,
+      "demand": 277268,
+      "estimatedBytes": 4980736,
+      "items": 9,
+      "requests": 9
+    },
+    "leaveAfter-queued": {
+      "accepted": 1,
+      "demand": 286966,
+      "estimatedBytes": 4521984,
+      "items": 12,
+      "requests": 3
+    },
+    "normal-fallback": {
+      "accepted": 0,
+      "demand": 373307,
+      "estimatedBytes": 5177344,
+      "items": 12,
+      "requests": 12
+    }
+  },
+  "needs": "",
+  "next_test": "Test cancellation between the second and third groups and observe whether repeated pans cause queue buildup.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Check the cost of leaving a queued map before it appears",
+  "updates": [
+    "G148",
+    "G172"
+  ]
+}

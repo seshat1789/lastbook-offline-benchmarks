@@ -1,0 +1,145 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T19"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/cache.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/cache.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/retention.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/cache-model.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/terrain/replay.md"
+    }
+  ],
+  "finding": "On 432 requests the previous cache had 233 hits but still needed 432 SQL reads. At 2 MiB the direct variant had 269 hits and 163 reads. The lean ordinary response fit only ten bodies, giving 196 hits and 236 reads. Missing tiles were never retained.",
+  "id": "T20",
+  "limits": "The coordinate key needs a verified immutable layer identity. A capacity replay predicts 205 ordinary coordinate hits against 233 source-identity hits at 6.125 MiB. Source lookup needs the stored blob first.",
+  "metrics": {
+    "adaptive2": {
+      "blob_bytes": 6248600,
+      "hits": 233,
+      "missing": 21,
+      "payload_bytes": 21249661,
+      "peak_body_and_key_bytes": 2096983,
+      "requests": 432,
+      "sqlite_reads": 199
+    },
+    "direct0": {
+      "blob_bytes": 14222685,
+      "hits": 0,
+      "missing": 21,
+      "payload_bytes": 14244468,
+      "peak_body_and_key_bytes": 0,
+      "requests": 432,
+      "sqlite_reads": 432
+    },
+    "direct2": {
+      "blob_bytes": 4639311,
+      "hits": 269,
+      "missing": 21,
+      "payload_bytes": 14244468,
+      "peak_body_and_key_bytes": 2097115,
+      "requests": 432,
+      "sqlite_reads": 163
+    },
+    "fallback0": {
+      "blob_bytes": 14222685,
+      "hits": 233,
+      "missing": 21,
+      "payload_bytes": 80945217,
+      "peak_body_and_key_bytes": 7880403,
+      "requests": 432,
+      "sqlite_reads": 432
+    },
+    "huff2": {
+      "blob_bytes": 6844446,
+      "hits": 222,
+      "missing": 21,
+      "payload_bytes": 24163728,
+      "peak_body_and_key_bytes": 2097141,
+      "requests": 432,
+      "sqlite_reads": 210
+    },
+    "original0": {
+      "blob_bytes": 14222685,
+      "hits": 0,
+      "missing": 21,
+      "payload_bytes": 19575340,
+      "peak_body_and_key_bytes": 0,
+      "requests": 432,
+      "sqlite_reads": 432
+    },
+    "original1": {
+      "blob_bytes": 7272007,
+      "hits": 214,
+      "missing": 21,
+      "payload_bytes": 19575340,
+      "peak_body_and_key_bytes": 1048395,
+      "requests": 432,
+      "sqlite_reads": 218
+    },
+    "original2": {
+      "blob_bytes": 6248600,
+      "hits": 233,
+      "missing": 21,
+      "payload_bytes": 19575340,
+      "peak_body_and_key_bytes": 2096806,
+      "requests": 432,
+      "sqlite_reads": 199
+    },
+    "original8": {
+      "blob_bytes": 4639311,
+      "hits": 269,
+      "missing": 21,
+      "payload_bytes": 19575340,
+      "peak_body_and_key_bytes": 6548721,
+      "requests": 432,
+      "sqlite_reads": 163
+    },
+    "stock0": {
+      "blob_bytes": 19575340,
+      "hits": 0,
+      "missing": 21,
+      "payload_bytes": 19575340,
+      "requests": 432,
+      "sqlite_reads": 432
+    },
+    "stored2": {
+      "blob_bytes": 7646380,
+      "hits": 196,
+      "missing": 21,
+      "payload_bytes": 80945217,
+      "peak_body_and_key_bytes": 1969470,
+      "requests": 432,
+      "sqlite_reads": 236
+    }
+  },
+  "needs": "",
+  "next_test": "Test a bounded coordinate directory sharing identical bodies and verify eviction during updates.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Check the terrain cache when source tiles repeat at different coordinates",
+  "updates": []
+}

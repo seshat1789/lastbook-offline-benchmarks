@@ -1,0 +1,346 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "S47"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/matrix.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/recover-complete.patch"
+    }
+  ],
+  "finding": "Twelve transfer cases per variant on each snapshot included missing, torn and stale sidecars. A current complete ZIP survived all three with no download. In the full-length case with a hole, both readers transferred 1,573,299 bytes but local verification grew from 524,319 to 2,097,618 bytes. A damaged or different file with no usable prefix required a full download.",
+  "id": "S48",
+  "limits": "Local counts include the partial and exclude sidecars, independent assertions and extraction. A file matching the expected length can require both a full read and a transfer. No latency or energy savings are inferred.",
+  "metrics": {
+    "candidate": {
+      "currentFull": {
+        "localReads": 2097618,
+        "payloadWrites": 0,
+        "received": 0,
+        "requests": [],
+        "truncations": [
+          2097618
+        ]
+      },
+      "damagedNoMarker": {
+        "localReads": 2097618,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "fullLengthHole": {
+        "localReads": 2097618,
+        "payloadWrites": 1573299,
+        "received": 1573299,
+        "requests": [
+          [
+            524319,
+            2097618
+          ]
+        ],
+        "truncations": [
+          524319
+        ]
+      },
+      "missing": {
+        "localReads": 2097618,
+        "payloadWrites": 0,
+        "received": 0,
+        "requests": [],
+        "truncations": []
+      },
+      "noETag": {
+        "localReads": 2097618,
+        "payloadWrites": 0,
+        "received": 0,
+        "requests": [],
+        "truncations": []
+      },
+      "oldMarker": {
+        "localReads": 2097618,
+        "payloadWrites": 0,
+        "received": 0,
+        "requests": [],
+        "truncations": []
+      },
+      "olderRelease": {
+        "localReads": 2097618,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "parallelBehind": {
+        "localReads": 2097618,
+        "payloadWrites": 0,
+        "received": 0,
+        "requests": [],
+        "truncations": []
+      },
+      "shortNoETag": {
+        "localReads": 0,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "shortParallel": {
+        "localReads": 524319,
+        "payloadWrites": 1573299,
+        "received": 1573299,
+        "requests": [
+          [
+            524319,
+            2097618
+          ]
+        ],
+        "truncations": [
+          524319
+        ]
+      },
+      "shortWithETag": {
+        "localReads": 524319,
+        "payloadWrites": 1573299,
+        "received": 1573299,
+        "requests": [
+          [
+            524319,
+            2097618
+          ]
+        ],
+        "truncations": [
+          524319
+        ]
+      },
+      "torn": {
+        "localReads": 2097618,
+        "payloadWrites": 0,
+        "received": 0,
+        "requests": [],
+        "truncations": []
+      }
+    },
+    "stock": {
+      "currentFull": {
+        "localReads": 2097618,
+        "payloadWrites": 0,
+        "received": 0,
+        "requests": [],
+        "truncations": [
+          2097618
+        ]
+      },
+      "damagedNoMarker": {
+        "localReads": 0,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "fullLengthHole": {
+        "localReads": 524319,
+        "payloadWrites": 1573299,
+        "received": 1573299,
+        "requests": [
+          [
+            524319,
+            2097618
+          ]
+        ],
+        "truncations": [
+          524319
+        ]
+      },
+      "missing": {
+        "localReads": 0,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "noETag": {
+        "localReads": 0,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "oldMarker": {
+        "localReads": 0,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "olderRelease": {
+        "localReads": 0,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "parallelBehind": {
+        "localReads": 524319,
+        "payloadWrites": 1573299,
+        "received": 1573299,
+        "requests": [
+          [
+            524319,
+            2097618
+          ]
+        ],
+        "truncations": [
+          524319
+        ]
+      },
+      "shortNoETag": {
+        "localReads": 0,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      },
+      "shortParallel": {
+        "localReads": 524319,
+        "payloadWrites": 1573299,
+        "received": 1573299,
+        "requests": [
+          [
+            524319,
+            2097618
+          ]
+        ],
+        "truncations": [
+          524319
+        ]
+      },
+      "shortWithETag": {
+        "localReads": 524319,
+        "payloadWrites": 1573299,
+        "received": 1573299,
+        "requests": [
+          [
+            524319,
+            2097618
+          ]
+        ],
+        "truncations": [
+          524319
+        ]
+      },
+      "torn": {
+        "localReads": 0,
+        "payloadWrites": 2097618,
+        "received": 2097618,
+        "requests": [
+          [
+            0,
+            2097618
+          ]
+        ],
+        "truncations": [
+          0
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Price failed full reads on slower media and test suspension during the scan.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Measure the extra local read when a full-length partial is damaged",
+  "updates": [
+    "S04",
+    "S06",
+    "S08"
+  ]
+}

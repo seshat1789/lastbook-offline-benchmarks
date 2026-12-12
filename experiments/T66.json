@@ -1,0 +1,396 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/access.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/controls.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/fixed.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/format.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/measure.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/quarter.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/transport.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/transport.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/quadrant/workloads.mjs"
+    }
+  ],
+  "finding": "The 570-tile Texas sample used 17,510,044 bytes with independent records, 14,224,480 with one parent and 14,275,296 with paired quarters. Relative to one parent, paired quarters cut requested bytes by 34.32% and 40.45% on two scattered traces. With a warm nearby route the number of ranges rose from 269 to 373. All 2,352 access keys matched.",
+  "id": "T66",
+  "limits": "The fixed sample tests complete families. The access traces are synthetic. Fine reads fit one contiguous range, but a coarse query can need two. The results omit physical latency, process memory and whole-state storage.",
+  "metrics": {
+    "controls": {
+      "preserved": [
+        "actual absence",
+        "quarter 0 unaffected by poisoned neighbors",
+        "quarter 0 served from isolated parent cache",
+        "quarter 2 unaffected by poisoned neighbors",
+        "quarter 2 served from isolated parent cache",
+        "quarter 1 unaffected by poisoned neighbors",
+        "quarter 1 served from isolated parent cache",
+        "quarter 3 unaffected by poisoned neighbors",
+        "quarter 3 served from isolated parent cache"
+      ],
+      "rejected": [
+        "directory checksum",
+        "wrong scheme",
+        "quarter offset inconsistent with parent",
+        "partial final interval",
+        "row length overlap",
+        "source pin mismatch",
+        "invalid key",
+        "q0 child payload flipped",
+        "q0 quarter payload flipped",
+        "q2 child payload flipped",
+        "q2 quarter payload flipped",
+        "q1 child payload flipped",
+        "q1 quarter payload flipped",
+        "q3 child payload flipped",
+        "q3 quarter payload flipped"
+      ]
+    },
+    "fixed": {
+      "direct": {
+        "bytes": 17510044,
+        "directory": 16040,
+        "records": 17494004,
+        "sha256": "8230b64af6790295788cb428fc15a613d5d7d0f34e91ddd6e82d3f76beaff44e",
+        "types": [
+          570,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one": {
+        "bytes": 14224480,
+        "directory": 16040,
+        "records": 14208440,
+        "sha256": "d9b12d64de1f3e875c283c2e57d1e90c5b04ff78294b1d0a73f2a643d52322fd",
+        "types": [
+          133,
+          437,
+          0,
+          0,
+          0
+        ]
+      },
+      "pair": {
+        "bytes": 14275296,
+        "directory": 16040,
+        "groups": {
+          "child_saving": 3285564,
+          "full_only": 0,
+          "groups": 113,
+          "overhead": 50816,
+          "rejected": 0
+        },
+        "records": 14259256,
+        "sha256": "5ff9fabbfb7e2afb82e59274b31f27c480b3b2ae7e9be3dca06be1931beede76",
+        "types": [
+          20,
+          0,
+          223,
+          214,
+          113
+        ]
+      }
+    },
+    "routes": {
+      "all": {
+        "chain": {
+          "bytes": 332147396,
+          "full_grids": 8195,
+          "hist": {
+            "1": 165,
+            "2": 326,
+            "3": 613,
+            "4": 701,
+            "5": 547
+          },
+          "hits": 0,
+          "max_depth": 4,
+          "quarters": 0,
+          "ranges": 8195,
+          "requests": 2352
+        },
+        "direct": {
+          "bytes": 91541989,
+          "full_grids": 2352,
+          "hist": {
+            "1": 2352
+          },
+          "hits": 0,
+          "max_depth": 0,
+          "quarters": 0,
+          "ranges": 2352,
+          "requests": 2352
+        },
+        "one": {
+          "bytes": 133326408,
+          "full_grids": 3512,
+          "hist": {
+            "1": 1192,
+            "2": 1160
+          },
+          "hits": 0,
+          "max_depth": 1,
+          "quarters": 0,
+          "ranges": 3512,
+          "requests": 2352
+        },
+        "pair": {
+          "bytes": 94720109,
+          "full_grids": 1335,
+          "hist": {
+            "1": 1335,
+            "2": 1017
+          },
+          "hits": 0,
+          "max_depth": 1,
+          "quarters": 5227,
+          "ranges": 3369,
+          "requests": 2352
+        }
+      },
+      "draw": {
+        "chain": {
+          "bytes": 67103033,
+          "full_grids": 1809,
+          "hist": {
+            "1": 30,
+            "2": 4,
+            "3": 21,
+            "4": 72,
+            "5": 284
+          },
+          "hits": 4,
+          "max_depth": 4,
+          "quarters": 0,
+          "ranges": 1809,
+          "requests": 411
+        },
+        "direct": {
+          "bytes": 11933604,
+          "full_grids": 411,
+          "hist": {
+            "1": 411
+          },
+          "hits": 0,
+          "max_depth": 0,
+          "quarters": 0,
+          "ranges": 411,
+          "requests": 411
+        },
+        "one": {
+          "bytes": 21406225,
+          "full_grids": 720,
+          "hist": {
+            "1": 102,
+            "2": 309
+          },
+          "hits": 0,
+          "max_depth": 1,
+          "quarters": 0,
+          "ranges": 720,
+          "requests": 411
+        },
+        "pair": {
+          "bytes": 12746800,
+          "full_grids": 342,
+          "hist": {
+            "1": 342,
+            "2": 69
+          },
+          "hits": 0,
+          "max_depth": 1,
+          "quarters": 584,
+          "ranges": 480,
+          "requests": 411
+        }
+      },
+      "nearby": {
+        "chain": {
+          "bytes": 8912983,
+          "full_grids": 269,
+          "hist": {
+            "0": 166,
+            "1": 233,
+            "3": 12
+          },
+          "hits": 345,
+          "max_depth": 2,
+          "quarters": 0,
+          "ranges": 269,
+          "requests": 411
+        },
+        "direct": {
+          "bytes": 10778733,
+          "full_grids": 269,
+          "hist": {
+            "0": 142,
+            "1": 269
+          },
+          "hits": 133,
+          "max_depth": 0,
+          "quarters": 0,
+          "ranges": 269,
+          "requests": 411
+        },
+        "one": {
+          "bytes": 9930297,
+          "full_grids": 269,
+          "hist": {
+            "0": 154,
+            "1": 245,
+            "2": 12
+          },
+          "hits": 240,
+          "max_depth": 1,
+          "quarters": 0,
+          "ranges": 269,
+          "requests": 411
+        },
+        "pair": {
+          "bytes": 10116304,
+          "full_grids": 165,
+          "hist": {
+            "0": 142,
+            "1": 165,
+            "2": 104
+          },
+          "hits": 228,
+          "max_depth": 1,
+          "quarters": 428,
+          "ranges": 373,
+          "requests": 411
+        }
+      },
+      "scatter": {
+        "chain": {
+          "bytes": 66153870,
+          "full_grids": 1708,
+          "hist": {
+            "0": 1,
+            "1": 20,
+            "2": 17,
+            "3": 47,
+            "4": 117,
+            "5": 209
+          },
+          "hits": 9,
+          "max_depth": 4,
+          "quarters": 0,
+          "ranges": 1708,
+          "requests": 411
+        },
+        "direct": {
+          "bytes": 13979028,
+          "full_grids": 411,
+          "hist": {
+            "1": 411
+          },
+          "hits": 0,
+          "max_depth": 0,
+          "quarters": 0,
+          "ranges": 411,
+          "requests": 411
+        },
+        "one": {
+          "bytes": 22353674,
+          "full_grids": 672,
+          "hist": {
+            "1": 150,
+            "2": 261
+          },
+          "hits": 1,
+          "max_depth": 1,
+          "quarters": 0,
+          "ranges": 672,
+          "requests": 411
+        },
+        "pair": {
+          "bytes": 14682955,
+          "full_grids": 282,
+          "hist": {
+            "1": 282,
+            "2": 129
+          },
+          "hits": 1,
+          "max_depth": 1,
+          "quarters": 777,
+          "ranges": 540,
+          "requests": 411
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test mixed zoom routes under a byte-limited cache and count the extra cost of coarse lookups.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Keep the needed quarter of a terrain parent with the child",
+  "updates": [
+    "T42",
+    "T44",
+    "T50",
+    "T54"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "area": "Building and verification",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/missing-digest.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/tests.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/search/tests.json"
+    }
+  ],
+  "finding": "A same-length edit with the same timestamp left stale text searchable when both manifest digests were missing. Hashing the source in that case refreshed the index.",
+  "id": "B07",
+  "limits": "Only for sources without digests, excluding video and ZIM. Reading the file incurs extra I/O. Supplied digests remain trusted.",
+  "metrics": {
+    "fixed": {
+      "failed": [],
+      "skipped": 0,
+      "tests": 31
+    },
+    "patch_sha256": {
+      "bounded-build.patch": "0c597fd7c74bb76fd431cc6cb14e707ac571a0178db9264647336de0c0f601db",
+      "missing-digest.patch": "faf5c3aa5869c620155c87929eec3e88884b0ab9b93aa4e82d11f7704e84797d",
+      "ocr-cache.patch": "0a1054c16b9309aa47bb9c39a54e3c2acc1a91a58744e8b1afc43ae79c71bd77"
+    },
+    "source_sha256": {
+      "app/tests/test_library_extract.py": "7221752191c8c3238b1bd43f081b1fcf751f6d34bad7350924780d9824ee4241",
+      "engine/library.py": "db98f4b3ef19eb6b32ee25fc0164e0fd9e31ccb8f584887e89c5998cddb77b86"
+    },
+    "stock": {
+      "failed": [
+        "test_build_bounds_submitted_extractions_and_preserves_order",
+        "test_rebuild_updates_unchecksummed_documents_after_same_size_edit",
+        "test_removing_ocr_after_a_native_build_restores_original_pages"
+      ],
+      "skipped": 0,
+      "tests": 31
+    }
+  },
+  "needs": "",
+  "next_test": "Test hashless documents on slow media and an unavailable source with a cached extraction.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Distinguish edits when manifest checksums are missing",
+  "updates": []
+}

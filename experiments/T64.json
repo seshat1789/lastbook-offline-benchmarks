@@ -1,0 +1,209 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/SPOT.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/audit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/band.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/controls.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/pilot.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/sample.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/spot.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/spot.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/stripes.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/t64.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/tape.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/transform/trial.mjs"
+    }
+  ],
+  "finding": "Across 320 selected tiles the checkerboard layout used 13,933,337 bytes against 13,835,525 for T21 and 13,479,213 for T27, with the same directory allowance. It exposed a 64 by 64 grid for 1,254,475 payload bytes and a 128 by 128 grid for 4,301,843 bytes across the sample.",
+  "id": "T64",
+  "limits": "This sample gives equal weight to five zoom levels. Prefixes contain selected samples and cannot stand in for full elevation, shading or contour results. Full-tile size worsened against both independent alternatives.",
+  "metrics": {
+    "directory_bytes_per_file": 7688,
+    "full_samples": 20971520,
+    "keyed_sha256": "9e76037e2527a9f8f9adc33cd9356368ffac47c9b659b6766a223f144d7f8683",
+    "levels": {
+      "10": {
+        "prefix128": 913680,
+        "prefix64": 264164,
+        "rows": 64,
+        "smaller_t21": 9,
+        "smaller_t27": 0,
+        "t21": 2940257,
+        "t27": 2877935,
+        "t64": 2974903
+      },
+      "11": {
+        "prefix128": 748341,
+        "prefix64": 224730,
+        "rows": 64,
+        "smaller_t21": 8,
+        "smaller_t27": 0,
+        "t21": 2241191,
+        "t27": 2180930,
+        "t64": 2284765
+      },
+      "12": {
+        "prefix128": 607033,
+        "prefix64": 195264,
+        "rows": 64,
+        "smaller_t21": 19,
+        "smaller_t27": 0,
+        "t21": 1668481,
+        "t27": 1580777,
+        "t64": 1690639
+      },
+      "8": {
+        "prefix128": 1059309,
+        "prefix64": 294582,
+        "rows": 64,
+        "smaller_t21": 27,
+        "smaller_t27": 0,
+        "t21": 3693864,
+        "t27": 3623815,
+        "t64": 3690030
+      },
+      "9": {
+        "prefix128": 973480,
+        "prefix64": 275735,
+        "rows": 64,
+        "smaller_t21": 20,
+        "smaller_t27": 0,
+        "t21": 3284044,
+        "t27": 3208068,
+        "t64": 3285312
+      }
+    },
+    "metrics": {
+      "bounded": {
+        "bytes": 18353445,
+        "cpu_us": 2136000,
+        "gets": 444,
+        "max_bytes": 126758,
+        "max_calls": 2
+      },
+      "chain": {
+        "bytes": 39310148,
+        "cpu_us": 5095000,
+        "gets": 937,
+        "max_bytes": 251501,
+        "max_calls": 5
+      },
+      "checker": {
+        "bytes": 13925649,
+        "cpu_us": 1633000,
+        "gets": 320,
+        "max_bytes": 85539,
+        "max_calls": 1
+      },
+      "direct": {
+        "bytes": 13827837,
+        "cpu_us": 1295000,
+        "gets": 320,
+        "max_bytes": 85394,
+        "max_calls": 1
+      },
+      "fit": {
+        "bytes": 13471525,
+        "cpu_us": 1934000,
+        "gets": 320,
+        "max_bytes": 84734,
+        "max_calls": 1
+      },
+      "prefix128": {
+        "bytes": 4301843,
+        "cpu_us": 611000,
+        "gets": 320,
+        "max_bytes": 23236,
+        "max_calls": 1
+      },
+      "prefix64": {
+        "bytes": 1254475,
+        "cpu_us": 343000,
+        "gets": 320,
+        "max_bytes": 6180,
+        "max_calls": 1
+      }
+    },
+    "rows": 320,
+    "sizes": {
+      "T21A": {
+        "bytes": 13835525,
+        "sha256": "f37acf53c58375fa95d7d6dc0536e4a386350b6f7dd2217387c563d04d5c1835"
+      },
+      "T27A": {
+        "bytes": 13479213,
+        "sha256": "43a07b49f3a984def491f6922a56bae5296bde88249f4c6c907c099e5ffcd10a"
+      },
+      "T64A": {
+        "bytes": 13933337,
+        "sha256": "59430ed2afa5952a57622f1593c482738e9e2eb1c23e1c3b92fe94ba1283545a"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check whether a progressive display helps on slow storage after charging the first prefix, later refinement and redraw.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Try an independent multiscale terrain tile with prefix reads",
+  "updates": [
+    "T21",
+    "T27"
+  ]
+}

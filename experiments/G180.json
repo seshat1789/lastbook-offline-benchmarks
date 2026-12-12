@@ -1,0 +1,201 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/budget.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/budget.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/build.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/check.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/decoded.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/forward.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/forward.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/fused.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/fused.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/guards.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/guards.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/make_patch.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/prior.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/restore.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/restored.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/shared.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/delta/target.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/verify.json"
+    }
+  ],
+  "finding": "The physical update ZIP measured 879,435,154 bytes. That saves 842,922,554 bytes, or 48.94%, against downloading the G163 pair. The receiver matched all 16 installed file identities and rejected 20 invalid inputs. All 1,014,899 geometry sections changed. The update reused index data, bindings and the upper tree.",
+  "id": "G180",
+  "limits": "This tested an exact PP14 extraction and the G163 target for the same geography. It neither targets G176 nor reconstructs distribution ZIP envelopes. It verified the installed bytes against earlier full readback. No fresh feature decode, Find comparison, rollback or crash test.",
+  "metrics": {
+    "controls": {
+      "invalid_addresses": true,
+      "invalid_region": true,
+      "invalid_release": true,
+      "invalid_schema": true,
+      "mismatched_shared_support": true,
+      "patch_replayed_on_target": true,
+      "stale_target": true,
+      "truncated_output": true,
+      "wrong_header_crc": true,
+      "wrong_layout": true
+    },
+    "geometry": {
+      "lengths_before_deflate": 1028300,
+      "new_prefix_only": 125043,
+      "pages": 509235,
+      "reconstructed_directory": 3055414,
+      "reconstructed_split": 1011344,
+      "retained_bindings": 8147760,
+      "retained_index": 406673400,
+      "retained_section_bytes": 0,
+      "retained_sections": 0,
+      "retained_tree": 15631123,
+      "sections": 1014899,
+      "sent_sections": 870540948
+    },
+    "patch": {
+      "bytes": 879435154,
+      "sha256": "5286c7777678ec062ffecbd35ece43a47327a43cb6a822c93f60b791a999872b"
+    },
+    "sizes": {
+      "full_prior_zip": 1752972269,
+      "full_target_zip": 1722357708,
+      "patch": 879435154,
+      "prior_extracted": 1823412747,
+      "rebound": 166668,
+      "saved_transfer": 842922554,
+      "target_extracted": 1785168140,
+      "unchanged": 216797261,
+      "zip_overhead": 832
+    },
+    "sql": {
+      "blocks": 415848,
+      "integrity": "ok",
+      "locality": 60709,
+      "metadata": true,
+      "number": 10082,
+      "ordinal": 10082,
+      "slab_bytes": 242682975,
+      "slab_payload_sha256": "004945ce2d7f8845be54f8f636cc646fe86b08d5cd8c0fce1025eb17fd2bc130",
+      "slabs": 26993,
+      "streets": 387300
+    },
+    "transfer": {
+      "address_packed": 7986503,
+      "exact_copy_only_address_packed": 31378205,
+      "full_address_zip": 248999252,
+      "geometry_packed": 871444292,
+      "metadata_and_zip": 4359,
+      "negative_fixtures": {
+        "empty_recipe": true,
+        "nonminimal_code": true,
+        "overflowing_code": true,
+        "oversized_recipe": true,
+        "source_range": true,
+        "stale_overlay": true,
+        "stale_text_generation": true,
+        "truncated_code": true,
+        "truncated_recipe": true,
+        "xor_source_range": true
+      },
+      "percent_saved": 48.94,
+      "retained_geometry": 430452283,
+      "saved": 842922554,
+      "transfer": 879435154
+    }
+  },
+  "needs": "",
+  "next_test": "Test a changed map edition, an interrupted update and the larger address format change separately.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Build a same-edition update for installed PP14 to OP18",
+  "updates": [
+    "G126",
+    "G163",
+    "G174"
+  ]
+}

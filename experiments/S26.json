@@ -1,0 +1,207 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "S25"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/cases.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/focused.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/preserve-maps.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/same-size.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/retain/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/fixtures/windows-fixtures.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/launch/launch.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/627-setup.patch"
+    }
+  ],
+  "finding": "The guard asked users to retry or cancel the failed same-library update before changing maps. Both guarded configurations preserved the expected active library in all ten scenarios per run, repeated with equal-length replacements. The focused suites passed 68 tests alone and 108 with the Windows fixture, first-launch and staged-validation changes.",
+  "id": "S26",
+  "limits": "The pilot blocks editing during a specific unfinished update and permits import after cancellation. It does not merge changes made earlier, through another installation or during a partial copy. This restriction needs a separate user experience decision.",
+  "metrics": {
+    "counts": {
+      "equal": {
+        "guard": {
+          "changes": 8,
+          "matched": 10,
+          "total": 10
+        },
+        "stock": {
+          "changes": 8,
+          "matched": 2,
+          "total": 10
+        },
+        "together": {
+          "changes": 8,
+          "matched": 10,
+          "total": 10
+        }
+      },
+      "ordinary": {
+        "guard": {
+          "changes": 8,
+          "matched": 10,
+          "total": 10
+        },
+        "stock": {
+          "changes": 8,
+          "matched": 2,
+          "total": 10
+        },
+        "together": {
+          "changes": 8,
+          "matched": 10,
+          "total": 10
+        }
+      }
+    },
+    "tests": {
+      "python": "3.12.14",
+      "runs": {
+        "guard": {
+          "api_sha256": "c09d45c363284ca2b86b93a927b77a291c1186a1a54f99274b540ea007a0a706",
+          "collected": 68,
+          "diffs": [
+            {
+              "files": [
+                "engine/setup/api.py",
+                "app/tests/test_setup.py"
+              ],
+              "name": "preserve-maps.patch",
+              "sha256": "f7fa8471ae51eb1e0fa2af1dc1153235549e812b2e79b90d4de1882353826bab"
+            }
+          ],
+          "exit": 0,
+          "failures": [],
+          "reproduced": false,
+          "tests": [
+            "app.tests.test_setup.Switching",
+            "app.tests.test_setup.Maps",
+            "app.tests.test_setup.ContentRevisions"
+          ]
+        },
+        "stock": {
+          "api_sha256": "36c3a5ecff54be2662611e2c69069ec9c0a30056de75b6def546958e569c9cc5",
+          "collected": 2,
+          "diffs": [
+            {
+              "files": [
+                "engine/setup/api.py",
+                "app/tests/test_setup.py"
+              ],
+              "name": "preserve-maps.patch",
+              "sha256": "f7fa8471ae51eb1e0fa2af1dc1153235549e812b2e79b90d4de1882353826bab"
+            }
+          ],
+          "exit": 1,
+          "failures": [
+            "test_map_edits_after_library_download_cannot_be_undone_by_retry (app.tests.test_setup.Switching.test_map_edits_after_library_download_cannot_be_undone_by_retry)"
+          ],
+          "reproduced": true,
+          "tests": [
+            "app.tests.test_setup.Switching.test_map_edits_after_library_download_cannot_be_undone_by_retry",
+            "app.tests.test_setup.Switching.test_cancelled_upgrade_allows_map_edits"
+          ]
+        },
+        "together": {
+          "api_sha256": "c09d45c363284ca2b86b93a927b77a291c1186a1a54f99274b540ea007a0a706",
+          "collected": 108,
+          "diffs": [
+            {
+              "files": [
+                "app/tests/test_map_sets.py",
+                "app/tests/test_address_search.py",
+                "app/tests/test_multi_map.py"
+              ],
+              "name": "windows-fixtures.patch",
+              "sha256": "c0f3b95ebc949f9e52fe2670cd3769c19994d73269cf5314f1956ef2124d32b1"
+            },
+            {
+              "files": [
+                "engine/map_sets.py",
+                "app/tests/test_map_sets.py"
+              ],
+              "name": "launch.patch",
+              "sha256": "3ff06bf57377199a6943cf389a64b2eeb646356716c0ce4e5cad9c53b0f2a371"
+            },
+            {
+              "files": [
+                "engine/setup/geometry_pair.py",
+                "engine/setup/install.py",
+                "packaging/linux/stage_linux.py",
+                "app/tests/geo_fixture.py",
+                "app/tests/test_geometry_pair.py",
+                "CONTRIBUTING.md"
+              ],
+              "name": "Lastbook-627-setup.patch",
+              "sha256": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac"
+            },
+            {
+              "files": [
+                "engine/setup/api.py",
+                "app/tests/test_setup.py"
+              ],
+              "name": "preserve-maps.patch",
+              "sha256": "f7fa8471ae51eb1e0fa2af1dc1153235549e812b2e79b90d4de1882353826bab"
+            }
+          ],
+          "exit": 0,
+          "failures": [],
+          "reproduced": false,
+          "tests": [
+            "app.tests.test_setup.Switching",
+            "app.tests.test_setup.Maps",
+            "app.tests.test_setup.ContentRevisions",
+            "app.tests.test_geometry_pair",
+            "app.tests.test_multi_map"
+          ]
+        }
+      },
+      "target": "e245f2a975299e3ef148b315101c286a9f52174c"
+    }
+  },
+  "needs": "",
+  "next_test": "Check changes from another process and exercise repair after interruption midway through copying a map.",
+  "replaces": [],
+  "round": "Q",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Defer map edits while a completed library step can be retried",
+  "updates": [
+    "S24",
+    "R20"
+  ]
+}

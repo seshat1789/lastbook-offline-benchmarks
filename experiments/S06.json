@@ -1,0 +1,88 @@
+{
+  "area": "Installation",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [
+    "S04"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/results.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/retry.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/byte_locator.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/test_retry.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/retry/masks.json"
+    }
+  ],
+  "finding": "One changed byte in a 64 MiB member took four one-byte probes to correct. The original whole ZIP digest matched.",
+  "id": "S06",
+  "limits": "Restricted to a complete private job. CRC narrows candidates. Full SHA-256 validates the result. Probe costs and larger corruptions can force refetching.",
+  "metrics": {
+    "large_member": {
+      "bad_members": 1,
+      "cpu_seconds": 0.4531,
+      "elapsed_seconds": 0.7422,
+      "headers": 0,
+      "member_refetch_bytes": 0,
+      "one_byte_fixes": 1,
+      "output_hashes_match": true,
+      "possible_offsets": [
+        6
+      ],
+      "probes": 4,
+      "published_bytes_emitted": 4,
+      "refreshed_tail": false,
+      "requested_bytes": 4,
+      "requests": 4,
+      "retry_ranges": [
+        [
+          54352287,
+          1
+        ],
+        [
+          24022784,
+          1
+        ],
+        [
+          3988997,
+          1
+        ],
+        [
+          33620398,
+          1
+        ]
+      ],
+      "scratch_payload_bytes": 0,
+      "verified": true,
+      "whole_digest_matched": true,
+      "zip_bytes": 67175413
+    },
+    "no_probes": 6291456,
+    "tested_masks": 255,
+    "tests": 26
+  },
+  "needs": "The prior single-ZIP staging pilot and a trusted release digest.",
+  "next_test": "Measure HTTP round trips and fallback costs with several damaged members.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Recover a failed transfer"
+}

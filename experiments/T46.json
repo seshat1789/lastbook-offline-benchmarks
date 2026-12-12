@@ -1,0 +1,419 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T44"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/bench-reverse.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/bench.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/common.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/controls.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/routes.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/summary.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/terrain.c"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/wasm/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-transport.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-scatter.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-cost.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/build.json"
+    }
+  ],
+  "finding": "The 6,618-byte decoder reproduced all 1,960,116,224 Texas RGB values. In two runs, the long-chain reader completed 411 scattered requests in 5.48 and 5.39 seconds versus 10.47 and 10.42 seconds in JavaScript. With WebAssembly on the same trace, limiting depth to one took 2.08 and 2.01 seconds. Independent tiles took 1.20 seconds in each run.",
+  "id": "T46",
+  "limits": "An eight-grid cache kept nearby reads close across layouts. A matched faster CRC cut scattered chain time by about 14.4% within the WebAssembly comparison. This improvement is already included. The workloads are two local desktop traces. They do not measure phone battery use or total frame latency.",
+  "metrics": {
+    "controls": {
+      "files": {
+        "base": "2da115d3a77e638b84c070329b48bd635e4040a65db0538ea9c0c52a40963b04",
+        "chain": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e",
+        "one": "c2c16b77e41d2d72ada84e90b98ef7da3bc2ba4042d4cb94d6377ec643721907",
+        "t21": "92339be3901ccfdb44e7ca99caf0cd451b3f9ec025647e5ab5537a958e73bb05"
+      },
+      "generated": 48,
+      "legacy": 2,
+      "modes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "node": "v24.22.1",
+      "reader_pairs": 2,
+      "rejected_pairs": 432,
+      "wasm_bytes": 6618,
+      "wasm_sha256": "89ccb51c8f6222b0cb51ced8339031386b96e2dc43625c82506201b28918e7e6"
+    },
+    "trials": {
+      "nearby": {
+        "chain_byte": {
+          "calls": 278,
+          "cpu_ms": [
+            1032,
+            1014
+          ],
+          "median_ms": [
+            3.46,
+            3.3474
+          ],
+          "p95_ms": [
+            5.8912,
+            5.4324
+          ],
+          "payload": 8912983,
+          "total_ms": [
+            1107.693,
+            1058.853
+          ]
+        },
+        "chain_js": {
+          "calls": 278,
+          "cpu_ms": [
+            1565,
+            1591
+          ],
+          "median_ms": [
+            5.5665,
+            5.4025
+          ],
+          "p95_ms": [
+            7.5574,
+            7.4497
+          ],
+          "payload": 8912983,
+          "total_ms": [
+            1670.141,
+            1629.169
+          ]
+        },
+        "chain_wasm": {
+          "calls": 278,
+          "cpu_ms": [
+            1018,
+            923
+          ],
+          "median_ms": [
+            3.0078,
+            2.8369
+          ],
+          "p95_ms": [
+            4.4721,
+            3.9742
+          ],
+          "payload": 8912983,
+          "total_ms": [
+            940.797,
+            865.719
+          ]
+        },
+        "one_js": {
+          "calls": 278,
+          "cpu_ms": [
+            1545,
+            1532
+          ],
+          "median_ms": [
+            5.2213,
+            5.1281
+          ],
+          "p95_ms": [
+            8.608,
+            7.5302
+          ],
+          "payload": 9934318,
+          "total_ms": [
+            1685.618,
+            1526.631
+          ]
+        },
+        "one_wasm": {
+          "calls": 278,
+          "cpu_ms": [
+            921,
+            924
+          ],
+          "median_ms": [
+            2.9919,
+            2.8301
+          ],
+          "p95_ms": [
+            4.3221,
+            4.0467
+          ],
+          "payload": 9934318,
+          "total_ms": [
+            904.335,
+            860.456
+          ]
+        },
+        "t21_js": {
+          "calls": 278,
+          "cpu_ms": [
+            1593,
+            1390
+          ],
+          "median_ms": [
+            5.0534,
+            4.8232
+          ],
+          "p95_ms": [
+            6.7391,
+            6.8786
+          ],
+          "payload": 10778733,
+          "total_ms": [
+            1513.506,
+            1488.047
+          ]
+        },
+        "t21_wasm": {
+          "calls": 278,
+          "cpu_ms": [
+            890,
+            857
+          ],
+          "median_ms": [
+            2.8467,
+            2.7302
+          ],
+          "p95_ms": [
+            3.7873,
+            3.9702
+          ],
+          "payload": 10778733,
+          "total_ms": [
+            851.191,
+            831.342
+          ]
+        }
+      },
+      "scatter": {
+        "chain_byte": {
+          "calls": 1708,
+          "cpu_ms": [
+            6454,
+            6266
+          ],
+          "median_ms": [
+            16.6564,
+            16.4685
+          ],
+          "p95_ms": [
+            21.1596,
+            21.3818
+          ],
+          "payload": 66153870,
+          "total_ms": [
+            6406.155,
+            6298.649
+          ]
+        },
+        "chain_js": {
+          "calls": 1708,
+          "cpu_ms": [
+            10406,
+            10139
+          ],
+          "median_ms": [
+            27.0944,
+            26.9374
+          ],
+          "p95_ms": [
+            34.7368,
+            35.1057
+          ],
+          "payload": 66153870,
+          "total_ms": [
+            10473.74,
+            10418.908
+          ]
+        },
+        "chain_wasm": {
+          "calls": 1708,
+          "cpu_ms": [
+            5531,
+            5437
+          ],
+          "median_ms": [
+            14.2508,
+            13.672
+          ],
+          "p95_ms": [
+            18.322,
+            18.4405
+          ],
+          "payload": 66153870,
+          "total_ms": [
+            5484.656,
+            5394.968
+          ]
+        },
+        "one_js": {
+          "calls": 673,
+          "cpu_ms": [
+            3767,
+            3780
+          ],
+          "median_ms": [
+            10.0733,
+            9.8041
+          ],
+          "p95_ms": [
+            13.1487,
+            13.274
+          ],
+          "payload": 22377325,
+          "total_ms": [
+            3697.742,
+            3686.003
+          ]
+        },
+        "one_wasm": {
+          "calls": 673,
+          "cpu_ms": [
+            2141,
+            1966
+          ],
+          "median_ms": [
+            5.4965,
+            5.3926
+          ],
+          "p95_ms": [
+            7.4319,
+            7.5006
+          ],
+          "payload": 22377325,
+          "total_ms": [
+            2076.24,
+            2014.991
+          ]
+        },
+        "t21_js": {
+          "calls": 411,
+          "cpu_ms": [
+            2109,
+            2048
+          ],
+          "median_ms": [
+            5.2573,
+            5.1286
+          ],
+          "p95_ms": [
+            6.8209,
+            6.4877
+          ],
+          "payload": 13979028,
+          "total_ms": [
+            2110.902,
+            2055.196
+          ]
+        },
+        "t21_wasm": {
+          "calls": 411,
+          "cpu_ms": [
+            1203,
+            1158
+          ],
+          "median_ms": [
+            2.9332,
+            2.849
+          ],
+          "p95_ms": [
+            3.739,
+            3.7477
+          ],
+          "payload": 13979028,
+          "total_ms": [
+            1203.089,
+            1195.218
+          ]
+        }
+      }
+    },
+    "wasm_bytes": 6618
+  },
+  "needs": "",
+  "next_test": "Test a browser worker on the chosen package and measure time to first useful terrain under a CPU budget.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Measure the WebAssembly decoder across three dependency depths",
+  "updates": [
+    "T32",
+    "T34",
+    "T35"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G137"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/phases.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/layout.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/shift.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/layout.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/results.csv"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/alignment/calc.py"
+    }
+  ],
+  "finding": "The best global offset reduced the modeled sum for isolated pages by only 54 of 828,583 block touches. Padding the tree up to a 4,095-byte gap added 18,497,536 map bytes and increased modeled 4 KiB blocks across grouped views from 22,746 to 22,819. Thirty-five views got worse.",
+  "id": "G139",
+  "limits": "These are block counts simulated from captured ranges and proposed offsets. No padded map was deployed. Devices differ in read-ahead, block size, storage translation and page cache.",
+  "metrics": {
+    "shift": {
+      "allPages": {
+        "atPageOptimum": 828529,
+        "best": 828529,
+        "firstBestShift": 1974,
+        "median": 828574,
+        "unmoved": 828583,
+        "worst": 828611
+      },
+      "tile": {
+        "atPageOptimum": 55793,
+        "best": 55743,
+        "firstBestShift": 1922,
+        "median": 56114,
+        "unmoved": 56493,
+        "worst": 56647
+      },
+      "viewport": {
+        "atPageOptimum": 23784,
+        "best": 23768,
+        "firstBestShift": 1922,
+        "median": 23870,
+        "unmoved": 23915,
+        "worst": 23935
+      }
+    },
+    "tree": {
+      "LRU64": "23319",
+      "addedIndexRAM": "31828",
+      "addedMapBytes": "18497536",
+      "best": "-6",
+      "bytes": "79693718",
+      "calls": "7457",
+      "fewer": "26",
+      "gapBytes": "18488557",
+      "insertions": "7957",
+      "isolated": "7957",
+      "max": "961",
+      "maxGap": "4095",
+      "more": "35",
+      "p50": "107",
+      "p95": "736",
+      "part": "tree",
+      "same": "54",
+      "schedule": "viewport",
+      "tableBytes": "0",
+      "touch4": "26238",
+      "view4096": "22819",
+      "withTail": "18497536",
+      "worst": "10"
+    }
+  },
+  "needs": "",
+  "next_test": "Require a real-storage improvement before paying for padding or changing the directory on disk.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Test whether rearranging PP14 bytes could reduce block reads further",
+  "updates": [
+    "G125"
+  ]
+}

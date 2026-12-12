@@ -1,0 +1,524 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/offline/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/offline/map-startup.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/offline/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/offline/results.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/offline/test-map-startup.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/offline/windows-fixtures.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/offline/worker.py"
+    }
+  ],
+  "finding": "On #610 the map switch imported the program directory as the library before startup selected the data folder. The first launch failed or opened unrelated rows. Deferring one import restored the correct catalog and tile. Pinned main already passed.",
+  "id": "R19",
+  "limits": "Fresh Windows processes with a generated map and simulated window handoff. The regression failed before and passed after the change. Five existing tests produced six sharing errors on both versions. All seven passed with the separate fixture changes.",
+  "metrics": {
+    "pr610": {
+      "baseline": {
+        "alternate": {
+          "first": {
+            "active": "RI",
+            "created_program_index": true,
+            "env": "library",
+            "library": "program",
+            "path_module": "program",
+            "paths_at_switch": true,
+            "pending": false,
+            "retrieval": "program",
+            "rows": [
+              "other"
+            ],
+            "server": "program",
+            "switch_error": false,
+            "tile_matched": false,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "cli": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "error": "missing_program_catalog",
+            "library": "program",
+            "path_module": "program",
+            "paths_at_switch": true,
+            "pending": true,
+            "retrieval": "program",
+            "server": "program",
+            "switch_error": false,
+            "window": false
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "env": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": true,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": true,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "interrupted": {
+          "first": {
+            "active": "base",
+            "created_program_index": false,
+            "env": "library",
+            "error": "missing_program_catalog",
+            "library": "program",
+            "path_module": "program",
+            "paths_at_switch": true,
+            "pending": false,
+            "retrieval": "program",
+            "server": "program",
+            "switch_error": true,
+            "window": false
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "normal": {
+          "first": {
+            "active": "base",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": false,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "staged": false
+          }
+        },
+        "ordinary": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "error": "missing_program_catalog",
+            "library": "program",
+            "path_module": "program",
+            "paths_at_switch": true,
+            "pending": true,
+            "retrieval": "program",
+            "server": "program",
+            "switch_error": false,
+            "window": false
+          },
+          "next": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": true,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "regression": {
+          "existing": 7,
+          "new_test_passed": false,
+          "raw_sharing_errors": [
+            "test_connections_are_readonly_cached_per_thread_and_invalidated",
+            "test_union_and_raster_fallback",
+            "test_server_rasters_and_info_include_nonactive_sets",
+            "test_raster_prefers_covering_box_then_falls_back",
+            "test_worker_queries_release_sqlite_handles_before_removal",
+            "test_worker_queries_release_sqlite_handles_before_removal"
+          ],
+          "skipped": 0,
+          "with_windows_fixtures_passed": 7
+        },
+        "source": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "error": "missing_program_catalog",
+            "library": "program",
+            "path_module": "program",
+            "paths_at_switch": true,
+            "pending": true,
+            "retrieval": "program",
+            "server": "program",
+            "switch_error": false,
+            "window": false
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "unwritable": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "fallback",
+            "error": "missing_program_catalog",
+            "library": "program",
+            "path_module": "program",
+            "paths_at_switch": true,
+            "pending": true,
+            "retrieval": "program",
+            "server": "program",
+            "switch_error": false,
+            "window": false
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        }
+      },
+      "candidate": {
+        "alternate": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": true,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "cli": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": true,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "env": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": true,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "interrupted": {
+          "first": {
+            "active": "base",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": true,
+            "tile_matched": false,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "normal": {
+          "first": {
+            "active": "base",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": false,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "staged": false
+          }
+        },
+        "ordinary": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": true,
+            "window": true,
+            "window_root": "library"
+          },
+          "next": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": true,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "regression": {
+          "existing": 7,
+          "new_test_passed": true,
+          "raw_sharing_errors": [
+            "test_connections_are_readonly_cached_per_thread_and_invalidated",
+            "test_union_and_raster_fallback",
+            "test_server_rasters_and_info_include_nonactive_sets",
+            "test_raster_prefers_covering_box_then_falls_back",
+            "test_worker_queries_release_sqlite_handles_before_removal",
+            "test_worker_queries_release_sqlite_handles_before_removal"
+          ],
+          "skipped": 0,
+          "with_windows_fixtures_passed": 7
+        },
+        "source": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "library",
+            "library": "library",
+            "path_module": "library",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "library",
+            "rows": [
+              "portable"
+            ],
+            "server": "library",
+            "switch_error": false,
+            "tile_matched": true,
+            "window": true,
+            "window_root": "library"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        },
+        "unwritable": {
+          "first": {
+            "active": "RI",
+            "created_program_index": false,
+            "env": "fallback",
+            "library": "fallback",
+            "path_module": "fallback",
+            "paths_at_switch": false,
+            "pending": false,
+            "retrieval": "fallback",
+            "rows": [
+              "fallback"
+            ],
+            "server": "fallback",
+            "switch_error": false,
+            "tile_matched": false,
+            "window": true,
+            "window_root": "fallback"
+          },
+          "prep": {
+            "bytes": 12288,
+            "staged": true
+          }
+        }
+      },
+      "source": {
+        "app/main.py": "d480df217c77b2ef6d3fe939a718a7eee3f8a89d9382881b1833a001f68ca42d",
+        "engine/map_sets.py": "3b23fa1fffb0008a732a21d086609404f9be04ad43efbb9aef8991349da08b64",
+        "engine/paths.py": "88c91571188c902831f22de6b414c49d7ae97d47044e5c866805e7a88d17c5de",
+        "engine/setup/install.py": "b8a919ca4e88bb1f327ad11d9d7fbad44dca8680d905244f847b87a5090cd56a",
+        "server.py": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27"
+      }
+    },
+    "stock": {
+      "source": {
+        "app/main.py": "d480df217c77b2ef6d3fe939a718a7eee3f8a89d9382881b1833a001f68ca42d",
+        "engine/paths.py": "88c91571188c902831f22de6b414c49d7ae97d47044e5c866805e7a88d17c5de",
+        "engine/setup/install.py": "150158b3732c13b1ffbecf5fcce26039002cb59ba26eb2798b19a49e42c62236",
+        "server.py": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3"
+      },
+      "stock_control": {
+        "first": {
+          "active": "RI",
+          "created_program_index": false,
+          "env": "library",
+          "library": "library",
+          "path_module": "library",
+          "paths_at_switch": false,
+          "pending": false,
+          "retrieval": "library",
+          "rows": [
+            "portable"
+          ],
+          "server": "library",
+          "switch_error": false,
+          "tile_matched": true,
+          "window": true,
+          "window_root": "library"
+        },
+        "prep": {
+          "bytes": 12288,
+          "staged": true
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check a packaged launch after a staged map update alongside #627 and a temporarily unavailable drive.",
+  "replaces": [],
+  "round": "K",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Use the selected library on the first launch after adding a map",
+  "updates": [
+    "R16",
+    "S17"
+  ]
+}

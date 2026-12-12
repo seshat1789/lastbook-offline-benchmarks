@@ -1,0 +1,141 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/compat.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/menu.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/receipt.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/results.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/map-service-classes.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/poi-view-overlap-pr610.patch"
+    }
+  ],
+  "finding": "The prepared #644 and combined Setup sources each returned empty lists on 24 synthetic and 12 real-data requests for the four service classes. The same label correction recovered all 36 per source. All eight #645 pairing changes were already present in the combined copy.",
+  "id": "P22",
+  "limits": "Local prepared copies only. No live review-head check. Production sections applied to disposable files. Regression contexts were checked separately from the earlier test runs.",
+  "metrics": {
+    "patches": {
+      "changes.patch": "93bfd57bd5c9e4f4765d1fe5cd92e4fbc898a2d2172683c0af5e7d561aeb4163",
+      "map-service-classes.patch": "13d5aa6d77ce99c7eefcf49b49819e7fcdda3693d283defd93e3ce7ad4a6540f",
+      "poi-view-overlap-pr610.patch": "64dc929d18b59244d5270c0f9161b8e17f86a665dd2193a212a80d7a0af71ebd"
+    },
+    "receipt": {
+      "files": {
+        "compat.py": {
+          "bytes": 18276,
+          "sha256": "16c5446cb9a694b073a4e3994076dcac03903290544b1128505076376370ec69"
+        },
+        "menu.cjs": {
+          "bytes": 5652,
+          "sha256": "22f3082964e194c9e701382c84194879297b91070041616f9371d173f4588f1d"
+        },
+        "receipt.py": {
+          "bytes": 3383,
+          "sha256": "79795355ff805bac1f744928bf82c1217f747c0301728a9779fb826ea9fb5ce9"
+        },
+        "results.json": {
+          "bytes": 56015,
+          "sha256": "b3435d33b8047eab44460d38ca8d8e35219fb784f2587343a1a93755b7cdd28a"
+        }
+      },
+      "map_only": {
+        "already_exposes_vets": false,
+        "auto_selected_target_markers": 2,
+        "eligible_service_classes": 20,
+        "matched_real_target_markers": 4,
+        "missing_service_classes": 24,
+        "offered_controls": 19,
+        "percent_outside_all": 54.54,
+        "records_outside_all": 333548
+      },
+      "setup_source": {
+        "already_exposes_vets": true,
+        "auto_selected_target_markers": 2,
+        "eligible_service_classes": 21,
+        "matched_real_target_markers": 4,
+        "missing_service_classes": 23,
+        "offered_controls": 20,
+        "percent_outside_all": 53.655,
+        "records_outside_all": 328134
+      },
+      "target_classes": {
+        "ambulance_station": 3398,
+        "assembly_point": 4925,
+        "water_point": 16865,
+        "water_tank": 7865
+      },
+      "target_rows": 33053,
+      "two_map_fixture_errors": {
+        "prepared": 12,
+        "with_identity_fix": 0,
+        "without_identity_fix": 36
+      }
+    },
+    "setup": {
+      "engine/setup/api.py": {
+        "base_context": 0,
+        "changed_context": 1,
+        "from_fallback": false,
+        "hunks": 1,
+        "sha256": "a73a82a20a4eb53e5c6aaf868177a5b4a39ac1aaf7d9ddef4944c7f56a8ae65b"
+      },
+      "engine/setup/manifest.py": {
+        "base_context": 0,
+        "changed_context": 1,
+        "from_fallback": false,
+        "hunks": 1,
+        "sha256": "3a86216504ebef63676d3e03712208de25bbce45d1c6729d237165146bee757e"
+      },
+      "web/setup.js": {
+        "base_context": 0,
+        "changed_context": 6,
+        "from_fallback": false,
+        "hunks": 6,
+        "sha256": "b53f058e564138af086de666ab08c306315fa76f4cd48999edc172b49fd5ce06"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Coordinate the small server change with both pending reviews and confirm final patch context.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Check the four service labels against the prepared German releases",
+  "updates": [
+    "P15",
+    "P16",
+    "P17"
+  ]
+}

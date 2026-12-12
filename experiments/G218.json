@@ -1,0 +1,361 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/b21.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/control.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/control.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/sqlite.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/sqlite_test.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/vector.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/vector.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    }
+  ],
+  "finding": "The two building files fell from 70,037,504 to 32,987,889 bytes. The level-3 streams fell from 60,530,005 to 32,865,440 bytes. Both readers reproduced the original decompressed and recompressed payloads for all 6,862 rows. Across 425 shuffled responses logical reads fell from 46,883,016 to 5,390,882 bytes.",
+  "id": "G218",
+  "limits": "The new format needs a reader. On a shared computer, even the optional NumPy path increased p95 from 2.10 to 3.57 ms for Rhode Island and 6.52 to 12.80 ms for Delaware. The 36 checks of 2D results and the two-state layer sizes do not establish device performance.",
+  "metrics": {
+    "build": {
+      "de": {
+        "cpu_seconds": 9.6875,
+        "directory": 36852,
+        "distinct": 3697,
+        "fixed_header": 397,
+        "records": [
+          {
+            "bytes": 33797705,
+            "expanded": 64127232,
+            "fallback": 32,
+            "n": 1199602,
+            "new_payload": 18062510,
+            "packed": 3812,
+            "rows": 3844
+          },
+          {},
+          {
+            "bytes": 5863541,
+            "expanded": 14451616,
+            "fallback": 42,
+            "n": 0,
+            "new_payload": 3788189,
+            "packed": 498,
+            "rows": 540
+          }
+        ],
+        "rect": [
+          4737,
+          6204,
+          47,
+          98
+        ],
+        "sizes": {
+          "candidate": {
+            "bytes": 21962476,
+            "crc32": 2734601293,
+            "deflate": 21875464,
+            "sha256": "c00efeee32d1f014f6e3343851fcbf646483cc4d9047c1e0dc8eceffc4467fc0",
+            "zip": 21875612
+          },
+          "sqlite": {
+            "bytes": 46059520,
+            "crc32": 478243504,
+            "deflate": 39863542,
+            "sha256": "d44c7508b4b25e813bfcb98ebe6fd05eefb3492619806a4996f2a4324455d06c",
+            "zip": 39863696
+          }
+        }
+      },
+      "files": {
+        "b21.py": "8d93dc4d37044c6ee70d9785d54abc4a54ac946bffdb802738ef462ce26dec37",
+        "build.py": "da7594eeca7a44915ab1ce9a3b69220d85341a2495576349292bba83e55531e4"
+      },
+      "python": "3.12.14",
+      "ri": {
+        "cpu_seconds": 4.75,
+        "directory": 24084,
+        "distinct": 2000,
+        "fixed_header": 401,
+        "records": [
+          {
+            "bytes": 20435217,
+            "expanded": 38750528,
+            "fallback": 19,
+            "n": 747802,
+            "new_payload": 10889917,
+            "packed": 2131,
+            "rows": 2150
+          },
+          {},
+          {
+            "bytes": 101803,
+            "expanded": 185648,
+            "fallback": 49,
+            "n": 0,
+            "new_payload": 68885,
+            "packed": 279,
+            "rows": 328
+          }
+        ],
+        "rect": [
+          4917,
+          6072,
+          43,
+          70
+        ],
+        "sizes": {
+          "candidate": {
+            "bytes": 11025413,
+            "crc32": 1027620636,
+            "deflate": 10989976,
+            "sha256": "37d8610a2f53d02219f6f533b0872c0e3bbc5a60ca2fe76e06235454766c28cd",
+            "zip": 10990124
+          },
+          "sqlite": {
+            "bytes": 23977984,
+            "crc32": 1414794059,
+            "deflate": 20666463,
+            "sha256": "e59d6f3af6a5c8b01cee50c445f25ee5db9b07b527386c7f5b4effef1112c00a",
+            "zip": 20666617
+          }
+        }
+      },
+      "zlib": "1.3.2"
+    },
+    "reads": {
+      "direct": {
+        "bytes_read": 5390882,
+        "file_reads": 850,
+        "output": 20110732,
+        "queries": 425
+      },
+      "directory": {
+        "bytes_read": 5446742,
+        "file_reads": 429,
+        "output": 20110732,
+        "queries": 425
+      },
+      "sqlite": {
+        "bytes_read": 46883016,
+        "file_reads": 11448,
+        "output": 20110732,
+        "queries": 425
+      }
+    },
+    "totals": {
+      "candidate": {
+        "bytes": 32987889,
+        "deflate": 32865440,
+        "zip": 32865736
+      },
+      "sqlite": {
+        "bytes": 70037504,
+        "deflate": 60530005,
+        "zip": 60530313
+      }
+    },
+    "vector": {
+      "build": "02665d3085bc6a7852f6e4bf148ebb49438fe83209d714756237df57d5570f41",
+      "de": {
+        "candidate_cpu_ms": 2312.5,
+        "empty": 913,
+        "matched_metadata": true,
+        "matched_raw": 4384,
+        "matched_recompressed": 4384,
+        "matched_schema": true,
+        "nonempty": 3697,
+        "row_sha256": "49fe2c51b4780bf74bff39bd99557c34ba674ea8199c90cdae6b93941c53eb20",
+        "rows": 4384,
+        "shape_counts": [
+          1199602,
+          0,
+          180948
+        ],
+        "shape_distribution": {
+          "even": 1195640,
+          "ms_records": 1199602,
+          "quadrilaterals": 671878
+        },
+        "sqlite_cpu_ms": 2375.0
+      },
+      "files": {
+        "b21.py": "8d93dc4d37044c6ee70d9785d54abc4a54ac946bffdb802738ef462ce26dec37",
+        "vector.py": "3f5fd58c9a298b62dbf0e56f68b20a447896a3fb812de95c2d2ecc80eb229dbc",
+        "verify.py": "bc1a9ec1ce822406448801d029eb05fb1c2d6180879231312987bedcf08740cd"
+      },
+      "ri": {
+        "candidate_cpu_ms": 1328.12,
+        "empty": 1014,
+        "matched_metadata": true,
+        "matched_raw": 2478,
+        "matched_recompressed": 2478,
+        "matched_schema": true,
+        "nonempty": 2000,
+        "row_sha256": "5679a3c3aaef153d9eb742eaf2a9220b05a901b96ce6441d763844fa98b99707",
+        "rows": 2478,
+        "shape_counts": [
+          747802,
+          0,
+          1864
+        ],
+        "shape_distribution": {
+          "even": 745536,
+          "ms_records": 747802,
+          "quadrilaterals": 448956
+        },
+        "sqlite_cpu_ms": 1046.88
+      }
+    },
+    "verification": {
+      "build": "02665d3085bc6a7852f6e4bf148ebb49438fe83209d714756237df57d5570f41",
+      "de": {
+        "candidate_cpu_ms": 7187.5,
+        "empty": 913,
+        "matched_metadata": true,
+        "matched_raw": 4384,
+        "matched_recompressed": 4384,
+        "matched_schema": true,
+        "nonempty": 3697,
+        "row_sha256": "49fe2c51b4780bf74bff39bd99557c34ba674ea8199c90cdae6b93941c53eb20",
+        "rows": 4384,
+        "shape_counts": [
+          1199602,
+          0,
+          180948
+        ],
+        "shape_distribution": {
+          "even": 1195640,
+          "ms_records": 1199602,
+          "quadrilaterals": 671878
+        },
+        "sqlite_cpu_ms": 2343.75
+      },
+      "files": {
+        "b21.py": "8d93dc4d37044c6ee70d9785d54abc4a54ac946bffdb802738ef462ce26dec37",
+        "verify.py": "bc1a9ec1ce822406448801d029eb05fb1c2d6180879231312987bedcf08740cd"
+      },
+      "ri": {
+        "candidate_cpu_ms": 3515.62,
+        "empty": 1014,
+        "matched_metadata": true,
+        "matched_raw": 2478,
+        "matched_recompressed": 2478,
+        "matched_schema": true,
+        "nonempty": 2000,
+        "row_sha256": "5679a3c3aaef153d9eb742eaf2a9220b05a901b96ce6441d763844fa98b99707",
+        "rows": 2478,
+        "shape_counts": [
+          747802,
+          0,
+          1864
+        ],
+        "shape_distribution": {
+          "even": 745536,
+          "ms_records": 747802,
+          "quadrilaterals": 448956
+        },
+        "sqlite_cpu_ms": 1015.62
+      }
+    },
+    "wall_us": {
+      "de": {
+        "scalar": {
+          "max_us": 192553.7,
+          "p50_us": 923.5,
+          "p95_us": 26905.4
+        },
+        "sqlite": {
+          "max_us": 23345.9,
+          "p50_us": 502.9,
+          "p95_us": 6515.0
+        },
+        "vector": {
+          "max_us": 37729.2,
+          "p50_us": 581.7,
+          "p95_us": 12802.7
+        }
+      },
+      "ri": {
+        "scalar": {
+          "max_us": 28668.1,
+          "p50_us": 1121.2,
+          "p95_us": 13332.8
+        },
+        "sqlite": {
+          "max_us": 13252.6,
+          "p50_us": 453.1,
+          "p95_us": 2102.2
+        },
+        "vector": {
+          "max_us": 11525.4,
+          "p50_us": 645.8,
+          "p95_us": 3566.7
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check the layer in the complete two-state package and compare cold reads, decode time and peak memory.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Pack building rings in Rhode Island and Delaware and recover the original tile streams",
+  "updates": [
+    "P02",
+    "G159"
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G20"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/compare_reader.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/de-reader.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/de-timing.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-reader.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-timing.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ri-reader.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ri-timing.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/tiles.mjs"
+    }
+  ],
+  "finding": "All 216 tile requests matched over 98,601 returned rows. RG04 empty-cache medians were 9.31, 8.94 and 10.71 ms for RI, DE and NY. The earlier LBIX/LBG2 reader took 5.54, 5.43 and 6.67 ms.",
+  "id": "G21",
+  "limits": "Small selection of nine-tile views, reader cache reset only. Repeat queries used no new page reads. The grouped Germany reader was outside this comparison.",
+  "metrics": {
+    "reader": {
+      "de": {
+        "ordered_hash": "2d7983ba572c5da84d972a0c8b85d4936fbe169cceebbf29f7344b5c80699452",
+        "rows": 17672,
+        "rows_per_view": [
+          3309,
+          2544,
+          1263,
+          4511,
+          4287,
+          1758
+        ],
+        "state": "de",
+        "tiles": 54
+      },
+      "ny": {
+        "ordered_hash": "c7fa5c4787627e76855090af96514913c0b79409fd2cb917d5acc6caca90fac9",
+        "rows": 58542,
+        "rows_per_view": [
+          10839,
+          9450,
+          3931,
+          4458,
+          3940,
+          1667,
+          9458,
+          9905,
+          3802,
+          552,
+          374,
+          166
+        ],
+        "state": "ny",
+        "tiles": 108
+      },
+      "ri": {
+        "ordered_hash": "8a0df740bc8149422ce548eb035be1ded21ac8fcf5d84a9112f1e99eed47be2c",
+        "rows": 22387,
+        "rows_per_view": [
+          8569,
+          9182,
+          4206,
+          201,
+          173,
+          56
+        ],
+        "state": "ri",
+        "tiles": 54
+      }
+    },
+    "rounds": 24,
+    "timings": {
+      "de": {
+        "empty": {
+          "ix03_gx03": {
+            "median_ms": 5.723,
+            "n": 144,
+            "p95_ms": 11.349,
+            "total_ms": 868.407
+          },
+          "lbix_lbg2": {
+            "median_ms": 5.429,
+            "n": 144,
+            "p95_ms": 10.508,
+            "total_ms": 818.193
+          },
+          "read_pages": [
+            [
+              4704,
+              4656
+            ],
+            [
+              4704,
+              4656
+            ],
+            [
+              4704,
+              4656
+            ]
+          ],
+          "rg04": {
+            "median_ms": 8.94,
+            "n": 144,
+            "p95_ms": 14.956,
+            "total_ms": 1313.202
+          }
+        },
+        "repeat": {
+          "ix03_gx03": {
+            "median_ms": 2.234,
+            "n": 144,
+            "p95_ms": 4.876,
+            "total_ms": 360.577
+          },
+          "lbix_lbg2": {
+            "median_ms": 1.566,
+            "n": 144,
+            "p95_ms": 3.166,
+            "total_ms": 251.904
+          },
+          "read_pages": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "rg04": {
+            "median_ms": 2.051,
+            "n": 144,
+            "p95_ms": 4.211,
+            "total_ms": 345.246
+          }
+        }
+      },
+      "ny": {
+        "empty": {
+          "ix03_gx03": {
+            "median_ms": 6.998,
+            "n": 288,
+            "p95_ms": 24.247,
+            "total_ms": 2669.552
+          },
+          "lbix_lbg2": {
+            "median_ms": 6.67,
+            "n": 288,
+            "p95_ms": 19.093,
+            "total_ms": 2380.295
+          },
+          "read_pages": [
+            [
+              14424,
+              14016
+            ],
+            [
+              14424,
+              14016
+            ],
+            [
+              14424,
+              14016
+            ]
+          ],
+          "rg04": {
+            "median_ms": 10.71,
+            "n": 288,
+            "p95_ms": 29.57,
+            "total_ms": 3945.56
+          }
+        },
+        "repeat": {
+          "ix03_gx03": {
+            "median_ms": 2.715,
+            "n": 288,
+            "p95_ms": 10.138,
+            "total_ms": 1105.325
+          },
+          "lbix_lbg2": {
+            "median_ms": 1.921,
+            "n": 288,
+            "p95_ms": 5.961,
+            "total_ms": 717.113
+          },
+          "read_pages": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "rg04": {
+            "median_ms": 2.88,
+            "n": 288,
+            "p95_ms": 9.148,
+            "total_ms": 1072.152
+          }
+        }
+      },
+      "ri": {
+        "empty": {
+          "ix03_gx03": {
+            "median_ms": 6.063,
+            "n": 144,
+            "p95_ms": 24.6,
+            "total_ms": 1301.046
+          },
+          "lbix_lbg2": {
+            "median_ms": 5.544,
+            "n": 144,
+            "p95_ms": 20.05,
+            "total_ms": 1122.876
+          },
+          "read_pages": [
+            [
+              5568,
+              5400
+            ],
+            [
+              5568,
+              5400
+            ],
+            [
+              5568,
+              5400
+            ]
+          ],
+          "rg04": {
+            "median_ms": 9.312,
+            "n": 144,
+            "p95_ms": 35.293,
+            "total_ms": 1960.941
+          }
+        },
+        "repeat": {
+          "ix03_gx03": {
+            "median_ms": 2.549,
+            "n": 144,
+            "p95_ms": 11.09,
+            "total_ms": 511.92
+          },
+          "lbix_lbg2": {
+            "median_ms": 1.786,
+            "n": 144,
+            "p95_ms": 6.699,
+            "total_ms": 337.29
+          },
+          "read_pages": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "rg04": {
+            "median_ms": 1.998,
+            "n": 144,
+            "p95_ms": 10.226,
+            "total_ms": 506.409
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Retest with grouping, lazy metadata and a constrained cache on the same regions.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Time three US geometry readers",
+  "updates": [
+    "G11"
+  ]
+}

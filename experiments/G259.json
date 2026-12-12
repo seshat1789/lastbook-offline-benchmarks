@@ -1,0 +1,312 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G258"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/results.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/FL/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/FL/decoded.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/NC/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/NC/decoded.json"
+    }
+  ],
+  "finding": "The Florida increment measured 53,559,538 installed and 36,691,834 compressed bytes, against the 60,634,864 and 37,761,167 forecast. Across 5 measured members including the three calibration states, sharing one base used 333,030,685 installed bytes against 621,725,085 with a separate copy for each. Florida and North Carolina matched all 673,150 and 322,830 feature and index comparisons respectively, including repeated common rows.",
+  "id": "G259",
+  "limits": "This accounts for water members alone. The 52-region totals substitute observed values where available and forecast the rest. Offsetting errors can hide regional misses. The North Carolina range lacked a complete archive digest.",
+  "metrics": {
+    "conditional": {
+      "nonshared": {
+        "new": [
+          5219944417,
+          4555803651
+        ],
+        "saved": [
+          10877347871,
+          2466909557
+        ]
+      },
+      "shared": {
+        "new": [
+          1539090817,
+          917637204
+        ],
+        "saved": [
+          14558201471,
+          6105076004
+        ]
+      }
+    },
+    "controls": {
+      "FL": {
+        "allRows": 673150,
+        "commonRows": 137512,
+        "decodedGeometry": 253452600,
+        "errors": {
+          "alternative": {
+            "observedMinusForecast": [
+              -14377743,
+              2892539
+            ],
+            "relativeToForecast": [
+              -0.21163259,
+              0.08557986
+            ]
+          },
+          "central": {
+            "observedMinusForecast": [
+              -7075326,
+              -1069333
+            ],
+            "relativeToForecast": [
+              -0.11668742,
+              -0.02831833
+            ]
+          },
+          "high": {
+            "observedMinusForecast": [
+              -21189523,
+              -9717354
+            ],
+            "relativeToForecast": [
+              -0.28347544,
+              -0.20938427
+            ]
+          },
+          "low": {
+            "observedMinusForecast": [
+              7038871,
+              7578688
+            ],
+            "relativeToForecast": [
+              0.15130632,
+              0.26031841
+            ]
+          }
+        },
+        "metadata": 57,
+        "published": [
+          406749184,
+          173984175
+        ],
+        "queries": {
+          "boxes": 67,
+          "detail": 5081,
+          "geometryBytes": 24356576,
+          "nonempty": 63,
+          "rows": 12669
+        },
+        "regional": [
+          53559538,
+          36691834
+        ],
+        "resources": 45324,
+        "searches": 10,
+        "stateRows": 535638,
+        "withBase": [
+          125733138,
+          108028431
+        ],
+        "withBaseReduction": [
+          281016046,
+          65955744
+        ]
+      },
+      "NC": {
+        "allRows": 322830,
+        "commonRows": 137512,
+        "decodedGeometry": 207276656,
+        "errors": {
+          "alternative": {
+            "observedMinusForecast": [
+              7956616,
+              -227761
+            ],
+            "relativeToForecast": [
+              0.29169872,
+              -0.01383883
+            ]
+          },
+          "central": {
+            "observedMinusForecast": [
+              6561388,
+              529210
+            ],
+            "relativeToForecast": [
+              0.2288426,
+              0.0337052
+            ]
+          },
+          "high": {
+            "observedMinusForecast": [
+              437893,
+              -2603805
+            ],
+            "relativeToForecast": [
+              0.01258474,
+              -0.13824911
+            ]
+          },
+          "low": {
+            "observedMinusForecast": [
+              12684883,
+              3662224
+            ],
+            "relativeToForecast": [
+              0.5625584,
+              0.29138985
+            ]
+          }
+        },
+        "metadata": 57,
+        "published": [
+          310919168,
+          133993012
+        ],
+        "queries": {
+          "boxes": 67,
+          "detail": 607,
+          "geometryBytes": 9239564,
+          "nonempty": 65,
+          "rows": 2211
+        },
+        "regional": [
+          35233445,
+          16230349
+        ],
+        "resources": 59800,
+        "searches": 10,
+        "stateRows": 185318,
+        "withBase": [
+          107407045,
+          87566946
+        ],
+        "withBaseReduction": [
+          203512123,
+          46426066
+        ]
+      }
+    },
+    "measured": {
+      "input": [
+        1908412416,
+        798704553
+      ],
+      "members": [
+        "DE",
+        "FL",
+        "NC",
+        "RI",
+        "TX"
+      ],
+      "nonshared": {
+        "new": [
+          621725085,
+          505664167
+        ],
+        "saved": [
+          1286687331,
+          293040386
+        ]
+      },
+      "regional": [
+        260857085,
+        148981182
+      ],
+      "shared": {
+        "new": [
+          333030685,
+          220317779
+        ],
+        "saved": [
+          1575381731,
+          578386774
+        ]
+      }
+    },
+    "remaining_regions": [
+      "AK",
+      "AL",
+      "AR",
+      "AZ",
+      "CA",
+      "CO",
+      "CT",
+      "DC",
+      "GA",
+      "HI",
+      "IA",
+      "ID",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "ME",
+      "MI",
+      "MN",
+      "MO",
+      "MS",
+      "MT",
+      "ND",
+      "NE",
+      "NH",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OH",
+      "OK",
+      "OR",
+      "PA",
+      "PR",
+      "SC",
+      "SD",
+      "TN",
+      "UT",
+      "VA",
+      "VT",
+      "WA",
+      "WI",
+      "WV",
+      "WY"
+    ]
+  },
+  "needs": "",
+  "next_test": "Convert additional regions selected before examining the model errors and test full independence after removing a peer region.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Check the frozen water estimates against newly converted members",
+  "updates": [
+    "T24",
+    "G243"
+  ]
+}

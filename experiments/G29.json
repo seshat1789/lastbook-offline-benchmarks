@@ -1,0 +1,115 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "hold",
+  "depends_on": [
+    "G28"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/backend.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/base-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/base-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/low-fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/ordered-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/ordered-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/rg04.c"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/readers/wasm.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/sessions.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/worker.mjs"
+    }
+  ],
+  "finding": "At 35 ms between simulated updates, skipping intermediate views lowered final-lag p95 from 547 to 422 ms. At 85 ms it increased p95 from 375 to 398 ms. All starting and final destinations were retained.",
+  "id": "G29",
+  "limits": "Replayed input clock, 12 sites per pass and two passes, with real map decoding and synthetic storage delays. No input event handling or visible rendering.",
+  "metrics": {
+    "35": {
+      "fifo": [
+        184.852,
+        546.509,
+        707.136
+      ],
+      "latest": [
+        175.785,
+        421.697,
+        471.135
+      ],
+      "skipped": [
+        12,
+        11
+      ]
+    },
+    "85": {
+      "fifo": [
+        134.35,
+        374.792,
+        457.136
+      ],
+      "latest": [
+        142.605,
+        397.619,
+        426.852
+      ],
+      "skipped": [
+        1,
+        0
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Compare visible continuity and tap responsiveness at multiple gesture rates on a slow device.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Skip superseded camera positions during fast movement",
+  "updates": []
+}

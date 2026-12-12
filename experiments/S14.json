@@ -1,0 +1,302 @@
+{
+  "area": "Installation",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/local-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/map-stock.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/maps-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/results.json"
+    }
+  ],
+  "finding": "When replacing a region during a library refresh, #610 copied 163,957 old map bytes. Skipping the superseded files cut this to 32,826 and reduced the quote from 393,451 to 196,784 bytes above reserve.",
+  "id": "S14",
+  "limits": "Generated map and library with a simulated free-space limit. Staged metadata and filesystem rounding are additional costs. This branch differs from S13.",
+  "metrics": {
+    "baseline": {
+      "different": {
+        "at_budget": "no_space",
+        "budget_above_margin": 262320,
+        "copied": 229493,
+        "quoted_above_margin": 393451,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 263016,
+            "logical": 262978
+          },
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 398488,
+            "logical": 396720
+          },
+          "pending": {
+            "allocated": 267576,
+            "logical": 265804
+          }
+        }
+      },
+      "full_map": {
+        "at_budget": "no_space",
+        "budget_above_margin": 196784,
+        "copied": 163957,
+        "quoted_above_margin": 393451,
+        "retry": {
+          "error": null,
+          "state": "done"
+        },
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 197440,
+            "logical": 197406
+          },
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 332912,
+            "logical": 331142
+          },
+          "failed": {
+            "allocated": 332912,
+            "logical": 331332
+          },
+          "pending": {
+            "allocated": 202008,
+            "logical": 200265
+          }
+        }
+      },
+      "inactive": {
+        "at_budget": "no_space",
+        "budget_above_margin": 196784,
+        "copied": 163957,
+        "quoted_above_margin": 393451,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 197440,
+            "logical": 197406
+          },
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 332912,
+            "logical": 331142
+          },
+          "pending": {
+            "allocated": 201992,
+            "logical": 200224
+          }
+        }
+      },
+      "rollback": {
+        "at_budget": "no_space",
+        "budget_above_margin": 196784,
+        "copied": 163957,
+        "quoted_above_margin": 393451,
+        "stage_deltas": {
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 332912,
+            "logical": 331142
+          },
+          "pending": {
+            "allocated": 201992,
+            "logical": 200224
+          }
+        }
+      },
+      "update": {
+        "at_budget": "no_space",
+        "budget_above_margin": 196784,
+        "copied": 163957,
+        "quoted_above_margin": 393451,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 197440,
+            "logical": 197404
+          },
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 332912,
+            "logical": 331128
+          },
+          "pending": {
+            "allocated": 201992,
+            "logical": 200205
+          }
+        }
+      }
+    },
+    "candidate": {
+      "different": {
+        "at_budget": "done",
+        "budget_above_margin": 262320,
+        "copied": 98362,
+        "quoted_above_margin": 262320,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 263016,
+            "logical": 262978
+          },
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 267240,
+            "logical": 265478
+          },
+          "pending": {
+            "allocated": 267576,
+            "logical": 265804
+          }
+        }
+      },
+      "full_map": {
+        "at_budget": "failed",
+        "budget_above_margin": 196784,
+        "copied": 32826,
+        "quoted_above_margin": 196784,
+        "retry": {
+          "error": null,
+          "state": "done"
+        },
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 197440,
+            "logical": 197406
+          },
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 201664,
+            "logical": 199900
+          },
+          "failed": {
+            "allocated": 201664,
+            "logical": 200090
+          },
+          "pending": {
+            "allocated": 202008,
+            "logical": 200266
+          }
+        }
+      },
+      "inactive": {
+        "at_budget": "done",
+        "budget_above_margin": 196784,
+        "copied": 32826,
+        "quoted_above_margin": 196784,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 197440,
+            "logical": 197406
+          },
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 201664,
+            "logical": 199900
+          },
+          "pending": {
+            "allocated": 201992,
+            "logical": 200224
+          }
+        }
+      },
+      "rollback": {
+        "at_budget": "done",
+        "budget_above_margin": 196784,
+        "copied": 32826,
+        "quoted_above_margin": 196784,
+        "stage_deltas": {
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 201664,
+            "logical": 199900
+          },
+          "pending": {
+            "allocated": 201992,
+            "logical": 200224
+          }
+        }
+      },
+      "update": {
+        "at_budget": "done",
+        "budget_above_margin": 196784,
+        "copied": 32826,
+        "quoted_above_margin": 196784,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 197440,
+            "logical": 197404
+          },
+          "before": {
+            "allocated": 664096,
+            "logical": 656724
+          },
+          "before_map_swap": {
+            "allocated": 201664,
+            "logical": 199886
+          },
+          "pending": {
+            "allocated": 201992,
+            "logical": 200206
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Verify an active map during a physical interruption and incomplete bundled-map metadata.",
+  "replaces": [],
+  "round": "H",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Skip an obsolete copy during a combined #610 upgrade",
+  "updates": []
+}

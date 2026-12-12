@@ -1,0 +1,577 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/cases.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/client.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/cpu.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/ordered.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/pairs.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/passes.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/report.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/series.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/reads/timed.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/localize.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/packages.json"
+    }
+  ],
+  "finding": "Opening a reader for each of 24 views requested 66,797,195 bytes on US17 and 5,999,379 with the new UT21 layout and grouped reads. Median route CPU on one logical processor fell from 1,288.75 to 851.5 ms. Reusing three readers reduced requested bytes from 8,620,455 to 1,790,459 but CPU barely changed, from 414.5 to 414.0 ms.",
+  "id": "G212",
+  "limits": "The OS cache was warm. A 1 MiB simulated cache with 64 KiB pages, 25 MB/s and 3 ms discontinuities gave 4.48 versus 2.08 seconds of serial storage time. Physical I/O and battery use are unknown. Installed files shrank by 339,479 bytes while compressed payloads grew by 147,221 bytes. G220 uses a different geometry layout.",
+  "metrics": {
+    "checks": {
+      "crossing": {
+        "copies": 30579,
+        "ids": 29667,
+        "queries": 30,
+        "sha": "55f381fa7019901919b2e42f3ebede9af560b273766ea5f87bad71a1c6d86f4a",
+        "total": 64471
+      },
+      "original_trace": {
+        "copies": 97,
+        "ids": 97,
+        "queries": 276,
+        "sha": "fce351c0c436fc47f784cddbf62efc5dd581747080ec877627a2f9fb37f0e5d1",
+        "total": 268838
+      }
+    },
+    "cold": {
+      "directory": {
+        "bytes": 9926760,
+        "calls": 1415,
+        "firstBytes": 7951899,
+        "firstCalls": 561,
+        "firstModelMs4": 1462.205,
+        "firstModelMs64": 1490.268,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 2763,
+        "miss64": 439,
+        "modelMs4": 2972.69,
+        "modelMs64": 2137.812,
+        "openBytes": 6754404,
+        "openCalls": 144,
+        "p95Bytes": 559323,
+        "p95Calls": 117,
+        "p95Ms4": 220.887,
+        "p95Ms64": 139.779,
+        "rows": 98601,
+        "seek4": 840,
+        "seek64": 329,
+        "table": 0,
+        "tiles": 216,
+        "tree": 113,
+        "units": 24
+      },
+      "joined": {
+        "bytes": 5999379,
+        "calls": 864,
+        "firstBytes": 4002476,
+        "firstCalls": 407,
+        "firstModelMs4": 1177.947,
+        "firstModelMs64": 1484.675,
+        "groups": 254,
+        "merged": 581,
+        "miss4": 1854,
+        "miss64": 430,
+        "modelMs4": 2295.759,
+        "modelMs64": 2081.219,
+        "openBytes": 2697492,
+        "openCalls": 96,
+        "p95Bytes": 351177,
+        "p95Calls": 53,
+        "p95Ms4": 149.859,
+        "p95Ms64": 134.536,
+        "rows": 98601,
+        "seek4": 664,
+        "seek64": 318,
+        "table": 75,
+        "tiles": 216,
+        "tree": 113,
+        "units": 24
+      },
+      "lazy": {
+        "bytes": 5993359,
+        "calls": 1442,
+        "firstBytes": 4002476,
+        "firstCalls": 578,
+        "firstModelMs4": 1477.947,
+        "firstModelMs64": 1547.675,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 1854,
+        "miss64": 430,
+        "modelMs4": 2994.759,
+        "modelMs64": 2195.219,
+        "openBytes": 2697492,
+        "openCalls": 96,
+        "p95Bytes": 346889,
+        "p95Calls": 118,
+        "p95Ms4": 221.859,
+        "p95Ms64": 140.157,
+        "rows": 98601,
+        "seek4": 897,
+        "seek64": 356,
+        "table": 75,
+        "tiles": 216,
+        "tree": 113,
+        "units": 24
+      },
+      "ordered": {
+        "bytes": 66803215,
+        "calls": 964,
+        "firstBytes": 64881540,
+        "firstCalls": 540,
+        "firstModelMs4": 3327.056,
+        "firstModelMs64": 3788.428,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 16632,
+        "miss64": 1338,
+        "modelMs4": 4338.987,
+        "modelMs64": 4362.487,
+        "openBytes": 63928542,
+        "openCalls": 384,
+        "p95Bytes": 3562618,
+        "p95Calls": 54,
+        "p95Ms4": 250.49,
+        "p95Ms64": 256.987,
+        "rows": 98601,
+        "seek4": 538,
+        "seek64": 285,
+        "table": 0,
+        "tiles": 216,
+        "tree": 0,
+        "units": 24
+      },
+      "stock": {
+        "bytes": 66797195,
+        "calls": 1542,
+        "firstBytes": 64881540,
+        "firstCalls": 711,
+        "firstModelMs4": 3648.056,
+        "firstModelMs64": 3860.428,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 16632,
+        "miss64": 1338,
+        "modelMs4": 5037.987,
+        "modelMs64": 4479.487,
+        "openBytes": 63928542,
+        "openCalls": 384,
+        "p95Bytes": 3558330,
+        "p95Calls": 121,
+        "p95Ms4": 319.49,
+        "p95Ms64": 256.987,
+        "rows": 98601,
+        "seek4": 771,
+        "seek64": 324,
+        "table": 0,
+        "tiles": 216,
+        "tree": 0,
+        "units": 24
+      }
+    },
+    "modeled_64KiB": [
+      {
+        "capacityKiB": 1024,
+        "misses": 1338,
+        "modelMs": 4479.487,
+        "pageKiB": 64,
+        "seeks": 324,
+        "transferred": 87687168
+      },
+      {
+        "capacityKiB": 1024,
+        "misses": 430,
+        "modelMs": 2081.219,
+        "pageKiB": 64,
+        "seeks": 318,
+        "transferred": 28180480
+      }
+    ],
+    "persistent": {
+      "directory": {
+        "bytes": 2218455,
+        "calls": 604,
+        "firstBytes": 1207513,
+        "firstCalls": 170,
+        "firstModelMs4": 429.621,
+        "firstModelMs64": 402.094,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 672,
+        "miss64": 141,
+        "modelMs4": 1193.1,
+        "modelMs64": 711.623,
+        "openBytes": 771983,
+        "openCalls": 18,
+        "p95Bytes": 416806,
+        "p95Calls": 104,
+        "p95Ms4": 193.333,
+        "p95Ms64": 106.807,
+        "rows": 98601,
+        "seek4": 361,
+        "seek64": 114,
+        "table": 0,
+        "tiles": 216,
+        "tree": 41,
+        "units": 24
+      },
+      "joined": {
+        "bytes": 1790459,
+        "calls": 338,
+        "firstBytes": 773511,
+        "firstCalls": 113,
+        "firstModelMs4": 323.564,
+        "firstModelMs64": 421.201,
+        "groups": 119,
+        "merged": 278,
+        "miss4": 576,
+        "miss64": 146,
+        "modelMs4": 868.372,
+        "modelMs64": 706.73,
+        "openBytes": 314745,
+        "openCalls": 12,
+        "p95Bytes": 304579,
+        "p95Calls": 51,
+        "p95Ms4": 147.237,
+        "p95Ms64": 112.429,
+        "rows": 98601,
+        "seek4": 258,
+        "seek64": 108,
+        "table": 18,
+        "tiles": 216,
+        "tree": 41,
+        "units": 24
+      },
+      "lazy": {
+        "bytes": 1790846,
+        "calls": 616,
+        "firstBytes": 773511,
+        "firstCalls": 178,
+        "firstModelMs4": 446.564,
+        "firstModelMs64": 436.58,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 576,
+        "miss64": 145,
+        "modelMs4": 1216.372,
+        "modelMs64": 746.109,
+        "openBytes": 314745,
+        "openCalls": 12,
+        "p95Bytes": 304579,
+        "p95Calls": 107,
+        "p95Ms4": 198.237,
+        "p95Ms64": 106.807,
+        "rows": 98601,
+        "seek4": 374,
+        "seek64": 122,
+        "table": 18,
+        "tiles": 216,
+        "tree": 41,
+        "units": 24
+      },
+      "ordered": {
+        "bytes": 8620068,
+        "calls": 315,
+        "firstBytes": 7640607,
+        "firstCalls": 106,
+        "firstModelMs4": 498.72,
+        "firstModelMs64": 594.509,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 2212,
+        "miss64": 234,
+        "modelMs4": 995.414,
+        "modelMs64": 871.417,
+        "openBytes": 7283965,
+        "openCalls": 48,
+        "p95Bytes": 2122435,
+        "p95Calls": 52,
+        "p95Ms4": 195.491,
+        "p95Ms64": 147.586,
+        "rows": 98601,
+        "seek4": 211,
+        "seek64": 86,
+        "table": 0,
+        "tiles": 216,
+        "tree": 0,
+        "units": 24
+      },
+      "stock": {
+        "bytes": 8620455,
+        "calls": 593,
+        "firstBytes": 7640607,
+        "firstCalls": 171,
+        "firstModelMs4": 621.72,
+        "firstModelMs64": 612.888,
+        "groups": 0,
+        "merged": 0,
+        "miss4": 2212,
+        "miss64": 233,
+        "modelMs4": 1331.414,
+        "modelMs64": 916.796,
+        "openBytes": 7283965,
+        "openCalls": 48,
+        "p95Bytes": 2122435,
+        "p95Calls": 99,
+        "p95Ms4": 246.491,
+        "p95Ms64": 162.586,
+        "rows": 98601,
+        "seek4": 323,
+        "seek64": 102,
+        "table": 0,
+        "tiles": 216,
+        "tree": 0,
+        "units": 24
+      }
+    },
+    "sizes": {
+      "candidate": {
+        "deflate3": 391183571,
+        "size": 391126320
+      },
+      "control": {
+        "deflate3": 391036350,
+        "size": 391465799
+      }
+    },
+    "thread_and_wall_ms": {
+      "directory": {
+        "cold": {
+          "firstMedian": 19.048,
+          "firstP95": 33.712,
+          "fullMedian": 35.431,
+          "fullP95": 81.072,
+          "loops": 12,
+          "openMedian": 6.504,
+          "other": 51.347,
+          "passes": 6,
+          "processMs": 968.75,
+          "threadMs": 968.5,
+          "wall": 999.752
+        },
+        "session": {
+          "firstMedian": 0.328,
+          "firstP95": 26.657,
+          "fullMedian": 6.919,
+          "fullP95": 82.42,
+          "loops": 12,
+          "openMedian": 8.308,
+          "other": 48.832,
+          "passes": 6,
+          "processMs": 437.25,
+          "threadMs": 437.25,
+          "wall": 456.37
+        }
+      },
+      "joined": {
+        "cold": {
+          "firstMedian": 14.284,
+          "firstP95": 29.288,
+          "fullMedian": 31.662,
+          "fullP95": 74.692,
+          "loops": 12,
+          "openMedian": 2.019,
+          "other": 46.786,
+          "passes": 6,
+          "processMs": 851.5,
+          "threadMs": 851.5,
+          "wall": 872.236
+        },
+        "session": {
+          "firstMedian": 0.424,
+          "firstP95": 19.46,
+          "fullMedian": 6.657,
+          "fullP95": 60.559,
+          "loops": 12,
+          "openMedian": 1.943,
+          "other": 42.018,
+          "passes": 6,
+          "processMs": 418.0,
+          "threadMs": 414.0,
+          "wall": 441.362
+        }
+      },
+      "lazy": {
+        "cold": {
+          "firstMedian": 15.285,
+          "firstP95": 32.505,
+          "fullMedian": 33.762,
+          "fullP95": 89.529,
+          "loops": 12,
+          "openMedian": 2.065,
+          "other": 55.624,
+          "passes": 6,
+          "processMs": 867.0,
+          "threadMs": 867.0,
+          "wall": 905.274
+        },
+        "session": {
+          "firstMedian": 0.394,
+          "firstP95": 19.331,
+          "fullMedian": 7.139,
+          "fullP95": 59.163,
+          "loops": 12,
+          "openMedian": 1.931,
+          "other": 43.081,
+          "passes": 6,
+          "processMs": 417.5,
+          "threadMs": 417.5,
+          "wall": 451.448
+        }
+      },
+      "ordered": {
+        "cold": {
+          "firstMedian": 36.38,
+          "firstP95": 47.913,
+          "fullMedian": 51.145,
+          "fullP95": 88.341,
+          "loops": 12,
+          "openMedian": 27.511,
+          "other": 48.665,
+          "passes": 6,
+          "processMs": 1289.25,
+          "threadMs": 1289.25,
+          "wall": 1359.564
+        },
+        "session": {
+          "firstMedian": 0.371,
+          "firstP95": 38.497,
+          "fullMedian": 6.478,
+          "fullP95": 102.115,
+          "loops": 12,
+          "openMedian": 27.192,
+          "other": 52.012,
+          "passes": 6,
+          "processMs": 472.5,
+          "threadMs": 472.5,
+          "wall": 474.402
+        }
+      },
+      "stock": {
+        "cold": {
+          "firstMedian": 35.454,
+          "firstP95": 51.674,
+          "fullMedian": 50.226,
+          "fullP95": 107.324,
+          "loops": 12,
+          "openMedian": 27.145,
+          "other": 41.547,
+          "passes": 6,
+          "processMs": 1288.75,
+          "threadMs": 1288.75,
+          "wall": 1359.618
+        },
+        "session": {
+          "firstMedian": 0.344,
+          "firstP95": 35.677,
+          "fullMedian": 5.53,
+          "fullP95": 90.098,
+          "loops": 12,
+          "openMedian": 26.333,
+          "other": 29.92,
+          "passes": 6,
+          "processMs": 414.5,
+          "threadMs": 414.5,
+          "wall": 443.374
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the directory experiment on UX21 and measure first-visible tiles on an actual low-memory device.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Read the spatial tree and page directory on demand for three states",
+  "updates": [
+    "G145",
+    "G201",
+    "G203"
+  ]
+}

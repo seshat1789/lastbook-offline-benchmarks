@@ -1,0 +1,353 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G195"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/result.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/reader_exit.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/restarts.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/store.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/catalog/exercise.py"
+    }
+  ],
+  "finding": "Nineteen forced writer exits recovered the intended precommit or committed state. Two reader exits allowed cleanup after a confirmed exit and kept ownership when evidence was missing. A full SQLite database and writer contention permitted retries. Fourteen invalid catalogs failed. A damaged shared base disabled both states until repair while a damaged Rhode Island address file affected that state alone.",
+  "id": "G196",
+  "limits": "All objects were generated in disposable SQLite databases. Atomic updates in that model do not establish crash durability for physical files or removable volumes.",
+  "metrics": {
+    "invalid_catalog": {
+      "registry/selections/both/bind/base": true,
+      "registry/selections/de/totals/installed": true,
+      "registry/selections/ri/bind/ri-addresses": true,
+      "registry/selections/ri/selected": true,
+      "v3/maps/de/binding/marker/sha256": true,
+      "v3/maps/ri/manifest/addresses": true,
+      "v3/maps/ri/manifest/geometry/base": true,
+      "v3/maps/ri/manifest/geometry/cutoff": true,
+      "v3/maps/ri/manifest/geometry/format": true,
+      "v3/maps/ri/manifest/requires": true,
+      "v3/maps/ri/manifest/role": true,
+      "v3/maps/ri/manifest/source/addresses_sha256": true,
+      "v3/maps/ri/manifest/terrain/common_row_sha256": true,
+      "v3/maps/ri/manifest/water/cutoff": true
+    },
+    "lifecycle": {
+      "invalid_work": {
+        "injected_sqlite_limit": "SQLITE_FULL",
+        "invalid_or_stale_actions": 10,
+        "invalid_root_blocks_sweep": true,
+        "retry_after_full": true
+      },
+      "migrate": {
+        "finished": {
+          "logical": 594523236,
+          "packages": [
+            "v3/base",
+            "v3/de",
+            "v3/de-addresses",
+            "v3/ri",
+            "v3/ri-addresses"
+          ]
+        },
+        "mixed": {
+          "logical": 2441059145,
+          "packages": [
+            "published/ri",
+            "published/ri-addresses",
+            "v3/base",
+            "v3/de",
+            "v3/de-addresses"
+          ]
+        },
+        "old_reader_held": {
+          "logical": 2501170833,
+          "packages": [
+            "published/ri",
+            "published/ri-addresses",
+            "v3/base",
+            "v3/de",
+            "v3/de-addresses",
+            "v3/ri",
+            "v3/ri-addresses"
+          ]
+        },
+        "retained_after_cancel": {
+          "logical": 4345945584,
+          "packages": [
+            "published/de",
+            "published/de-addresses",
+            "published/ri",
+            "published/ri-addresses",
+            "v3/base"
+          ]
+        },
+        "separate_bases": {
+          "logical": 1043262632,
+          "packages": [
+            "v2/base",
+            "v2/ri",
+            "v2/ri-addresses",
+            "v3/base",
+            "v3/de",
+            "v3/de-addresses"
+          ]
+        },
+        "separate_bases_with_old_reader": {
+          "logical": 1137464639,
+          "packages": [
+            "v2/base",
+            "v2/de",
+            "v2/de-addresses",
+            "v2/ri",
+            "v2/ri-addresses",
+            "v3/base",
+            "v3/de",
+            "v3/de-addresses"
+          ]
+        },
+        "start": {
+          "logical": 3903935580,
+          "packages": [
+            "published/de",
+            "published/de-addresses",
+            "published/ri",
+            "published/ri-addresses"
+          ]
+        }
+      },
+      "partials": {
+        "discard_then_retry": true,
+        "foreign_generation_reuse": false,
+        "resumed_at": 10000,
+        "test_payload_bytes": 16426,
+        "wrong_prefix_refused": true
+      },
+      "removal": {
+        "de": {
+          "first_freed": 92401544,
+          "last_after_close_freed": 502121692,
+          "last_with_reader_freed": 0
+        },
+        "paused_only": {
+          "logical": 534411548,
+          "packages": [
+            "v3/base",
+            "v3/de",
+            "v3/de-addresses"
+          ]
+        },
+        "ri": {
+          "first_freed": 60111688,
+          "last_after_close_freed": 534411548,
+          "last_with_reader_freed": 0
+        },
+        "stale_decisions_rejected": 4
+      },
+      "repair": {
+        "isolated_address_failure": {
+          "disabled": [
+            "ri"
+          ],
+          "replacement": 2590452
+        },
+        "missing": {
+          "after_release": 594523236,
+          "disabled": [
+            "de",
+            "ri"
+          ],
+          "healed": [
+            "de",
+            "ri"
+          ],
+          "pinned_logical": 1036533240,
+          "shared_replacement": 409194875
+        },
+        "newer_intent_kept": true,
+        "other_generation_unchanged": true,
+        "removed_state_stays_absent": true,
+        "same_length_damage": {
+          "after_release": 594523236,
+          "disabled": [
+            "de",
+            "ri"
+          ],
+          "healed": [
+            "de",
+            "ri"
+          ],
+          "pinned_logical": 1036533240,
+          "shared_replacement": 409194875
+        }
+      }
+    },
+    "process_deaths": [
+      {
+        "action": "partial",
+        "point": "after_checkpoint",
+        "verified": "before"
+      },
+      {
+        "action": "partial",
+        "point": "committed",
+        "verified": "after"
+      },
+      {
+        "action": "stage",
+        "point": "after_staging",
+        "verified": "before"
+      },
+      {
+        "action": "stage",
+        "point": "before_commit",
+        "verified": "before"
+      },
+      {
+        "action": "stage",
+        "point": "committed",
+        "verified": "after"
+      },
+      {
+        "action": "repair",
+        "point": "after_switch",
+        "verified": "before"
+      },
+      {
+        "action": "repair",
+        "point": "after_repair",
+        "verified": "before"
+      },
+      {
+        "action": "repair",
+        "point": "before_commit",
+        "verified": "before"
+      },
+      {
+        "action": "repair",
+        "point": "committed",
+        "verified": "after"
+      },
+      {
+        "action": "migration",
+        "point": "after_switch",
+        "verified": "before"
+      },
+      {
+        "action": "migration",
+        "point": "before_commit",
+        "verified": "before"
+      },
+      {
+        "action": "migration",
+        "point": "committed",
+        "verified": "after"
+      },
+      {
+        "action": "cancel",
+        "point": "after_cancel",
+        "verified": "before"
+      },
+      {
+        "action": "cancel",
+        "point": "committed",
+        "verified": "after"
+      },
+      {
+        "action": "remove",
+        "point": "after_remove",
+        "verified": "before"
+      },
+      {
+        "action": "remove",
+        "point": "committed",
+        "verified": "after"
+      },
+      {
+        "action": "collect",
+        "point": "during_collect",
+        "verified": "before"
+      },
+      {
+        "action": "collect",
+        "point": "before_commit",
+        "verified": "before"
+      },
+      {
+        "action": "collect",
+        "point": "committed",
+        "verified": "after"
+      }
+    ],
+    "race": {
+      "final_copies": 1,
+      "owner_cancelled": true,
+      "processes": 2,
+      "retry_ok": true,
+      "roles": [
+        "fetch",
+        "wait"
+      ],
+      "stale_rejected": true,
+      "writer_lock": "SQLITE_BUSY"
+    },
+    "reader_exits": [
+      {
+        "blocked_live": true,
+        "de_active": true,
+        "freed": [
+          "v3/ri",
+          "v3/ri-addresses"
+        ],
+        "retired_after_exit": true,
+        "unknown_held": true
+      },
+      {
+        "blocked_live": true,
+        "de_active": false,
+        "freed": [
+          "v3/base",
+          "v3/ri",
+          "v3/ri-addresses"
+        ],
+        "retired_after_exit": true,
+        "unknown_held": true
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Exercise crashes at each physical rename and cleanup boundary before enabling automated removal.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Interrupt the shared catalog during repair, switching and cleanup",
+  "updates": [
+    "G37",
+    "G159",
+    "G175"
+  ]
+}

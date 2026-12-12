@@ -1,0 +1,250 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G155"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/layout.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/layout.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/build.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/check.py"
+    }
+  ],
+  "finding": "Of 509,235 pages, 509,216 shrank and 19 grew by up to 167 bytes. All increases together totaled 699 bytes. Retaining a second 106,496-byte model solely to handle those pages costs more. A larger low-zoom section occurred on 583 pages even though most whole pages shrank.",
+  "id": "G156",
+  "limits": "The earlier holdout saw no larger whole page. A reader can fetch only part of a page, so the file-wide saving need not hold on every view.",
+  "metrics": {
+    "changes": {
+      "equal": 0,
+      "grew": 19,
+      "legacy": 17,
+      "maxGrowth": 167,
+      "maxSaving": 1089,
+      "smaller": 509216
+    },
+    "exceptions": [
+      {
+        "original": 13389,
+        "page": 88830,
+        "parts": [
+          63,
+          -30
+        ],
+        "revised": 13422
+      },
+      {
+        "original": 1035,
+        "page": 135768,
+        "parts": [
+          -8,
+          14
+        ],
+        "revised": 1041
+      },
+      {
+        "original": 1244,
+        "page": 136125,
+        "parts": [
+          -2,
+          20
+        ],
+        "revised": 1262
+      },
+      {
+        "original": 1162,
+        "page": 136128,
+        "parts": [
+          -3,
+          16
+        ],
+        "revised": 1175
+      },
+      {
+        "original": 11693,
+        "page": 153149,
+        "parts": [
+          19,
+          -14
+        ],
+        "revised": 11698
+      },
+      {
+        "original": 901,
+        "page": 276945,
+        "parts": [
+          -3,
+          5
+        ],
+        "revised": 903
+      },
+      {
+        "original": 730,
+        "page": 337994,
+        "parts": [
+          0,
+          3
+        ],
+        "revised": 733
+      },
+      {
+        "original": 12051,
+        "page": 355215,
+        "parts": [
+          63,
+          -43
+        ],
+        "revised": 12071
+      },
+      {
+        "original": 13465,
+        "page": 355216,
+        "parts": [
+          133,
+          -45
+        ],
+        "revised": 13553
+      },
+      {
+        "original": 10008,
+        "page": 355574,
+        "parts": [
+          153,
+          -14
+        ],
+        "revised": 10147
+      },
+      {
+        "original": 9431,
+        "page": 355931,
+        "parts": [
+          55,
+          -42
+        ],
+        "revised": 9444
+      },
+      {
+        "original": 14232,
+        "page": 356286,
+        "parts": [
+          122,
+          -24
+        ],
+        "revised": 14330
+      },
+      {
+        "original": 3307,
+        "page": 366221,
+        "parts": [
+          -16,
+          19
+        ],
+        "revised": 3310
+      },
+      {
+        "original": 98375,
+        "page": 378580,
+        "parts": [
+          191,
+          -24
+        ],
+        "revised": 98542
+      },
+      {
+        "original": 22962,
+        "page": 388617,
+        "parts": [
+          35,
+          -18
+        ],
+        "revised": 22979
+      },
+      {
+        "original": 1097,
+        "page": 400814,
+        "parts": [
+          -4,
+          7
+        ],
+        "revised": 1100
+      },
+      {
+        "original": 18160,
+        "page": 413575,
+        "parts": [
+          20,
+          -5
+        ],
+        "revised": 18175
+      },
+      {
+        "original": 18235,
+        "page": 499477,
+        "parts": [
+          51,
+          -3
+        ],
+        "revised": 18283
+      },
+      {
+        "original": 8285,
+        "page": 505010,
+        "parts": [
+          23,
+          -15
+        ],
+        "revised": 8293
+      }
+    ],
+    "sections": {
+      "high": {
+        "added": 86,
+        "equal": 8,
+        "grew": 8,
+        "maxGrowth": 20,
+        "smaller": 505648
+      },
+      "low": {
+        "added": 1980,
+        "equal": 5898,
+        "grew": 583,
+        "maxGrowth": 191,
+        "smaller": 499183
+      },
+      "unsplit": {
+        "added": 0,
+        "equal": 0,
+        "grew": 0,
+        "maxGrowth": 0,
+        "smaller": 3571
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Replay the larger low-zoom sections at their physical offsets with constrained caches.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Count pages that grew outside the German holdout",
+  "updates": [
+    "G140",
+    "G141"
+  ]
+}

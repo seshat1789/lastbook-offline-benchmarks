@@ -1,0 +1,121 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "S32"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/planning.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/replay.py"
+    }
+  ],
+  "finding": "Four of eleven preflight read failures understated the quote. Two dropped the entire 182-byte map budget and two omitted one 91-byte unit. The planning change read one list, matched twelve healthy controls and retained a separate copy-time check for changes during the download.",
+  "id": "S33",
+  "limits": "The small amounts reflect the generated units. This tests the quote returned on a forced space refusal. No drive was filled and no map was lost during these preflight cases.",
+  "metrics": {
+    "control_quote": 2000001020,
+    "controls_unchanged": 12,
+    "late_failure_retry": true,
+    "map_bytes": 182,
+    "original_faults": [
+      {
+        "caller": "start/current_info",
+        "missing_from_need_bytes": 0,
+        "position": 1
+      },
+      {
+        "caller": "start/current_info/map_dirs",
+        "missing_from_need_bytes": 0,
+        "position": 2
+      },
+      {
+        "caller": "start/current_info/map_unit",
+        "missing_from_need_bytes": 0,
+        "position": 3
+      },
+      {
+        "caller": "start/current_info/map_unit",
+        "missing_from_need_bytes": 0,
+        "position": 4
+      },
+      {
+        "caller": "start/current_info/map_unit",
+        "missing_from_need_bytes": 0,
+        "position": 5
+      },
+      {
+        "caller": "start/current_info/map_unit",
+        "missing_from_need_bytes": 0,
+        "position": 6
+      },
+      {
+        "caller": "start/current_info/map_bytes/map_dirs",
+        "missing_from_need_bytes": 182,
+        "position": 7
+      },
+      {
+        "caller": "start/current_info/map_bytes/map_unit",
+        "missing_from_need_bytes": 91,
+        "position": 8
+      },
+      {
+        "caller": "start/current_info/map_bytes/map_unit",
+        "missing_from_need_bytes": 91,
+        "position": 9
+      },
+      {
+        "caller": "start/current_info/map_name/active_map",
+        "missing_from_need_bytes": 0,
+        "position": 10
+      },
+      {
+        "caller": "start/map_dirs",
+        "missing_from_need_bytes": 182,
+        "position": 11
+      }
+    ],
+    "planning_reads": [
+      11,
+      1
+    ],
+    "refusals": 4,
+    "tests": {
+      "test_map_budget_error_only_blocks_a_same_library_pack": "passed",
+      "test_map_budget_uses_one_read_of_the_installed_list": "passed",
+      "test_map_copy_uses_one_validated_list": "passed",
+      "test_refreshing_a_base_pack_does_not_copy_its_us_map_as_a_separate_one": "passed",
+      "test_upgrade_stops_on_a_damaged_map_list_and_can_retry": "passed"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with real map sizes, partial downloads and separately allocated address files.",
+  "replaces": [],
+  "round": "R",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Check the map budget before an upgrade starts",
+  "updates": [
+    "S16",
+    "S21",
+    "S22"
+  ]
+}

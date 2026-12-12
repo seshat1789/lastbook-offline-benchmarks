@@ -1,0 +1,106 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/oneread/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/oneread/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/oneread/map-list.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/oneread/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/evidence.json"
+    }
+  ],
+  "finding": "The narrow #610 fix passed twelve focused checks. With tests alone, refresh copied the US base into the Rhode Island entry and repair reported success while skipping California. Changing the entry check alone still copied the wrong bytes. Changing the copier alone still skipped the map during repair. One patch now covers both paths.",
+  "id": "S39",
+  "limits": "Use Lastbook-610-map-list.patch directly on the tested #610 snapshot. It covers the installed list and does not include planning, malformed active-name handling or the delayed-copy design. Generated files and temporary read failures stand in for a real library.",
+  "metrics": {
+    "fixed": {
+      "failures": {},
+      "passed": [
+        "test_multi_map.MultiMapTest.test_refresh_uses_the_validated_list_for_each_map",
+        "test_setup.Maps.test_pack_repair_stops_on_a_damaged_map_list_and_can_retry",
+        "test_multi_map.MultiMapTest.test_refresh_keeps_a_registered_flat_map_with_an_added_map",
+        "test_test_list.TestList.test_every_test_module_is_in_the_contributing_command",
+        "test_test_list.TestList.test_the_command_names_only_modules_that_exist_and_each_once",
+        "test_test_list.TestList.test_the_pull_request_template_points_to_the_command_and_keeps_no_copy",
+        "test_multi_map.MultiMapTest.test_refreshing_a_base_pack_does_not_copy_its_us_map_as_a_separate_one",
+        "test_multi_map.MultiMapTest.test_a_list_written_without_the_base_map_gets_it_back",
+        "test_multi_map.MultiMapTest.test_damaged_registry_cannot_be_replaced_by_an_add",
+        "test_setup.Maps.test_repair_of_another_file_keeps_the_state_map",
+        "test_setup.ContentRevisions.test_same_pack_refresh_preserves_map_model_and_addresses",
+        "test_setup.ContentRevisions.test_legacy_manifest_does_not_refresh_same_pack"
+      ]
+    },
+    "partial": {
+      "engine/setup/api.py": {
+        "failures": {
+          "test_multi_map.MultiMapTest.test_refresh_uses_the_validated_list_for_each_map": "AssertionError: b'us-map' != b'coast'"
+        },
+        "passed": [
+          "test_setup.Maps.test_pack_repair_stops_on_a_damaged_map_list_and_can_retry"
+        ]
+      },
+      "engine/setup/install.py": {
+        "failures": {
+          "test_setup.Maps.test_pack_repair_stops_on_a_damaged_map_list_and_can_retry": "AssertionError: 'done' != 'failed'"
+        },
+        "passed": [
+          "test_multi_map.MultiMapTest.test_refresh_uses_the_validated_list_for_each_map"
+        ]
+      }
+    },
+    "patch_sha256": "ca29961f9f32ddc475b8bf4f46ba76fd8c560351df75e7e342d7ed4738241190",
+    "stock": {
+      "failures": {},
+      "passed": [
+        "test_test_list.TestList.test_every_test_module_is_in_the_contributing_command",
+        "test_test_list.TestList.test_the_command_names_only_modules_that_exist_and_each_once",
+        "test_test_list.TestList.test_the_pull_request_template_points_to_the_command_and_keeps_no_copy",
+        "test_multi_map.MultiMapTest.test_refreshing_a_base_pack_does_not_copy_its_us_map_as_a_separate_one",
+        "test_multi_map.MultiMapTest.test_a_list_written_without_the_base_map_gets_it_back",
+        "test_multi_map.MultiMapTest.test_damaged_registry_cannot_be_replaced_by_an_add",
+        "test_setup.Maps.test_repair_of_another_file_keeps_the_state_map",
+        "test_setup.ContentRevisions.test_same_pack_refresh_preserves_map_model_and_addresses",
+        "test_setup.ContentRevisions.test_legacy_manifest_does_not_refresh_same_pack"
+      ]
+    },
+    "tests_only": {
+      "failures": {
+        "test_multi_map.MultiMapTest.test_refresh_uses_the_validated_list_for_each_map": "AssertionError: b'us-map' != b'coast'",
+        "test_setup.Maps.test_pack_repair_stops_on_a_damaged_map_list_and_can_retry": "AssertionError: 'done' != 'failed'"
+      },
+      "passed": [
+        "test_multi_map.MultiMapTest.test_refresh_keeps_a_registered_flat_map_with_an_added_map"
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an older library on removable storage before adopting the change.",
+  "replaces": [],
+  "round": "S",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Preserve the installed map list during both refresh and repair",
+  "updates": [
+    "S32",
+    "S33",
+    "S34",
+    "S38"
+  ]
+}

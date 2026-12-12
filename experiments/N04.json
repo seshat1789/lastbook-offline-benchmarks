@@ -1,0 +1,96 @@
+{
+  "area": "Personal data",
+  "confidence": "conditional",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/chat_order.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/ipad/chat.json"
+    }
+  ],
+  "finding": "If refresh creates a second chat owner, a late save can restore a deleted thread or discard a newer one in the model. A separate 100-item retention cap omitted an edit to the oldest of 101 visible conversations.",
+  "id": "N04",
+  "limits": "The refresh ownership assumption has no native confirmation. Whether the retention behavior is intended remains open. The single-owner control retained the deletion.",
+  "metrics": {
+    "limit": {
+      "oldest_edited_in_file": false,
+      "saved_count": 100,
+      "visible_count": 101
+    },
+    "mode": "Conditional Python model only, native refresh lifecycle unverified",
+    "new_owner_at_refresh": {
+      "delete": {
+        "after": [
+          {
+            "id": "first",
+            "state": "finished"
+          }
+        ],
+        "before": []
+      },
+      "second": {
+        "after": [
+          {
+            "id": "first",
+            "state": "finished"
+          }
+        ],
+        "before": [
+          {
+            "id": "second",
+            "state": "finished"
+          },
+          {
+            "id": "first",
+            "state": "stopped"
+          }
+        ]
+      }
+    },
+    "single_owner": {
+      "delete": {
+        "after": [],
+        "before": []
+      },
+      "second": {
+        "after": [
+          {
+            "id": "second",
+            "state": "finished"
+          },
+          {
+            "id": "first",
+            "state": "finished"
+          }
+        ],
+        "before": [
+          {
+            "id": "second",
+            "state": "finished"
+          },
+          {
+            "id": "first",
+            "state": "running"
+          }
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Trace actual SwiftUI ownership and save ordering. Confirm the intended retention rule before proposing a change.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Check iPad chat ordering during refresh and retention",
+  "updates": []
+}

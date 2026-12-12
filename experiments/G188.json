@@ -1,0 +1,143 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G184",
+    "G186"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/report.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/profiles.csv"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/packed.json"
+    }
+  ],
+  "finding": "OP18 requested 1,570,029 fewer bytes after opening than grouped PP14. The storage model favored OP18 by 109 ms with 4 KiB pages and PP14 by 175 ms with 64 KiB pages. Moving the body 33,335 bytes earlier behind the sparse prefix saved 3,584 more requested bytes after opening yet incurred 54 extra misses at 64 KiB.",
+  "id": "G188",
+  "limits": "Each screen began with a fresh 1 MiB page cache. The model charged 25 MB/s and 3 ms per first or nonsequential miss. The sparse reader used two local files translated to single-file positions. No physical media or battery cost was measured.",
+  "metrics": {
+    "4096": {
+      "OM19-io": {
+        "capacity": 256,
+        "firstMisses": 13164,
+        "firstModelMs": 9710.79,
+        "firstP95ModelMs": 360.643,
+        "firstSeeks": 2518,
+        "misses": 18479,
+        "modelMs": 15009.599,
+        "openingModelMs": 6.768,
+        "p95ModelMs": 554.304,
+        "seeks": 3994,
+        "summedViewPages": 22203,
+        "transfer": 75689984
+      },
+      "OP18-io": {
+        "capacity": 256,
+        "firstMisses": 13153,
+        "firstModelMs": 9714.988,
+        "firstP95ModelMs": 361.033,
+        "firstSeeks": 2520,
+        "misses": 18470,
+        "modelMs": 15002.125,
+        "openingModelMs": 8.079,
+        "p95ModelMs": 554.796,
+        "seeks": 3992,
+        "summedViewPages": 22176,
+        "transfer": 75653120
+      },
+      "PP14-io": {
+        "capacity": 256,
+        "firstMisses": 13465,
+        "firstModelMs": 9763.106,
+        "firstP95ModelMs": 360.654,
+        "firstSeeks": 2519,
+        "misses": 18896,
+        "modelMs": 15110.921,
+        "openingModelMs": 7.424,
+        "p95ModelMs": 559.27,
+        "seeks": 4005,
+        "summedViewPages": 22610,
+        "transfer": 77398016
+      }
+    },
+    "65536": {
+      "OM19-io": {
+        "capacity": 16,
+        "firstMisses": 2988,
+        "firstModelMs": 13547.863,
+        "firstP95ModelMs": 368.337,
+        "firstSeeks": 1905,
+        "misses": 4562,
+        "modelMs": 20950.009,
+        "openingModelMs": 8.243,
+        "p95ModelMs": 656.08,
+        "seeks": 2997,
+        "summedViewPages": 3945,
+        "transfer": 298975232
+      },
+      "OP18-io": {
+        "capacity": 16,
+        "firstMisses": 2946,
+        "firstModelMs": 13440.762,
+        "firstP95ModelMs": 372.094,
+        "firstSeeks": 1906,
+        "misses": 4508,
+        "modelMs": 20787.452,
+        "openingModelMs": 8.243,
+        "p95ModelMs": 659.837,
+        "seeks": 2990,
+        "summedViewPages": 3916,
+        "transfer": 295436288
+      },
+      "PP14-io": {
+        "capacity": 16,
+        "firstMisses": 2921,
+        "firstModelMs": 13327.226,
+        "firstP95ModelMs": 367.58,
+        "firstSeeks": 1890,
+        "misses": 4471,
+        "modelMs": 20612.458,
+        "openingModelMs": 8.243,
+        "p95ModelMs": 664.323,
+        "seeks": 2964,
+        "summedViewPages": 3910,
+        "transfer": 293011456
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure end-to-end rendering with multiple physical read sizes and actual removable storage before selecting the smaller header.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Check whether fewer requested bytes survive different read sizes",
+  "updates": [
+    "G166",
+    "G173"
+  ]
+}

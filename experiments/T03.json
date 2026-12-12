@@ -1,0 +1,77 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "superseded",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/de-result.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/ri-result.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/de-us-result.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/de-bench.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/README.md"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/build_terrain_candidate.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/bench_terrain.py"
+    }
+  ],
+  "finding": "LBT1 saved 26–35% over three databases. All 309,592,064 pixels matched. First German reads rose from 3.31 to 6.14 ms through the bridge and Pillow.",
+  "id": "T03",
+  "limits": "The two US maps share some low zooms. German means in T06 use a different key set and decoder.",
+  "metrics": {
+    "first_de_median_ms": [
+      3.307,
+      6.135
+    ],
+    "mean_response_bytes": 196947,
+    "regions": {
+      "de": {
+        "exact_pixels": 41746432,
+        "original_bytes": 49225728,
+        "output_bytes": 31788032,
+        "tiles": 637
+      },
+      "de-us": {
+        "exact_pixels": 138280960,
+        "original_bytes": 129232896,
+        "output_bytes": 95126528,
+        "tiles": 2110
+      },
+      "ri": {
+        "exact_pixels": 129564672,
+        "original_bytes": 123858944,
+        "output_bytes": 91025408,
+        "tiles": 1977
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Use T06 to investigate the large response size.",
+  "replaces": [
+    "T01"
+  ],
+  "round": "B",
+  "superseded_by": [
+    "T06"
+  ],
+  "title": "LBT1 terrain"
+}

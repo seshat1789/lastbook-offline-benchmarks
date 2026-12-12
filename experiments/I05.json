@@ -1,0 +1,127 @@
+{
+  "area": "Building and verification",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/retry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/retry/results.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/retry/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/retry/wider-results.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/retry/wider.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/retry/windows-map-fixtures.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geographic-pair-with-tests.patch"
+    }
+  ],
+  "finding": "Explicit test cleanup removed the Windows errors on both #610 and the #627 candidate, including with cyclic garbage collection disabled. The selected runs covered 10 and 15 methods respectively, with one skipped each.",
+  "id": "I05",
+  "limits": "Test-only patch. Temporary Windows paths and a subset of map tests. The staging guard is independent of test fixture cleanup.",
+  "metrics": {
+    "patch": "10c5ba0753ba4ab976d65d2966cad494780176855e9e83edbfd0124decf6ed05",
+    "runs": {
+      "627_both": {
+        "events": 0,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 15
+      },
+      "627_both_gc_disabled": {
+        "events": 0,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 15
+      },
+      "627_unchanged": {
+        "events": 6,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 15
+      },
+      "stock_both": {
+        "events": 0,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 10
+      },
+      "stock_both_gc_disabled": {
+        "events": 0,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 10
+      },
+      "stock_readers_gc_disabled": {
+        "events": 8,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 10
+      },
+      "stock_unchanged": {
+        "events": 6,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 10
+      },
+      "stock_unchanged_gc_disabled": {
+        "events": 8,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 10
+      },
+      "stock_writers_gc_disabled": {
+        "events": 2,
+        "failures": 0,
+        "skipped": [
+          "test_exited_reader_connections_close_before_rename_without_gc"
+        ],
+        "total": 10
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the full map suite on Windows with and without the fixture change.",
+  "replaces": [],
+  "round": "G",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Close fixture writers and readers on Windows",
+  "updates": [
+    "I04"
+  ]
+}

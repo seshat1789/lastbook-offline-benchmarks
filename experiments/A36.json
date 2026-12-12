@@ -1,0 +1,49 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "A35"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/prefixcheck/center.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/fast.py"
+    }
+  ],
+  "finding": "Twelve of sixteen direct Python calls with latitude, longitude and zoom raised an unpacking error when pruning activated. The one-line change to the experimental reader restored all sixteen results. The HTTP path already passes only two values.",
+  "id": "A36",
+  "limits": "Direct caller regression in A33. No impact observed on the existing desktop request path. The earlier failed calls also generated six cursor cleanup errors.",
+  "metrics": {
+    "already_matched": 4,
+    "old_closed_cursor_cleanup_errors": 6,
+    "patched_matches": 16,
+    "unpack_errors": 12
+  },
+  "needs": "",
+  "next_test": "Run the corrected reader through centered searches with both center shapes, including cancellation during iteration.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Accept a zoom value in direct centered search calls",
+  "updates": [
+    "A33"
+  ]
+}

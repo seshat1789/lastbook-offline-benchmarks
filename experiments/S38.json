@@ -1,0 +1,85 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "S32"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/scenario.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/snapshot.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/entry.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/maplist/tests.patch"
+    }
+  ],
+  "finding": "In a second refresh with an old base map on disk, a failed lookup put that base map inside the Delaware or Rhode Island entry. Each still showed the expected label and receipt. The validated list avoided both substitutions and the first-read failure stopped safely before retry.",
+  "id": "S38",
+  "limits": "This is the same copy defect as S32 with a different previous library. A check of labels and receipts alone would miss the incorrect payload.",
+  "metrics": {
+    "original_io": [
+      "missing DE, missing RI, missing base, active base",
+      "stopped",
+      "missing DE, missing RI, active base",
+      "changed DE",
+      "changed RI",
+      "active base"
+    ],
+    "patched_io": [
+      "stopped, retry correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct",
+      "correct"
+    ],
+    "substituted_payloads": {
+      "DE": {
+        "active": "DE",
+        "actual": "old-base",
+        "expected": "old-DE",
+        "receipt_unchanged": true
+      },
+      "RI": {
+        "active": "DE",
+        "actual": "old-base",
+        "expected": "old-RI",
+        "receipt_unchanged": true
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Include a known local feature or a full member hash in each upgrade assertion.",
+  "replaces": [],
+  "round": "R",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Check the actual map contents when a legacy base is present",
+  "updates": [
+    "S25",
+    "S26"
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/DE-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/DE-pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/NY-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/NY-pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/RI-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/RI-pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/adversarial.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/all.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/challenge.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/challenge.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/check_all.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/confirm.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/confirm.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/fixtures.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/fullreads.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/fullreads.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/gate.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/memory.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/results.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/results.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/tails.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/wire.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/RI-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/NY-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    }
+  ],
+  "finding": "The six-range pilot added 42,204 ZIP bytes across Rhode Island, Delaware and New York. The seven-range version used 45,891,584 installed bytes and 42,021,598 ZIP bytes, down 253,952 and 27,056 from A45. All 137,398 masks covering 147,996 packets and 7,425,116 addresses passed the range checks. The Rhode Island ZIP grew by 4,854 bytes.",
+  "id": "G210",
+  "limits": "G159 used different address files. Its two address ZIPs totaled 6,547,321 bytes against 6,167,808 for the A45 controls. The 360 mixed-reader probes used generated data. The new directory requires a matching reader.",
+  "metrics": {
+    "controls": {
+      "bounds": {
+        "bypass": 13,
+        "rejected": 6,
+        "routes": 1024
+      },
+      "mixed": {
+        "results": {
+          "conversion": {
+            "B_rows": 30,
+            "D_rows": 300,
+            "T_rows": 75,
+            "blocks": 42,
+            "origins": 0,
+            "packet_bytes": 990,
+            "prior_packet_bytes": 993,
+            "rejected_table_mismatch": 3,
+            "rows": 405,
+            "slabs": 3
+          },
+          "results": {
+            "nonempty": 303,
+            "ordered": 360
+          }
+        },
+        "versions": {
+          "r18": 1,
+          "trial": 2
+        }
+      },
+      "same": {
+        "results": {
+          "conversion": {
+            "B_rows": 30,
+            "D_rows": 300,
+            "T_rows": 75,
+            "blocks": 42,
+            "origins": 0,
+            "packet_bytes": 990,
+            "prior_packet_bytes": 993,
+            "rejected_table_mismatch": 3,
+            "rows": 405,
+            "slabs": 3
+          },
+          "results": {
+            "nonempty": 303,
+            "ordered": 360
+          }
+        },
+        "versions": {
+          "trial": 3
+        }
+      }
+    },
+    "original_and_trial": {
+      "blocks": 147996,
+      "installed": 46145536,
+      "pair_origin_zip": 6167808,
+      "pair_width_zip": 6547321,
+      "prior": 42048654,
+      "rows": 7425116,
+      "trial": 42021598
+    },
+    "pilot_zip": 42090858,
+    "states": {
+      "DE": {
+        "added_zip": -6118,
+        "counts": {
+          "blocks": 19333,
+          "numbers": 37977,
+          "rows": 562288,
+          "streets": 19134
+        },
+        "prior": {
+          "archive": "RESEARCH-ONLY-DE-origin-addresses.zip",
+          "bytes": 3722613,
+          "crc32": "0cb60aad",
+          "level": 6,
+          "members": {
+            "derived/geo/addresses/DE.sqlite": {
+              "bytes": 4456448,
+              "sha256": "6e639e724da2f7a21e9f1003f32b9e2cc7706829fa3691cb2a7f6695c8491536"
+            }
+          },
+          "sha256": "7365b08e68d3a32b1e8de121b19a300b5f7701f4ae325f8d08b1826459ff2b7f"
+        },
+        "trial": {
+          "archive": "RESEARCH-ONLY-DE-guard7-addresses.zip",
+          "bytes": 3716495,
+          "crc32": "fff1f9a7",
+          "level": 6,
+          "members": {
+            "derived/geo/addresses/DE.sqlite": {
+              "bytes": 4431872,
+              "sha256": "2c143baec3f395694463333d047fc50d4f41beefe925ce87b7323d47b0daf474"
+            }
+          },
+          "sha256": "313535ded5c16f1b65de373792228f761c5cde495b0e8751ad1c3481b722664d"
+        }
+      },
+      "NY": {
+        "added_zip": -25792,
+        "counts": {
+          "blocks": 114461,
+          "numbers": 70665,
+          "rows": 6471387,
+          "streets": 104251
+        },
+        "prior": {
+          "archive": "RESEARCH-ONLY-NY-origin-addresses.zip",
+          "bytes": 35880846,
+          "crc32": "ccbb180f",
+          "level": 6,
+          "members": {
+            "derived/geo/addresses/NY.sqlite": {
+              "bytes": 38813696,
+              "sha256": "cb08c9fff0134df7a5b72a1cdf7bd8f1c822b7b9452531fd7ea5deca65e935d4"
+            }
+          },
+          "sha256": "72eb95c96252293965d33354fea416ece1172d7e564e4b3ee6298690ec603cd9"
+        },
+        "trial": {
+          "archive": "RESEARCH-ONLY-NY-guard7-addresses.zip",
+          "bytes": 35855054,
+          "crc32": "38794a36",
+          "level": 6,
+          "members": {
+            "derived/geo/addresses/NY.sqlite": {
+              "bytes": 38592512,
+              "sha256": "b0fe8f192bb5acff7b90313b2cb80c3090a834a09ab042d15b231127aaa678ad"
+            }
+          },
+          "sha256": "660e547962fe87959e76bf4730dd1c65d33fd540dca7693dfd38396713e73693"
+        }
+      },
+      "RI": {
+        "added_zip": 4854,
+        "counts": {
+          "blocks": 14202,
+          "numbers": 10603,
+          "rows": 391441,
+          "streets": 14013
+        },
+        "prior": {
+          "archive": "RESEARCH-ONLY-RI-origin-addresses.zip",
+          "bytes": 2445195,
+          "crc32": "dfe36b48",
+          "level": 6,
+          "members": {
+            "derived/geo/addresses/RI.sqlite": {
+              "bytes": 2875392,
+              "sha256": "6acd8697417ba5257161cf15f4e4bfc8d1e01e73159fcda8f98bb0a38f537394"
+            }
+          },
+          "sha256": "2e32e80e82425983b23c2c4b3bc77a6b2df87cbd7ed9dd70d15f6f2959d60f93"
+        },
+        "trial": {
+          "archive": "RESEARCH-ONLY-RI-guard7-addresses.zip",
+          "bytes": 2450049,
+          "crc32": "c083ba44",
+          "level": 6,
+          "members": {
+            "derived/geo/addresses/RI.sqlite": {
+              "bytes": 2867200,
+              "sha256": "f8cd2540f7b3346a4794c292f0e8f5a46760dc8bba463502288afeaadbdbf393"
+            }
+          },
+          "sha256": "d5ba95c5db23098085a8876807abfba47a6f81be58bbed5574630c9fffce3a83"
+        }
+      }
+    },
+    "trial_installed": 45891584,
+    "verified": {
+      "DE": {
+        "counts": {
+          "block": 199,
+          "locality": 125,
+          "number": 37977,
+          "packets": 19333,
+          "rows": 562288,
+          "slab": 399,
+          "street": 19134
+        },
+        "database_sha256": "2c143baec3f395694463333d047fc50d4f41beefe925ce87b7323d47b0daf474",
+        "guard_mismatches": 0,
+        "integrity": "ok",
+        "link_and_payload_sha256": "4a663161483b811407c338f216b54bf170727e56f10de41adbc82262e264b2d7",
+        "set_bits": {
+          "1": 11743,
+          "2": 2492,
+          "3": 2137,
+          "4": 1599,
+          "5": 814,
+          "6": 264,
+          "7": 85
+        },
+        "zip_verified": true
+      },
+      "NY": {
+        "counts": {
+          "block": 10210,
+          "locality": 2001,
+          "number": 70665,
+          "packets": 114461,
+          "rows": 6471387,
+          "slab": 4149,
+          "street": 104251
+        },
+        "database_sha256": "b0fe8f192bb5acff7b90313b2cb80c3090a834a09ab042d15b231127aaa678ad",
+        "guard_mismatches": 0,
+        "integrity": "ok",
+        "link_and_payload_sha256": "6a4a3686693c6fc72968b10fc0330f6ad66997464e329f5a0aea564ca400e6e4",
+        "set_bits": {
+          "0": 1592,
+          "1": 32328,
+          "2": 19324,
+          "3": 19388,
+          "4": 15098,
+          "5": 8890,
+          "6": 4725,
+          "7": 2906
+        },
+        "zip_verified": true
+      },
+      "RI": {
+        "counts": {
+          "block": 189,
+          "locality": 120,
+          "number": 10603,
+          "packets": 14202,
+          "rows": 391441,
+          "slab": 271,
+          "street": 14013
+        },
+        "database_sha256": "f8cd2540f7b3346a4794c292f0e8f5a46760dc8bba463502288afeaadbdbf393",
+        "guard_mismatches": 0,
+        "integrity": "ok",
+        "link_and_payload_sha256": "b69ca2ce0b2190022ceffc0a78c6effc26c9790a81198c6d723227796daa9521",
+        "set_bits": {
+          "0": 59,
+          "1": 1902,
+          "2": 3769,
+          "3": 4001,
+          "4": 2636,
+          "5": 1174,
+          "6": 434,
+          "7": 38
+        },
+        "zip_verified": true
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the early rejection and ordering checks on additional state indexes and compare costs on a slower processor.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Store seven house-number ranges beside each US street spelling",
+  "updates": [
+    "A45",
+    "A55"
+  ]
+}

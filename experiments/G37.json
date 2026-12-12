@@ -1,0 +1,109 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "hold",
+  "depends_on": [
+    "G36"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/dependencies.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/lifecycle.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/controls.txt"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/buildcost/test_gates.py"
+    }
+  ],
+  "finding": "A read-only planner checked four real files, refused five inconsistent updates and kept two removals pending until the simulated reader closed. It retained the previous plan on rollback.",
+  "id": "G37",
+  "limits": "Simulated ownership and removal only. No folder changes or physical interruption tests.",
+  "metrics": {
+    "changed_detail_same_base": {
+      "query_groups": [
+        [
+          "de",
+          "ri"
+        ],
+        [
+          "ny"
+        ]
+      ],
+      "shared_bases": 1
+    },
+    "checked_query_groups": [
+      [
+        "de",
+        "ny",
+        "ri"
+      ]
+    ],
+    "delayed_until_reader_closed": 2,
+    "installed_states": [
+      "de",
+      "ny",
+      "ri"
+    ],
+    "logical_coexistence": [
+      [
+        "de",
+        "ri"
+      ],
+      [
+        "ny"
+      ]
+    ],
+    "physical_changes": 0,
+    "real_files_verified": 4,
+    "reclaimable_per_step": [
+      1,
+      1,
+      0
+    ],
+    "recovered_after_close": 2,
+    "refused_updates": [
+      "different base of equal size",
+      "incomplete detail update",
+      "different cutoff",
+      "different reader format",
+      "wrong state"
+    ],
+    "removal_sequence": [
+      "ri",
+      "de",
+      "ny"
+    ],
+    "rollback_preserved": true,
+    "unproven_query_groups": [
+      [
+        "de"
+      ],
+      [
+        "ny"
+      ],
+      [
+        "ri"
+      ]
+    ]
+  },
+  "needs": "",
+  "next_test": "Exercise physical rollback, mixed release versions and cleanup after reopening a staged library.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Plan removal and updates while a shared map is open",
+  "updates": []
+}

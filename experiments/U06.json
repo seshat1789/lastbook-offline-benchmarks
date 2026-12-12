@@ -1,0 +1,83 @@
+{
+  "area": "Upgrades",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "U05",
+    "U01",
+    "S04"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/upgrade.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/upgrade.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/test_upgrade.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/README.md"
+    }
+  ],
+  "finding": "With 321 shared files, the 33.63 MB archive needed 12.64 MB over seven requests. Deliberately wrong predicted bytes failed final verification.",
+  "id": "U06",
+  "limits": "Local files are hashed and reread. Missing metadata can force a full download.",
+  "metrics": {
+    "cases": {
+      "bad_prediction": {
+        "old_unchanged": true,
+        "refused": true
+      },
+      "test_damage": {
+        "full_sha256": true,
+        "header_bytes": 16570,
+        "old_unchanged": true,
+        "origin": 16772047,
+        "payload_reuse": 16842757,
+        "requests": 8
+      },
+      "test_grouped": {
+        "full_sha256": true,
+        "header_bytes": 20602,
+        "old_unchanged": true,
+        "origin": 12639247,
+        "payload_reuse": 20971525,
+        "requests": 7
+      },
+      "test_missing_manifest": {
+        "full_sha256": true,
+        "header_bytes": 0,
+        "old_unchanged": true,
+        "origin": 33631374,
+        "payload_reuse": 0,
+        "requests": 11
+      },
+      "test_no_header_prediction": {
+        "full_sha256": true,
+        "header_bytes": 0,
+        "old_unchanged": true,
+        "origin": 33631374,
+        "payload_reuse": 0,
+        "requests": 11
+      }
+    },
+    "cutoff": 16777216,
+    "passed": 5,
+    "shared_files": 321,
+    "spool": 4194304,
+    "zip_bytes": 33631374
+  },
+  "needs": "",
+  "next_test": "Measure actual disk reads, elapsed time and behavior on interruption.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Single-ZIP reuse"
+}

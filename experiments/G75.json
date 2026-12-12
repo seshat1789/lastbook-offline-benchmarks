@@ -1,0 +1,89 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G74"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/saved-direct.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/saved-trial.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/smallDesktop.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/trip.cjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/bridge.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/trip/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/levels.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/elevation/lbt2.patch"
+    }
+  ],
+  "finding": "After searching for Unter den Linden 77 and panning east, a fresh zoom-16 opening bypassed both overviews. Each path made 104 geometry reads and used 19,137,426 bytes including verification. The 12 vector responses, canvas, level-10 terrain and two building responses matched. The 3D view showed 270 buildings.",
+  "id": "G75",
+  "limits": "A single saved street and synthetic pack settings. This path still opens the full geometry reader. The elevation logic and experimental decoder ran in memory.",
+  "metrics": {
+    "HGReads": 104,
+    "boundBytes": 19137426,
+    "elevations": [
+      "⛰ 110 ft (34 m) here",
+      "⛰ 111 ft (34 m) here",
+      "⛰ 111 ft (34 m) here",
+      "⛰ 112 ft (34 m) here",
+      "⛰ 112 ft (34 m) here"
+    ],
+    "matchedPixels": true,
+    "mesh": "Drag to rotate · scroll to zoom · shift-drag to tilt · 106–117 ft · 270 buildings · 270 with mapped heights (OpenStreetMap), the rest satellite estimates",
+    "overviewBytes": 0,
+    "terrain": [
+      {
+        "bytes": 196947,
+        "digest": "8985f889c5889cf650f6c81b255876122eb8ee4a7c2f3c04426572e2c65b379d",
+        "kind": "terrain",
+        "path": "/api/map/terrain/10/550/335.png",
+        "status": 200
+      }
+    ],
+    "tileBytes": 822595
+  },
+  "needs": "",
+  "next_test": "Repeat from other saved streets, zoom levels and locations near pack boundaries.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Reopen a saved Berlin street without loading an overview",
+  "updates": [
+    "T15",
+    "T16",
+    "G66"
+  ]
+}

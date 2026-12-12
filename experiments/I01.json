@@ -1,0 +1,326 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "N01",
+    "L01",
+    "L02",
+    "Q01",
+    "M01",
+    "M02",
+    "E01",
+    "E02"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/review/combined.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/review/retest.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/review/native.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/review/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/review/combined.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/review/native.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/personal/preserve-notes.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/topics.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/startup/no-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/search/search-excerpts.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/media/both.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/same-edition.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/reuse-extraction.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/encyclopedia/build_books.py"
+    }
+  ],
+  "finding": "Seven desktop patches passed all 139 selected tests, including six added since the 133-test baseline. A separate native ZIM run matched the isolated results.",
+  "id": "I01",
+  "limits": "Eight test groups on disposable copies. Excludes later search refresh, the rejected key cache, maps, installation and the publisher. Timing effects cannot be added.",
+  "metrics": {
+    "combined": [
+      {
+        "count": 12,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_notes"
+        ]
+      },
+      {
+        "count": 4,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_what_ships.Guides"
+        ]
+      },
+      {
+        "count": 35,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_encyclopedias",
+          "test_wiki_routes"
+        ]
+      },
+      {
+        "count": 3,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_videos_search",
+          "test_videos_speed"
+        ]
+      },
+      {
+        "count": 35,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_video_transcripts"
+        ]
+      },
+      {
+        "count": 9,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_retrieval"
+        ]
+      },
+      {
+        "count": 4,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_large_reading_catalog",
+          "test_reading_catalog_browse"
+        ]
+      },
+      {
+        "count": 37,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_bridge.CatalogWrite",
+          "test_bridge.BufferTests.test_video_bounded_range",
+          "test_bridge.BufferTests.test_video_open_range_gets_one_piece",
+          "test_bridge.BufferTests.test_video_long_bounded_range_is_capped",
+          "test_bridge.BufferTests.test_video_largest_player_ask_is_answered_whole",
+          "test_bridge.BufferTests.test_video_no_range_gets_first_piece",
+          "test_bridge.BufferTests.test_video_end_past_file_and_last_byte",
+          "test_bridge.BufferTests.test_video_refused_forms",
+          "test_bridge.BufferTests.test_video_multi_range_reads_as_first",
+          "test_bridge.BufferTests.test_video_walk_whole_file",
+          "test_bridge.BufferTests.test_video_other_types_and_case",
+          "test_bridge.BufferTests.test_video_head_is_not_capped",
+          "test_bridge.BufferTests.test_pdf_file_is_never_handed_over",
+          "test_bridge.BufferTests.test_pdf_viewer_lists_pages_and_runs_nothing",
+          "test_bridge.BufferTests.test_pdf_page_is_a_picture",
+          "test_bridge.BufferTests.test_pdf_pictures_have_their_own_lane",
+          "test_bridge.BufferTests.test_damaged_pdf_shows_a_notice_and_not_its_bytes",
+          "test_bridge.BufferTests.test_pdf_elsewhere_is_refused_by_its_type",
+          "test_bridge.BufferTests.test_pdf_head",
+          "test_bridge.StreamTests.test_video_bounded_range",
+          "test_bridge.StreamTests.test_video_open_range_gets_one_piece",
+          "test_bridge.StreamTests.test_video_long_bounded_range_is_capped",
+          "test_bridge.StreamTests.test_video_largest_player_ask_is_answered_whole",
+          "test_bridge.StreamTests.test_video_no_range_gets_first_piece",
+          "test_bridge.StreamTests.test_video_end_past_file_and_last_byte",
+          "test_bridge.StreamTests.test_video_refused_forms",
+          "test_bridge.StreamTests.test_video_multi_range_reads_as_first",
+          "test_bridge.StreamTests.test_video_walk_whole_file",
+          "test_bridge.StreamTests.test_video_other_types_and_case",
+          "test_bridge.StreamTests.test_video_head_is_not_capped",
+          "test_bridge.StreamTests.test_pdf_file_is_never_handed_over",
+          "test_bridge.StreamTests.test_pdf_viewer_lists_pages_and_runs_nothing",
+          "test_bridge.StreamTests.test_pdf_page_is_a_picture",
+          "test_bridge.StreamTests.test_pdf_pictures_have_their_own_lane",
+          "test_bridge.StreamTests.test_damaged_pdf_shows_a_notice_and_not_its_bytes",
+          "test_bridge.StreamTests.test_pdf_elsewhere_is_refused_by_its_type",
+          "test_bridge.StreamTests.test_pdf_head"
+        ]
+      }
+    ],
+    "native": {
+      "chat_output_sha256": "7ce04452d9ca7b8e37be52439440df7a9fd3d64efa03639abc0a2bc51ed30792",
+      "ordered_output_sha256": "03aec0db8ceaf43b2eef3d9bae3d35cc1cd0b6282be27b2614c4641ee694165a",
+      "patches": {
+        "encyclopedia/reuse-extraction.patch": "5c3c7a30fa5263f1d5b8ec864edd0881ae8b80f1c258dcc7bdde822e7c9c4ed9",
+        "encyclopedia/same-edition.patch": "7f281cd8b7e5b7412e9fdb72bea3659dc90be73d7e44a5bec2c415baf9e01c43",
+        "media/both.patch": "1f126cb365a60a08f021dc31f04cd22e5129bc0439e62e1affd09756be235826",
+        "personal/preserve-notes.patch": "2b6ddc2c531eca5b69d459043ac787703987e0d688b43e934027bfe0e3148f26",
+        "search/search-excerpts.patch": "a4eb78f4a59e0ebe95db806e3af16111159cdcd4f4f9284f3dbaafb550d1d584",
+        "startup/no-model.patch": "aa326127f835426c39350c8bef3df97fb7bb3dd312fbeffd6afe2077c385c29d",
+        "startup/topics.patch": "4389a8eb6446f851ace58e45cd9a07bbf25d22480775bd7c8205f18ac108ca96"
+      },
+      "root_switch": {
+        "agrees": true,
+        "api": "B",
+        "chat": "B",
+        "page": "B"
+      }
+    },
+    "original": [
+      {
+        "count": 8,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_notes"
+        ]
+      },
+      {
+        "count": 3,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_what_ships.Guides"
+        ]
+      },
+      {
+        "count": 35,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_encyclopedias",
+          "test_wiki_routes"
+        ]
+      },
+      {
+        "count": 3,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_videos_search",
+          "test_videos_speed"
+        ]
+      },
+      {
+        "count": 35,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_video_transcripts"
+        ]
+      },
+      {
+        "count": 8,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_retrieval"
+        ]
+      },
+      {
+        "count": 4,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_large_reading_catalog",
+          "test_reading_catalog_browse"
+        ]
+      },
+      {
+        "count": 37,
+        "exit": 0,
+        "status": "OK",
+        "tests": [
+          "test_bridge.CatalogWrite",
+          "test_bridge.BufferTests.test_video_bounded_range",
+          "test_bridge.BufferTests.test_video_open_range_gets_one_piece",
+          "test_bridge.BufferTests.test_video_long_bounded_range_is_capped",
+          "test_bridge.BufferTests.test_video_largest_player_ask_is_answered_whole",
+          "test_bridge.BufferTests.test_video_no_range_gets_first_piece",
+          "test_bridge.BufferTests.test_video_end_past_file_and_last_byte",
+          "test_bridge.BufferTests.test_video_refused_forms",
+          "test_bridge.BufferTests.test_video_multi_range_reads_as_first",
+          "test_bridge.BufferTests.test_video_walk_whole_file",
+          "test_bridge.BufferTests.test_video_other_types_and_case",
+          "test_bridge.BufferTests.test_video_head_is_not_capped",
+          "test_bridge.BufferTests.test_pdf_file_is_never_handed_over",
+          "test_bridge.BufferTests.test_pdf_viewer_lists_pages_and_runs_nothing",
+          "test_bridge.BufferTests.test_pdf_page_is_a_picture",
+          "test_bridge.BufferTests.test_pdf_pictures_have_their_own_lane",
+          "test_bridge.BufferTests.test_damaged_pdf_shows_a_notice_and_not_its_bytes",
+          "test_bridge.BufferTests.test_pdf_elsewhere_is_refused_by_its_type",
+          "test_bridge.BufferTests.test_pdf_head",
+          "test_bridge.StreamTests.test_video_bounded_range",
+          "test_bridge.StreamTests.test_video_open_range_gets_one_piece",
+          "test_bridge.StreamTests.test_video_long_bounded_range_is_capped",
+          "test_bridge.StreamTests.test_video_largest_player_ask_is_answered_whole",
+          "test_bridge.StreamTests.test_video_no_range_gets_first_piece",
+          "test_bridge.StreamTests.test_video_end_past_file_and_last_byte",
+          "test_bridge.StreamTests.test_video_refused_forms",
+          "test_bridge.StreamTests.test_video_multi_range_reads_as_first",
+          "test_bridge.StreamTests.test_video_walk_whole_file",
+          "test_bridge.StreamTests.test_video_other_types_and_case",
+          "test_bridge.StreamTests.test_video_head_is_not_capped",
+          "test_bridge.StreamTests.test_pdf_file_is_never_handed_over",
+          "test_bridge.StreamTests.test_pdf_viewer_lists_pages_and_runs_nothing",
+          "test_bridge.StreamTests.test_pdf_page_is_a_picture",
+          "test_bridge.StreamTests.test_pdf_pictures_have_their_own_lane",
+          "test_bridge.StreamTests.test_damaged_pdf_shows_a_notice_and_not_its_bytes",
+          "test_bridge.StreamTests.test_pdf_elsewhere_is_refused_by_its_type",
+          "test_bridge.StreamTests.test_pdf_head"
+        ]
+      }
+    ]
+  },
+  "needs": "Clean source, NumPy, pypdfium2 and Node. Native test additionally requires libzim and BeautifulSoup.",
+  "next_test": "Exercise a packaged desktop build and test search refresh alongside the combined changes.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Combined desktop trial"
+}

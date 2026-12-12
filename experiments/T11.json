@@ -1,0 +1,224 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "U09"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/FORMAT.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/build_terrain.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/build_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/layers.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/overlap.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/package_layers.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/summarize.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/terrain-build.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/test_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/totals.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/verify_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water-build.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water-verified.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water_codec.mjs"
+    }
+  ],
+  "finding": "Per-ring Rice coding and a shared background cut water databases from 474,963,968 to 111,943,680 bytes. Both combinations verified 313,334 rows, 112 ordered tiles and 20 full-text searches.",
+  "id": "T11",
+  "limits": "The two original R-trees traversed identical rows in different orders, so each state keeps its own spatial index. Common records counted once per verification.",
+  "metrics": {
+    "comparison": {
+      "de": {
+        "closed": 558294,
+        "database": 97169408,
+        "database_saved_over_prior": 29724672,
+        "payload_saved_over_varint": 21985856,
+        "points": 23291856,
+        "prior_compact_database": 126894080,
+        "prior_report": "water-delaware-geometry-result.json",
+        "raw": 189195248,
+        "rice": 70976263,
+        "rings": 558294,
+        "rows": 156806,
+        "varint": 92962119
+      },
+      "prior_zip_sha256": "92b3ff0fdecd00ca3cb3bb458aa6586665cbacb4338743cb9446c708e573fbd2",
+      "ri": {
+        "closed": 558027,
+        "database": 96661504,
+        "database_saved_over_prior": 29728768,
+        "payload_saved_over_varint": 21995463,
+        "points": 23287428,
+        "prior_compact_database": 126390272,
+        "prior_report": "water-geometry-result.json",
+        "raw": 189157644,
+        "rice": 70974349,
+        "rings": 558027,
+        "rows": 156528,
+        "varint": 92969812
+      }
+    },
+    "verified": {
+      "de": {
+        "low_zoom_order": {
+          "count": 137512,
+          "sha256": "bc89274d424d697d08fd326b2b0039952168f7e481f605137ff89ac790e18b53"
+        },
+        "ordered_tiles": {
+          "geometry_bytes": 40218240,
+          "hits": 6174,
+          "nonempty": 56,
+          "queries": 56
+        },
+        "untouched_tables": {
+          "feat_idx_node": 4792,
+          "feat_idx_parent": 4791,
+          "feat_idx_rowid": 156806,
+          "meta": 57,
+          "resource": 3767,
+          "spatial_node": 122,
+          "spatial_parent": 121,
+          "spatial_rowid": 3767,
+          "water_fts_config": 1,
+          "water_fts_content": 787,
+          "water_fts_data": 7,
+          "water_fts_docsize": 787,
+          "water_fts_idx": 5
+        },
+        "water_fts": {
+          "hits": 936,
+          "nonempty": 8,
+          "queries": 10
+        },
+        "whole": {
+          "bytes": 189195248,
+          "rows": 156806
+        }
+      },
+      "node": "v24.22.1",
+      "ri": {
+        "low_zoom_order": {
+          "count": 137512,
+          "sha256": "5883339c0382721421af33ddb5a7e7060d674afa52047dae4361a39fbd650382"
+        },
+        "ordered_tiles": {
+          "geometry_bytes": 29837720,
+          "hits": 6263,
+          "nonempty": 56,
+          "queries": 56
+        },
+        "untouched_tables": {
+          "feat_idx_node": 4790,
+          "feat_idx_parent": 4789,
+          "feat_idx_rowid": 156528,
+          "meta": 57,
+          "resource": 1510,
+          "spatial_node": 48,
+          "spatial_parent": 47,
+          "spatial_rowid": 1510,
+          "water_fts_config": 1,
+          "water_fts_content": 1278,
+          "water_fts_data": 12,
+          "water_fts_docsize": 1278,
+          "water_fts_idx": 10
+        },
+        "water_fts": {
+          "hits": 1565,
+          "nonempty": 8,
+          "queries": 10
+        },
+        "whole": {
+          "bytes": 189157644,
+          "rows": 156528
+        }
+      },
+      "same_low_zoom_order": false
+    },
+    "water": {
+      "both": {
+        "published": 474963968,
+        "saved": 363020288,
+        "saved_zip_payload": 139713471,
+        "source_zip_payload": 222548951,
+        "trial": 111943680,
+        "trial_zip_payload": 82835480
+      },
+      "de": {
+        "published": 237735936,
+        "saved": 140566528,
+        "saved_zip_payload": 33492796,
+        "source_zip_payload": 111347445,
+        "trial": 97169408,
+        "trial_zip_payload": 77854649
+      },
+      "ri": {
+        "published": 237228032,
+        "saved": 140566528,
+        "saved_zip_payload": 33471234,
+        "source_zip_payload": 111201506,
+        "trial": 96661504,
+        "trial_zip_payload": 77730272
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure lookup CPU and ring decoding on low-end devices against the earlier #626 proposal.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Compress water rings and share identical low-zoom records",
+  "updates": []
+}

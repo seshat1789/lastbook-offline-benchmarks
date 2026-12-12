@@ -1,0 +1,329 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "S44"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/results.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/profile.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/keep-profile.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff-after-pending-io.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/profile/handoff-after-pending-io-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/pending-io.patch"
+    }
+  ],
+  "finding": "An initial patch passed four tests yet stranded the original profile on both read and write faults. The guarded version kept one active profile and the nested marker after removal and restart. Standalone and layered variants passed five tests on each branch. The marker survived interruptions at four points, a real busy Windows handle and a simulated rollback.",
+  "id": "S45",
+  "limits": "Prefer the #610 handoff for review. Main still stranded the profile when the old catalog was missing. Use a layered variant only with the earlier pending I/O patch. Reject keep-profile.patch. Repeated startup in one process does not test a power cut or native browser locks.",
+  "metrics": {
+    "main": {
+      "guard": {
+        "challenge": {
+          "record_read": {
+            "active_after_retry": "original",
+            "first_code": 2,
+            "first_window": [],
+            "original_in_backup": false,
+            "pending_after_fault": true,
+            "retry_code": 0
+          },
+          "record_write": {
+            "active_after_retry": "original",
+            "first_code": 2,
+            "first_window": [],
+            "original_in_backup": false,
+            "pending_after_fault": true,
+            "retry_code": 0
+          }
+        },
+        "controls": {
+          "after_profile": {
+            "after_restart": "original",
+            "at_stop": {
+              "backup": "absent",
+              "target": "original",
+              "unpack": "absent"
+            }
+          },
+          "aside": {
+            "after_restart": "original",
+            "at_stop": {
+              "backup": "original",
+              "target": "absent",
+              "unpack": "absent"
+            }
+          },
+          "before_profile": {
+            "after_restart": "original",
+            "at_stop": {
+              "backup": "original",
+              "target": "absent",
+              "unpack": "absent"
+            }
+          },
+          "collision": {
+            "after_two_attempts": [
+              "original",
+              "new"
+            ],
+            "pending_kept": true
+          },
+          "marker_removal_retry": "kept until retry",
+          "no_profile": "no profile created by setup",
+          "published": {
+            "after_restart": "original",
+            "at_stop": {
+              "backup": "original",
+              "target": "absent",
+              "unpack": "absent"
+            }
+          },
+          "real_handle": {
+            "after_close": "original",
+            "blocked": true,
+            "os": "win32"
+          },
+          "simulated_busy": {
+            "after_retry": "original",
+            "edition": "replacement",
+            "opened_while_blocked": false,
+            "pending_kept": true
+          },
+          "simulated_busy_rollback": {
+            "after_retry": "original",
+            "edition": "old",
+            "opened_while_blocked": false,
+            "pending_kept": true
+          },
+          "unrelated": "unchanged"
+        },
+        "focused_tests": 5,
+        "missing_old_catalog": {
+          "active_profile": "absent",
+          "backup_profile": "original",
+          "explicit_repair_kind": false
+        },
+        "ordinary": {
+          "after_confirm": "original",
+          "after_delete_and_restart": "original",
+          "backup_before_delete": "absent",
+          "before": "original",
+          "copied_files": [
+            "library-data/catalog.json",
+            "pack-manifest.tsv",
+            "pack.json"
+          ],
+          "copy_plan": [
+            "library-data/catalog.json",
+            "pack-manifest.tsv",
+            "pack.json"
+          ],
+          "model_address_note_unchanged": true,
+          "nested_marker_survives": true,
+          "old_removed": true,
+          "original_markers_after_delete": 1
+        }
+      },
+      "initial": {
+        "record_read": {
+          "active_after_retry": "new",
+          "first_code": 0,
+          "first_window": [
+            "absent"
+          ],
+          "original_in_backup": true,
+          "pending_after_fault": false,
+          "retry_code": 0
+        },
+        "record_write": {
+          "active_after_retry": "new",
+          "first_code": 0,
+          "first_window": [
+            "absent"
+          ],
+          "original_in_backup": true,
+          "pending_after_fault": false,
+          "retry_code": 0
+        }
+      }
+    },
+    "pr610": {
+      "guard": {
+        "challenge": {
+          "record_read": {
+            "active_after_retry": "original",
+            "first_code": 2,
+            "first_window": [],
+            "original_in_backup": false,
+            "pending_after_fault": true,
+            "retry_code": 0
+          },
+          "record_write": {
+            "active_after_retry": "original",
+            "first_code": 2,
+            "first_window": [],
+            "original_in_backup": false,
+            "pending_after_fault": true,
+            "retry_code": 0
+          }
+        },
+        "controls": {
+          "after_profile": {
+            "after_restart": "original",
+            "at_stop": {
+              "backup": "absent",
+              "target": "original",
+              "unpack": "absent"
+            }
+          },
+          "aside": {
+            "after_restart": "original",
+            "at_stop": {
+              "backup": "original",
+              "target": "absent",
+              "unpack": "absent"
+            }
+          },
+          "before_profile": {
+            "after_restart": "original",
+            "at_stop": {
+              "backup": "original",
+              "target": "absent",
+              "unpack": "absent"
+            }
+          },
+          "collision": {
+            "after_two_attempts": [
+              "original",
+              "new"
+            ],
+            "pending_kept": true
+          },
+          "marker_removal_retry": "kept until retry",
+          "no_profile": "no profile created by setup",
+          "published": {
+            "after_restart": "original",
+            "at_stop": {
+              "backup": "original",
+              "target": "absent",
+              "unpack": "absent"
+            }
+          },
+          "real_handle": {
+            "after_close": "original",
+            "blocked": true,
+            "os": "win32"
+          },
+          "simulated_busy": {
+            "after_retry": "original",
+            "edition": "replacement",
+            "opened_while_blocked": false,
+            "pending_kept": true
+          },
+          "simulated_busy_rollback": {
+            "after_retry": "original",
+            "edition": "old",
+            "opened_while_blocked": false,
+            "pending_kept": true
+          },
+          "unrelated": "unchanged"
+        },
+        "focused_tests": 5,
+        "missing_old_catalog": {
+          "active_profile": "original",
+          "backup_profile": "absent",
+          "explicit_repair_kind": true
+        },
+        "ordinary": {
+          "after_confirm": "original",
+          "after_delete_and_restart": "original",
+          "backup_before_delete": "absent",
+          "before": "original",
+          "copied_files": [
+            "library-data/catalog.json",
+            "pack-manifest.tsv",
+            "pack.json"
+          ],
+          "copy_plan": [
+            "library-data/catalog.json",
+            "pack-manifest.tsv",
+            "pack.json"
+          ],
+          "model_address_note_unchanged": true,
+          "nested_marker_survives": true,
+          "old_removed": true,
+          "original_markers_after_delete": 1
+        }
+      },
+      "initial": {
+        "record_read": {
+          "active_after_retry": "new",
+          "first_code": 0,
+          "first_window": [
+            "absent"
+          ],
+          "original_in_backup": true,
+          "pending_after_fault": false,
+          "retry_code": 0
+        },
+        "record_write": {
+          "active_after_retry": "new",
+          "first_code": 0,
+          "first_window": [
+            "absent"
+          ],
+          "original_in_backup": true,
+          "pending_after_fault": false,
+          "retry_code": 0
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise a killed process, a missing catalog and a competing active profile with the packaged application.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Block the new window until the original profile can move safely",
+  "updates": [
+    "S23",
+    "S24",
+    "S37"
+  ]
+}

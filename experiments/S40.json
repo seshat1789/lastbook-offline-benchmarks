@@ -1,0 +1,101 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "S39"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/oneread/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/oneread/map-list.patch"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/oneread/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/oneread/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/627-setup.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/launch/launch.patch"
+    }
+  ],
+  "finding": "All fourteen selected checks passed with the staged validation and first-launch changes. Both application orders produced identical files. Refresh kept the new base and copied the Rhode Island geometry, index, SQLite companion and manifest byte for byte. The pair passed verification and stayed active.",
+  "id": "S40",
+  "limits": "The three fixes address distinct failure modes. These are selected Setup and map tests on #610. The delayed-copy, backup and profile experiments were outside this combination.",
+  "metrics": {
+    "combined": {
+      "failures": {},
+      "paired_copy": {
+        "active": "RI",
+        "identical_files": [
+          "derived/geo/national.lbgeom",
+          "derived/geo/national.lbix",
+          "derived/geo/national.sqlite",
+          "map-set.json"
+        ],
+        "own_base_preserved": true,
+        "verified": true
+      },
+      "passed": [
+        "test_multi_map.MultiMapTest.test_refresh_uses_the_validated_list_for_each_map",
+        "test_setup.Maps.test_pack_repair_stops_on_a_damaged_map_list_and_can_retry",
+        "test_multi_map.MultiMapTest.test_refresh_keeps_a_registered_flat_map_with_an_added_map",
+        "test_test_list.TestList.test_every_test_module_is_in_the_contributing_command",
+        "test_test_list.TestList.test_the_command_names_only_modules_that_exist_and_each_once",
+        "test_test_list.TestList.test_the_pull_request_template_points_to_the_command_and_keeps_no_copy",
+        "test_multi_map.MultiMapTest.test_refreshing_a_base_pack_does_not_copy_its_us_map_as_a_separate_one",
+        "test_multi_map.MultiMapTest.test_a_list_written_without_the_base_map_gets_it_back",
+        "test_multi_map.MultiMapTest.test_damaged_registry_cannot_be_replaced_by_an_add",
+        "test_setup.Maps.test_repair_of_another_file_keeps_the_state_map",
+        "test_setup.ContentRevisions.test_same_pack_refresh_preserves_map_model_and_addresses",
+        "test_setup.ContentRevisions.test_legacy_manifest_does_not_refresh_same_pack",
+        "test_geometry_pair.GeometryPair.test_valid_zip_replaces_only_ri",
+        "test_map_sets.MapSetsTest.test_pending_map_before_desktop_data_selection"
+      ]
+    },
+    "combined_result": {
+      "CONTRIBUTING.md": "c6c649f75e0ef1bcd271fa527b8782bcab1b3bfa8495e3e3533c9b6c155f52c9",
+      "app/tests/geo_fixture.py": "bcaf1d357118ea9af88acb4b8e71b2dff1339d6ffbebfb2dd9d376be9e4dc83d",
+      "app/tests/test_geometry_pair.py": "2cf7a39275bcd41188354af7332c2360ef1d1c78e28bb46d0f9d04d64b9d0ecd",
+      "app/tests/test_map_sets.py": "abaf8232d9d5a773f670d4cfa600acd2c31f551b5b17c4d64a014fb0c0474f0c",
+      "app/tests/test_multi_map.py": "8420289e9a3f56f52e8263cc4f7a125a640cebba295cf6be956f37d9ee8e1cd9",
+      "app/tests/test_setup.py": "17abaad73c7f1a3b0c77e55b5270a92f11e5bfd833e380a350bd1b01714b545a",
+      "engine/map_sets.py": "b6ea23e3264dcbfee67fa841db5a9354fd98934efceb23620b23a8a8f54e3249",
+      "engine/setup/api.py": "c9270b0384006aaa16c7507768a6c5e89c93905cc0d91d5edc225e07966a23e8",
+      "engine/setup/geometry_pair.py": "741850b61ce6aa9e6b23bfa8a5b4e693797b7694e65198bb86599347a75c316b",
+      "engine/setup/install.py": "88b6f4466079b879f6274d4ac491a56b593ea83d26a51a53017a484f823cf986",
+      "packaging/linux/stage_linux.py": "5f4430858814f9064792ab2ea902a6d656c21d6269300c7c7adc93286fd6467e"
+    },
+    "extras": {
+      "geometry": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac",
+      "launch": "3ff06bf57377199a6943cf389a64b2eeb646356716c0ce4e5cad9c53b0f2a371"
+    },
+    "same_files_either_order": true
+  },
+  "needs": "",
+  "next_test": "Review the three diffs independently and rerun the contributor command on the exact selected set.",
+  "replaces": [],
+  "round": "S",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Combine the installed-list correction with #627 and first launch",
+  "updates": [
+    "R16",
+    "R20",
+    "S32",
+    "S38"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/de-size.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/ri-size.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/de-timing.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/ri-timing.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/memory.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/encode.mjs"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/benchmark.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/README.md"
+    }
+  ],
+  "finding": "The revised German pair saved 1.266 GB with 65,182,057 exact records. Equal-cache medians improved 13–16%. Rhode Island’s uncached median rose 2.75%.",
+  "id": "G04",
+  "limits": "The pair trades 286 MB back for faster access. The comparison used Python lookups with warm OS caches.",
+  "metrics": {
+    "de_empty_median_ms": [
+      65.158,
+      56.433
+    ],
+    "de_pair_bytes": {
+      "original": 4007304400,
+      "packed": 2741787482
+    },
+    "de_repeated_median_ms": [
+      35.426,
+      29.719
+    ],
+    "de_rows": 65182057,
+    "extra_live_bytes_two_handles": 16568841,
+    "ordered_results": 121691,
+    "ri_cache_off_median_ms": [
+      64.801,
+      66.583
+    ],
+    "ri_pair_bytes": {
+      "original": 455191185,
+      "packed": 365846205
+    },
+    "ri_rows": 4409630
+  },
+  "needs": "The prior compact reader and matching LBIX/LBG2 inputs.",
+  "next_test": "Exercise a staged, validated map pair and native rendering on slower storage.",
+  "replaces": [
+    "G01"
+  ],
+  "round": "B",
+  "superseded_by": [],
+  "title": "IX03 and GX03"
+}

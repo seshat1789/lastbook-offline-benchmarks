@@ -1,0 +1,125 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/access.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/loose.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/member.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/package-receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/queries.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/stored.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/test.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/sizes.json"
+    }
+  ],
+  "finding": "A separate HG11 file added 830,361 bytes to the transfer. With all downloads and staged files present it needed 2,309,926,125 logical bytes. Keeping HG11 directly readable inside an aligned ZIP needed 2,309,958,919, but left 168,667,576 more bytes installed than G72.",
+  "id": "G92",
+  "limits": "Measured research files and sums of logical lengths. The 12 staged support and address files occupy 495,929,207 bytes. Direct ZIP access requires an uncompressed geometry member. The STORED carrier also retains compressed support data after extraction.",
+  "metrics": {
+    "alignment": 16384,
+    "geometry": {
+      "bytes": 1387886873,
+      "sha256": "f5ea5f345ae6b9a31d0faee3a01b930cec1882b71b0d1f0303867130681e77be"
+    },
+    "local_sizes": {
+      "loose": {
+        "external_on_device": 495930039,
+        "local_both_plus_stage": 2309926125,
+        "steady_owned": 1883816912,
+        "support_first_peak": 1883816912,
+        "transfer": 1813996918
+      },
+      "r12": {
+        "external_on_device": 1883816080,
+        "local_both_plus_stage": 3696982637,
+        "steady_owned": 1883816080,
+        "transfer": 1813166557
+      },
+      "stored": {
+        "external_on_device": 495930049,
+        "local_both_plus_stage": 2309958919,
+        "steady_owned": 2052483656,
+        "transfer": 1814029712
+      }
+    },
+    "old_deflated": 1387057218,
+    "sidecars": {
+      "loose": {
+        "bytes": 832,
+        "sha256": "f23e933287ea72d68cc401585ff5b56d6d6f808978612b42d7109b14f2994302"
+      },
+      "stored": {
+        "bytes": 842,
+        "sha256": "1e84029477f7ea2ff4021d448a805369e2154449302b12269e6bb01bf234be84"
+      }
+    },
+    "verified_stage_bytes": 495929207
+  },
+  "needs": "",
+  "next_test": "Compare streaming a verified loose geometry file against the aligned carrier on slow and removable storage.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Avoid a second German geometry copy during extraction",
+  "updates": [
+    "G72"
+  ]
+}

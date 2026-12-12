@@ -1,0 +1,162 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "M04",
+    "M05"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/pdf-cache.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/together/first-attempt.json"
+    }
+  ],
+  "finding": "The original preview test passed alone and failed in both bridge modes after the UX harness replaced background warming with a no-op. The revised patch separates the synchronous helper from delayed startup. The same test passed with and without the override on main and #610. The isolated check kept the harness override active.",
+  "id": "I18",
+  "limits": "The first #610 combination passed 47 focused tests, then reported two guide failures before the run stopped at 214 test starts. The incomplete log is excluded from all full-suite totals. M04 and M05 use the corrected patch.",
+  "metrics": {
+    "attempt": {
+      "completed": false,
+      "first_focus_sha256": "768a59ab4fa2adbeef5678451bcbb78b8935a83a0a365db25b571e826db972fb",
+      "first_patch_sha256": "2e7ebcbd3e8a065eac15dd804f096ecca4011bf9473f4092408eb401d059353d",
+      "focused_total": 47,
+      "last_reported_test": "app.tests.test_setup.ActiveBackupTest.test_open_backup_is_not_offered_or_accepted_for_removal",
+      "private_log_sha256": "2b6cf97938e2b103f5ce5f8fae07363f895acc4005b483d4ec50591aa26d71f0",
+      "reported_failures": [
+        "app.tests.test_bridge.BufferTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs",
+        "app.tests.test_bridge.StreamTests.test_guide_previews_warm_card_and_row_widths_without_rereading_pngs"
+      ],
+      "source": "e245f2a",
+      "started_test_lines": 214,
+      "watchdog_seconds": 600
+    },
+    "orders": {
+      "main": {
+        "fixed_alone": {
+          "buffer": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          },
+          "stream": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          }
+        },
+        "fixed_with_override": {
+          "buffer": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          },
+          "stream": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          }
+        },
+        "former_alone": {
+          "buffer": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          },
+          "stream": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          }
+        },
+        "former_patch_at_snapshot_offsets": "2e7ebcbd3e8a065eac15dd804f096ecca4011bf9473f4092408eb401d059353d",
+        "former_with_override": {
+          "buffer": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "failed, three expected PNGs absent"
+          },
+          "stream": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "failed, three expected PNGs absent"
+          }
+        },
+        "line": 142,
+        "override": "server.prewarm_previews = lambda: None",
+        "patch": "7ea4edd8dd5a36e7d6da29aa7b61a247bad75eac8d8246078e54f333d4209b5e",
+        "source": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3"
+      },
+      "staging": {
+        "fixed_alone": {
+          "buffer": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          },
+          "stream": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          }
+        },
+        "fixed_with_override": {
+          "buffer": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          },
+          "stream": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          }
+        },
+        "former_alone": {
+          "buffer": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          },
+          "stream": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "passed"
+          }
+        },
+        "former_patch_at_snapshot_offsets": "aa3746143539c233cfb6eec4e07e1a1082f66b91210f43b0c6ff33ea26b1973c",
+        "former_with_override": {
+          "buffer": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "failed, three expected PNGs absent"
+          },
+          "stream": {
+            "test_german_can_be_saved": "passed",
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs": "failed, three expected PNGs absent"
+          }
+        },
+        "line": 142,
+        "override": "server.prewarm_previews = lambda: None",
+        "patch": "7ea4edd8dd5a36e7d6da29aa7b61a247bad75eac8d8246078e54f333d4209b5e",
+        "source": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep the focused warmup checks in both bridge modes and repeat them in the complete suite when test collection changes.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check guide preview tests under the contributor suite’s startup override",
+  "updates": [
+    "I14",
+    "I15"
+  ]
+}

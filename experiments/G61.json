@@ -1,0 +1,172 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/borrow.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/engine.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/hooks.txt"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/paired.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/prepare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/rg04.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/sweep.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/test.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/test.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/engine/zg09.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/evidence.json"
+    }
+  ],
+  "finding": "Skipping cache admission for wide low-zoom queries cut geometry copies from 85,970,506 to 26,858,664 bytes. All 597,793 rows and 31,809,948 output words matched. Sampled process memory peaked higher at 92.23 MiB against 86.95 MiB.",
+  "id": "G61",
+  "limits": "Unchanged map and Wasm decoder. Copies measure cumulative section buffers. Skipping cache admission added 35 data reads and increased decoded words 2.4%. This path is separate from G58.",
+  "metrics": {
+    "checks": {
+      "firstDigest": "0455c96917a538d758e8b0ca14ee506ca66877f2008d9eb0af4677c7d338b660",
+      "queries": 9,
+      "retainedResultUnchanged": true,
+      "rows": 49433,
+      "sweeps": 5,
+      "tiles": 51
+    },
+    "readers": {
+      "RG04": {
+        "bytes": 72164085,
+        "considered": 0,
+        "copiedSectionBytes": 231707356,
+        "decodedRows": 3092736,
+        "distinct": 955,
+        "eligible": 0,
+        "fallback": 0,
+        "leaves": 24397,
+        "live": 34314340,
+        "pages": 24162,
+        "peakIndex": 178768,
+        "peakMemo": 1048576,
+        "peakRaw": 1048576,
+        "reads": 8555,
+        "returnedWords": 31809948,
+        "rows": 597793,
+        "rowsHash": "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa",
+        "rss": 91627520,
+        "scratch": 1179648,
+        "streams": 24162,
+        "sweepLeaves": 0,
+        "sweepPages": 0,
+        "sweeps": 0,
+        "viewHash": "dcdc61619bf8cffaa9fa0e0cdf0e31cca16cc5b7701bcd36907e86cc9d78eac2",
+        "words": 53263573
+      },
+      "ZG09": {
+        "bytes": 62048775,
+        "considered": 0,
+        "copiedSectionBytes": 85970506,
+        "decodedRows": 858813,
+        "distinct": 955,
+        "eligible": 0,
+        "fallback": 0,
+        "leaves": 24397,
+        "live": 33217254,
+        "pages": 24119,
+        "peakIndex": 178768,
+        "peakMemo": 1048576,
+        "peakRaw": 1048556,
+        "reads": 8539,
+        "returnedWords": 31809948,
+        "rows": 597793,
+        "rowsHash": "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa",
+        "rss": 91172864,
+        "scratch": 2949120,
+        "streams": 26251,
+        "sweepLeaves": 0,
+        "sweepPages": 0,
+        "sweeps": 0,
+        "viewHash": "dcdc61619bf8cffaa9fa0e0cdf0e31cca16cc5b7701bcd36907e86cc9d78eac2",
+        "words": 20178156
+      },
+      "sweep": {
+        "bytes": 63077362,
+        "considered": 2153536,
+        "copiedSectionBytes": 26858664,
+        "decodedRows": 868993,
+        "distinct": 955,
+        "eligible": 447629,
+        "fallback": 0,
+        "leaves": 24695,
+        "live": 35025587,
+        "pages": 24419,
+        "peakIndex": 179760,
+        "peakMemo": 1048576,
+        "peakRaw": 1048556,
+        "reads": 8574,
+        "returnedWords": 31809948,
+        "rows": 597793,
+        "rowsHash": "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa",
+        "rss": 96714752,
+        "scratch": 2949120,
+        "streams": 26551,
+        "sweepLeaves": 21429,
+        "sweepPages": 21150,
+        "sweeps": 65,
+        "viewHash": "dcdc61619bf8cffaa9fa0e0cdf0e31cca16cc5b7701bcd36907e86cc9d78eac2",
+        "words": 20658321
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare a combined scheduler and streaming reader, retaining a baseline for both memory and first-view latency.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Stream large low-zoom requests through the existing ZG09 decoder",
+  "updates": [
+    "G43",
+    "G44",
+    "G52"
+  ]
+}

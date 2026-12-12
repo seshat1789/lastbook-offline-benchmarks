@@ -1,0 +1,139 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G186"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/adapters.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/report.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/profiles.csv"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/passes.csv"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/states.csv"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/comparisons.csv"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/proof.json"
+    }
+  ],
+  "finding": "Grouping nearby metadata saved 773, 772, 795 and 797 reads on LP12, PP14, OP18 and sparse OP18. Eight to eleven views per map still required extra calls. With grouped PP14, returning one tile first cut first-callback p95 from 61.6 to 19.6 ms. Completion p95 rose from 85.9 to 96.0 ms and requested bytes grew from 79,730,582 to 92,659,665.",
+  "id": "G187",
+  "limits": "A callback with one tile offers less coverage than one with up to eight tiles. There was no renderer in this test. Metadata capacity rose from 16 to 128 entries under the same byte budget, plus scratch space and object overhead.",
+  "metrics": {
+    "batch": {
+      "bytes": 79730582,
+      "calls": 6719,
+      "coarseSweepFrames": 54,
+      "extraScratch": 4096,
+      "fileBytes": 1327316032,
+      "firstBytes": 58181036,
+      "firstCalls": 4705,
+      "firstP95": 61.648,
+      "jsTables": 0,
+      "metaBytes": 1510400,
+      "metaCalls": 701,
+      "metaSlotCap": 128,
+      "openMs": 10.245,
+      "opening": 108255,
+      "otherBusy": 28.325,
+      "p50Ms": 17.167,
+      "p95Bytes": 2664647,
+      "p95Calls": 199,
+      "p95Ms": 85.921,
+      "passes": 2,
+      "peakKiB": 129012,
+      "processMs": 3043.0,
+      "threadMs": 3035.25,
+      "timedLoops": 4,
+      "wallMs": 3112.077,
+      "wasm": 2228224
+    },
+    "grouping": {
+      "LP12": {
+        "calls_saved": 773,
+        "views_with_extra_calls": 8
+      },
+      "OM19": {
+        "calls_saved": 797,
+        "views_with_extra_calls": 10
+      },
+      "OP18": {
+        "calls_saved": 795,
+        "views_with_extra_calls": 10
+      },
+      "PP14": {
+        "calls_saved": 772,
+        "views_with_extra_calls": 11
+      }
+    },
+    "one_tile": {
+      "bytes": 92659665,
+      "calls": 7215,
+      "coarseSweepFrames": 102,
+      "extraScratch": 4096,
+      "fileBytes": 1327316032,
+      "firstBytes": 19491044,
+      "firstCalls": 2113,
+      "firstP95": 19.621,
+      "jsTables": 0,
+      "metaBytes": 1497088,
+      "metaCalls": 713,
+      "metaSlotCap": 128,
+      "openMs": 11.448,
+      "opening": 108255,
+      "otherBusy": 45.45,
+      "p50Ms": 24.346,
+      "p95Bytes": 3072797,
+      "p95Calls": 204,
+      "p95Ms": 95.975,
+      "passes": 2,
+      "peakKiB": 136184,
+      "processMs": 3938.0,
+      "threadMs": 3930.0,
+      "timedLoops": 2,
+      "wallMs": 4014.845,
+      "wasm": 2228224
+    }
+  },
+  "needs": "",
+  "next_test": "Check actual painted coverage, responsiveness to further input and cancellation in a browser.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Separate first response from completion with a small reader cache",
+  "updates": [
+    "G125",
+    "G132",
+    "G133",
+    "G171",
+    "G172"
+  ]
+}

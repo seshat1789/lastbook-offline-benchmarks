@@ -1,0 +1,112 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G214"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/main.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/pending.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    }
+  ],
+  "finding": "Each desktop snapshot matched all 280 comparisons across 140 queries and two candidate layouts. On the version retaining token counts, main p95 fell from 51.4 to 46.3 ms. On #610 p95 rose from 134.8 to 163.0 ms. Broad #610 calls could exceed two seconds.",
+  "id": "G215",
+  "limits": "The tests used one Rhode Island or Delaware ranking file at a time without addresses or live profiles. These are shared-host observations. A broader place search could change the timing comparison.",
+  "metrics": {
+    "610": {
+      "counts": {
+        "comparisons": 280,
+        "groups": {
+          "county": 52,
+          "prefix": 7,
+          "punctuation": 8,
+          "repeated": 8,
+          "town": 48,
+          "zero": 5,
+          "zip": 12
+        },
+        "nonempty": 137,
+        "rank_sql_calls_all_arms": 4725
+      },
+      "source": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27",
+      "times": {
+        "lean": {
+          "max_us": 2436550,
+          "p95_us": 146078
+        },
+        "original": {
+          "max_us": 2636739,
+          "p95_us": 134803
+        },
+        "ranked": {
+          "max_us": 2586623,
+          "p95_us": 162976
+        }
+      }
+    },
+    "main": {
+      "counts": {
+        "comparisons": 280,
+        "groups": {
+          "county": 52,
+          "prefix": 7,
+          "punctuation": 8,
+          "repeated": 8,
+          "town": 48,
+          "zero": 5,
+          "zip": 12
+        },
+        "nonempty": 137,
+        "rank_sql_calls_all_arms": 2994
+      },
+      "source": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+      "times": {
+        "lean": {
+          "max_us": 123936,
+          "p95_us": 45084
+        },
+        "original": {
+          "max_us": 127360,
+          "p95_us": 51353
+        },
+        "ranked": {
+          "max_us": 102564,
+          "p95_us": 46348
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the broadest queries with cold caches and multiple active regions before recommending the layout for search speed.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Compare place ranking under both desktop snapshots",
+  "updates": [
+    "Q08",
+    "Q09"
+  ]
+}

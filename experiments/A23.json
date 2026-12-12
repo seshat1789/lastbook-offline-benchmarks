@@ -1,0 +1,186 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/FORMAT.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/archive.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/build.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/build_v3.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/check_all.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/packet.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/pilot.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/pilot.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/profile.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/profile.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/reader_v3.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/receipt.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/recheck.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/recheck.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/search.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/search.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/source.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/test_packet.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/unpack.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/archives.json"
+    }
+  ],
+  "finding": "The v3 address database fell from 347,267,072 to 279,126,016 bytes and its actual ZIP from 323,953,615 to 257,475,263. All 20,397,572 addresses matched the original rows, including 40,795,144 coordinate bit patterns.",
+  "id": "A23",
+  "limits": "German input and a new page reader. The simpler byte-plane and variable-length alternatives both used more bytes in the pilot. The build retained 33,437 rows in v2 blocks. A paired map marker would need updating.",
+  "metrics": {
+    "build": {
+      "B_blocks": 355293,
+      "B_rows": 8749632,
+      "C_blocks": 84,
+      "C_rows": 14623,
+      "D_blocks": 41709,
+      "D_rows": 11614503,
+      "R_blocks": 18762,
+      "R_rows": 18814,
+      "blocks": 415848,
+      "build_seconds": 126.296,
+      "bytes": 279126016,
+      "rows": 20397572,
+      "sha256": "399f48519732e25b458433fb4970c801912845019145aa354a492fd519b41e25",
+      "slabs": 26993,
+      "source_bytes": 347267072,
+      "sqlite": "3.53.1",
+      "v2_bytes": 309935252,
+      "v3_bytes": 242682975
+    },
+    "costs": {
+      "database": {
+        "pct_saved": 19.62209,
+        "saved": 68141056,
+        "v2": 347267072,
+        "v3": 279126016
+      },
+      "payload": {
+        "pct_saved": 21.69882,
+        "saved": 67252277,
+        "v2": 309935252,
+        "v3": 242682975
+      },
+      "zip": {
+        "pct_saved": 20.52095,
+        "saved": 66478352,
+        "v2": 323953615,
+        "v3": 257475263
+      }
+    },
+    "pilot": {
+      "after": 525938,
+      "before": 675175,
+      "blocks": 988,
+      "number_lookups": 24412,
+      "rows": 44317,
+      "stride": 421
+    },
+    "unframed_alternatives": {
+      "blocks": 988,
+      "id_bits": 353359,
+      "plane_zlib3_bytes": 598315,
+      "rows": 44317,
+      "same_locality": 29531,
+      "v2_bytes": 675175,
+      "varint_zlib3_bytes": 604815
+    },
+    "verified": {
+      "all_street_and_locality_rows": true,
+      "binary64_axes": 40795144,
+      "blocks": 415848,
+      "max_rows": 4998,
+      "metadata": true,
+      "number_codes": 10082,
+      "ordered_binary_sha256": "c3ff6b98c378febc057779ecf340e2370e82b7c480ee6870a90f21258cd28001",
+      "rows": 20397572,
+      "seconds": 200.046,
+      "sqlite_integrity": true
+    }
+  },
+  "needs": "",
+  "next_test": "Test signed coordinates and wider house-number dictionaries on other regions. Combine this archive with the ranked German map and measure the actual pair.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Store German address blocks in ID order with exact coordinate residuals",
+  "updates": [
+    "A06",
+    "G32",
+    "P04"
+  ]
+}

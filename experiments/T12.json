@@ -1,0 +1,116 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T10",
+    "T11"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/FORMAT.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/build_terrain.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/build_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/layers.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/overlap.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/package_layers.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/summarize.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/terrain-build.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/test_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/totals.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/verify_water.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water-build.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water-verified.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/water_codec.mjs"
+    }
+  ],
+  "finding": "Water and terrain together went from 728,055,808 bytes to 214,364,411 installed. New ZIPs including headers took 183,586,543 bytes against 475,640,791 bytes for the earlier compressed members alone.",
+  "id": "T12",
+  "limits": "Two layers only. Includes T10 and T11. The old transfer figure excludes ZIP overhead. No full regional installation or device timings.",
+  "metrics": {
+    "both": {
+      "download_reduction": 292054248,
+      "installed_with_manifests": 214364411,
+      "published_deflated_or_stored_data": 475640791,
+      "published_members": 728055808,
+      "saved_logical": 513691397,
+      "zipped_with_headers": 183586543
+    },
+    "de": {
+      "download_reduction": 69591792,
+      "installed_with_manifests": 191769113,
+      "published_deflated_or_stored_data": 240580341,
+      "published_members": 366968832,
+      "saved_logical": 175199719,
+      "zipped_with_headers": 170988549
+    },
+    "ri": {
+      "download_reduction": 68189804,
+      "installed_with_manifests": 187132440,
+      "published_deflated_or_stored_data": 235060450,
+      "published_members": 361086976,
+      "saved_logical": 173954536,
+      "zipped_with_headers": 166870646
+    }
+  },
+  "needs": "",
+  "next_test": "Build physical regional map and address pairs with the shared geometry and both layers.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Package both shared layers with region-specific downloads",
+  "updates": []
+}

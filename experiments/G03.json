@@ -1,0 +1,58 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/draft-cache.patch"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/draft-source-sha256.txt"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/README.md"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/de-timing.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/ri-timing.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/memory.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/geometry/verify_cache_patch.py"
+    }
+  ],
+  "finding": "Cache alone reduced the repeated German median from 64.43 to 35.43 ms. Two open maps added 11.39 MiB of traced Python allocations.",
+  "id": "G03",
+  "limits": "The patch targets the prior compact-reader draft. Traced Python data excludes memory-mapped contents. Rhode Island’s empty-cache median increased slightly.",
+  "metrics": {
+    "de_repeated_median_ms": [
+      64.434,
+      35.426
+    ],
+    "extra_live_bytes_two_handles": 11939089,
+    "pages_per_handle": 192,
+    "ri_empty_median_ms": [
+      61.86,
+      64.617
+    ]
+  },
+  "needs": "Specific compact desktop reader sources listed in draft-source-sha256.txt.",
+  "next_test": "Measure process memory and first painted frames in a multi-map session.",
+  "replaces": [],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Decoded page cache"
+}

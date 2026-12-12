@@ -1,0 +1,271 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/us.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/check.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/measure.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/candidates/fast.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/us-time.json"
+    }
+  ],
+  "finding": "The three-state replay matched 624 ordered searches in each ranking mode. Standard p95 fell from 18.93 to 14.29 ms. The centered median rose from 3.984 to 4.018 ms. Eight extra misses also slowed from 3.616 to 4.662 ms median.",
+  "id": "A34",
+  "limits": "Generated tests include a shorter form that occurs later in the search. Small groups and shared host load limit timing precision. Stopping rules can lead to another scan when the first range is insufficient.",
+  "metrics": {
+    "results": {
+      "centered": {
+        "counts": {
+          "nonempty": 550,
+          "ordered": 624
+        },
+        "cpu": {
+          "calls_per_batch": 56,
+          "thread_cpu_ms": {
+            "new": [
+              656.25,
+              531.25
+            ],
+            "scoped": [
+              984.375,
+              859.375
+            ]
+          }
+        },
+        "extra": {
+          "new": {
+            "by_group": {
+              "broad": {
+                "BD_bytes": 365488,
+                "BD_frames": 1428,
+                "BD_hits_yielded": 797,
+                "calls": 10,
+                "opens": 32,
+                "selects": 2335
+              },
+              "common": {
+                "BD_bytes": 103814,
+                "BD_frames": 175,
+                "BD_hits_yielded": 1048,
+                "calls": 8,
+                "opens": 24,
+                "selects": 419
+              },
+              "filtered": {
+                "BD_bytes": 134166,
+                "BD_frames": 220,
+                "BD_hits_yielded": 2477,
+                "calls": 6,
+                "opens": 12,
+                "selects": 484
+              },
+              "miss": {
+                "calls": 4,
+                "opens": 12,
+                "selects": 65
+              }
+            },
+            "ordered_sha256": "a25bdd4ba9e0da1e8d34bc59b1a382ba7c4b2ec23e707b5b7f97223778fcc8b9"
+          },
+          "scoped": {
+            "by_group": {
+              "broad": {
+                "BD_bytes": 775268,
+                "BD_frames": 2913,
+                "BD_hits_yielded": 2353,
+                "calls": 10,
+                "opens": 32,
+                "selects": 4408
+              },
+              "common": {
+                "BD_bytes": 247800,
+                "BD_frames": 482,
+                "BD_hits_yielded": 2574,
+                "calls": 8,
+                "opens": 24,
+                "selects": 881
+              },
+              "filtered": {
+                "BD_bytes": 147223,
+                "BD_frames": 237,
+                "BD_hits_yielded": 2777,
+                "calls": 6,
+                "opens": 12,
+                "selects": 512
+              },
+              "miss": {
+                "calls": 4,
+                "opens": 12,
+                "selects": 65
+              }
+            },
+            "ordered_sha256": "a25bdd4ba9e0da1e8d34bc59b1a382ba7c4b2ec23e707b5b7f97223778fcc8b9"
+          }
+        },
+        "measured": {
+          "new": {
+            "max_ms": 49.537,
+            "median_ms": 4.0184,
+            "n": 624,
+            "p95_ms": 14.8012,
+            "total_ms": 3488.56
+          },
+          "scoped": {
+            "max_ms": 48.112,
+            "median_ms": 3.984,
+            "n": 624,
+            "p95_ms": 18.0999,
+            "total_ms": 3742.55
+          }
+        }
+      },
+      "stock_order": {
+        "counts": {
+          "nonempty": 550,
+          "ordered": 624
+        },
+        "cpu": {
+          "calls_per_batch": 152,
+          "thread_cpu_ms": {
+            "new": [
+              1093.75,
+              1062.5
+            ],
+            "scoped": [
+              1593.75,
+              1484.375
+            ]
+          }
+        },
+        "extra": {
+          "new": {
+            "by_group": {
+              "broad": {
+                "BD_bytes": 523628,
+                "BD_frames": 2398,
+                "BD_hits_yielded": 912,
+                "calls": 20,
+                "opens": 62,
+                "selects": 3953
+              },
+              "common": {
+                "BD_bytes": 174236,
+                "BD_frames": 324,
+                "BD_hits_yielded": 616,
+                "calls": 16,
+                "opens": 48,
+                "selects": 788
+              },
+              "filtered": {
+                "BD_bytes": 268332,
+                "BD_frames": 440,
+                "BD_hits_yielded": 4954,
+                "calls": 12,
+                "opens": 24,
+                "selects": 968
+              },
+              "miss": {
+                "calls": 8,
+                "opens": 24,
+                "selects": 130
+              }
+            },
+            "ordered_sha256": "c601af548a20d148529c5cfe03ee7b009f0725659c3d390036e94a33eafff619"
+          },
+          "scoped": {
+            "by_group": {
+              "broad": {
+                "BD_bytes": 1575412,
+                "BD_frames": 6702,
+                "BD_hits_yielded": 5326,
+                "calls": 20,
+                "opens": 62,
+                "selects": 9907
+              },
+              "common": {
+                "BD_bytes": 425848,
+                "BD_frames": 966,
+                "BD_hits_yielded": 4036,
+                "calls": 16,
+                "opens": 48,
+                "selects": 1742
+              },
+              "filtered": {
+                "BD_bytes": 280182,
+                "BD_frames": 450,
+                "BD_hits_yielded": 5552,
+                "calls": 12,
+                "opens": 24,
+                "selects": 994
+              },
+              "miss": {
+                "calls": 8,
+                "opens": 24,
+                "selects": 130
+              }
+            },
+            "ordered_sha256": "c601af548a20d148529c5cfe03ee7b009f0725659c3d390036e94a33eafff619"
+          }
+        },
+        "measured": {
+          "new": {
+            "max_ms": 53.534,
+            "median_ms": 3.7573,
+            "n": 624,
+            "p95_ms": 14.2943,
+            "total_ms": 3339.69
+          },
+          "scoped": {
+            "max_ms": 51.797,
+            "median_ms": 3.7727,
+            "n": 624,
+            "p95_ms": 18.9254,
+            "total_ms": 3739.37
+          }
+        }
+      }
+    },
+    "verification": {
+      "cap_winners": true,
+      "nonempty": 280,
+      "ordered": 300,
+      "shorter_later_form": true,
+      "states": 3
+    }
+  },
+  "needs": "",
+  "next_test": "Expand miss and tie cases across state orderings and verify the stop condition independently.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Stop scanning longer US spellings when earlier matches suffice",
+  "updates": [
+    "A31",
+    "A32"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/coherent-shell-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/coherent-shell.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/results.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/worker_checks.cjs"
+    }
+  ],
+  "finding": "With the revised worker already active, interruptions to the app, helper, chat or stylesheet and a 503 response all retained the previous complete shell. The next healthy navigation loaded the updated set. Across 56 observed page loads on two snapshots the browser checks covered 17 response bodies and 18 cache members per load. An offline restart still opened Guides.",
+  "id": "N28",
+  "limits": "The proposed worker waits for the full group before returning root HTML. A slow member can delay first paint or keep older behavior in use. These are sequential navigations in disposable browser profiles with worker and HTTP caching enabled. Cache eviction, concurrent upgrades and native WebViews remain untested.",
+  "metrics": {
+    "e245f2a": {
+      "changes": "45aa30297d6d5a109351ec9e93835ddbe73731a89837a822fc93925e4a681238",
+      "patch": "67a967c92bc7d2ece4811244be6abc6e72f3d2223d92d820ac0491a4c4735968",
+      "routing": {
+        "original": {
+          "root": "latest",
+          "script": "previous",
+          "style": "previous"
+        },
+        "patch": {
+          "root": "previous",
+          "script": "previous",
+          "style": "previous"
+        },
+        "refreshes": 2,
+        "setup_kept_snapshot": true,
+        "storage_denied_network_ok": true,
+        "topics_fallback": true
+      },
+      "steps": {
+        "first_upgrade_interrupted": {
+          "app": false,
+          "cache_members_checked": 18,
+          "delivered_static_requests": 16,
+          "failed": "/ui/video-moments.js",
+          "failure": "connection closed",
+          "helper": false,
+          "host": "candidate",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "stock",
+          "worker": "sg-shell-v25"
+        },
+        "interrupted_unavailable": {
+          "app": false,
+          "cache_members_checked": 18,
+          "delivered_static_requests": 6,
+          "failed": "/ui/app.js",
+          "failure": "503",
+          "helper": false,
+          "host": "candidate",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "stock",
+          "worker": "sg-shell-v25"
+        },
+        "offline_guides": {
+          "app": true,
+          "cache_members_checked": 18,
+          "helper": true,
+          "host": "down",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "candidate",
+          "worker": "sg-shell-v25"
+        },
+        "ordinary_upgrade": {
+          "app": true,
+          "cache_members_checked": 18,
+          "delivered_static_requests": 18,
+          "helper": true,
+          "host": "candidate",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "candidate",
+          "worker": "sg-shell-v25"
+        },
+        "restart_offline": {
+          "app": false,
+          "cache_members_checked": 18,
+          "helper": false,
+          "host": "down",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "stock",
+          "worker": "sg-shell-v25"
+        }
+      }
+    },
+    "fd72652": {
+      "changes": "5c3fe76a304518f4898f4f663c17cea33be9d0df8ca6a8f887e025177864602f",
+      "patch": "5f393777dff8c68649f6755e38b1ddc42cf2ac3c766e7820897188bad9b67f64",
+      "routing": {
+        "original": {
+          "root": "latest",
+          "script": "previous",
+          "style": "previous"
+        },
+        "patch": {
+          "root": "previous",
+          "script": "previous",
+          "style": "previous"
+        },
+        "refreshes": 2,
+        "setup_kept_snapshot": true,
+        "storage_denied_network_ok": true,
+        "topics_fallback": true
+      },
+      "steps": {
+        "first_upgrade_interrupted": {
+          "app": false,
+          "cache_members_checked": 18,
+          "delivered_static_requests": 17,
+          "failed": "/ui/video-moments.js",
+          "failure": "connection closed",
+          "helper": false,
+          "host": "candidate",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "stock",
+          "worker": "sg-shell-v25"
+        },
+        "interrupted_unavailable": {
+          "app": false,
+          "cache_members_checked": 18,
+          "delivered_static_requests": 7,
+          "failed": "/ui/app.js",
+          "failure": "503",
+          "helper": false,
+          "host": "candidate",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "stock",
+          "worker": "sg-shell-v25"
+        },
+        "offline_guides": {
+          "app": true,
+          "cache_members_checked": 18,
+          "helper": true,
+          "host": "down",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "candidate",
+          "worker": "sg-shell-v25"
+        },
+        "ordinary_upgrade": {
+          "app": true,
+          "cache_members_checked": 18,
+          "delivered_static_requests": 18,
+          "helper": true,
+          "host": "candidate",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "candidate",
+          "worker": "sg-shell-v25"
+        },
+        "restart_offline": {
+          "app": false,
+          "cache_members_checked": 18,
+          "helper": false,
+          "host": "down",
+          "i18n": true,
+          "page_responses_checked": 17,
+          "release": "stock",
+          "worker": "sg-shell-v25"
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure offline reopening and navigation delay on slow media, then test a cache eviction while more than one tab is active.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Keep the previous offline shell intact if one new file is missing",
+  "updates": [
+    "N23",
+    "N24",
+    "N25",
+    "I14",
+    "I15"
+  ]
+}

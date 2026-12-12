@@ -1,0 +1,184 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "N02",
+    "B03",
+    "A11"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/base.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/focus.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/focus.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/review/suite.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/personal/preserve-notes.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/reviewed-proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/current-files.patch"
+    }
+  ],
+  "finding": "The original 1,144-test run had two failures. Browser focus passed with Chromium headless on both versions. All 22 localization checks and four candidate publisher tests passed.",
+  "id": "I02",
+  "limits": "The stock run logged a certificate-count discrepancy and browser setup failure. Focused controls are separate from the complete suite.",
+  "metrics": {
+    "controls": {
+      "after": {
+        "browser": {
+          "counts": [
+            "1"
+          ],
+          "exit": 0,
+          "summary": [
+            "OK"
+          ]
+        },
+        "i18n": {
+          "exit": 0,
+          "totals": [
+            [
+              "tests",
+              "22"
+            ],
+            [
+              "pass",
+              "22"
+            ],
+            [
+              "fail",
+              "0"
+            ],
+            [
+              "skipped",
+              "0"
+            ]
+          ]
+        },
+        "notes_address": {
+          "counts": [
+            "73"
+          ],
+          "exit": 0,
+          "summary": [
+            "OK (expected failures=11)"
+          ]
+        },
+        "patches": [
+          {
+            "files": [
+              "engine/notes.py",
+              "web/app.js",
+              "app/tests/test_notes.py",
+              "app/tests/notes_test.mjs"
+            ],
+            "name": "preserve-notes.patch",
+            "sha256": "6ce7d26b0531f4e87a4aa4db095231c3eb45aff973c9d05ab2cca8f803bf0a92"
+          },
+          {
+            "files": [
+              "engine/address_search.py",
+              "app/tests/test_address_search.py"
+            ],
+            "name": "reviewed-proximity.patch",
+            "sha256": "0553224bb5b3e93b0f91559b4852ab50dfe606cef3b34538fa92850e6d24e428"
+          },
+          {
+            "files": [
+              "packaging/build_packs.py",
+              "packaging/test_incremental_pack.py"
+            ],
+            "name": "current-files.patch",
+            "sha256": "a7a3cef12418c817cada099363a9a51248496f57967baabdae0db6ad861ee5c0"
+          }
+        ],
+        "publisher": {
+          "counts": [
+            "4"
+          ],
+          "exit": 0,
+          "summary": [
+            "OK"
+          ]
+        }
+      },
+      "before": {
+        "browser": {
+          "counts": [
+            "1"
+          ],
+          "exit": 0,
+          "summary": [
+            "OK"
+          ]
+        },
+        "i18n": {
+          "exit": 0,
+          "totals": [
+            [
+              "tests",
+              "22"
+            ],
+            [
+              "pass",
+              "22"
+            ],
+            [
+              "fail",
+              "0"
+            ],
+            [
+              "skipped",
+              "0"
+            ]
+          ]
+        },
+        "patches": []
+      },
+      "empty_ca_count": 1,
+      "with_bundle_ca_count": 12
+    },
+    "counts": {
+      "errors": 0,
+      "expected_failures": 11,
+      "failures": 2,
+      "skips": 19,
+      "total": 1144,
+      "unexpected_successes": 0
+    },
+    "failures": [
+      "test_roots_only (app.tests.test_setup.Downloads.test_roots_only)",
+      "test_background_ask_keeps_keyboard_focus_in_a_real_browser (app.tests.test_setup.SetupScreen.test_background_ask_keeps_keyboard_focus_in_a_real_browser)"
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat the packaged build in a consistent certificate and browser environment.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Baseline failures and focused controls",
+  "updates": []
+}

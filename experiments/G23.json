@@ -1,0 +1,264 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G20",
+    "G22",
+    "A16"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/binding.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/check_pairs.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/de-archives.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/de-linked.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/de-rows.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/de-spatial.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/find.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/linked.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/measure_find.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/package_pair.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/prove_rows.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/prove_spatial.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/ri-archives.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/ri-linked.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/ri-rows.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/ri-spatial.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/source.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/summarize.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/november.json"
+    }
+  ],
+  "finding": "Rhode Island and Delaware together fell from 3.904 to 1.477 GB installed and from 1.714 to 1.161 GB in four ZIPs. Reopened pairs matched 8,974,238 features. The linked replay matched 128 address queries and 352 tiles.",
+  "id": "G23",
+  "limits": "Deflated RG04, compatible Find tables, page readers and experimental markers. The replay uses extracted server functions. No packaged client or integrated NY pair.",
+  "metrics": {
+    "by_state": {
+      "de": {
+        "bytes": {
+          "addresses": {
+            "pct_saved": 75.30416,
+            "published": 22039103,
+            "saved": 16596362,
+            "trial": 5442741
+          },
+          "both": {
+            "pct_saved": 32.14728,
+            "published": 877998175,
+            "saved": 282252506,
+            "trial": 595745669
+          },
+          "map": {
+            "pct_saved": 31.03608,
+            "published": 855959072,
+            "saved": 265656144,
+            "trial": 590302928
+          }
+        },
+        "installed": {
+          "addresses": {
+            "pct_saved": 89.98848,
+            "published": 71106560,
+            "saved": 63987712,
+            "trial": 7118848
+          },
+          "both": {
+            "pct_saved": 62.15723,
+            "published": 1997287983,
+            "saved": 1241458806,
+            "trial": 755829177
+          },
+          "map": {
+            "pct_saved": 61.12981,
+            "published": 1926181423,
+            "saved": 1177471094,
+            "trial": 748710329
+          }
+        }
+      },
+      "ri": {
+        "bytes": {
+          "addresses": {
+            "pct_saved": 73.80912,
+            "published": 15816858,
+            "saved": 11674284,
+            "trial": 4142574
+          },
+          "both": {
+            "pct_saved": 32.32761,
+            "published": 835602655,
+            "saved": 270130349,
+            "trial": 565472306
+          },
+          "map": {
+            "pct_saved": 31.52727,
+            "published": 819785797,
+            "saved": 258456065,
+            "trial": 561329732
+          }
+        },
+        "installed": {
+          "addresses": {
+            "pct_saved": 88.61848,
+            "published": 44769280,
+            "saved": 39673856,
+            "trial": 5095424
+          },
+          "both": {
+            "pct_saved": 62.1958,
+            "published": 1906647597,
+            "saved": 1185854764,
+            "trial": 720792833
+          },
+          "map": {
+            "pct_saved": 61.56046,
+            "published": 1861878317,
+            "saved": 1146180908,
+            "trial": 715697409
+          }
+        }
+      }
+    },
+    "combined": {
+      "addresses": 953729,
+      "bytes": {
+        "pct_saved": 32.23521,
+        "published": 1713600830,
+        "saved": 552382855,
+        "trial": 1161217975
+      },
+      "features": 8974238,
+      "geometry_bytes": 1686498552,
+      "installed": {
+        "pct_saved": 62.17607,
+        "published": 3903935580,
+        "saved": 2427313570,
+        "trial": 1476622010
+      },
+      "linked": {
+        "address_hits": 104,
+        "address_nonempty": 96,
+        "address_queries": 128,
+        "importance_sql": 328,
+        "linked_targets": 32,
+        "nonempty_tiles": 348,
+        "nonempty_z12": 32,
+        "nonempty_z15": 284,
+        "nonempty_z16": 32,
+        "ordered_features": 42085,
+        "place_hits": 301,
+        "place_queries": 18,
+        "poi_queries": 896,
+        "poi_rows": 7420,
+        "terrain_png_decoded": 32,
+        "tile_queries": 352,
+        "unmodified_engine_matches": 128,
+        "water_hits": 44
+      },
+      "spatial_parent_boxes": 289497
+    },
+    "negative_binding_tests": 30,
+    "unique_features": {
+      "de": {
+        "compared_geometry_bytes": 846422080,
+        "first_points": 4564608,
+        "node": "v24.22.1",
+        "non_null_names": 4564608,
+        "pages": 35661,
+        "rg04_sha256": "4693838421ea33cdcb6992b840d64181ec4ed66d7973ed5c8a532f63f72c03b1",
+        "seconds": 49.8960934,
+        "source_format": "int32",
+        "source_sha256": "c43e0284472106e9a992f567569cb59b153118420e876817c1b54180ab391a04",
+        "unique_rows": 4564608
+      },
+      "ri": {
+        "compared_geometry_bytes": 840076472,
+        "first_points": 4409630,
+        "node": "v24.22.1",
+        "non_null_names": 4409630,
+        "pages": 34451,
+        "rg04_sha256": "66b20b8982f2804da3567db31f60cff3ed9bc5ca6cb9193ca88406853a0b726f",
+        "seconds": 60.4769177,
+        "source_format": "int32",
+        "source_sha256": "269551c107739d6574e9bf3753542fe2f12107047c7f23a3673d5f6a93f0cdf2",
+        "unique_rows": 4409630
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Open and render these pairs through a real desktop reader with a bounded cache and test upgrades.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Open both complete map and address pairs after packaging",
+  "updates": []
+}

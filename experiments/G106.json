@@ -1,0 +1,187 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G105"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/service.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/observe.py"
+    }
+  ],
+  "finding": "With the optional files, selected opening reads fell from 182,759,513 to 8,277,396 bytes on the smaller desktop, from 214,581,315 to 8,348,812 on tablet and from 48,998,848 to 1,566,886 on a saved Berlin street. Twelve browser sessions matched 22 settled views. The 24 overview bodies also matched live generation.",
+  "id": "G106",
+  "limits": "Both sides used the new pair. The costs include expanded verification and 7,635,844 SQLite bytes on broad views, unlike the narrower accounting in G74. Initial pin responses depended on request order. Settled responses and pixels agreed. Phone and tablet layouts were emulated. Two early resize errors remained.",
+  "metrics": {
+    "frames": 22,
+    "openings": {
+      "desktop": {
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 118633,
+          "sqlite": 7635844,
+          "verification": 593517,
+          "wasmAndReaderConfig": 0
+        }
+      },
+      "phone360": {
+        "changed": {
+          "geometryDemand": 126865584,
+          "geometryOpen": 98374,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 55158736,
+          "verification": 593517,
+          "wasmAndReaderConfig": 43302
+        },
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 47217,
+          "sqlite": 7635844,
+          "verification": 593517,
+          "wasmAndReaderConfig": 0
+        }
+      },
+      "phone390": {
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 47217,
+          "sqlite": 7635844,
+          "verification": 593517,
+          "wasmAndReaderConfig": 0
+        }
+      },
+      "saved": {
+        "damaged": {
+          "geometryDemand": 227463,
+          "geometryOpen": 98374,
+          "metadata": 819,
+          "overview": 0,
+          "sqlite": 48036192,
+          "verification": 593517,
+          "wasmAndReaderConfig": 43302
+        },
+        "fast": {
+          "geometryDemand": 227463,
+          "geometryOpen": 98374,
+          "metadata": 818,
+          "overview": 0,
+          "sqlite": 603412,
+          "verification": 593517,
+          "wasmAndReaderConfig": 43302
+        },
+        "live": {
+          "geometryDemand": 227463,
+          "geometryOpen": 98374,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 48036192,
+          "verification": 593517,
+          "wasmAndReaderConfig": 43302
+        },
+        "missing": {
+          "geometryDemand": 227463,
+          "geometryOpen": 98374,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 48036192,
+          "verification": 593517,
+          "wasmAndReaderConfig": 43302
+        }
+      },
+      "smallDesktop": {
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 47217,
+          "sqlite": 7635844,
+          "verification": 593517,
+          "wasmAndReaderConfig": 0
+        },
+        "live": {
+          "geometryDemand": 126865584,
+          "geometryOpen": 98374,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 55158736,
+          "verification": 593517,
+          "wasmAndReaderConfig": 43302
+        }
+      },
+      "tablet": {
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 118633,
+          "sqlite": 7635844,
+          "verification": 593517,
+          "wasmAndReaderConfig": 0
+        },
+        "live": {
+          "geometryDemand": 158687386,
+          "geometryOpen": 98374,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 55158736,
+          "verification": 593517,
+          "wasmAndReaderConfig": 43302
+        }
+      }
+    },
+    "verification": {
+      "backend": 7336,
+      "code": 554889,
+      "elevation": 11852,
+      "marker": 6769,
+      "receipt": 2889,
+      "vfs": 9782
+    }
+  },
+  "needs": "",
+  "next_test": "Reduce repeated pin reads and repeat first-frame tests with real CPU and storage limits.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Measure the first map, address selection and saved street from the same package",
+  "updates": [
+    "G74",
+    "G75",
+    "G98",
+    "P20"
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/resource-groups.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/cluster/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/resource-keys.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/dense/full.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/cluster/retry-keys.patch"
+    }
+  ],
+  "finding": "Limiting SQLite to three, four or six pages exhausted both earlier grouping candidates. The revised patch retried without the key table and reproduced stock answers. With two pages even the original summary failed. Per-map transactions also prevented mixed winners when another edit occurred during a retry.",
+  "id": "P34",
+  "limits": "Use resource-groups.patch on pristine #610. It incorporates the retry and keeps the original strings. SQLite page limits on generated data do not simulate every disk-full error. There is still no atomic snapshot across maps.",
+  "metrics": {
+    "double_mutation": {
+      "candidate": {
+        "before": [
+          "Alpha X",
+          "Zulu Y"
+        ],
+        "during": [
+          "Alpha Y",
+          "Zulu X"
+        ],
+        "next": [
+          "Alpha X",
+          "Zulu Y"
+        ],
+        "stores": {
+          "errors": [],
+          "opened": 3,
+          "peak": 2,
+          "removed": 3
+        }
+      },
+      "earlier": {
+        "before": [
+          "Alpha X",
+          "Zulu Y"
+        ],
+        "during": [
+          "Alpha X",
+          "Zulu X"
+        ],
+        "next": [
+          "Alpha X",
+          "Zulu Y"
+        ],
+        "stores": {
+          "errors": [],
+          "opened": 3,
+          "peak": 2,
+          "removed": 3
+        }
+      }
+    },
+    "exceptions": {
+      "after_first_row": {
+        "errors": [],
+        "opened": 1,
+        "peak": 1,
+        "removed": 1
+      },
+      "early_close": {
+        "errors": [],
+        "opened": 1,
+        "peak": 1,
+        "removed": 1
+      },
+      "unrelated_error": {
+        "errors": [
+          null
+        ],
+        "opened": 2,
+        "peak": 2,
+        "removed": 2
+      }
+    },
+    "in_tree": {
+      "candidate": {
+        "test_disjoint_resource_keys_do_not_probe_every_other_window": "passed",
+        "test_resource_keys_retry_when_source_changes_between_passes": "passed",
+        "test_resource_overlap_keeps_content_winner_for_repeated_source_key": "passed",
+        "test_resource_summary_still_fits_when_extra_keys_do_not": "passed"
+      },
+      "earlier": {
+        "test_disjoint_resource_keys_do_not_probe_every_other_window": "passed",
+        "test_resource_keys_retry_when_source_changes_between_passes": "passed",
+        "test_resource_overlap_keeps_content_winner_for_repeated_source_key": "passed",
+        "test_resource_summary_still_fits_when_extra_keys_do_not": "SQLITE_FULL"
+      },
+      "prior": {
+        "test_disjoint_resource_keys_do_not_probe_every_other_window": "passed",
+        "test_resource_keys_retry_when_source_changes_between_passes": "extra result",
+        "test_resource_overlap_keeps_content_winner_for_repeated_source_key": "passed",
+        "test_resource_summary_still_fits_when_extra_keys_do_not": "SQLITE_FULL"
+      },
+      "stock": {
+        "test_disjoint_resource_keys_do_not_probe_every_other_window": "240 foreign probes",
+        "test_resource_keys_retry_when_source_changes_between_passes": "passed",
+        "test_resource_overlap_keeps_content_winner_for_repeated_source_key": "passed",
+        "test_resource_summary_still_fits_when_extra_keys_do_not": "passed"
+      }
+    },
+    "limited": {
+      "pins": {
+        "2": {
+          "candidate": {
+            "errors": [
+              13,
+              13
+            ],
+            "opened": 3,
+            "peak": 2,
+            "removed": 3,
+            "status": "SQLITE_FULL"
+          },
+          "earlier": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "prior": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "stock": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          }
+        },
+        "3": {
+          "candidate": {
+            "errors": [
+              13
+            ],
+            "opened": 3,
+            "peak": 2,
+            "removed": 3,
+            "status": "matched"
+          },
+          "earlier": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "prior": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "stock": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          }
+        },
+        "32": {
+          "candidate": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          },
+          "earlier": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          },
+          "prior": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          },
+          "stock": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          }
+        },
+        "4": {
+          "candidate": {
+            "errors": [
+              13
+            ],
+            "opened": 3,
+            "peak": 2,
+            "removed": 3,
+            "status": "matched"
+          },
+          "earlier": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "prior": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "stock": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          }
+        },
+        "6": {
+          "candidate": {
+            "errors": [
+              13
+            ],
+            "opened": 3,
+            "peak": 2,
+            "removed": 3,
+            "status": "matched"
+          },
+          "earlier": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "prior": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "stock": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          }
+        }
+      },
+      "resource_view": {
+        "2": {
+          "candidate": {
+            "errors": [
+              13,
+              13
+            ],
+            "opened": 3,
+            "peak": 2,
+            "removed": 3,
+            "status": "SQLITE_FULL"
+          },
+          "earlier": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "prior": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "stock": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          }
+        },
+        "3": {
+          "candidate": {
+            "errors": [
+              13
+            ],
+            "opened": 3,
+            "peak": 2,
+            "removed": 3,
+            "status": "matched"
+          },
+          "earlier": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "prior": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "stock": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          }
+        },
+        "32": {
+          "candidate": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          },
+          "earlier": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          },
+          "prior": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          },
+          "stock": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          }
+        },
+        "4": {
+          "candidate": {
+            "errors": [
+              13
+            ],
+            "opened": 3,
+            "peak": 2,
+            "removed": 3,
+            "status": "matched"
+          },
+          "earlier": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "prior": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "stock": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          }
+        },
+        "6": {
+          "candidate": {
+            "errors": [
+              13
+            ],
+            "opened": 3,
+            "peak": 2,
+            "removed": 3,
+            "status": "matched"
+          },
+          "earlier": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "prior": {
+            "errors": [
+              13
+            ],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "SQLITE_FULL"
+          },
+          "stock": {
+            "errors": [],
+            "opened": 2,
+            "peak": 2,
+            "removed": 2,
+            "status": "matched"
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an interrupted update and real filesystem pressure while another reader holds the older map.",
+  "replaces": [],
+  "round": "N",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Retry grouping without the extra key table when temporary space runs out",
+  "updates": [
+    "P21",
+    "P31",
+    "P33"
+  ]
+}

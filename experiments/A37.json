@@ -1,0 +1,266 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/bridge_check.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/build.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/directory.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/mixed.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ordered.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/reads.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/ri.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/size.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/summary.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/addresswidth/width.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/sizes.json"
+    }
+  ],
+  "finding": "The German address database shrank from 279,126,016 to 263,012,352 bytes. The one-member ZIP fell from 257,475,263 to 248,999,252 bytes. Checks covered 387,300 streets and 415,848 blocks, retaining 242,682,975 bytes of slab payload for the earlier 20,397,572 addresses.",
+  "id": "A37",
+  "limits": "This changes the directory around the existing v3 packets. The row count comes from the earlier verified source. New versioned reader required. This archive alone does not change any measured German map pair.",
+  "metrics": {
+    "archive": {
+      "crc32": "908010c7",
+      "level": 3,
+      "new_sqlite_sha256": "ee2dc972ff907f2fd6bb995f77d6ceaffb65b6a5bbc57bbf74a5e0152cb084a8",
+      "new_zip_bytes": 248999252,
+      "new_zip_sha256": "07fcd42447d58f7af4eeb14f4e573a2219dc2619e79823d78686245c7bdb46a8",
+      "prior_zip_bytes": 257475263,
+      "zip_saved": 8476011
+    },
+    "build": {
+      "label_modes": {
+        "0": 175772,
+        "1": 69669,
+        "2": 41462,
+        "3": 12856,
+        "4": 3846,
+        "5": 1524,
+        "6": 1616,
+        "7": 403,
+        "literal": 80152
+      },
+      "label_payload_saved": 4108528,
+      "literal_utf8_bytes": 5725770,
+      "overflow_blocks": 28548,
+      "single_block_streets": 379464,
+      "streets": 387300
+    },
+    "checked": {
+      "blocks": 415848,
+      "integrity": "ok",
+      "locality": 60709,
+      "metadata": true,
+      "number": 10082,
+      "ordinal": 10082,
+      "slab_bytes": 242682975,
+      "slab_payload_sha256": "004945ce2d7f8845be54f8f636cc646fe86b08d5cd8c0fce1025eb17fd2bc130",
+      "slabs": 26993,
+      "streets": 387300
+    },
+    "inherited_rows": 20397572,
+    "installed_saved": 16113664,
+    "new_bytes": 263012352,
+    "new_storage": {
+      "block": {
+        "bytes": 507904,
+        "payload": 284843,
+        "unused": 8115
+      },
+      "locality": {
+        "bytes": 2244608,
+        "payload": 1875578,
+        "unused": 16708
+      },
+      "locality_zip": {
+        "bytes": 778240,
+        "payload": 584454,
+        "unused": 10523
+      },
+      "meta": {
+        "bytes": 8192,
+        "payload": 171,
+        "unused": 7989
+      },
+      "number": {
+        "bytes": 131072,
+        "payload": 87540,
+        "unused": 13098
+      },
+      "ordinal": {
+        "bytes": 114688,
+        "payload": 50280,
+        "unused": 13913
+      },
+      "slab": {
+        "bytes": 244736000,
+        "payload": 242792774,
+        "unused": 1308923
+      },
+      "sqlite_autoindex_meta_1": {
+        "bytes": 8192,
+        "payload": 81,
+        "unused": 8085
+      },
+      "sqlite_schema": {
+        "bytes": 8192,
+        "payload": 972,
+        "unused": 7071
+      },
+      "sqlite_stat1": {
+        "bytes": 8192,
+        "payload": 157,
+        "unused": 7999
+      },
+      "street": {
+        "bytes": 14467072,
+        "payload": 13229784,
+        "unused": 54193
+      }
+    },
+    "prior_bytes": 279126016,
+    "prior_storage": {
+      "block": {
+        "bytes": 7348224,
+        "payload": 3993901,
+        "unused": 29260
+      },
+      "locality": {
+        "bytes": 2244608,
+        "payload": 1875578,
+        "unused": 16708
+      },
+      "locality_zip": {
+        "bytes": 778240,
+        "payload": 584454,
+        "unused": 10523
+      },
+      "meta": {
+        "bytes": 8192,
+        "payload": 167,
+        "unused": 7993
+      },
+      "number": {
+        "bytes": 131072,
+        "payload": 67504,
+        "unused": 13041
+      },
+      "ordinal": {
+        "bytes": 114688,
+        "payload": 50280,
+        "unused": 13913
+      },
+      "slab": {
+        "bytes": 244736000,
+        "payload": 242792774,
+        "unused": 1308923
+      },
+      "sqlite_autoindex_meta_1": {
+        "bytes": 8192,
+        "payload": 81,
+        "unused": 8085
+      },
+      "sqlite_autoindex_number_1": {
+        "bytes": 139264,
+        "payload": 87540,
+        "unused": 21278
+      },
+      "sqlite_schema": {
+        "bytes": 8192,
+        "payload": 940,
+        "unused": 7096
+      },
+      "sqlite_stat1": {
+        "bytes": 8192,
+        "payload": 180,
+        "unused": 7976
+      },
+      "street": {
+        "bytes": 14884864,
+        "payload": 12500225,
+        "unused": 46556
+      },
+      "street_norm": {
+        "bytes": 8716288,
+        "payload": 7516153,
+        "unused": 25471
+      }
+    },
+    "proof_sha256": "35b18627db551ccb045e39132c3d051a843603a530343eaf3657f26a191077e4",
+    "source_sha256": "399f48519732e25b458433fb4970c801912845019145aa354a492fd519b41e25",
+    "state": "DE-ALL"
+  },
+  "needs": "",
+  "next_test": "Rebuild a complete German pair with matching address dependencies and compare indexed search work on common short prefixes.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Narrow the German street directory while preserving encoded address packets",
+  "updates": [
+    "A23",
+    "A24"
+  ]
+}

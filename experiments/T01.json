@@ -1,0 +1,52 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "superseded",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "measurements.json"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "terrain.py"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "REPLAY.md"
+    }
+  ],
+  "finding": "Germany fell 49.23 → 32.69 MB. Rhode Island fell 123.86 → 93.62 MB. Python decoding cost about 1 ms more per tile.",
+  "id": "T01",
+  "limits": "Complete files for two regional maps. This codec is experimental.",
+  "metrics": {
+    "de": {
+      "candidate": 32686080,
+      "medianMs": [
+        1.5605,
+        2.5537
+      ],
+      "original": 49225728,
+      "tiles": 637
+    },
+    "ri": {
+      "candidate": 93622272,
+      "medianMs": [
+        1.3852,
+        2.3781
+      ],
+      "original": 123858944,
+      "tiles": 1977
+    }
+  },
+  "needs": "",
+  "next_test": "Compare the later carrier and stock schema trials instead.",
+  "replaces": [],
+  "round": "A",
+  "superseded_by": [
+    "T03"
+  ],
+  "title": "First terrain encoding"
+}

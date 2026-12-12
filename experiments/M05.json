@@ -1,0 +1,172 @@
+{
+  "area": "PDF reading",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "M04"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/guides.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/pdf-cache.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/staging.json"
+    }
+  ],
+  "finding": "The fourteen shipped topic lists produced 526 references to 422 distinct preview URLs in the fixture. A warm start stopped reading 526 PNGs totaling 5,047,993 bytes. Catalog calls fell from 682 to 14. After requesting every preview, generated cache bytes fell from 4,218,931 to 3,501,918 with identical requested PNGs. The initial warmup opened 422 PDFs versus 393 previously.",
+  "id": "M05",
+  "limits": "The fixture used generated PDFs for 113 document IDs. Every distinct row preview was requested even if a reader might leave the section collapsed. Warming only cards opened 318 PDFs initially but required 104 more renders on the full pass. No old cache files were removed. Metadata checks remain.",
+  "metrics": {
+    "after": {
+      "guide_requests": {
+        "cached_bytes": 3501918,
+        "cached_pngs": 422,
+        "catalog_calls": 0,
+        "cpu_ms": 203.12,
+        "digest": "ebc45aa38c4c9bdf27f92511ce4fd017152f061df0358c66e88dff02fc16978f",
+        "pdf_opens": 0,
+        "png_bytes_read": 3501918,
+        "png_reads": 422,
+        "requested_keys_present": 422
+      },
+      "startup": {
+        "cached_bytes": 3501918,
+        "cached_pngs": 422,
+        "catalog_calls": 14,
+        "cpu_ms": 3906.25,
+        "pdf_opens": 422,
+        "png_bytes_read": 0,
+        "png_reads": 0,
+        "requested_keys_present": 422
+      },
+      "warm_start": {
+        "cached_bytes": 3501918,
+        "cached_pngs": 422,
+        "catalog_calls": 14,
+        "cpu_ms": 15.62,
+        "pdf_opens": 0,
+        "png_bytes_read": 0,
+        "png_reads": 0,
+        "requested_keys_present": 422
+      }
+    },
+    "before": {
+      "guide_requests": {
+        "cached_bytes": 4218931,
+        "cached_pngs": 497,
+        "catalog_calls": 0,
+        "cpu_ms": 937.5,
+        "digest": "ebc45aa38c4c9bdf27f92511ce4fd017152f061df0358c66e88dff02fc16978f",
+        "pdf_opens": 104,
+        "png_bytes_read": 3059701,
+        "png_reads": 318,
+        "requested_keys_present": 422
+      },
+      "startup": {
+        "cached_bytes": 3776714,
+        "cached_pngs": 393,
+        "catalog_calls": 682,
+        "cpu_ms": 4796.88,
+        "pdf_opens": 393,
+        "png_bytes_read": 1271279,
+        "png_reads": 133,
+        "requested_keys_present": 318
+      },
+      "warm_start": {
+        "cached_bytes": 3776714,
+        "cached_pngs": 393,
+        "catalog_calls": 682,
+        "cpu_ms": 500.0,
+        "pdf_opens": 0,
+        "png_bytes_read": 5047993,
+        "png_reads": 526,
+        "requested_keys_present": 318
+      }
+    },
+    "cards_only": {
+      "guide_requests": {
+        "cached_bytes": 3501918,
+        "cached_pngs": 422,
+        "catalog_calls": 0,
+        "cpu_ms": 937.5,
+        "digest": "ebc45aa38c4c9bdf27f92511ce4fd017152f061df0358c66e88dff02fc16978f",
+        "pdf_opens": 104,
+        "png_bytes_read": 3059701,
+        "png_reads": 318,
+        "requested_keys_present": 422
+      },
+      "startup": {
+        "cached_bytes": 3059701,
+        "cached_pngs": 318,
+        "catalog_calls": 14,
+        "cpu_ms": 3328.12,
+        "pdf_opens": 318,
+        "png_bytes_read": 0,
+        "png_reads": 0,
+        "requested_keys_present": 318
+      },
+      "warm_start": {
+        "cached_bytes": 3059701,
+        "cached_pngs": 318,
+        "catalog_calls": 14,
+        "cpu_ms": 15.62,
+        "pdf_opens": 0,
+        "png_bytes_read": 0,
+        "png_reads": 0,
+        "requested_keys_present": 318
+      }
+    },
+    "fixture": {
+      "documents": 113,
+      "paths_sha256": "a4b61b50ec544681108186aae065f511434fd4a63182e191cadbaba728258ddb",
+      "references": 526,
+      "unique": 422,
+      "unique_widths": {
+        "200": 104,
+        "360": 318
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare opening a single guide with a full pass on a slower device. Measure CPU, energy and cache churn before choosing which rows to warm.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Warm the actual guide preview sizes and skip reading discarded images",
+  "updates": [
+    "M01",
+    "M02",
+    "L01"
+  ]
+}

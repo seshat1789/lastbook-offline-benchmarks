@@ -1,0 +1,94 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "S47",
+    "S48"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/boundary.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/boundary.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/install/recover-complete.patch"
+    }
+  ],
+  "finding": "The final cached ZIP contained an older valid release with the current name and length but a different digest. Both original and proposed downloaders installed the old member without requesting any bytes on both snapshots.",
+  "id": "S49",
+  "limits": "The controlled manifest lacked a content revision. No partial existed. This is a separate return path from the completed partial protected by S47.",
+  "metrics": {
+    "cases": [
+      {
+        "branch": "main",
+        "bytes": 2097618,
+        "cachedArchive": "3f0be774a824f8a79fa85a30a1f9a27e7ec135b1e527e7a98cbebeb3088840d8",
+        "cachedMember": "4ca4cb5a472690b3629c66650e276b82a901740f439d657e01540bccbbcbdc52",
+        "currentArchive": "feaa36ff150727278a80b88debd3a5ca2ca3dac73db3addd0b3f0fa70ea778fb",
+        "currentMember": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "installedMember": "4ca4cb5a472690b3629c66650e276b82a901740f439d657e01540bccbbcbdc52",
+        "requests": [],
+        "variant": "stock"
+      },
+      {
+        "branch": "main",
+        "bytes": 2097618,
+        "cachedArchive": "3f0be774a824f8a79fa85a30a1f9a27e7ec135b1e527e7a98cbebeb3088840d8",
+        "cachedMember": "4ca4cb5a472690b3629c66650e276b82a901740f439d657e01540bccbbcbdc52",
+        "currentArchive": "feaa36ff150727278a80b88debd3a5ca2ca3dac73db3addd0b3f0fa70ea778fb",
+        "currentMember": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "installedMember": "4ca4cb5a472690b3629c66650e276b82a901740f439d657e01540bccbbcbdc52",
+        "requests": [],
+        "variant": "candidate"
+      },
+      {
+        "branch": "610",
+        "bytes": 2097618,
+        "cachedArchive": "3f0be774a824f8a79fa85a30a1f9a27e7ec135b1e527e7a98cbebeb3088840d8",
+        "cachedMember": "4ca4cb5a472690b3629c66650e276b82a901740f439d657e01540bccbbcbdc52",
+        "currentArchive": "feaa36ff150727278a80b88debd3a5ca2ca3dac73db3addd0b3f0fa70ea778fb",
+        "currentMember": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "installedMember": "4ca4cb5a472690b3629c66650e276b82a901740f439d657e01540bccbbcbdc52",
+        "requests": [],
+        "variant": "stock"
+      },
+      {
+        "branch": "610",
+        "bytes": 2097618,
+        "cachedArchive": "3f0be774a824f8a79fa85a30a1f9a27e7ec135b1e527e7a98cbebeb3088840d8",
+        "cachedMember": "4ca4cb5a472690b3629c66650e276b82a901740f439d657e01540bccbbcbdc52",
+        "currentArchive": "feaa36ff150727278a80b88debd3a5ca2ca3dac73db3addd0b3f0fa70ea778fb",
+        "currentMember": "e7f44d1653970a1e9ffe15af72908571556be34ef08b9eefe9a47fe569246003",
+        "installedMember": "4ca4cb5a472690b3629c66650e276b82a901740f439d657e01540bccbbcbdc52",
+        "requests": [],
+        "variant": "candidate"
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Check the final ZIP against its current manifest and measure the cost of rereading it on a slow drive.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check a same-length cached ZIP after it has already been renamed",
+  "updates": [
+    "S04",
+    "S06",
+    "S08"
+  ]
+}

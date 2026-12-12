@@ -1,0 +1,137 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/review/clean.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/review/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/review/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/review/launch.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/review/suite.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/fixtures/windows-fixtures.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/launch/launch.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/627-setup.patch"
+    }
+  ],
+  "finding": "With the revised Windows fixtures, the 46 errors from I09 disappeared. All seven tests added by the #610 launch fix and #627 guard passed. Both runs still failed test_roots_only and reported 20 skips and 11 expected failures across 1,291 and 1,298 tests respectively.",
+  "id": "I11",
+  "limits": "Windows contributor runs on the pinned #610 revision. Both use the same test-only fixture correction. Neither run was green. The root count remained 12 where the test expected 11. Test skips and expected failures remain separate.",
+  "metrics": {
+    "additional": [
+      "test_equal_counts_unequal_pairs (app.tests.test_geometry_pair.GeometryPair.test_equal_counts_unequal_pairs)",
+      "test_find_after_live_update_and_restart (app.tests.test_geometry_pair.GeometryPair.test_find_after_live_update_and_restart)",
+      "test_inflated_limit_and_original_demo_limit (app.tests.test_geometry_pair.GeometryPair.test_inflated_limit_and_original_demo_limit)",
+      "test_pair_is_explicit_and_needs_the_current_reader (app.tests.test_geometry_pair.GeometryPair.test_pair_is_explicit_and_needs_the_current_reader)",
+      "test_pending_map_before_desktop_data_selection (app.tests.test_map_sets.MapSetsTest.test_pending_map_before_desktop_data_selection)",
+      "test_rehashed_structural_damage (app.tests.test_geometry_pair.GeometryPair.test_rehashed_structural_damage)",
+      "test_valid_zip_replaces_only_ri (app.tests.test_geometry_pair.GeometryPair.test_valid_zip_replaces_only_ri)"
+    ],
+    "modules": [
+      54,
+      55
+    ],
+    "patches": [
+      {
+        "files": [
+          "app/tests/test_map_sets.py",
+          "app/tests/test_address_search.py",
+          "app/tests/test_multi_map.py"
+        ],
+        "name": "windows-fixtures.patch",
+        "sha256": "c0f3b95ebc949f9e52fe2670cd3769c19994d73269cf5314f1956ef2124d32b1"
+      },
+      {
+        "files": [
+          "engine/map_sets.py",
+          "app/tests/test_map_sets.py"
+        ],
+        "name": "launch.patch",
+        "sha256": "3ff06bf57377199a6943cf389a64b2eeb646356716c0ce4e5cad9c53b0f2a371"
+      },
+      {
+        "files": [
+          "engine/setup/geometry_pair.py",
+          "engine/setup/install.py",
+          "packaging/linux/stage_linux.py",
+          "app/tests/geo_fixture.py",
+          "app/tests/test_geometry_pair.py",
+          "CONTRIBUTING.md"
+        ],
+        "name": "Lastbook-627-setup.patch",
+        "sha256": "a416bab136400156ec38f61f0ab1c76047d19edb1e2627f542dacd2f46c03bac"
+      }
+    ],
+    "results": {
+      "clean": {
+        "counts": {
+          "errors": 0,
+          "expected_failures": 11,
+          "failures": 1,
+          "skips": 20,
+          "total": 1291,
+          "unexpected_successes": 0
+        },
+        "distinct_problem_tests": 1,
+        "exit_code": 1,
+        "sharing_errors": 0,
+        "table_exists_errors": 0
+      },
+      "launch": {
+        "counts": {
+          "errors": 0,
+          "expected_failures": 11,
+          "failures": 1,
+          "skips": 20,
+          "total": 1298,
+          "unexpected_successes": 0
+        },
+        "distinct_problem_tests": 1,
+        "exit_code": 1,
+        "sharing_errors": 0,
+        "table_exists_errors": 0
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Isolate the remaining test problems and compare the same changes in the maintainer’s normal environment.",
+  "replaces": [],
+  "round": "M",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Repeat the full #610 test list with revised fixtures and both startup changes",
+  "updates": [
+    "I09",
+    "I10",
+    "R16",
+    "R20"
+  ]
+}

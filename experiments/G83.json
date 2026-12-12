@@ -1,0 +1,419 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G76"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/build.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/cache.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/choose.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/choose.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/client.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/follow.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/hgwalk.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/layout.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/lgwalk.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/mount.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/pack.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/pack.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/prepare.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/prepare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/runs.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/spot.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/spot.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/verify.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/walk.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/geometry/tree.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/build.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/engine.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/mobile.c"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/order.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/container.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/partition.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/records.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/route.json"
+    }
+  ],
+  "finding": "LG12 replaced 63 large blocks with 7,957 independent blocks, adding 385,305 bytes. Compressing the opening metadata then saved 245,898. The resulting LP12 geometry file measures 1,388,026,280 bytes, just 139,407 above HG11. Reconstructing the earlier formats recovered the original hashes.",
+  "id": "G83",
+  "limits": "Complete geometry file only. The physical G72 pair still uses HG11. The choice of block size used the same route as the performance comparison. The Wasm workspace remains 4 MiB.",
+  "metrics": {
+    "choice": {
+      "lower_records": 2036940,
+      "options": [
+        {
+          "blocks": 63,
+          "growth": 0,
+          "normal": {
+            "bytes": 253582401,
+            "cap": 1,
+            "decoded": 37945344,
+            "misses": 1158,
+            "peak": 786432,
+            "storage_ms": 13249.75
+          },
+          "span": 32768,
+          "table": 0,
+          "tight": {
+            "bytes": 253582401,
+            "cap": 1,
+            "decoded": 37945344,
+            "misses": 1158,
+            "peak": 786432,
+            "storage_ms": 13249.75
+          }
+        },
+        {
+          "blocks": 31828,
+          "growth": 1518139,
+          "normal": {
+            "bytes": 435437,
+            "cap": 170,
+            "decoded": 60736,
+            "misses": 949,
+            "peak": 261120,
+            "storage_ms": 969.76
+          },
+          "span": 64,
+          "table": 127320,
+          "tight": {
+            "bytes": 671343,
+            "cap": 42,
+            "decoded": 93952,
+            "misses": 1468,
+            "peak": 64512,
+            "storage_ms": 1500.01
+          }
+        },
+        {
+          "blocks": 15914,
+          "growth": 768995,
+          "normal": {
+            "bytes": 488601,
+            "cap": 85,
+            "decoded": 71168,
+            "misses": 556,
+            "peak": 261120,
+            "storage_ms": 579.3
+          },
+          "span": 128,
+          "table": 63664,
+          "tight": {
+            "bytes": 798034,
+            "cap": 21,
+            "decoded": 116736,
+            "misses": 912,
+            "peak": 64512,
+            "storage_ms": 950.05
+          }
+        },
+        {
+          "blocks": 7957,
+          "growth": 385305,
+          "normal": {
+            "bytes": 607498,
+            "cap": 42,
+            "decoded": 90112,
+            "misses": 352,
+            "peak": 258048,
+            "storage_ms": 380.97
+          },
+          "span": 256,
+          "table": 31836,
+          "tight": {
+            "bytes": 1280965,
+            "cap": 10,
+            "decoded": 190464,
+            "misses": 744,
+            "peak": 61440,
+            "storage_ms": 805.08
+          }
+        },
+        {
+          "blocks": 3979,
+          "growth": 191631,
+          "normal": {
+            "bytes": 917288,
+            "cap": 21,
+            "decoded": 136704,
+            "misses": 267,
+            "peak": 258048,
+            "storage_ms": 310.74
+          },
+          "span": 512,
+          "table": 15924,
+          "tight": {
+            "bytes": 2940704,
+            "cap": 5,
+            "decoded": 441344,
+            "misses": 862,
+            "peak": 61440,
+            "storage_ms": 1002.22
+          }
+        },
+        {
+          "blocks": 1990,
+          "growth": 94454,
+          "normal": {
+            "bytes": 2261416,
+            "cap": 10,
+            "decoded": 338944,
+            "misses": 331,
+            "peak": 245760,
+            "storage_ms": 438.83
+          },
+          "span": 1024,
+          "table": 7968,
+          "tight": {
+            "bytes": 14149438,
+            "cap": 2,
+            "decoded": 2148352,
+            "misses": 2098,
+            "peak": 49152,
+            "storage_ms": 2772.7
+          }
+        },
+        {
+          "blocks": 995,
+          "growth": 45673,
+          "normal": {
+            "bytes": 8437861,
+            "cap": 5,
+            "decoded": 1269760,
+            "misses": 620,
+            "peak": 245760,
+            "storage_ms": 1022.35
+          },
+          "span": 2048,
+          "table": 3988,
+          "tight": {
+            "bytes": 40519279,
+            "cap": 1,
+            "decoded": 6096896,
+            "misses": 2977,
+            "peak": 49152,
+            "storage_ms": 4909.11
+          }
+        }
+      ],
+      "requests": 3656,
+      "views": 99
+    },
+    "layout": {
+      "blocks": 7957,
+      "codec": "LG12",
+      "growth": 385305,
+      "node": "v24.22.1",
+      "output": {
+        "bytes": 1388272178,
+        "sha256": "83e74b8e918db092e337702aaf2b7a070231a3996556ff88ea1d6e88fc29bfb1"
+      },
+      "source": {
+        "bytes": 1387886873,
+        "sha256": "f5ea5f345ae6b9a31d0faee3a01b930cec1882b71b0d1f0303867130681e77be"
+      },
+      "span": 256,
+      "styles_and_pages_sha256": "f722fa707436814054c7270dedfca1b725e59fc84b2461789354daf2dc7c85b3",
+      "table": 31836,
+      "tree": {
+        "after": 15712279,
+        "before": 15326974,
+        "decoded": 50463600,
+        "decoded_sha256": "74f5d48465098f3c3b3094e525a2ab4a27582aad52ce30f3d45f251888fc4c65"
+      },
+      "verified_blocks": 7957
+    },
+    "packing": {
+      "codec": "LP12",
+      "node": "v24.22.1",
+      "output": {
+        "bytes": 1388026280,
+        "sha256": "239704336c0aa94bb32c1b22e6608ccd79f1aac6d7a0266d83291208ffa5fc0c"
+      },
+      "restored_all_lg12": true,
+      "saved": 245898,
+      "source": {
+        "bytes": 1388272178,
+        "sha256": "83e74b8e918db092e337702aaf2b7a070231a3996556ff88ea1d6e88fc29bfb1"
+      },
+      "startup_packed": 98374,
+      "startup_raw": 344280,
+      "zlib": "1.3.2.1-motley-285e94b"
+    },
+    "spot": {
+      "all_matched": true,
+      "hits": 2186,
+      "pages": 50,
+      "queries": 350,
+      "sha256": "3393d186cc0fb58c9abd441e5e8568d64c5f9db774a4ec51122edf093e96cbe6",
+      "words": 4065216
+    },
+    "verification": {
+      "bytes": 1388272178,
+      "decoded_tree_sha256": "74f5d48465098f3c3b3094e525a2ab4a27582aad52ce30f3d45f251888fc4c65",
+      "format": "LG12",
+      "hg11_sha256": "f5ea5f345ae6b9a31d0faee3a01b930cec1882b71b0d1f0303867130681e77be",
+      "node": "v24.22.1",
+      "original_restored_bytes": 1387886873,
+      "pages": 509235,
+      "sha256": "83e74b8e918db092e337702aaf2b7a070231a3996556ff88ea1d6e88fc29bfb1",
+      "styles_and_pages_sha256": "f722fa707436814054c7270dedfca1b725e59fc84b2461789354daf2dc7c85b3"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the choice on other regions and unseen trips before integrating either variant into a pair.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Repack the lower spatial tree into 256-record blocks",
+  "updates": [
+    "G63",
+    "G64"
+  ]
+}

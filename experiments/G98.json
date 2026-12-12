@@ -1,0 +1,344 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G97"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/service.py"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/check.py"
+    }
+  ],
+  "finding": "Combining LP12 and verified map contents cut selected input by 86.2–98.0% across four saved views. Berlin fell from 67,207,262 to 1,318,534 bytes. All 20 browser sessions and an additional Berlin control matched the 2D pixels, vector rows, support answers and terrain status. Berlin 3D reported 270 buildings.",
+  "id": "G98",
+  "limits": "Fresh Chromium contexts and local handlers. Emulated screen sizes. The counts cover selected application reads including verification. The desktop reader still needed fewer geometry bytes after opening. One Munich launch saw the P20 resize error. No phone latency or 3D pixel claim.",
+  "metrics": {
+    "Aach": {
+      "bound": {
+        "mapAndSqliteCalls": 923,
+        "mapDemand": {
+          "bytes": 8667214,
+          "calls": 656
+        },
+        "mapOpen": {
+          "bytes": 98374,
+          "calls": 2
+        },
+        "peakReaderKiB": 89504,
+        "resizeEvents": 0,
+        "selectedReadBytes": 10200553
+      },
+      "desktop": {
+        "mapAndSqliteCalls": 15352,
+        "mapDemand": {
+          "bytes": 6349107,
+          "calls": 3487
+        },
+        "mapOpen": {
+          "bytes": 18645504,
+          "calls": 9
+        },
+        "peakReaderKiB": 183764,
+        "resizeEvents": 0,
+        "selectedReadBytes": 73823263
+      },
+      "hg11": {
+        "mapAndSqliteCalls": 12492,
+        "mapDemand": {
+          "bytes": 13552973,
+          "calls": 627
+        },
+        "mapOpen": {
+          "bytes": 312444,
+          "calls": 9
+        },
+        "peakReaderKiB": 86024,
+        "resizeEvents": 0,
+        "selectedReadBytes": 62732175
+      },
+      "lg12": {
+        "mapAndSqliteCalls": 12523,
+        "mapDemand": {
+          "bytes": 8667214,
+          "calls": 656
+        },
+        "mapOpen": {
+          "bytes": 344280,
+          "calls": 11
+        },
+        "peakReaderKiB": 76576,
+        "resizeEvents": 0,
+        "selectedReadBytes": 57878252
+      },
+      "lp12": {
+        "mapAndSqliteCalls": 12514,
+        "mapDemand": {
+          "bytes": 8667214,
+          "calls": 656
+        },
+        "mapOpen": {
+          "bytes": 98374,
+          "calls": 2
+        },
+        "peakReaderKiB": 83832,
+        "resizeEvents": 0,
+        "selectedReadBytes": 57632346
+      }
+    },
+    "Berlin": {
+      "bound": {
+        "mapAndSqliteCalls": 212,
+        "mapDemand": {
+          "bytes": 227463,
+          "calls": 54
+        },
+        "mapOpen": {
+          "bytes": 98374,
+          "calls": 2
+        },
+        "peakReaderKiB": 67644,
+        "resizeEvents": 0,
+        "selectedReadBytes": 1318534
+      },
+      "desktop": {
+        "mapAndSqliteCalls": 11851,
+        "mapDemand": {
+          "bytes": 175374,
+          "calls": 95
+        },
+        "mapOpen": {
+          "bytes": 18645504,
+          "calls": 9
+        },
+        "peakReaderKiB": 183708,
+        "resizeEvents": 0,
+        "selectedReadBytes": 67207262
+      },
+      "hg11": {
+        "mapAndSqliteCalls": 11865,
+        "mapDemand": {
+          "bytes": 653241,
+          "calls": 109
+        },
+        "mapOpen": {
+          "bytes": 312444,
+          "calls": 9
+        },
+        "peakReaderKiB": 68956,
+        "resizeEvents": 0,
+        "selectedReadBytes": 49390175
+      },
+      "lg12": {
+        "mapAndSqliteCalls": 11812,
+        "mapDemand": {
+          "bytes": 227463,
+          "calls": 54
+        },
+        "mapOpen": {
+          "bytes": 344280,
+          "calls": 11
+        },
+        "peakReaderKiB": 67920,
+        "resizeEvents": 0,
+        "selectedReadBytes": 48996233
+      },
+      "lp12": {
+        "mapAndSqliteCalls": 11803,
+        "mapDemand": {
+          "bytes": 227463,
+          "calls": 54
+        },
+        "mapOpen": {
+          "bytes": 98374,
+          "calls": 2
+        },
+        "peakReaderKiB": 67432,
+        "resizeEvents": 0,
+        "selectedReadBytes": 48750327
+      }
+    },
+    "Kiel": {
+      "bound": {
+        "mapAndSqliteCalls": 485,
+        "mapDemand": {
+          "bytes": 2537589,
+          "calls": 231
+        },
+        "mapOpen": {
+          "bytes": 98374,
+          "calls": 2
+        },
+        "peakReaderKiB": 91556,
+        "resizeEvents": 0,
+        "selectedReadBytes": 4017680
+      },
+      "desktop": {
+        "mapAndSqliteCalls": 12997,
+        "mapDemand": {
+          "bytes": 1425868,
+          "calls": 1145
+        },
+        "mapOpen": {
+          "bytes": 18645504,
+          "calls": 9
+        },
+        "peakReaderKiB": 184912,
+        "resizeEvents": 0,
+        "selectedReadBytes": 68846776
+      },
+      "hg11": {
+        "mapAndSqliteCalls": 12113,
+        "mapDemand": {
+          "bytes": 4688127,
+          "calls": 261
+        },
+        "mapOpen": {
+          "bytes": 312444,
+          "calls": 9
+        },
+        "peakReaderKiB": 74068,
+        "resizeEvents": 0,
+        "selectedReadBytes": 53814081
+      },
+      "lg12": {
+        "mapAndSqliteCalls": 12085,
+        "mapDemand": {
+          "bytes": 2537589,
+          "calls": 231
+        },
+        "mapOpen": {
+          "bytes": 344280,
+          "calls": 11
+        },
+        "peakReaderKiB": 72848,
+        "resizeEvents": 0,
+        "selectedReadBytes": 51695379
+      },
+      "lp12": {
+        "mapAndSqliteCalls": 12076,
+        "mapDemand": {
+          "bytes": 2537589,
+          "calls": 231
+        },
+        "mapOpen": {
+          "bytes": 98374,
+          "calls": 2
+        },
+        "peakReaderKiB": 73852,
+        "resizeEvents": 0,
+        "selectedReadBytes": 51449473
+      }
+    },
+    "Munich": {
+      "bound": {
+        "mapAndSqliteCalls": 351,
+        "mapDemand": {
+          "bytes": 874010,
+          "calls": 134
+        },
+        "mapOpen": {
+          "bytes": 98374,
+          "calls": 2
+        },
+        "peakReaderKiB": 76696,
+        "resizeEvents": 1,
+        "selectedReadBytes": 2206745
+      },
+      "desktop": {
+        "mapAndSqliteCalls": 12062,
+        "mapDemand": {
+          "bytes": 566836,
+          "calls": 247
+        },
+        "mapOpen": {
+          "bytes": 18645504,
+          "calls": 9
+        },
+        "peakReaderKiB": 184944,
+        "resizeEvents": 0,
+        "selectedReadBytes": 67840388
+      },
+      "hg11": {
+        "mapAndSqliteCalls": 11993,
+        "mapDemand": {
+          "bytes": 2379560,
+          "calls": 178
+        },
+        "mapOpen": {
+          "bytes": 312444,
+          "calls": 9
+        },
+        "peakReaderKiB": 76272,
+        "resizeEvents": 0,
+        "selectedReadBytes": 51358158
+      },
+      "lg12": {
+        "mapAndSqliteCalls": 11951,
+        "mapDemand": {
+          "bytes": 874010,
+          "calls": 134
+        },
+        "mapOpen": {
+          "bytes": 344280,
+          "calls": 11
+        },
+        "peakReaderKiB": 74688,
+        "resizeEvents": 0,
+        "selectedReadBytes": 49884444
+      },
+      "lp12": {
+        "mapAndSqliteCalls": 11942,
+        "mapDemand": {
+          "bytes": 874010,
+          "calls": 134
+        },
+        "mapOpen": {
+          "bytes": 98374,
+          "calls": 2
+        },
+        "peakReaderKiB": 77364,
+        "resizeEvents": 0,
+        "selectedReadBytes": 49638538
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Time the first visible frame including the metadata check, then continue to pan through a full session.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Verify four saved map openings with the smaller reader and cached contents",
+  "updates": [
+    "G75",
+    "G83",
+    "G84",
+    "P20"
+  ]
+}

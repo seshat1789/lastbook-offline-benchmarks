@@ -1,0 +1,142 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/clone-cache.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/current-files.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/replay_clone.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/buildcost/clone-report.json"
+    }
+  ],
+  "finding": "An omitted video returned with new bytes but its old size and time. The builder reused a stale digest. Invalidating the copied file’s hash passed both tests alone and with B03.",
+  "id": "B04",
+  "limits": "The fallback copy ran on Windows. The native macOS clone path still needs testing. This does not address every possible in-place edit.",
+  "metrics": {
+    "both": {
+      "changed": {
+        "bad_manifest": [],
+        "code": 1,
+        "dangling": [
+          "videos/film.mp4"
+        ],
+        "ids": [
+          "bed",
+          "still",
+          "words"
+        ],
+        "incomplete": 1,
+        "indexed": [
+          "bed",
+          "words"
+        ],
+        "problems": 0,
+        "unreferenced": []
+      },
+      "failures": [],
+      "film_hash_counts": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "recovered_same_as_original": true,
+      "tests_ran": 2
+    },
+    "clone_fix": {
+      "changed": {
+        "bad_manifest": [],
+        "code": 1,
+        "dangling": [
+          "videos/film.mp4"
+        ],
+        "ids": [
+          "bed",
+          "still",
+          "words"
+        ],
+        "incomplete": 1,
+        "indexed": [
+          "bed",
+          "words"
+        ],
+        "problems": 0,
+        "unreferenced": []
+      },
+      "failures": [],
+      "film_hash_counts": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "recovered_same_as_original": true,
+      "tests_ran": 2
+    },
+    "stock": {
+      "changed": {
+        "bad_manifest": [
+          "library-data/videos/film.mp4"
+        ],
+        "code": 0,
+        "dangling": [],
+        "ids": [
+          "bed",
+          "film",
+          "still",
+          "words"
+        ],
+        "incomplete": 0,
+        "indexed": [
+          "bed",
+          "film",
+          "words"
+        ],
+        "problems": 0,
+        "unreferenced": []
+      },
+      "failures": [
+        "test_removed_then_replaced_with_same_size_and_time"
+      ],
+      "film_hash_counts": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovered_same_as_original": false,
+      "tests_ran": 2
+    }
+  },
+  "needs": "",
+  "next_test": "Test actual APFS clones and same-metadata changes to files that stay in place.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Invalidate cached hashes after a new copy",
+  "updates": []
+}

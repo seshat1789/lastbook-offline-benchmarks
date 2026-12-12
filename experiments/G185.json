@@ -1,0 +1,676 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G183",
+    "G184"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/timing.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/timing.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/replay.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/mount.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/prepare.mjs"
+    }
+  ],
+  "finding": "With faster tables, median reader opening took 13.31 ms on the existing bytes, 14.02 ms with the sparse prefix and 15.47 ms with the smallest encoding. The sparse reader matched 1,497 tiles and 995,162 ordered results. It saved 33,335 requested bytes once per opening, moving the full replay from 82,854,147 to 82,820,812 bytes.",
+  "id": "G185",
+  "limits": "The sparse opening cost 294,038 bytes including one saved Berlin frame. Transfer-time estimates assume uninterrupted sequential reads. Warm resident timing cannot resolve device-level crossover or energy use. Existing G176 files still use the original prefix.",
+  "metrics": {
+    "inputs": {
+      "brotli": {
+        "bytes": 102830,
+        "extraOverSamePP14": 12784,
+        "pages4K": 26,
+        "saved": 22213,
+        "savedOverPP14": 5425,
+        "transferMsSaved": {
+          "100": 0.212,
+          "2": 10.592,
+          "20": 1.059
+        }
+      },
+      "combo": {
+        "bytes": 79525,
+        "extraOverSamePP14": 11460,
+        "pages4K": 20,
+        "saved": 45518,
+        "savedOverPP14": 28730,
+        "transferMsSaved": {
+          "100": 0.434,
+          "2": 21.705,
+          "20": 2.17
+        }
+      },
+      "delta": {
+        "bytes": 107032,
+        "extraOverSamePP14": 16333,
+        "pages4K": 27,
+        "saved": 18011,
+        "savedOverPP14": 1223,
+        "transferMsSaved": {
+          "100": 0.172,
+          "2": 8.588,
+          "20": 0.859
+        }
+      },
+      "model": {
+        "bytes": 116237,
+        "extraOverSamePP14": 13742,
+        "pages4K": 29,
+        "saved": 8806,
+        "savedOverPP14": -7982,
+        "transferMsSaved": {
+          "100": 0.084,
+          "2": 4.199,
+          "20": 0.42
+        }
+      },
+      "planes": {
+        "bytes": 101009,
+        "extraOverSamePP14": 16731,
+        "pages4K": 25,
+        "saved": 24034,
+        "savedOverPP14": 7246,
+        "transferMsSaved": {
+          "100": 0.229,
+          "2": 11.46,
+          "20": 1.146
+        }
+      },
+      "raw": {
+        "bytes": 125043,
+        "extraOverSamePP14": 16788,
+        "pages4K": 31,
+        "saved": 0,
+        "savedOverPP14": -16788,
+        "transferMsSaved": {
+          "100": 0.0,
+          "2": 0.0,
+          "20": 0.0
+        }
+      },
+      "sparse": {
+        "bytes": 91708,
+        "extraOverSamePP14": 12951,
+        "pages4K": 23,
+        "saved": 33335,
+        "savedOverPP14": 16547,
+        "transferMsSaved": {
+          "100": 0.318,
+          "2": 15.895,
+          "20": 1.59
+        }
+      }
+    },
+    "replay": {
+      "berlin": {
+        "savedFrame": {
+          "body": {
+            "bytes": 202330,
+            "calls": 28,
+            "sourceRangesSHA": "d4a9ca7af3a9fc4a6f9aef75cacc5d653138855a884c762da00c68b99409cdde"
+          },
+          "checks": [
+            {
+              "bytes": 202330,
+              "calls": 28,
+              "label": "saved"
+            }
+          ],
+          "coldBytesByMode": {
+            "combo": 281855,
+            "delta": 309362,
+            "planes": 303339,
+            "sparse": 294038,
+            "stock": 327373
+          },
+          "hits": 7533,
+          "opening": {
+            "bytes": 125043,
+            "calls": 2
+          },
+          "tiles": 12,
+          "total": {
+            "bytes": 327373,
+            "calls": 30
+          },
+          "words": 132892
+        },
+        "savedTile": {
+          "body": {
+            "bytes": 373307,
+            "calls": 72,
+            "sourceRangesSHA": "483b7485e2e2208cccc3bc56a883017a4178ad6ab8758010707916ace650401c"
+          },
+          "checks": [
+            {
+              "bytes": 373307,
+              "calls": 72,
+              "label": "saved"
+            }
+          ],
+          "coldBytesByMode": {
+            "combo": 452832,
+            "delta": 480339,
+            "planes": 474316,
+            "sparse": 465015,
+            "stock": 498350
+          },
+          "hits": 7533,
+          "opening": {
+            "bytes": 125043,
+            "calls": 2
+          },
+          "tiles": 12,
+          "total": {
+            "bytes": 498350,
+            "calls": 74
+          },
+          "words": 132892
+        },
+        "smallDesktopFrame": {
+          "body": {
+            "bytes": 786477,
+            "calls": 65,
+            "sourceRangesSHA": "796903e082f5b571d2045a258c7caf124ab73d608909c437999c949fb01a2eea"
+          },
+          "checks": [
+            {
+              "bytes": 597528,
+              "calls": 46,
+              "label": "address"
+            },
+            {
+              "bytes": 728552,
+              "calls": 57,
+              "label": "zoom"
+            },
+            {
+              "bytes": 786477,
+              "calls": 65,
+              "label": "pan streets"
+            }
+          ],
+          "coldBytesByMode": {
+            "combo": 866002,
+            "delta": 893509,
+            "planes": 887486,
+            "sparse": 878185,
+            "stock": 911520
+          },
+          "hits": 33001,
+          "opening": {
+            "bytes": 125043,
+            "calls": 2
+          },
+          "tiles": 31,
+          "total": {
+            "bytes": 911520,
+            "calls": 67
+          },
+          "words": 623000
+        },
+        "smallDesktopTile": {
+          "body": {
+            "bytes": 1631780,
+            "calls": 202,
+            "sourceRangesSHA": "bb954553fd15000d0824e1cfad81804573af674f62e95bd9eab79eae9ed420f8"
+          },
+          "checks": [
+            {
+              "bytes": 1249561,
+              "calls": 132,
+              "label": "address"
+            },
+            {
+              "bytes": 1534505,
+              "calls": 178,
+              "label": "zoom"
+            },
+            {
+              "bytes": 1631780,
+              "calls": 202,
+              "label": "pan streets"
+            }
+          ],
+          "coldBytesByMode": {
+            "combo": 1711305,
+            "delta": 1738812,
+            "planes": 1732789,
+            "sparse": 1723488,
+            "stock": 1756823
+          },
+          "hits": 33001,
+          "opening": {
+            "bytes": 125043,
+            "calls": 2
+          },
+          "tiles": 31,
+          "total": {
+            "bytes": 1756823,
+            "calls": 204
+          },
+          "words": 623000
+        }
+      },
+      "fastAlsoMatched": true,
+      "steady": {
+        "body": {
+          "bytes": 82729104,
+          "calls": 7497,
+          "sourceRangesSHA": "dc2ca70785dd943b6cb749812982fb658beb207023ce57ce20497f905224ecd1"
+        },
+        "checks": {
+          "extra": {
+            "bytes": 18758941,
+            "calls": 1588,
+            "outputSHA": "afe0673bfb316d4a5a018f6a3525093d47335a5a8b3fd493e2d5d84f5eb2bd6d"
+          },
+          "fresh": {
+            "bytes": 11814240,
+            "calls": 1117,
+            "outputSHA": "9b0e35615c9aa7026a39fca29b77928109f23d7d1c303b492ea9ef770efd93ab"
+          },
+          "main": {
+            "bytes": 52155923,
+            "calls": 4792,
+            "outputSHA": "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa"
+          }
+        },
+        "opening": {
+          "bytes": 91708,
+          "calls": 2
+        },
+        "rows": 995162,
+        "tiles": 1497,
+        "total": {
+          "bytes": 82820812,
+          "calls": 7499
+        },
+        "words": 48405360
+      }
+    },
+    "resident": {
+      "PP14": {
+        "cpuMean": 4.5,
+        "max": 7.17937,
+        "median": 5.0822,
+        "min": 4.21683,
+        "p90": 5.75307,
+        "raw": [
+          5.0466,
+          4.9151,
+          4.21683,
+          5.0787,
+          4.87083,
+          5.84823,
+          4.91663,
+          4.93437,
+          5.30177,
+          7.17937,
+          5.75307,
+          4.9938,
+          5.3722,
+          5.49423,
+          4.89777,
+          5.23213,
+          5.40873,
+          4.61087,
+          5.13963,
+          5.0822,
+          5.6386,
+          5.11813
+        ]
+      },
+      "combo": {
+        "cpuMean": 24.15152,
+        "max": 36.07733,
+        "median": 26.50787,
+        "min": 23.20577,
+        "p90": 34.4302,
+        "raw": [
+          23.20577,
+          25.70017,
+          24.39437,
+          23.37067,
+          25.32997,
+          34.4302,
+          25.4886,
+          30.64287,
+          36.07733,
+          30.85933,
+          26.50787,
+          26.46863,
+          34.99733,
+          27.29797,
+          29.82753,
+          25.96627,
+          29.69697,
+          26.62013,
+          26.29513,
+          24.494,
+          26.5985,
+          32.42523
+        ]
+      },
+      "comboFast": {
+        "cpuMean": 14.68182,
+        "max": 23.26023,
+        "median": 15.46903,
+        "min": 13.4913,
+        "p90": 19.75453,
+        "raw": [
+          13.50963,
+          22.6139,
+          14.534,
+          13.90877,
+          13.4913,
+          15.6595,
+          14.9714,
+          15.67277,
+          16.76783,
+          16.2509,
+          17.03933,
+          14.90877,
+          19.75453,
+          16.90863,
+          15.15847,
+          14.51167,
+          16.6005,
+          15.07777,
+          16.429,
+          15.2322,
+          15.46903,
+          23.26023
+        ]
+      },
+      "delta": {
+        "cpuMean": 22.78788,
+        "max": 29.44847,
+        "median": 24.39993,
+        "min": 21.6999,
+        "p90": 28.56633,
+        "raw": [
+          23.89003,
+          24.6767,
+          25.04967,
+          22.06597,
+          21.6999,
+          25.22093,
+          23.76817,
+          28.56633,
+          24.33283,
+          29.01997,
+          25.55673,
+          29.44847,
+          24.22497,
+          23.53317,
+          23.01977,
+          24.39993,
+          27.1599,
+          23.2519,
+          23.14897,
+          24.6607,
+          24.78297,
+          28.10323
+        ]
+      },
+      "planes": {
+        "cpuMean": 23.21212,
+        "max": 45.3188,
+        "median": 25.37393,
+        "min": 21.48733,
+        "p90": 30.7779,
+        "raw": [
+          21.92023,
+          26.8083,
+          23.09187,
+          21.48733,
+          23.39257,
+          23.48327,
+          25.37393,
+          26.83093,
+          30.7779,
+          45.3188,
+          31.13073,
+          25.2483,
+          25.73707,
+          25.2633,
+          22.74677,
+          28.4793,
+          28.09537,
+          23.87967,
+          24.11117,
+          25.54667,
+          25.4375,
+          28.56677
+        ]
+      },
+      "planesFast": {
+        "cpuMean": 12.28788,
+        "max": 16.98837,
+        "median": 13.85923,
+        "min": 11.6205,
+        "p90": 15.43503,
+        "raw": [
+          14,
+          14.4441,
+          14.24343,
+          12.7317,
+          14.29703,
+          12.72967,
+          12.6207,
+          14.2849,
+          14.33397,
+          14.85093,
+          16.47487,
+          12.9135,
+          16.98837,
+          12.55797,
+          11.6205,
+          15.43503,
+          13.9487,
+          13.7509,
+          13.17347,
+          12.88303,
+          13.5855,
+          13.85923
+        ]
+      },
+      "raw": {
+        "cpuMean": 22.21212,
+        "max": 33.94297,
+        "median": 24.80273,
+        "min": 22.27747,
+        "p90": 28.3137,
+        "raw": [
+          25.9532,
+          22.55947,
+          23.82367,
+          22.27747,
+          22.93727,
+          33.94297,
+          25.12623,
+          25.84513,
+          26.62,
+          26.6845,
+          25.6977,
+          28.3137,
+          24.605,
+          24.06957,
+          26.26223,
+          24.80273,
+          24.35817,
+          23.27257,
+          24.46053,
+          23.49937,
+          28.96933,
+          27.3787
+        ]
+      },
+      "rawFast": {
+        "cpuMean": 13.74242,
+        "max": 22.1545,
+        "median": 13.309,
+        "min": 12.06743,
+        "p90": 15.12343,
+        "raw": [
+          13.31833,
+          12.06743,
+          12.98257,
+          12.69,
+          12.86627,
+          14.35137,
+          12.57677,
+          15.02847,
+          15.12343,
+          14.3305,
+          13.309,
+          13.8969,
+          12.87673,
+          12.67083,
+          22.1545,
+          13.39317,
+          12.10487,
+          12.47153,
+          13.62713,
+          12.5292,
+          14.83333,
+          16.69917
+        ]
+      },
+      "sparse": {
+        "cpuMean": 23.40909,
+        "max": 54.45457,
+        "median": 25.41743,
+        "min": 21.88423,
+        "p90": 32.4756,
+        "raw": [
+          24.03763,
+          25.41743,
+          24.5622,
+          23.01423,
+          28.5969,
+          32.4756,
+          21.88423,
+          54.45457,
+          45.6352,
+          27.95793,
+          28.31777,
+          26.0026,
+          27.9372,
+          24.82617,
+          24.5065,
+          29.17,
+          23.8626,
+          23.68847,
+          24.361,
+          25.702,
+          24.51537,
+          27.32863
+        ]
+      },
+      "sparseFast": {
+        "cpuMean": 13.06061,
+        "max": 21.49983,
+        "median": 14.01673,
+        "min": 12.1882,
+        "p90": 16.10757,
+        "raw": [
+          13.94803,
+          14.60093,
+          13.26443,
+          15.09967,
+          12.60107,
+          16.03007,
+          12.1882,
+          15.56597,
+          16.10757,
+          13.92743,
+          13.77967,
+          15.73343,
+          21.49983,
+          14.07903,
+          15.02563,
+          14.01673,
+          14.0709,
+          12.82973,
+          12.39897,
+          13.67667,
+          13.7857,
+          16.7466
+        ]
+      },
+      "stock": {
+        "cpuMean": 23.92424,
+        "max": 32.2929,
+        "median": 25.601,
+        "min": 22.3257,
+        "p90": 30.5314,
+        "raw": [
+          24.4252,
+          22.3257,
+          22.93823,
+          23.5342,
+          24.60003,
+          30.5314,
+          23.19493,
+          24.74377,
+          26.4807,
+          32.2929,
+          26.48387,
+          25.601,
+          26.86857,
+          27.77703,
+          22.92193,
+          23.38803,
+          29.58403,
+          26.39933,
+          28.16247,
+          23.83407,
+          28.56777,
+          31.35423
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Prioritize the decoder change separately and require a device comparison before changing archive bytes.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Check whether the smaller OP18 opening pays for its decode cost",
+  "updates": [
+    "G142",
+    "G166"
+  ]
+}

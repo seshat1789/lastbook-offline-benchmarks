@@ -1,0 +1,511 @@
+{
+  "area": "PDF reading",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/guides.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order-staging.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/order.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/pdf-cache.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/storage/staging.json"
+    }
+  ],
+  "finding": "Five cache faults across two bridge modes made valid PDF pages return 500 through the page API and 404 through both viewer paths. The candidate returned the expected PNG in all 30 cases on each snapshot. Missing pages and damaged files still returned 404. Three failed background publication attempts left 26,524 temporary bytes on stock. The revised pass stopped after one attempt and left none.",
+  "id": "M04",
+  "limits": "A file occupying the cache path reproduced a real filesystem failure. Other errors were injected. The original code already tolerated a Windows-style busy rename. A persistent failure can also prevent temporary cleanup. Full startup on read-only media was outside this test.",
+  "metrics": {
+    "after": {
+      "buffer": {
+        "api": {
+          "mkdir": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "612dc9d14e6b1614e284005753b3611f2560d319434d0d89b18f09cbd1d7aa7e",
+          "partial_write": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "path_occupied": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "read": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        },
+        "bad_document": 404,
+        "bad_page": 404,
+        "linked": {
+          "mkdir": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "4febf6818e5a8d25a6c75c091a593a4297b311b064cc015a237d5fa2f9ec8be8",
+          "partial_write": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "path_occupied": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "read": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        },
+        "viewer": {
+          "mkdir": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "4febf6818e5a8d25a6c75c091a593a4297b311b064cc015a237d5fa2f9ec8be8",
+          "partial_write": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "path_occupied": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "read": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        }
+      },
+      "interrupted": {
+        "publication_attempts": 1,
+        "tmp_bytes": 0
+      },
+      "stream": {
+        "api": {
+          "mkdir": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "612dc9d14e6b1614e284005753b3611f2560d319434d0d89b18f09cbd1d7aa7e",
+          "partial_write": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "path_occupied": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "read": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        },
+        "bad_document": 404,
+        "bad_page": 404,
+        "linked": {
+          "mkdir": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "4febf6818e5a8d25a6c75c091a593a4297b311b064cc015a237d5fa2f9ec8be8",
+          "partial_write": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "path_occupied": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "read": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        },
+        "viewer": {
+          "mkdir": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "4febf6818e5a8d25a6c75c091a593a4297b311b064cc015a237d5fa2f9ec8be8",
+          "partial_write": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "path_occupied": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "read": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        }
+      },
+      "tests": {
+        "buffer": {
+          "failed": [],
+          "tested": 3
+        },
+        "stream": {
+          "failed": [],
+          "tested": 3
+        }
+      }
+    },
+    "before": {
+      "buffer": {
+        "api": {
+          "mkdir": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "612dc9d14e6b1614e284005753b3611f2560d319434d0d89b18f09cbd1d7aa7e",
+          "partial_write": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 77
+          },
+          "path_occupied": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 8809
+          },
+          "read": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        },
+        "bad_document": 404,
+        "bad_page": 404,
+        "linked": {
+          "mkdir": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "4febf6818e5a8d25a6c75c091a593a4297b311b064cc015a237d5fa2f9ec8be8",
+          "partial_write": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 77
+          },
+          "path_occupied": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 227600
+          },
+          "read": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        },
+        "viewer": {
+          "mkdir": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "4febf6818e5a8d25a6c75c091a593a4297b311b064cc015a237d5fa2f9ec8be8",
+          "partial_write": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 77
+          },
+          "path_occupied": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 227600
+          },
+          "read": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        }
+      },
+      "interrupted": {
+        "publication_attempts": 3,
+        "tmp_bytes": 26524
+      },
+      "stream": {
+        "api": {
+          "mkdir": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "612dc9d14e6b1614e284005753b3611f2560d319434d0d89b18f09cbd1d7aa7e",
+          "partial_write": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 77
+          },
+          "path_occupied": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 8809
+          },
+          "read": {
+            "exact_png": false,
+            "status": 500,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        },
+        "bad_document": 404,
+        "bad_page": 404,
+        "linked": {
+          "mkdir": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "4febf6818e5a8d25a6c75c091a593a4297b311b064cc015a237d5fa2f9ec8be8",
+          "partial_write": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 77
+          },
+          "path_occupied": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 227600
+          },
+          "read": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        },
+        "viewer": {
+          "mkdir": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "original_png_sha256": "4febf6818e5a8d25a6c75c091a593a4297b311b064cc015a237d5fa2f9ec8be8",
+          "partial_write": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 77
+          },
+          "path_occupied": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "publish": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 227600
+          },
+          "read": {
+            "exact_png": false,
+            "status": 404,
+            "tmp_bytes": 0
+          },
+          "windows_busy": {
+            "exact_png": true,
+            "status": 200,
+            "tmp_bytes": 0
+          }
+        }
+      },
+      "tests": {
+        "buffer": {
+          "failed": [
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs",
+            "test_pdf_page_without_a_writable_cache"
+          ],
+          "tested": 3
+        },
+        "stream": {
+          "failed": [
+            "test_guide_previews_warm_card_and_row_widths_without_rereading_pngs",
+            "test_pdf_page_without_a_writable_cache"
+          ],
+          "tested": 3
+        }
+      }
+    },
+    "patch": "7ea4edd8dd5a36e7d6da29aa7b61a247bad75eac8d8246078e54f333d4209b5e"
+  },
+  "needs": "",
+  "next_test": "Review fallback separately from background preview policy. Check an existing stale image and an interrupted cleanup on removable storage.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Open readable PDFs even when the preview cache cannot be written",
+  "updates": [
+    "M01",
+    "M03"
+  ]
+}

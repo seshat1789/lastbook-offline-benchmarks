@@ -1,0 +1,179 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/assemble.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/assemble.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/client.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/compare.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/compare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/prepare.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/prepare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/probe.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/replay.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/pair.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/check.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/runs.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/national/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.json"
+    }
+  ],
+  "finding": "The physical PP14 file measured 1,327,316,032 bytes. All three ranges and the full reopened SHA-256 matched the checked virtual stream. The small reader opened it with two reads totaling 108,255 bytes. Immediately repeating one Bonn tile needed no further file reads.",
+  "id": "G124",
+  "limits": "Geometry only. The full decoder check ran in G114. G120 counted the first 159 PG13 queries and 239,810 ordered hits. Nine additional map responses contributed 28,751 rows, bringing that earlier PG13 replay to 168 queries and 268,561 hits. The PP14 route checks in G125 are separate.",
+  "metrics": {
+    "assembly": {
+      "bytes": 1327316032,
+      "matchesVirtual": true,
+      "node": "v24.22.1",
+      "parts": [
+        {
+          "length": 15739378,
+          "offset": 0,
+          "role": "prefix",
+          "sha": "3a36b289540cfb2a55ca933f715ebc794b202a22b6bd50be02ebac73b42a36a5"
+        },
+        {
+          "length": 1308521240,
+          "offset": 15590090,
+          "role": "body",
+          "sha": "df10b536045bc51f7a09a2c0bd98cd64c51d5f73302facadd1def82aca9419b6"
+        },
+        {
+          "length": 3055414,
+          "offset": 0,
+          "role": "directory",
+          "sha": "85307bdb17eb420fbe7c4443244caf8e5ea27eaa6ee1bead008b69c3c7deae29"
+        }
+      ],
+      "reopenedSHA": "c7fc3bb0311e32db6d5da918838182f4c4bd057f385a9e934ee53219f57e3179",
+      "scratch": 4194304,
+      "writtenSHA": "c7fc3bb0311e32db6d5da918838182f4c4bd057f385a9e934ee53219f57e3179"
+    },
+    "prior_pg13_counts": {
+      "before_tiles": {
+        "combined_geometry_queries": 159,
+        "combined_ordered_hits": 239810,
+        "geometry_queries": 157
+      },
+      "exact_place_names": [
+        "Aach",
+        "Kiel"
+      ],
+      "tile_rows": 28751,
+      "with_tiles": {
+        "all_geometry_queries": 168,
+        "all_geometry_sha256": "c2354ba832f5f01cacd594c60444ba71de46a77eb30ed6969dcde09dfe49d102",
+        "all_ordered_hits": 268561,
+        "matched": 9
+      }
+    },
+    "probe": {
+      "afterFirst": {
+        "bytes": 139610,
+        "calls": 31
+      },
+      "afterRepeat": {
+        "bytes": 139610,
+        "calls": 31
+      },
+      "afterWest": {
+        "bytes": 161527,
+        "calls": 39
+      },
+      "first": {
+        "rows": 169,
+        "sha": "73170f67d608e90544a3166c2452490370acba6f33c6438a3acfaafc00681aee"
+      },
+      "linear": 2228224,
+      "open": {
+        "bytes": 108255,
+        "calls": 2
+      },
+      "repeatMatched": true,
+      "second": {
+        "rows": 398,
+        "sha": "4b9b058bc45cb04f195f012b11b17cca4e95f1b553073aad4b86ad006a1d4780"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Package the single file with matching support layers and run the complete installation and reopening path.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Write and reopen a single PP14 file with the exact PG13 body",
+  "updates": [
+    "G114",
+    "G115",
+    "G120"
+  ]
+}

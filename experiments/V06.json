@@ -1,0 +1,105 @@
+{
+  "area": "Semantic retrieval",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/README.md"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/active-passages.patch"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/encyclopedia/video.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/encyclopedia/committed-vectors.patch"
+    }
+  ],
+  "finding": "Chat quoted a removed caption even after the transcript was empty. Checking active rows in both SQL lookups suppressed the stale source with WAL and DELETE. All 25 combined retrieval tests passed.",
+  "id": "V06",
+  "limits": "Synthetic passages, real sources emitted by Chat before generation. Includes the #510 retrieval changes only. A caption replacement may leave the old passage active.",
+  "metrics": {
+    "pr510": "ffbf06aa212fe27b88b4f36ac771a94f448a5f78b631b5707fcb1707579a7b74",
+    "variants": {
+      "active": {
+        "source_counts": {
+          "delete": 0,
+          "wal": 0
+        },
+        "tests": {
+          "count": 16,
+          "observed_failures": []
+        }
+      },
+      "all": {
+        "source_counts": {
+          "delete": 0,
+          "wal": 0
+        },
+        "tests": {
+          "count": 25,
+          "observed_failures": []
+        }
+      },
+      "r6": {
+        "source_counts": {
+          "wal": 1
+        },
+        "tests": null
+      },
+      "r6-active": {
+        "source_counts": {
+          "delete": 0,
+          "wal": 0
+        },
+        "tests": {
+          "count": 18,
+          "observed_failures": []
+        }
+      },
+      "stock": {
+        "source_counts": {
+          "delete": 1,
+          "wal": 1
+        },
+        "tests": {
+          "count": 16,
+          "observed_failures": [
+            "test_pruning_between_the_id_lookup_and_the_text_lookup",
+            "test_pruning_without_new_vectors_skips_retired_passages_before_the_cut"
+          ]
+        }
+      },
+      "text-only": {
+        "source_counts": {
+          "wal": 0
+        },
+        "tests": null
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure the query cost at large index sizes and repeated edits while Chat is open.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Hide retired passages from Chat and transcript tools",
+  "updates": [
+    "V05"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "R10"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/exercise.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/run.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geographic-pair.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geo_fixture.py"
+    }
+  ],
+  "finding": "The #627 staging patch kept both maps searchable. The SQLite reader matched 21 Find responses and six nonempty tiles before replacement, immediately afterwards and after restarting Python.",
+  "id": "R11",
+  "limits": "Generated maps and in-memory server requests. No packaged shell or browser rendering. Find uses places and importance ranking here.",
+  "metrics": {
+    "checked_rows": 768,
+    "find_queries_per_stage": 21,
+    "identical_to_legacy_responses": true,
+    "nonempty_tiles_per_stage": 6,
+    "other_map_byte_identical": true,
+    "previous_released_other_still_open": true,
+    "rejections": {
+      "crossed.lbgeom": {
+        "original_handle_retained": true,
+        "reason": "The staged map has an invalid geometry pair (Geometry blocks checksum mismatch).",
+        "same_bytes_including_registry": true,
+        "same_responses": true
+      },
+      "crossed.lbix": {
+        "original_handle_retained": true,
+        "reason": "The staged map has an invalid geometry pair (Spatial index checksum mismatch).",
+        "same_bytes_including_registry": true,
+        "same_responses": true
+      },
+      "oversized": {
+        "original_handle_retained": true,
+        "reason": "The staged map has an invalid geometry pair (Oversized inflated geometry block).",
+        "same_bytes_including_registry": true,
+        "same_responses": true
+      }
+    },
+    "reopened_in_new_process": {
+      "checked_rows": 768,
+      "same_find_and_tile_responses": true,
+      "unchanged_installed_files": true
+    },
+    "stages": 3
+  },
+  "needs": "",
+  "next_test": "Repeat offline Find in the desktop app after a real restart with both maps active.",
+  "replaces": [],
+  "round": "F",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Offline Find across replacement and restart",
+  "updates": []
+}

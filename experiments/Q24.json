@@ -1,0 +1,171 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/610.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/main.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/order-610.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/order.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/order.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/result.png"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slide-links.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slide.png"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slides-and-links.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/slides.patch"
+    }
+  ],
+  "finding": "On main and #610 the title, excerpt and passage links all opened slide 1 for a match on slide 3. Either half of the change alone still displayed slide 1. The combined reader and link fix showed and queued the matching text on all three paths. The original failed one of seven focused tests. The combination passed all seven on each source.",
+  "id": "Q24",
+  "limits": "Generated four-slide PPTX with a blank slide. Offline Chromium and the real desktop bridge, stubbed speech output and a catalog projection. The combined change targets a clean source. Use slide-links.patch only over Q23. Reordered decks raise a separate problem in Q25.",
+  "metrics": {
+    "610": {
+      "patch_sha256": {
+        "reader_only": "694258cbaaa0ca40fadb2c38808603afbd3c6d63421385a4bd8d25b113690b3c",
+        "slide-links.patch": "c327e22c1ae135daa27f93e2f83fb33bb72105c7a4c26e710f89cbd6142d161f",
+        "slides-and-links.patch": "a755f882ebaeac0f13816f94a7b0f1a77a24601b1bfa816665bf32bab0fa0707"
+      },
+      "projection": {
+        "pages": [
+          1,
+          3,
+          4
+        ],
+        "slides": 4,
+        "text_path": "text/deck.txt"
+      },
+      "targets": {
+        "both": {
+          "excerpt": "doc:deck:3",
+          "passage": "doc:deck:3",
+          "title": "doc:deck:3"
+        },
+        "links": {
+          "excerpt": "doc:deck:1",
+          "passage": "doc:deck:1",
+          "title": "doc:deck:1"
+        },
+        "original": {
+          "excerpt": "doc:deck:1",
+          "passage": "doc:deck:1",
+          "title": "doc:deck:1"
+        },
+        "reader": {
+          "excerpt": "doc:deck:1",
+          "passage": "doc:deck:1",
+          "title": "doc:deck:1"
+        }
+      },
+      "test": {
+        "both": {
+          "failures": 0,
+          "tests": 7
+        },
+        "original": {
+          "failures": 1,
+          "tests": 7
+        }
+      }
+    },
+    "main": {
+      "patch_sha256": {
+        "reader_only": "694258cbaaa0ca40fadb2c38808603afbd3c6d63421385a4bd8d25b113690b3c",
+        "slide-links.patch": "c327e22c1ae135daa27f93e2f83fb33bb72105c7a4c26e710f89cbd6142d161f",
+        "slides-and-links.patch": "a755f882ebaeac0f13816f94a7b0f1a77a24601b1bfa816665bf32bab0fa0707"
+      },
+      "projection": {
+        "pages": [
+          1,
+          3,
+          4
+        ],
+        "slides": 4,
+        "text_path": "text/deck.txt"
+      },
+      "targets": {
+        "both": {
+          "excerpt": "doc:deck:3",
+          "passage": "doc:deck:3",
+          "title": "doc:deck:3"
+        },
+        "links": {
+          "excerpt": "doc:deck:1",
+          "passage": "doc:deck:1",
+          "title": "doc:deck:1"
+        },
+        "original": {
+          "excerpt": "doc:deck:1",
+          "passage": "doc:deck:1",
+          "title": "doc:deck:1"
+        },
+        "reader": {
+          "excerpt": "doc:deck:1",
+          "passage": "doc:deck:1",
+          "title": "doc:deck:1"
+        }
+      },
+      "test": {
+        "both": {
+          "failures": 0,
+          "tests": 7
+        },
+        "original": {
+          "failures": 1,
+          "tests": 7
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test existing installed decks, saved links and accessible navigation on both desktop platforms.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Carry the matching slide number from search to the reader",
+  "updates": [
+    "Q23"
+  ]
+}

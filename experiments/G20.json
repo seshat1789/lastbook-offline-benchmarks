@@ -1,0 +1,273 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/build.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/de-build.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/de-payload.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/de-rows.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/encode.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-blocks.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-build.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-draft.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-index.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-payload.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny-rows.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ny.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/residual.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ri-build.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ri-payload.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/ri-rows.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/buildcost/rows.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/find.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/ny-source.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/november.json"
+    }
+  ],
+  "finding": "Across Rhode Island, Delaware and New York, RG04 plus metadata and points of interest occupied 1,049,638,001 bytes against 5,342,068,736 bytes of national SQLite. 17,435,147 rows were checked against source. Find needs extra data in G22.",
+  "id": "G20",
+  "limits": "Geometry and residual components only. RI and DE use compact reference databases. NY uses a ZIP member checked by size and CRC. No full NY package digest. Consumer SQL and rendering require separate integration.",
+  "metrics": {
+    "by_region": {
+      "de": {
+        "payload": {
+          "both_deflated": 299826393,
+          "installed": 301932240,
+          "residual": {
+            "deflate6": 487970,
+            "installed": 954368,
+            "sha256": "137e11e3ca6cf6f2ab5eacc048b7b3c16412414a7ff62e0f09e7f78a05d1d684"
+          },
+          "rg04": {
+            "deflate6": 299338423,
+            "installed": 300977872,
+            "sha256": "4693838421ea33cdcb6992b840d64181ec4ed66d7973ed5c8a532f63f72c03b1"
+          },
+          "sqlite": "3.53.1",
+          "stored_rg04": 301465842,
+          "verified": {
+            "indexes": [
+              "CREATE INDEX live_poi_lonlat ON poi(lon,lat)",
+              "CREATE INDEX live_poi_cls ON poi(cls)",
+              "CREATE INDEX poi_lonlat ON poi(lon,lat)",
+              "CREATE INDEX poi_cls ON poi(cls)"
+            ],
+            "rows": {
+              "meta": 1,
+              "poi": 6603
+            }
+          },
+          "zlib": "1.3.2"
+        },
+        "readback": {
+          "gx03_sha256": "d8a6c68e0abf28367fcb3354cecc5ed1b8e03a294e73045249c2e778813b5551",
+          "ix03_sha256": "4269fe6074d9ab57b9cc89f2583b11b342050dea2f716ced256fefa51df5b38d",
+          "node": "v24.22.1",
+          "rows": 4564608,
+          "seconds": 33.932271699999994,
+          "verified_pages": 35661,
+          "zlib": "1.3.2.1-motley-285e94b"
+        }
+      },
+      "ny": {
+        "payload": {
+          "both_deflated": 441546218,
+          "installed": 449942408,
+          "residual": {
+            "deflate6": 5517538,
+            "installed": 10743808,
+            "sha256": "c2f7314b6cf2c623f39f38f8e56bce3e7ab1c3d7c4f5a163894e3c072d1debd5"
+          },
+          "rg04": {
+            "deflate6": 436028680,
+            "installed": 439198600,
+            "sha256": "8d4561feafb68e72890ac783c24ca5492a3289c50f68a124bfc5d9d76034021c"
+          },
+          "sqlite": "3.53.1",
+          "stored_rg04": 444716138,
+          "verified": {
+            "indexes": [
+              "CREATE INDEX live_poi_lonlat ON poi(lon,lat)",
+              "CREATE INDEX live_poi_cls ON poi(cls)",
+              "CREATE INDEX poi_lonlat ON poi(lon,lat)",
+              "CREATE INDEX poi_cls ON poi(cls)"
+            ],
+            "rows": {
+              "meta": 1,
+              "poi": 77047
+            }
+          },
+          "zlib": "1.3.2"
+        },
+        "readback": {
+          "gx03_sha256": "69704de76ce974c34cdc423db0ace0a1c9bcd2957f3a452980c2a543c37d9860",
+          "ix03_sha256": "ff5bcaff6cd73f1fecb84e82cbc6827b16b64ce8bf09efa1f2dee41bd94da87f",
+          "node": "v24.22.1",
+          "rows": 8460909,
+          "seconds": 37.2564984,
+          "verified_pages": 66101,
+          "zlib": "1.3.2.1-motley-285e94b"
+        }
+      },
+      "ri": {
+        "payload": {
+          "both_deflated": 295958697,
+          "installed": 297763353,
+          "residual": {
+            "deflate6": 265755,
+            "installed": 520192,
+            "sha256": "6eb96081ca9e8e37cb7cde54b6656a3cae250517a910b95c85a202d361e6d8d4"
+          },
+          "rg04": {
+            "deflate6": 295692942,
+            "installed": 297243161,
+            "sha256": "66b20b8982f2804da3567db31f60cff3ed9bc5ca6cb9193ca88406853a0b726f"
+          },
+          "sqlite": "3.53.1",
+          "stored_rg04": 297508916,
+          "verified": {
+            "indexes": [
+              "CREATE INDEX live_poi_lonlat ON poi(lon,lat)",
+              "CREATE INDEX live_poi_cls ON poi(cls)",
+              "CREATE INDEX poi_lonlat ON poi(lon,lat)",
+              "CREATE INDEX poi_cls ON poi(cls)"
+            ],
+            "rows": {
+              "meta": 1,
+              "poi": 3471
+            }
+          },
+          "zlib": "1.3.2"
+        },
+        "readback": {
+          "gx03_sha256": "a783634d5ecaf19890464dbc5f0e9576fcf51d97db96f0cf86471e236132a131",
+          "ix03_sha256": "91c3132aaf44e2b4f44c3e456fc146988928bb5fb3bc9104ab2fbc0bddabed86",
+          "node": "v24.22.1",
+          "rows": 4409630,
+          "seconds": 25.265483200000002,
+          "verified_pages": 34451,
+          "zlib": "1.3.2.1-motley-285e94b"
+        }
+      }
+    },
+    "installed_bytes": 1049638001,
+    "rows": 17435147,
+    "source_bytes": 5342068736,
+    "source_rows_checked": {
+      "de": {
+        "compared_geometry_bytes": 347291648,
+        "first_points": 4564608,
+        "node": "v24.22.1",
+        "non_null_names": 4564608,
+        "pages": 35661,
+        "rg04_sha256": "4693838421ea33cdcb6992b840d64181ec4ed66d7973ed5c8a532f63f72c03b1",
+        "seconds": 53.8401955,
+        "source_sha256": "38b112d69d6e6fd6638237556c84126a2d05dfadd070b25829adfd7765622299",
+        "unique_rows": 4564608
+      },
+      "ny": {
+        "compared_geometry_bytes": 1197648224,
+        "first_points": 8460909,
+        "node": "v24.22.1",
+        "non_null_names": 8460909,
+        "pages": 66101,
+        "rg04_sha256": "8d4561feafb68e72890ac783c24ca5492a3289c50f68a124bfc5d9d76034021c",
+        "seconds": 98.7320582,
+        "source_format": "int32",
+        "source_sha256": "c3d3852c0ca90b16e9774dbef8cf6afcd189892532619c8e4797e701c5bb9587",
+        "unique_rows": 8460909
+      },
+      "ri": {
+        "compared_geometry_bytes": 343798502,
+        "first_points": 4409630,
+        "node": "v24.22.1",
+        "non_null_names": 4409630,
+        "pages": 34451,
+        "rg04_sha256": "66b20b8982f2804da3567db31f60cff3ed9bc5ca6cb9193ca88406853a0b726f",
+        "seconds": 67.24099720000001,
+        "source_sha256": "575bdbf7774a0ed7362b98c1511816cc512810a83e959ed1a74002037965bdce",
+        "unique_rows": 4409630
+      }
+    },
+    "stored_rg04_and_deflated_residual_bytes": 1043690896
+  },
+  "needs": "",
+  "next_test": "Repeat with a western state and verify rank lookups and map rendering in a complete client.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Build and verify compact geometry in three US states",
+  "updates": [
+    "G10"
+  ]
+}

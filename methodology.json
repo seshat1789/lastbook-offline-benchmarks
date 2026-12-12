@@ -1,0 +1,19 @@
+{
+  "confidence": {
+    "conditional": "Release estimate, partial sample or untested extrapolation.",
+    "high": "Deterministic check of the named files or tests. Scope stays local.",
+    "moderate": "Bounded workload, machine-dependent timing or one repeatable fixture."
+  },
+  "evidence": {
+    "fixture": "Generated or deliberately altered input, including a real component in a generated library.",
+    "measured": "Full source files or actual application path under stated conditions.",
+    "model": "Calculated from inputs and assumptions. A real complete deployment remains untested.",
+    "sample": "Selected bytes, queries or metadata. Scope stops at the observations."
+  },
+  "files": "Archive basenames are relative to the register. Member names are complete paths inside each ZIP. Check cited files against member_sha256. Source data and full map builds are external inputs.",
+  "hash_policy": "Only finished, independent files have recorded external digests. The current archive can be checked against its own index or member hashes.",
+  "ids": "Keep existing IDs stable. Add new findings and relate them by depends_on or replaces. Record adverse results.",
+  "scope": "Status reflects these local studies. A review candidate still requires review. Historical studies used different setups. Do not combine time or storage savings across overlapping entries.",
+  "units": "GB and MB are decimal. MiB and KiB are binary. Byte counts use integers. In pairs the reference precedes the candidate. A smaller time means a shorter duration.",
+  "updates": "A later result can point to an earlier study with updates. The original observation and decision are preserved. Follow the newer result before acting."
+}

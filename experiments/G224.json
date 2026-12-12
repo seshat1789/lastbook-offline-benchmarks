@@ -1,0 +1,364 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G214",
+    "G219"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/build.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/build.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/place-report.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/readers.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/readers.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/report.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/compatible/report_check.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/sqlite.json"
+    }
+  ],
+  "finding": "Keeping one places file per state and using ordinary rowid building tables reduced the two layers from 133,017,600 to 95,363,072 installed bytes. Two physical ZIPs fell from 78,663,593 to 72,951,000 bytes. Both readers together matched 145 place queries, 480 3D responses and 84 overlay results.",
+  "id": "G224",
+  "limits": "This compares two-member archives for independently installed states. It excludes nine other files. The place ranking tests used earlier regional projections. This is an alternative to G220 and includes the G214 and G219 layout changes.",
+  "metrics": {
+    "build": {
+      "de": {
+        "compact": {
+          "headers": 320,
+          "installed": 57782272,
+          "members": {
+            "derived/geo/buildings.sqlite": {
+              "bytes": 42328064,
+              "crc32": 2756007187,
+              "packed": 39788654,
+              "sha256": "d5c69bf57627be7b3fedc0edcc6e9ec2e158e26510e40a963573595ecfd587bb"
+            },
+            "derived/geo/places.sqlite": {
+              "bytes": 15454208,
+              "crc32": 3543318937,
+              "packed": 6266133,
+              "sha256": "01860b82ab2203c49b55f851c474333110cdfb489ef1db18d4c880894e9e4411"
+            }
+          },
+          "sha256": "72e685fb7e4e83b2e0d37338e334ff81ea972037af4f95d0608bf9b883a5cd29",
+          "zip": 46055107
+        },
+        "logical": {
+          "buildings": {
+            "bldg": 3844,
+            "bldg_osm": 540,
+            "bldg_socal": 0,
+            "meta": 4
+          },
+          "original_place_sha256": "32abd967a9799ec2e66e3b468b76faa34f5db1e8fda4ba7f5c3d6ac6d2694fa3",
+          "places": {
+            "kinds": {
+              "ZIP code area": 33791,
+              "county": 3222,
+              "town or neighborhood": 185320
+            },
+            "logical_sha256": "332771490ea1fd853ee62a0604dc61efdd21441e2c204409d1d99d946f72f396",
+            "rows": 222333
+          }
+        },
+        "saved": {
+          "installed": 19767296,
+          "zip": 2865644
+        },
+        "stock": {
+          "headers": 320,
+          "installed": 77549568,
+          "members": {
+            "derived/geo/buildings.sqlite": {
+              "bytes": 46059520,
+              "crc32": 478243504,
+              "packed": 39822491,
+              "sha256": "d44c7508b4b25e813bfcb98ebe6fd05eefb3492619806a4996f2a4324455d06c"
+            },
+            "derived/geo/places.sqlite": {
+              "bytes": 31490048,
+              "crc32": 3033104643,
+              "packed": 9097940,
+              "sha256": "32abd967a9799ec2e66e3b468b76faa34f5db1e8fda4ba7f5c3d6ac6d2694fa3"
+            }
+          },
+          "sha256": "0a57903b65014d19a6f70a09785758c8610926eff1d59cbe3720fd023ec1b8d5",
+          "zip": 48920751
+        },
+        "stock_sizes": {
+          "derived/geo/buildings.sqlite": {
+            "catalog_deflate": 39822491,
+            "rebuilt_deflate": 39822491
+          },
+          "derived/geo/places.sqlite": {
+            "catalog_deflate": 9097940,
+            "rebuilt_deflate": 9097940
+          }
+        }
+      },
+      "files": {
+        "build.py": "d55334f94bcdbed8aba5025ace2afda81d82d5ea88e9b1d203085aab7b3579ce",
+        "layers.py": "04315fa40e06cb33d477c4adb416f80acda580ee8f2cae3d0a406a4f1433b667",
+        "pack.py": "22b9a8a7616b203751db96218b85a90fdd71dca53569492d29505f0be0d61a9b",
+        "state_maps.py": "d91eab1108760a5a167bd405413e441f73c4b852ca9f7c4685e57dd8072ea8db"
+      },
+      "omitted_from_subset": [
+        "derived/geo/crops.sqlite",
+        "derived/geo/map.sqlite",
+        "derived/geo/national-status.json",
+        "derived/geo/national.sqlite",
+        "derived/geo/socal-cells.json",
+        "derived/geo/terrain.sqlite",
+        "derived/geo/water.sqlite",
+        "library-data/geography/resources/atlas.sqlite",
+        "map-set.json"
+      ],
+      "python": "3.12.14",
+      "ri": {
+        "compact": {
+          "headers": 320,
+          "installed": 37580800,
+          "members": {
+            "derived/geo/buildings.sqlite": {
+              "bytes": 22126592,
+              "crc32": 188174368,
+              "packed": 20629440,
+              "sha256": "3f924fccd21877e3d6ace74bf9fa504229c1778fd6a90f1255f690d413d3d76e"
+            },
+            "derived/geo/places.sqlite": {
+              "bytes": 15454208,
+              "crc32": 3543318937,
+              "packed": 6266133,
+              "sha256": "01860b82ab2203c49b55f851c474333110cdfb489ef1db18d4c880894e9e4411"
+            }
+          },
+          "sha256": "587ee20cc29816317dba09cb46c97f3add28acd89c33796e31b997bb608987ca",
+          "zip": 26895893
+        },
+        "logical": {
+          "buildings": {
+            "bldg": 2150,
+            "bldg_osm": 328,
+            "bldg_socal": 0,
+            "meta": 4
+          },
+          "original_place_sha256": "32abd967a9799ec2e66e3b468b76faa34f5db1e8fda4ba7f5c3d6ac6d2694fa3",
+          "places": {
+            "kinds": {
+              "ZIP code area": 33791,
+              "county": 3222,
+              "town or neighborhood": 185320
+            },
+            "logical_sha256": "332771490ea1fd853ee62a0604dc61efdd21441e2c204409d1d99d946f72f396",
+            "rows": 222333
+          }
+        },
+        "saved": {
+          "installed": 17887232,
+          "zip": 2846949
+        },
+        "stock": {
+          "headers": 320,
+          "installed": 55468032,
+          "members": {
+            "derived/geo/buildings.sqlite": {
+              "bytes": 23977984,
+              "crc32": 1414794059,
+              "packed": 20644582,
+              "sha256": "e59d6f3af6a5c8b01cee50c445f25ee5db9b07b527386c7f5b4effef1112c00a"
+            },
+            "derived/geo/places.sqlite": {
+              "bytes": 31490048,
+              "crc32": 3033104643,
+              "packed": 9097940,
+              "sha256": "32abd967a9799ec2e66e3b468b76faa34f5db1e8fda4ba7f5c3d6ac6d2694fa3"
+            }
+          },
+          "sha256": "b9f30220ce3f32906b478535b7ac537afb05ec3290f3a6888da37f5ddb406b4e",
+          "zip": 29742842
+        },
+        "stock_sizes": {
+          "derived/geo/buildings.sqlite": {
+            "catalog_deflate": 20644582,
+            "rebuilt_deflate": 20644582
+          },
+          "derived/geo/places.sqlite": {
+            "catalog_deflate": 9097940,
+            "rebuilt_deflate": 9097940
+          }
+        }
+      },
+      "separate_states": {
+        "installed": 37654528,
+        "zip": 5712593
+      },
+      "sqlite": "3.53.1",
+      "zlib": "1.3.2"
+    },
+    "results": [
+      {
+        "buildings": {
+          "ri": {
+            "bytes": 2820272,
+            "digest": "095e69a0787394aa1904ce9056ea0140916c325a0036fab8dfdbdb38d43f8a51",
+            "overlays": 14,
+            "projected": "4d24148e1dccfa5d0441d6a09209342df10bfdc4d3df36534d49f540706240ef",
+            "records": 3408,
+            "tiles": 82
+          }
+        },
+        "places": {
+          "count": 29,
+          "digest": "16f33fc5aec61c953911d35d4000eb743c85882af58c4bee849889be5fa8b46e",
+          "hits": 408,
+          "nonempty": 28
+        }
+      },
+      {
+        "buildings": {
+          "de": {
+            "bytes": 9318928,
+            "digest": "1d7c69afe66092b8a758f85e5344f7718747b9bd0631e111a706d5c581c71bde",
+            "overlays": 14,
+            "projected": "505e455f68df15465a7dee384ad3e5d4f7c9468dbd39c0bb736eac4e6237a9a3",
+            "records": 2665,
+            "tiles": 78
+          }
+        },
+        "places": {
+          "count": 29,
+          "digest": "16f33fc5aec61c953911d35d4000eb743c85882af58c4bee849889be5fa8b46e",
+          "hits": 408,
+          "nonempty": 28
+        }
+      },
+      {
+        "buildings": {
+          "ri": {
+            "bytes": 2820152,
+            "digest": "582ed4e270fa8a62d7b4ceea4cc06f69589ce8217349835f562d6cb383b5a589",
+            "overlays": 14,
+            "projected": "4d24148e1dccfa5d0441d6a09209342df10bfdc4d3df36534d49f540706240ef",
+            "records": 3408,
+            "tiles": 82
+          }
+        },
+        "places": {
+          "count": 29,
+          "digest": "3d056a07073e7c262a79d71c083af9e724213b055cd77699a9b7bed8212dbae1",
+          "hits": 408,
+          "nonempty": 28
+        }
+      },
+      {
+        "buildings": {
+          "de": {
+            "bytes": 9318888,
+            "digest": "ed7d9d6d9853a03bc3dc77b8866c444159839e952b0be75f25c209052ac9c259",
+            "overlays": 14,
+            "projected": "505e455f68df15465a7dee384ad3e5d4f7c9468dbd39c0bb736eac4e6237a9a3",
+            "records": 2665,
+            "tiles": 78
+          }
+        },
+        "places": {
+          "count": 29,
+          "digest": "3d056a07073e7c262a79d71c083af9e724213b055cd77699a9b7bed8212dbae1",
+          "hits": 408,
+          "nonempty": 28
+        }
+      },
+      {
+        "after_removing_RI": {
+          "count": 5,
+          "digest": "a5bfed0c3b993180e1fd52b7fe413a38cdca9bfd05a2d302e502c81840f21053",
+          "hits": 62,
+          "nonempty": 5
+        },
+        "buildings": {
+          "de": {
+            "bytes": 9318888,
+            "digest": "ed7d9d6d9853a03bc3dc77b8866c444159839e952b0be75f25c209052ac9c259",
+            "overlays": 14,
+            "projected": "505e455f68df15465a7dee384ad3e5d4f7c9468dbd39c0bb736eac4e6237a9a3",
+            "records": 2665,
+            "tiles": 78
+          },
+          "ri": {
+            "bytes": 2820152,
+            "digest": "582ed4e270fa8a62d7b4ceea4cc06f69589ce8217349835f562d6cb383b5a589",
+            "overlays": 14,
+            "projected": "4d24148e1dccfa5d0441d6a09209342df10bfdc4d3df36534d49f540706240ef",
+            "records": 3408,
+            "tiles": 82
+          }
+        },
+        "places": {
+          "count": 29,
+          "digest": "3d056a07073e7c262a79d71c083af9e724213b055cd77699a9b7bed8212dbae1",
+          "hits": 408,
+          "nonempty": 28
+        },
+        "places_copies": 2,
+        "remaining_building": "4501534bc1dea50fdf79c7dd19d775cce64973c984c5496c57e1d0fa8a00c115"
+      }
+    ],
+    "totals": {
+      "compact": {
+        "installed": 95363072,
+        "zip": 72951000
+      },
+      "stock": {
+        "installed": 133017600,
+        "zip": 78663593
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the two changes in complete independently installable packs and keep removal and quality checks from G225.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Pack places and buildings for the unchanged desktop readers",
+  "updates": []
+}

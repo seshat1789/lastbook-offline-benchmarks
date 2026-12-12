@@ -1,0 +1,359 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T52",
+    "T45"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/frontier.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/frontier.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/access.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/access.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/README.md"
+    }
+  ],
+  "finding": "Allowing cold payload traffic up to 1.5 times direct reads, a feasible one-parent plan stored 718,215,540 bytes. The four-parent lower bound was 718,209,146. Under this constraint extra depth can improve on that plan by at most 6,394 bytes. Across 128 uniform-key replays, one parent needed a median 720 gets and the long chain 1,834.",
+  "id": "T53",
+  "limits": "The bound covers the two available record lengths at each Texas detail coordinate and one cold lookup per key. It excludes directory costs. Uniform samples had a median 307 zoom-12 requests versus 221 in the earlier scattered trace. Neither establishes usage frequency.",
+  "metrics": {
+    "frontier": {
+      "d1_fixed": {
+        "budget": 684751684,
+        "cold_gets": 49195,
+        "converted": 20986,
+        "dual": [
+          27723,
+          280
+        ],
+        "dual_minimum": 19399600554275,
+        "gap": 21683,
+        "lower_reads": 1486534353,
+        "lower_storage": null,
+        "max_parents": 1,
+        "over_budget_stored_reads": [
+          684751745,
+          1486528313
+        ],
+        "primal": [
+          5446,
+          55
+        ],
+        "reads": 1486556036,
+        "resource": "storage",
+        "solves": 18,
+        "stored": 684751465
+      },
+      "d1_r125": {
+        "budget": 1043674325,
+        "cold_gets": 34049,
+        "converted": 5840,
+        "dual": [
+          27531,
+          7465
+        ],
+        "dual_minimum": 28951558715860,
+        "gap": 4081,
+        "lower_reads": null,
+        "lower_storage": 768607384,
+        "max_parents": 1,
+        "over_budget_stored_reads": [
+          768604000,
+          1043686804
+        ],
+        "primal": [
+          49659,
+          13465
+        ],
+        "reads": 1043659273,
+        "resource": "reads",
+        "solves": 19,
+        "stored": 768611465
+      },
+      "d1_r150": {
+        "budget": 1252409190,
+        "cold_gets": 40349,
+        "converted": 12140,
+        "dual": [
+          8639,
+          1801
+        ],
+        "dual_minimum": 8460214580517,
+        "gap": 4447,
+        "lower_reads": null,
+        "lower_storage": 718211093,
+        "max_parents": 1,
+        "over_budget_stored_reads": [
+          718210137,
+          1252413774
+        ],
+        "primal": [
+          58261,
+          12146
+        ],
+        "reads": 1252387857,
+        "resource": "reads",
+        "solves": 18,
+        "stored": 718215540
+      },
+      "d1_r175": {
+        "budget": 1461144055,
+        "cold_gets": 47981,
+        "converted": 19772,
+        "dual": [
+          24468,
+          1597
+        ],
+        "dual_minimum": 19113906325480,
+        "gap": 828,
+        "lower_reads": null,
+        "lower_storage": 685812460,
+        "max_parents": 1,
+        "over_budget_stored_reads": [
+          685811691,
+          1461155836
+        ],
+        "primal": [
+          16834,
+          1099
+        ],
+        "reads": 1461131368,
+        "resource": "reads",
+        "solves": 17,
+        "stored": 685813288
+      },
+      "d4_fixed": {
+        "budget": 684751684,
+        "cold_gets": 48274,
+        "converted": 19753,
+        "dual": [
+          143831,
+          10061
+        ],
+        "dual_minimum": 113303176653733,
+        "gap": 62544,
+        "lower_reads": 1472483570,
+        "lower_storage": null,
+        "max_parents": 4,
+        "over_budget_stored_reads": [
+          684767431,
+          1472258452
+        ],
+        "primal": [
+          452504,
+          31651
+        ],
+        "reads": 1472546114,
+        "resource": "storage",
+        "solves": 17,
+        "stored": 684747309
+      },
+      "d4_r125": {
+        "budget": 1043674325,
+        "cold_gets": 34055,
+        "converted": 5843,
+        "dual": [
+          27531,
+          7465
+        ],
+        "dual_minimum": 28951540095998,
+        "gap": 1745,
+        "lower_reads": null,
+        "lower_storage": 768606708,
+        "max_parents": 2,
+        "over_budget_stored_reads": [
+          768600988,
+          1043695418
+        ],
+        "primal": [
+          49659,
+          13465
+        ],
+        "reads": 1043667887,
+        "resource": "reads",
+        "solves": 20,
+        "stored": 768608453
+      },
+      "d4_r150": {
+        "budget": 1252409190,
+        "cold_gets": 40363,
+        "converted": 12145,
+        "dual": [
+          8639,
+          1801
+        ],
+        "dual_minimum": 8460197762321,
+        "gap": 1691,
+        "lower_reads": null,
+        "lower_storage": 718209146,
+        "max_parents": 3,
+        "over_budget_stored_reads": [
+          718205434,
+          1252426995
+        ],
+        "primal": [
+          58261,
+          12146
+        ],
+        "reads": 1252401078,
+        "resource": "reads",
+        "solves": 19,
+        "stored": 718210837
+      },
+      "d4_r175": {
+        "budget": 1461144055,
+        "cold_gets": 47854,
+        "converted": 19470,
+        "dual": [
+          65551,
+          5174
+        ],
+        "dual_minimum": 52501104783149,
+        "gap": 6301,
+        "lower_reads": null,
+        "lower_storage": 685590540,
+        "max_parents": 3,
+        "over_budget_stored_reads": [
+          685586493,
+          1461195319
+        ],
+        "primal": [
+          158999,
+          12550
+        ],
+        "reads": 1461064217,
+        "resource": "reads",
+        "solves": 17,
+        "stored": 685596841
+      }
+    },
+    "selected_trace": {
+      "10": 49,
+      "11": 117,
+      "12": 221,
+      "8": 7,
+      "9": 17
+    },
+    "uniform_replays": {
+      "chain": {
+        "bytes": {
+          "mean": 68506581.84,
+          "p05": 66884233,
+          "p50": 68439605,
+          "p95": 70422636
+        },
+        "gets": {
+          "mean": 1835.15,
+          "p05": 1801,
+          "p50": 1834,
+          "p95": 1865
+        }
+      },
+      "d1_r150": {
+        "bytes": {
+          "mean": 18228612.51,
+          "p05": 17283519,
+          "p50": 18233268,
+          "p95": 19037375
+        },
+        "gets": {
+          "mean": 587.84,
+          "p05": 571,
+          "p50": 587,
+          "p95": 605
+        }
+      },
+      "d4_r150": {
+        "bytes": {
+          "mean": 18227895.67,
+          "p05": 17283519,
+          "p50": 18233301,
+          "p95": 19037375
+        },
+        "gets": {
+          "mean": 588.0,
+          "p05": 571,
+          "p50": 588,
+          "p95": 604
+        }
+      },
+      "direct": {
+        "bytes": {
+          "mean": 12165025.76,
+          "p05": 11757736,
+          "p50": 12164923,
+          "p95": 12654500
+        },
+        "gets": {
+          "mean": 411.0,
+          "p05": 411,
+          "p50": 411,
+          "p95": 411
+        }
+      },
+      "fixed": {
+        "bytes": {
+          "mean": 21701368.73,
+          "p05": 21038138,
+          "p50": 21636870,
+          "p95": 22480455
+        },
+        "gets": {
+          "mean": 719.77,
+          "p05": 707,
+          "p50": 721,
+          "p95": 734
+        }
+      },
+      "one": {
+        "bytes": {
+          "mean": 21694455.63,
+          "p05": 20996715,
+          "p50": 21627045,
+          "p95": 22484756
+        },
+        "gets": {
+          "mean": 719.34,
+          "p05": 707,
+          "p50": 720,
+          "p95": 733
+        }
+      }
+    },
+    "zoom12": {
+      "mean": 305.03,
+      "p05": 290,
+      "p50": 307,
+      "p95": 317
+    }
+  },
+  "needs": "",
+  "next_test": "Compare this traffic limit against nearby, random and mixed navigation on physical slow storage. Include first-paint time.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Bound the benefit of adding depth under a cold read budget",
+  "updates": [
+    "G239"
+  ]
+}

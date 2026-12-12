@@ -1,0 +1,553 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G125"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/defer.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/prepare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/proof.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/runs.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/summary.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/schedule/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/replay.json"
+    }
+  ],
+  "finding": "All six schedules matched 1,497 tiles on each pass. With shared work and callbacks at one and eight tiles, first-result reads fell from 61,520,787 to 23,142,445 bytes across 115 views. Full work rose from 84,250,493 to 85,047,337 bytes. First-result p95 fell from 80.2 and 68.0 ms to 17.2 and 22.1 ms. The two full-view timing comparisons disagreed.",
+  "id": "G132",
+  "limits": "All first tiles were nonempty. These synchronous callbacks indicate data readiness. They do not measure painting or network delivery. Two reversed passes on a 57.5–92.7% busy host, with a constrained Node heap. Independent tile calls still used fewer first-result bytes.",
+  "metrics": {
+    "counts": {
+      "lead": {
+        "all": {
+          "bytes": 99123482,
+          "calls": 9372,
+          "n": 115,
+          "peakBytes": 4130666
+        },
+        "eight": {
+          "bytes": 76393776,
+          "calls": 7150,
+          "n": 115,
+          "peakBytes": 2916112
+        },
+        "first": {
+          "bytes": 21616011,
+          "calls": 2486,
+          "n": 115,
+          "peakBytes": 744054
+        },
+        "visible": {
+          "bytes": 21616011,
+          "calls": 2486,
+          "n": 115,
+          "peakBytes": 744054
+        }
+      },
+      "shared": {
+        "all": {
+          "bytes": 85047337,
+          "calls": 8510,
+          "n": 115,
+          "peakBytes": 3779698
+        },
+        "eight": {
+          "bytes": 62370879,
+          "calls": 6301,
+          "n": 115,
+          "peakBytes": 2541330
+        },
+        "first": {
+          "bytes": 23142445,
+          "calls": 3112,
+          "n": 115,
+          "peakBytes": 790564
+        },
+        "visible": {
+          "bytes": 23142445,
+          "calls": 3112,
+          "n": 115,
+          "peakBytes": 790564
+        }
+      },
+      "single": {
+        "all": {
+          "bytes": 97676216,
+          "calls": 8093,
+          "n": 115,
+          "peakBytes": 3979048
+        },
+        "eight": {
+          "bytes": 97676216,
+          "calls": 8093,
+          "n": 115,
+          "peakBytes": 3979048
+        },
+        "first": {
+          "bytes": 21405412,
+          "calls": 2455,
+          "n": 115,
+          "peakBytes": 744054
+        },
+        "visible": {
+          "bytes": 21405412,
+          "calls": 2455,
+          "n": 115,
+          "peakBytes": 744054
+        }
+      },
+      "split": {
+        "all": {
+          "bytes": 83754280,
+          "calls": 7315,
+          "n": 115,
+          "peakBytes": 3637191
+        },
+        "eight": {
+          "bytes": 83754280,
+          "calls": 7315,
+          "n": 115,
+          "peakBytes": 3637191
+        },
+        "first": {
+          "bytes": 23065580,
+          "calls": 3094,
+          "n": 115,
+          "peakBytes": 790564
+        },
+        "visible": {
+          "bytes": 23065580,
+          "calls": 3094,
+          "n": 115,
+          "peakBytes": 790564
+        }
+      },
+      "tile": {
+        "all": {
+          "bytes": 185819076,
+          "calls": 22324,
+          "n": 115,
+          "peakBytes": 7694734
+        },
+        "eight": {
+          "bytes": 110275229,
+          "calls": 12444,
+          "n": 115,
+          "peakBytes": 4260134
+        },
+        "first": {
+          "bytes": 20796327,
+          "calls": 2291,
+          "n": 115,
+          "peakBytes": 744054
+        },
+        "visible": {
+          "bytes": 20796327,
+          "calls": 2291,
+          "n": 115,
+          "peakBytes": 744054
+        }
+      },
+      "viewport": {
+        "all": {
+          "bytes": 84250493,
+          "calls": 7491,
+          "n": 115,
+          "peakBytes": 3715570
+        },
+        "eight": {
+          "bytes": 61520787,
+          "calls": 5269,
+          "n": 115,
+          "peakBytes": 2524304
+        },
+        "first": {
+          "bytes": 61520787,
+          "calls": 5269,
+          "n": 115,
+          "peakBytes": 2524304
+        },
+        "visible": {
+          "bytes": 61520787,
+          "calls": 5269,
+          "n": 115,
+          "peakBytes": 2524304
+        }
+      }
+    },
+    "timing": {
+      "lead": [
+        {
+          "cpu": 4142,
+          "hostBusy": 86.8,
+          "phase": {
+            "all": {
+              "ms": 4511.274,
+              "p50": 27.277,
+              "p95": 123.905
+            },
+            "eight": {
+              "ms": 3389.175,
+              "p50": 22.63,
+              "p95": 83.125
+            },
+            "first": {
+              "ms": 876.62,
+              "p50": 5.684,
+              "p95": 19.766
+            },
+            "visible": {
+              "ms": 876.62,
+              "p50": 5.684,
+              "p95": 19.766
+            }
+          }
+        },
+        {
+          "cpu": 4083,
+          "hostBusy": 74.5,
+          "phase": {
+            "all": {
+              "ms": 4170.637,
+              "p50": 24.878,
+              "p95": 99.309
+            },
+            "eight": {
+              "ms": 3135.403,
+              "p50": 20.231,
+              "p95": 68.952
+            },
+            "first": {
+              "ms": 806.938,
+              "p50": 5.211,
+              "p95": 16.849
+            },
+            "visible": {
+              "ms": 806.938,
+              "p50": 5.211,
+              "p95": 16.849
+            }
+          }
+        }
+      ],
+      "shared": [
+        {
+          "cpu": 2949,
+          "hostBusy": 57.9,
+          "phase": {
+            "all": {
+              "ms": 3013.386,
+              "p50": 16.809,
+              "p95": 79.293
+            },
+            "eight": {
+              "ms": 2184.003,
+              "p50": 14.29,
+              "p95": 60.369
+            },
+            "first": {
+              "ms": 810.025,
+              "p50": 5.459,
+              "p95": 17.167
+            },
+            "visible": {
+              "ms": 810.025,
+              "p50": 5.459,
+              "p95": 17.167
+            }
+          }
+        },
+        {
+          "cpu": 3607,
+          "hostBusy": 80.6,
+          "phase": {
+            "all": {
+              "ms": 3978.095,
+              "p50": 24.552,
+              "p95": 117.392
+            },
+            "eight": {
+              "ms": 2884.587,
+              "p50": 17.485,
+              "p95": 70.712
+            },
+            "first": {
+              "ms": 994.86,
+              "p50": 6.685,
+              "p95": 22.097
+            },
+            "visible": {
+              "ms": 994.86,
+              "p50": 6.685,
+              "p95": 22.097
+            }
+          }
+        }
+      ],
+      "single": [
+        {
+          "cpu": 4078,
+          "hostBusy": 87.7,
+          "phase": {
+            "all": {
+              "ms": 4588.812,
+              "p50": 26.218,
+              "p95": 125.818
+            },
+            "eight": {
+              "ms": 4588.812,
+              "p50": 26.218,
+              "p95": 125.818
+            },
+            "first": {
+              "ms": 882.26,
+              "p50": 5.87,
+              "p95": 19.919
+            },
+            "visible": {
+              "ms": 882.26,
+              "p50": 5.87,
+              "p95": 19.919
+            }
+          }
+        },
+        {
+          "cpu": 3771,
+          "hostBusy": 71.7,
+          "phase": {
+            "all": {
+              "ms": 3769.511,
+              "p50": 21.168,
+              "p95": 104.451
+            },
+            "eight": {
+              "ms": 3769.511,
+              "p50": 21.168,
+              "p95": 104.451
+            },
+            "first": {
+              "ms": 739.346,
+              "p50": 5.332,
+              "p95": 17.559
+            },
+            "visible": {
+              "ms": 739.346,
+              "p50": 5.332,
+              "p95": 17.559
+            }
+          }
+        }
+      ],
+      "split": [
+        {
+          "cpu": 3498,
+          "hostBusy": 84.8,
+          "phase": {
+            "all": {
+              "ms": 4081.252,
+              "p50": 22.891,
+              "p95": 115.46
+            },
+            "eight": {
+              "ms": 4081.252,
+              "p50": 22.891,
+              "p95": 115.46
+            },
+            "first": {
+              "ms": 1078.832,
+              "p50": 7.295,
+              "p95": 24.104
+            },
+            "visible": {
+              "ms": 1078.832,
+              "p50": 7.295,
+              "p95": 24.104
+            }
+          }
+        },
+        {
+          "cpu": 3042,
+          "hostBusy": 70.2,
+          "phase": {
+            "all": {
+              "ms": 3261.737,
+              "p50": 17.037,
+              "p95": 78.632
+            },
+            "eight": {
+              "ms": 3261.737,
+              "p50": 17.037,
+              "p95": 78.632
+            },
+            "first": {
+              "ms": 865.352,
+              "p50": 5.384,
+              "p95": 19.118
+            },
+            "visible": {
+              "ms": 865.352,
+              "p50": 5.384,
+              "p95": 19.118
+            }
+          }
+        }
+      ],
+      "tile": [
+        {
+          "cpu": 5813,
+          "hostBusy": 57.5,
+          "phase": {
+            "all": {
+              "ms": 5868.818,
+              "p50": 37.043,
+              "p95": 160.168
+            },
+            "eight": {
+              "ms": 3385.75,
+              "p50": 24.787,
+              "p95": 79.072
+            },
+            "first": {
+              "ms": 606.252,
+              "p50": 4.19,
+              "p95": 14.275
+            },
+            "visible": {
+              "ms": 606.252,
+              "p50": 4.19,
+              "p95": 14.275
+            }
+          }
+        },
+        {
+          "cpu": 7317,
+          "hostBusy": 81.3,
+          "phase": {
+            "all": {
+              "ms": 7750.08,
+              "p50": 49.338,
+              "p95": 196.476
+            },
+            "eight": {
+              "ms": 4541.874,
+              "p50": 33.147,
+              "p95": 94.697
+            },
+            "first": {
+              "ms": 799.169,
+              "p50": 5.452,
+              "p95": 19.217
+            },
+            "visible": {
+              "ms": 799.169,
+              "p50": 5.452,
+              "p95": 19.217
+            }
+          }
+        }
+      ],
+      "viewport": [
+        {
+          "cpu": 4169,
+          "hostBusy": 92.7,
+          "phase": {
+            "all": {
+              "ms": 4639.603,
+              "p50": 26.203,
+              "p95": 127.241
+            },
+            "eight": {
+              "ms": 3340.964,
+              "p50": 22.326,
+              "p95": 80.204
+            },
+            "first": {
+              "ms": 3340.964,
+              "p50": 22.326,
+              "p95": 80.204
+            },
+            "visible": {
+              "ms": 3340.964,
+              "p50": 22.326,
+              "p95": 80.204
+            }
+          }
+        },
+        {
+          "cpu": 3215,
+          "hostBusy": 73.1,
+          "phase": {
+            "all": {
+              "ms": 3376.598,
+              "p50": 19.172,
+              "p95": 89.409
+            },
+            "eight": {
+              "ms": 2390.829,
+              "p50": 15.022,
+              "p95": 67.964
+            },
+            "first": {
+              "ms": 2390.829,
+              "p50": 15.022,
+              "p95": 67.964
+            },
+            "visible": {
+              "ms": 2390.829,
+              "p50": 15.022,
+              "p95": 67.964
+            }
+          }
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Measure time until the first map pixels and the complete view are visible through a real desktop bridge, including cancellation after a pan.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Release the first tile before waiting for a full group of eight",
+  "updates": [
+    "G116"
+  ]
+}

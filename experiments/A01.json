@@ -1,0 +1,52 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/build.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/transfer.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/verify.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/address_pages.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/verify_all.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/README.md"
+    }
+  ],
+  "finding": "German address storage fell 66.28%, from 1,307.56 to 440.90 MB. Reopening verified every ID and coordinate byte for 20,397,572 records.",
+  "id": "A01",
+  "limits": "A distinct layout needs compatible readers and the normalized German reference schema.",
+  "metrics": {
+    "input_bytes": 1307557888,
+    "output_bytes": 440896512,
+    "pages": 415848,
+    "rows": 20397572,
+    "zip_bytes": [
+      752900913,
+      383869206
+    ]
+  },
+  "needs": "Matching compact Germany address ZIP.",
+  "next_test": "Verify another region with the same dictionary and page limits.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Compressed address pages"
+}

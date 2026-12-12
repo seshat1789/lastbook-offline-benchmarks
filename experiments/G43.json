@@ -1,0 +1,328 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G42"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/bench.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/build.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/joint.c"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/joint.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/paired.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/results.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/smoke.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/split.c"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/split.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/mapscope/timings.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/ordered-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/ordered-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/metadata.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/rg04.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/mapscope/tg07.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/build.json"
+    }
+  ],
+  "finding": "Sharing Wasm memory saved 983,040 bytes. In a paired replay ZG09 decoded 35.1% fewer words than TG07. Median time fell from 10.967 to 8.965 ms and process CPU from 2,827 to 2,329 ms. Raw p95 rose from 37.975 to 39.743 ms.",
+  "id": "G43",
+  "limits": "A separate four-way rotation had better tails for ZG09. Paired passes alternate every six views with cleared caches. Linear memory excludes JavaScript objects and process overhead.",
+  "metrics": {
+    "comparison": {
+      "merged": {
+        "by_view": {
+          "n": 72,
+          "p50": 19.277,
+          "p95": 67.406,
+          "peak": 104.758,
+          "total": 1950.422
+        },
+        "bytes": 76243528,
+        "cpu_us": 7906000,
+        "decodedBytes": 268445760,
+        "high": {
+          "n": 45,
+          "p50": 14.469,
+          "p95": 46.011,
+          "peak": 67.406,
+          "total": 953.85
+        },
+        "low": {
+          "n": 27,
+          "p50": 24.332,
+          "p95": 92.19,
+          "peak": 104.758,
+          "total": 996.572
+        },
+        "reads": 8384,
+        "words": 62220048
+      },
+      "previous": {
+        "by_view": {
+          "n": 72,
+          "p50": 16.914,
+          "p95": 71.159,
+          "peak": 125.797,
+          "total": 1947.179
+        },
+        "bytes": 76243528,
+        "cpu_us": 7953000,
+        "decodedBytes": 268445760,
+        "high": {
+          "n": 45,
+          "p50": 15.032,
+          "p95": 48.52,
+          "peak": 60.096,
+          "total": 959.252
+        },
+        "low": {
+          "n": 27,
+          "p50": 23.276,
+          "p95": 111.098,
+          "peak": 125.797,
+          "total": 987.927
+        },
+        "reads": 8384,
+        "words": 62220048
+      },
+      "split": {
+        "by_view": {
+          "n": 72,
+          "p50": 13.306,
+          "p95": 47.402,
+          "peak": 64.835,
+          "total": 1322.686
+        },
+        "bytes": 76422204,
+        "cpu_us": 5797000,
+        "decodedBytes": 172804312,
+        "high": {
+          "n": 45,
+          "p50": 13.089,
+          "p95": 44.092,
+          "peak": 56.376,
+          "total": 788.349
+        },
+        "low": {
+          "n": 27,
+          "p50": 15.41,
+          "p95": 60.1,
+          "peak": 64.835,
+          "total": 534.337
+        },
+        "reads": 8420,
+        "words": 40364040
+      },
+      "whole": {
+        "by_view": {
+          "n": 72,
+          "p50": 15.391,
+          "p95": 54.59,
+          "peak": 72.689,
+          "total": 1527.722
+        },
+        "bytes": 76559076,
+        "cpu_us": 6140000,
+        "decodedBytes": 172804312,
+        "high": {
+          "n": 45,
+          "p50": 14.018,
+          "p95": 47.022,
+          "peak": 57.179,
+          "total": 874.394
+        },
+        "low": {
+          "n": 27,
+          "p50": 17.693,
+          "p95": 55.239,
+          "peak": 72.689,
+          "total": 653.328
+        },
+        "reads": 8432,
+        "words": 40364040
+      }
+    },
+    "linear_memory_bytes": {
+      "after": 2949120,
+      "before": 3932160
+    },
+    "paired": {
+      "merged": {
+        "all": {
+          "n": 144,
+          "p50": 10.967,
+          "p95": 37.975,
+          "peak": 91.46,
+          "total": 2287.829
+        },
+        "by_view": {
+          "n": 72,
+          "p50": 10.363,
+          "p95": 47.211,
+          "peak": 73.328,
+          "total": 1143.923
+        },
+        "bytes": 38121764,
+        "cpu_us": 2827000,
+        "decodedBytes": 134222880,
+        "high": {
+          "n": 45,
+          "p50": 9.022,
+          "p95": 30.006,
+          "peak": 31.726,
+          "total": 567.904
+        },
+        "highStreams": 0,
+        "leaves": 12846,
+        "low": {
+          "n": 27,
+          "p50": 11.359,
+          "p95": 64.269,
+          "peak": 73.328,
+          "total": 576.019
+        },
+        "lowStreams": 0,
+        "memo_peak": 1048576,
+        "pages": 12672,
+        "reads": 4192,
+        "rounds_us": [
+          1591000,
+          1236000
+        ],
+        "rows": 1622016,
+        "splitHeaders": 0,
+        "streams": 12672,
+        "vector_peak": 1048532,
+        "words": 31110024
+      },
+      "rounds": 2,
+      "split": {
+        "all": {
+          "n": 144,
+          "p50": 8.965,
+          "p95": 39.743,
+          "peak": 62.756,
+          "total": 2083.475
+        },
+        "by_view": {
+          "n": 72,
+          "p50": 8.929,
+          "p95": 35.56,
+          "peak": 54.937,
+          "total": 1041.756
+        },
+        "bytes": 38211102,
+        "cpu_us": 2329000,
+        "decodedBytes": 86402156,
+        "high": {
+          "n": 45,
+          "p50": 8.661,
+          "p95": 30.703,
+          "peak": 37.471,
+          "total": 593.94
+        },
+        "highStreams": 5064,
+        "leaves": 12846,
+        "low": {
+          "n": 27,
+          "p50": 10.064,
+          "p95": 46.577,
+          "peak": 54.937,
+          "total": 447.816
+        },
+        "lowStreams": 12460,
+        "memo_peak": 1048576,
+        "pages": 12672,
+        "reads": 4210,
+        "rounds_us": [
+          1127000,
+          1202000
+        ],
+        "rows": 933906,
+        "splitHeaders": 12536,
+        "streams": 17660,
+        "vector_peak": 1047100,
+        "words": 20182020
+      }
+    },
+    "rounds": 4
+  },
+  "needs": "",
+  "next_test": "Check the same paths in a longer trip and measure complete memory use on limited hardware.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Share WebAssembly memory and decode only required zoom sections",
+  "updates": [
+    "G38",
+    "G41"
+  ]
+}

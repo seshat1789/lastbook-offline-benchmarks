@@ -1,0 +1,142 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G143"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/ri-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/de-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/up17/ny-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/base-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/ri-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/de-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/uspaths/us17/ny-verify.json"
+    }
+  ],
+  "finding": "Both candidates reopened and verified all 71,564 pages and 9,159,945 stored features, reconstructing the IX03 and compressed GX03 streams. Across all six region orders, 276 queries returned 268,838 combined rows. Thirty crossing queries returned 64,471 rows and covered 29,667 matching New York and Rhode Island detail IDs. Six modified dependency descriptions per format were rejected.",
+  "id": "G144",
+  "limits": "The identical detail records remain on disk in both states. The combined reader removes repeats during queries. Signed coordinate handling and the existing unsplit US page layout remain necessary.",
+  "metrics": {
+    "crossing": {
+      "boundary_queries": 0,
+      "combined": 64471,
+      "common_base": 4549,
+      "distinct_repeated_ids": 29667,
+      "low_zoom_queries": 0,
+      "order_count": 6,
+      "overlap_queries": 30,
+      "queries": 30,
+      "raw": 104148,
+      "repeated_detail": 30579,
+      "union_sha256": "55f381fa7019901919b2e42f3ebede9af560b273766ea5f87bad71a1c6d86f4a"
+    },
+    "modified": [
+      "prior format",
+      "wrong cutoff",
+      "stale base",
+      "region swap",
+      "missing warning",
+      "missing dependency"
+    ],
+    "overlap": {
+      "de_ny": 0,
+      "decoded_leaves": {
+        "de": 427007,
+        "ny": 4323308,
+        "ri": 272029
+      },
+      "identical_leaves": 29667,
+      "overlap_id_digest": "7a8716f21f99abf3e5804ad4d477d93e61630d714fd356f9a728be0712a281a3",
+      "ri_de": 0,
+      "ri_ny": 29667,
+      "windows": 30,
+      "zoom": 16
+    },
+    "trace": {
+      "boundary_queries": 12,
+      "combined": 268838,
+      "common_base": 75427,
+      "distinct_repeated_ids": 97,
+      "low_zoom_queries": 16,
+      "order_count": 6,
+      "overlap_queries": 12,
+      "queries": 276,
+      "raw": 419789,
+      "repeated_detail": 97,
+      "union_sha256": "fce351c0c436fc47f784cddbf62efc5dd581747080ec877627a2f9fb37f0e5d1"
+    }
+  },
+  "needs": "",
+  "next_test": "Try mixed revisions and a live state removal during a crossing query with the original references available.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Reconstruct every US geometry and index stream and merge crossing queries",
+  "updates": [
+    "G89",
+    "G91"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "superseded",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "staging-results.json"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "staging.py"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "REPLAY.md"
+    }
+  ],
+  "finding": "A 64 MiB staging rehearsal resumed with the first five parts intact. One changed byte refetched part 3.",
+  "id": "S01",
+  "limits": "Interruption used a test hook. One 4 MiB buffer was modeled.",
+  "metrics": {
+    "afterOneChangedByte": [
+      3
+    ],
+    "earlierPartsRefetched": 0,
+    "existingLibraryUnchanged": true,
+    "interruptedPart": 5,
+    "metadataAndStagedFiles": 67110076,
+    "partBytes": 4194304,
+    "parts": 17,
+    "payload": 67108894,
+    "peakWithOneBuffer": 71304380,
+    "peak_includes_modeled_buffer": true,
+    "wholeZipAndFilesVerified": true,
+    "zip": 67110076
+  },
+  "needs": "",
+  "next_test": "Use the real process-kill tests in S02 and S04.",
+  "replaces": [],
+  "round": "A",
+  "superseded_by": [
+    "S02"
+  ],
+  "title": "In-memory publisher"
+}

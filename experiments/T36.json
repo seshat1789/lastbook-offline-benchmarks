@@ -1,0 +1,182 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/de-trial.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/ri-trial.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/sample.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tiles.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-tiles.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    }
+  ],
+  "finding": "The 3,469,355,657-byte Texas map matched its published digest. One streamed extraction covered all 11 members and produced 5,779,706,419 bytes. The terrain, buildings, water, national and place lengths and CRCs matched the earlier directory survey. Eight controlled failures left no partial destination or change to the prior trial.",
+  "id": "T36",
+  "limits": "This verifies inputs for subsequent Texas comparisons. Some member digests were recorded at extraction without an independent published hash. The archive excludes the separately distributed address index.",
+  "metrics": {
+    "edition": "2026-11-13",
+    "installed": 5779706419,
+    "members": {
+      "derived/geo/buildings.sqlite": {
+        "bytes": 597504000,
+        "crc32": 1451246885,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "a5aba99237a69fd1472e6e4b68617c09216825a8fd8e15a163bc49de4e0f387f",
+        "zip_payload": 481420467
+      },
+      "derived/geo/crops.sqlite": {
+        "bytes": 17657856,
+        "crc32": 2355219801,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "8694ee5e8cf655ad40870d457049f59b983478afb3ca559a86fcac92e648ec50",
+        "zip_payload": 6538587
+      },
+      "derived/geo/map.sqlite": {
+        "bytes": 36864,
+        "crc32": 2195389981,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "f3405bdb99b5d5d0a21d2ceb0e106e857c0c3581b2cdf33f0059ab7e311a223c",
+        "zip_payload": 622
+      },
+      "derived/geo/national-status.json": {
+        "bytes": 60,
+        "crc32": 2119329660,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "b06f8debd84a99b83aaf98120e7c8911953a21f21ba61fc2a9ba40514a49cfea",
+        "zip_payload": 52
+      },
+      "derived/geo/national.sqlite": {
+        "bytes": 2728189952,
+        "crc32": 2371233701,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "dc854398850c754c1ea302f4232d92e1a5c4e4717b10d70287975d0ac0d0d8f4",
+        "zip_payload": 1019455220
+      },
+      "derived/geo/places.sqlite": {
+        "bytes": 31490048,
+        "crc32": 3033104643,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "32abd967a9799ec2e66e3b468b76faa34f5db1e8fda4ba7f5c3d6ac6d2694fa3",
+        "zip_payload": 9097940
+      },
+      "derived/geo/socal-cells.json": {
+        "bytes": 2,
+        "crc32": 223132457,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "zip_payload": 4
+      },
+      "derived/geo/terrain.sqlite": {
+        "bytes": 1683738624,
+        "crc32": 1598723721,
+        "independent_member_sha256": false,
+        "method": 0,
+        "sha256": "29c18064b723d1c88c2a7d3901ad5113c2f598e0903bba4242a6c5c27ead9870",
+        "zip_payload": 1683738624
+      },
+      "derived/geo/water.sqlite": {
+        "bytes": 715780096,
+        "crc32": 3778298475,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "d7147701b711c91b4fecfdf0eda347854ca793606a0a16a1675da4d9322d6a3f",
+        "zip_payload": 268178415
+      },
+      "library-data/geography/resources/atlas.sqlite": {
+        "bytes": 5308416,
+        "crc32": 1911992423,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "82e7836e942dfe52527d1641b2e99522f3a33deefe34471cfd6b3d3eee619ea1",
+        "zip_payload": 923684
+      },
+      "map-set.json": {
+        "bytes": 501,
+        "crc32": 3709954767,
+        "independent_member_sha256": false,
+        "method": 8,
+        "sha256": "2264a343e6f3a984ac134c52df76753d70af2e7360a3168f37388a1057574399",
+        "zip_payload": 246
+      }
+    },
+    "negative_controls": {
+      "crc": "member CRC mismatch",
+      "digest": "member digest mismatch",
+      "long_member": "long member",
+      "prior_trial": "destination must be new",
+      "short_budget": "scratch limit below selected payload",
+      "short_member": "short member",
+      "truncated_archive": "File is not a zip file",
+      "wrong_state_RI": "wrong archive length"
+    },
+    "source": {
+      "bytes": 3469355657,
+      "canonical_sha256": "1552fe988b213ffba4368f06d4af2b765b30f27b23e98299cc5d1315f6ec4cfa",
+      "comment_bytes": 0,
+      "descriptor_verified": true,
+      "members": 11,
+      "pinned_crc_entries": 8,
+      "raw_sha256": "1552fe988b213ffba4368f06d4af2b765b30f27b23e98299cc5d1315f6ec4cfa"
+    }
+  },
+  "needs": "",
+  "next_test": "Require exact member identities in rebuilt outputs and check missing or mismatched layers before reuse.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Verify a complete Texas archive before reusing its layers",
+  "updates": [
+    "G216"
+  ]
+}

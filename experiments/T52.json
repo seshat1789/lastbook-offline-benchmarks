@@ -1,0 +1,259 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "T44"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/access.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/access.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/files.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/frontier.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/frontier.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/checkdp/tx.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/build.json"
+    }
+  ],
+  "finding": "An independent check of 28,209 Texas records matched the planner at all five depth limits. Each computed payload equaled its lower bound for the available encoded choices. The one-parent solution changed 98 records relative to fixed zooms. SQLite used 18 fewer overflow pages and three additional leaf pages, leaving 15 fewer 1 KiB pages.",
+  "id": "T52",
+  "limits": "This bounds the recorded direct and parent encodings for the chosen objective. It does not prove the smallest possible database size, alternate predictor, or fastest interaction.",
+  "metrics": {
+    "changed": 98,
+    "checked_reference": true,
+    "pages": {
+      "fixed": {
+        "internal": 173,
+        "leaf": 18022,
+        "overflow": 658739
+      },
+      "one": {
+        "internal": 173,
+        "leaf": 18025,
+        "overflow": 658721
+      }
+    },
+    "policies": {
+      "chain": {
+        "charged_paths": 0,
+        "cold_gets": 126319,
+        "cold_payload": 4727285085,
+        "converted": 26797,
+        "gap": 0,
+        "lower": 632340139,
+        "max_parents": 4,
+        "paths": 0,
+        "payload": 632340139,
+        "penalty": 0,
+        "tied_states": 0
+      },
+      "direct": {
+        "charged_paths": 26797,
+        "cold_gets": 28209,
+        "cold_payload": 834939460,
+        "converted": 0,
+        "gap": 0,
+        "lower": 834939460,
+        "max_parents": 0,
+        "paths": 26797,
+        "payload": 834939460,
+        "penalty": 202599321,
+        "tied_states": 0
+      },
+      "fixed": {
+        "cold_gets": 49396,
+        "cold_payload": 1490047207,
+        "converted": 21187,
+        "max_parents": 1,
+        "payload": 684751684
+      },
+      "one": {
+        "charged_paths": 11893,
+        "cold_gets": 49370,
+        "cold_payload": 1489671063,
+        "converted": 21161,
+        "gap": 0,
+        "lower": 684735011,
+        "max_parents": 1,
+        "paths": 26429,
+        "payload": 684735011,
+        "penalty": 52394872,
+        "tied_states": 0
+      },
+      "three": {
+        "charged_paths": 1662,
+        "cold_gets": 99491,
+        "cold_payload": 3473666293,
+        "converted": 26417,
+        "gap": 0,
+        "lower": 637200155,
+        "max_parents": 3,
+        "paths": 19820,
+        "payload": 637200155,
+        "penalty": 4860016,
+        "tied_states": 0
+      },
+      "two": {
+        "charged_paths": 4545,
+        "cold_gets": 73451,
+        "cold_payload": 2369332774,
+        "converted": 25425,
+        "gap": 0,
+        "lower": 647790328,
+        "max_parents": 2,
+        "paths": 25064,
+        "payload": 647790328,
+        "penalty": 15450189,
+        "tied_states": 0
+      }
+    },
+    "rows": 28209,
+    "weighted": [
+      {
+        "charged_paths": 11849,
+        "cold_gets": 49198,
+        "cold_payload": 1486605584,
+        "converted": 20989,
+        "lower": 69961702184,
+        "max_parents": 1,
+        "paths": 26270,
+        "payload": 684750966,
+        "penalty": 5030963926,
+        "price_percent": 1,
+        "tied_states": 0
+      },
+      {
+        "charged_paths": 11661,
+        "cold_gets": 48421,
+        "cold_payload": 1470585629,
+        "converted": 20212,
+        "lower": 75879606245,
+        "max_parents": 1,
+        "paths": 25357,
+        "payload": 685266781,
+        "penalty": 4199580175,
+        "price_percent": 5,
+        "tied_states": 0
+      },
+      {
+        "charged_paths": 11106,
+        "cold_gets": 46946,
+        "cold_payload": 1436798131,
+        "converted": 18737,
+        "lower": 83154855310,
+        "max_parents": 1,
+        "paths": 23719,
+        "payload": 687868740,
+        "penalty": 3170816470,
+        "price_percent": 10,
+        "tied_states": 0
+      },
+      {
+        "charged_paths": 8157,
+        "cold_gets": 41086,
+        "cold_payload": 1274659486,
+        "converted": 12877,
+        "lower": 96859619220,
+        "max_parents": 1,
+        "paths": 16120,
+        "payload": 713664295,
+        "penalty": 1240606420,
+        "price_percent": 20,
+        "tied_states": 0
+      },
+      {
+        "charged_paths": 1063,
+        "cold_gets": 31597,
+        "cold_payload": 954471896,
+        "converted": 3388,
+        "lower": 108036940380,
+        "max_parents": 1,
+        "paths": 1590,
+        "payload": 794027835,
+        "penalty": 83466520,
+        "price_percent": 30,
+        "tied_states": 0
+      },
+      {
+        "charged_paths": 2,
+        "cold_gets": 28294,
+        "cold_payload": 836631192,
+        "converted": 85,
+        "lower": 125230373900,
+        "max_parents": 1,
+        "paths": 2,
+        "payload": 833988143,
+        "penalty": 52050,
+        "price_percent": 50,
+        "tied_states": 0
+      },
+      {
+        "charged_paths": 0,
+        "cold_gets": 28213,
+        "cold_payload": 834951045,
+        "converted": 4,
+        "lower": 166987620500,
+        "max_parents": 1,
+        "paths": 0,
+        "payload": 834925160,
+        "penalty": 0,
+        "price_percent": 100,
+        "tied_states": 0
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat the page accounting with alternative page sizes and compare weighted policies on independent routes.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Verify the dependency planner independently and account for SQLite page effects",
+  "updates": [
+    "T32"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/actual.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/anchors.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/build.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/inventory.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/live.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/model.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/model.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/slice.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/warm/slice.mjs"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-scatter.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-cost.json"
+    }
+  ],
+  "finding": "A 21,294,043-byte local addition lowered requested payloads on the 411-key scattered trace from 66,153,870 to 34,799,249 bytes. The 92,949,012-byte version reached 22,823,543 bytes in 1,016 reads. On the nearby trace either version increased the earlier 8,912,983 bytes to 9,083,019. The original prediction chain remained available.",
+  "id": "T58",
+  "limits": "The counts combine the additional file and terrain records. They exclude the work of building the local copy. The two traces are deliberately different and cannot establish how frequently this cache would help.",
+  "metrics": {
+    "full_bytes": 92949012,
+    "partial": {
+      "bytes": 21294043,
+      "entries": 1365,
+      "sha256": "c706401319eb6451e212574a8196a90e6c678bfbde0e204a25f210beceeaa32c"
+    },
+    "reads": {
+      "both": {
+        "pans": {
+          "absent": 9,
+          "auxBytes": 170036,
+          "auxCalls": 12,
+          "bytes": 8912983,
+          "calls": 278,
+          "failed": 0,
+          "hits": 333,
+          "sha256": "db6009d6cbd10272da6ee4536fa4fdae6860efe767516e5146b0c0d0f7153908",
+          "totalBytes": 9083019,
+          "totalCalls": 290
+        },
+        "scatter": {
+          "absent": 0,
+          "auxBytes": 5328703,
+          "auxCalls": 375,
+          "bytes": 17494840,
+          "calls": 641,
+          "failed": 0,
+          "hits": 1,
+          "sha256": "6168332e8b6c2a9346a08c7e54c968563eb589da72d29ea3353e154ed230e2b3",
+          "totalBytes": 22823543,
+          "totalCalls": 1016
+        }
+      },
+      "first": {
+        "pans": {
+          "absent": 9,
+          "auxBytes": 170036,
+          "auxCalls": 12,
+          "bytes": 8912983,
+          "calls": 278,
+          "failed": 0,
+          "hits": 333,
+          "sha256": "db6009d6cbd10272da6ee4536fa4fdae6860efe767516e5146b0c0d0f7153908",
+          "totalBytes": 9083019,
+          "totalCalls": 290
+        },
+        "scatter": {
+          "absent": 0,
+          "auxBytes": 5989093,
+          "auxCalls": 376,
+          "bytes": 28810156,
+          "calls": 968,
+          "failed": 0,
+          "hits": 0,
+          "sha256": "6168332e8b6c2a9346a08c7e54c968563eb589da72d29ea3353e154ed230e2b3",
+          "totalBytes": 34799249,
+          "totalCalls": 1344
+        }
+      },
+      "negative": {
+        "absent": 0,
+        "auxBytes": 99644,
+        "auxCalls": 7,
+        "bytes": 662447,
+        "calls": 18,
+        "failed": 7,
+        "hits": 0,
+        "sha256": "944e35e39aef049995f51b23de3f10ad32dc5d99c33fe94db4a2c9bf6a8e08b7",
+        "totalBytes": 762091,
+        "totalCalls": 25
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare first-use cost, sustained battery use and future invalidation with the simpler policy of shipping one-parent records.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Trade local storage for fewer scattered terrain dependencies",
+  "updates": [
+    "T32",
+    "G239"
+  ]
+}

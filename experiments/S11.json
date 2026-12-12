@@ -1,0 +1,86 @@
+{
+  "area": "Installation",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "S10"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/cancel-after-carry.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/recovery/pending-io.patch"
+    }
+  ],
+  "finding": "Canceling the finished job through the API after an interrupted move also erased both test assets. A separate change kept both in a recovery folder.",
+  "id": "S11",
+  "limits": "The normal completion screen has no Cancel button. Recovery can keep surplus files and does not restore them automatically.",
+  "metrics": {
+    "guarded_interrupted_cancel": {
+      "catalog": "old",
+      "code": "cancelled",
+      "in_library": 0,
+      "in_staging": 0,
+      "in_tree": 2,
+      "job": true,
+      "kept_markers": 2,
+      "old_listed": 0,
+      "pending": false,
+      "prior_checks": true,
+      "staged": false
+    },
+    "guarded_ordinary_cancel": {
+      "catalog": "old",
+      "code": "cancelled",
+      "in_library": 2,
+      "in_staging": 0,
+      "in_tree": 2,
+      "job": true,
+      "kept_markers": 0,
+      "old_listed": 0,
+      "pending": false,
+      "prior_checks": true,
+      "staged": false
+    },
+    "interrupted_cancel": {
+      "catalog": "old",
+      "code": "cancelled",
+      "in_library": 0,
+      "in_staging": 0,
+      "in_tree": 0,
+      "job": true,
+      "kept_markers": 0,
+      "old_listed": 0,
+      "pending": false,
+      "prior_checks": true,
+      "staged": false
+    }
+  },
+  "needs": "",
+  "next_test": "Check which real clients can trigger cancellation and how to identify retained files.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Direct cancellation after carrying files",
+  "updates": []
+}

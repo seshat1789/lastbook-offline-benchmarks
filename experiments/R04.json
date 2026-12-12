@@ -1,0 +1,49 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "U05"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/results.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/test_repair.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/repair_one.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/repair/README.md"
+    }
+  ],
+  "finding": "A 64 KiB repair without prior preparation transferred 66,228 bytes. With a trusted table, one bad byte in a 16.79 MB member required one 4 MiB range.",
+  "id": "R04",
+  "limits": "Unprepared mode reads nearly the entire local edition. Both paths stage the full affected file for atomic replacement.",
+  "metrics": {
+    "archive_bytes": 21051044,
+    "block_repair": {
+      "fetched_payload_bytes": 4194304,
+      "other_payload_bytes_read": 0,
+      "replacement_bytes": 16789561,
+      "requests": 1
+    },
+    "prepared_small_bytes": 65536,
+    "setup_directory_bytes": 692,
+    "tests": 21,
+    "unprepared_bytes": 66228
+  },
+  "needs": "Trusted original archive digest or a previously pinned block table.",
+  "next_test": "Test low free space, managed map overrides and preservation of personal edits.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Targeted repair"
+}

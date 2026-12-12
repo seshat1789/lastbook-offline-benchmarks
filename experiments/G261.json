@@ -1,0 +1,199 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G260"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/recipe.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/fallback.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/extended-proof.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/sharing/extended.json"
+    }
+  ],
+  "finding": "Recompressing the installed Rhode Island place database supplied 9,097,940 bytes locally for each Delaware, Texas and Florida archive. Two remaining ranges each reproduced all three full ZIP hashes. The 629-byte recipe left a net 27,293,191 fewer source bytes before protocol overhead. Nine fixture failures recovered through a full copy. An entirely corrupt source left no committed archive.",
+  "id": "G261",
+  "limits": "This replay used local files and a known compressor. It leaves installed size unchanged. The savings require a matching source, compatible recompression and reliable range support.",
+  "metrics": {
+    "controls": {
+      "controls": {
+        "all corrupt": {
+          "committed": 0,
+          "discarded": 2,
+          "received": 456,
+          "requests": 3,
+          "status": "rejected"
+        },
+        "changed": {
+          "committed": 1,
+          "discarded": 0,
+          "received": 437,
+          "requests": 1,
+          "status": "full"
+        },
+        "corrupt suffix": {
+          "committed": 1,
+          "discarded": 1,
+          "received": 456,
+          "requests": 3,
+          "status": "full"
+        },
+        "missing": {
+          "committed": 1,
+          "discarded": 0,
+          "received": 437,
+          "requests": 1,
+          "status": "full"
+        },
+        "oversize span": {
+          "committed": 1,
+          "discarded": 0,
+          "received": 437,
+          "requests": 1,
+          "status": "full"
+        },
+        "truncated first": {
+          "committed": 1,
+          "discarded": 1,
+          "received": 445,
+          "requests": 2,
+          "status": "full"
+        },
+        "unknown": {
+          "committed": 1,
+          "discarded": 0,
+          "received": 437,
+          "requests": 1,
+          "status": "full"
+        },
+        "valid": {
+          "committed": 1,
+          "discarded": 0,
+          "received": 19,
+          "requests": 2,
+          "status": "reused"
+        },
+        "wrong compressed digest": {
+          "committed": 1,
+          "discarded": 0,
+          "received": 437,
+          "requests": 1,
+          "status": "full"
+        },
+        "wrong offset": {
+          "committed": 1,
+          "discarded": 1,
+          "received": 456,
+          "requests": 3,
+          "status": "full"
+        },
+        "wrong version": {
+          "committed": 1,
+          "discarded": 0,
+          "received": 437,
+          "requests": 1,
+          "status": "full"
+        }
+      },
+      "fixture_reuse_bytes": 418,
+      "fixture_target_bytes": 437,
+      "real_level3_preflight_refused": true
+    },
+    "extended": {
+      "additional_original_bytes": 5869874018,
+      "additional_target_reads": 5842580198,
+      "gross_reuse": 27293820,
+      "net_if_served_once": 27293191,
+      "prior_donor_bytes": 819785797,
+      "recipe_bytes": 629
+    },
+    "replay": {
+      "donor": "RI",
+      "level": 6,
+      "recipe_bytes": 538,
+      "recipe_sha256": "a34ab5681ce3beb9046725964f3070768b72d340763352fb9973ca3127ab91ac",
+      "replays": {
+        "DE": {
+          "full_bytes": 855959072,
+          "local_deflate_bytes": 9097940,
+          "ranges_end_exclusive": [
+            [
+              0,
+              606262736
+            ],
+            [
+              615360676,
+              855959072
+            ]
+          ],
+          "sha256": "50ad2e0332da02f6d1657204655208371562d64527d4042018c7dc80a0b8ded6",
+          "target_bytes": 846861132
+        },
+        "TX": {
+          "full_bytes": 3469355657,
+          "local_deflate_bytes": 9097940,
+          "ranges_end_exclusive": [
+            [
+              0,
+              1507415406
+            ],
+            [
+              1516513346,
+              3469355657
+            ]
+          ],
+          "sha256": "1552fe988b213ffba4368f06d4af2b765b30f27b23e98299cc5d1315f6ec4cfa",
+          "target_bytes": 3460257717
+        }
+      },
+      "source_bytes": 31490048,
+      "zlib": "1.3.2"
+    }
+  },
+  "needs": "",
+  "next_test": "Test interrupted service, a server ignoring ranges and a full fallback on a device with barely enough space.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Reuse the ordinary local place member and reproduce three complete download hashes",
+  "updates": [
+    "T33"
+  ]
+}

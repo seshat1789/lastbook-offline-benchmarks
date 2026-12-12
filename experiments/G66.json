@@ -1,0 +1,299 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/bridge.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/build.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/checks.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/lean.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/outside.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/overview.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/parity.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/overview/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/check.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/archives.json"
+    }
+  ],
+  "finding": "A 47,217-byte cache of 12 zoom-5 tile responses replaced 127,580,921 geometry bytes for the first overview. Four initial views needed no TG07 reads. Through Kiel, zoom and pan the total fell from 129,568,379 to 35,496,421 bytes. All eight Chromium frames matched.",
+  "id": "G66",
+  "limits": "Geometry and overview file reads only. The prototype also consults 258,123 bytes of receipt, marker and renderer inputs. Other map layers and app startup are separate. One viewport on a verified experimental install. No timing or energy claim.",
+  "metrics": {
+    "overview": {
+      "raw": 248915,
+      "sourceReceipt": "7a444067da932af82264c0ed2f4ad144c52a2d7da7244d7701b14de4fdc792a2",
+      "trusted": {
+        "bytes": 47217,
+        "generation": "69d85bed02e0391ddfa6ef457a308e114b2de5b3be57b350c7ed88d46584622a",
+        "sha256": "140499dd8d5dc035f9f78764a9f1d007ca5e9242acecc9ef28fac0b9044ef864"
+      }
+    },
+    "pixels": {
+      "lean": [
+        {
+          "label": "Germany",
+          "pixels": true
+        },
+        {
+          "label": "zoom out",
+          "pixels": true
+        },
+        {
+          "label": "pan east",
+          "pixels": true
+        },
+        {
+          "label": "whole map",
+          "pixels": true
+        },
+        {
+          "label": "Kiel",
+          "pixels": true
+        },
+        {
+          "label": "zoom in",
+          "pixels": true
+        },
+        {
+          "label": "pan streets",
+          "pixels": true
+        },
+        {
+          "label": "return",
+          "pixels": true
+        }
+      ],
+      "node": "v24.22.1",
+      "trial": [
+        {
+          "label": "Germany",
+          "pixels": true
+        },
+        {
+          "label": "zoom out",
+          "pixels": true
+        },
+        {
+          "label": "pan east",
+          "pixels": true
+        },
+        {
+          "label": "whole map",
+          "pixels": true
+        },
+        {
+          "label": "Kiel",
+          "pixels": true
+        },
+        {
+          "label": "zoom in",
+          "pixels": true
+        },
+        {
+          "label": "pan streets",
+          "pixels": true
+        },
+        {
+          "label": "return",
+          "pixels": true
+        }
+      ]
+    },
+    "route": {
+      "build": [
+        {
+          "label": "Germany",
+          "tgAndOverviewBytes": 127580921,
+          "tgReads": 26685
+        },
+        {
+          "label": "zoom out",
+          "tgAndOverviewBytes": 127580921,
+          "tgReads": 26685
+        },
+        {
+          "label": "pan east",
+          "tgAndOverviewBytes": 127580921,
+          "tgReads": 26685
+        },
+        {
+          "label": "whole map",
+          "tgAndOverviewBytes": 127580921,
+          "tgReads": 26685
+        },
+        {
+          "label": "Kiel",
+          "tgAndOverviewBytes": 129172481,
+          "tgReads": 27424
+        },
+        {
+          "label": "zoom in",
+          "tgAndOverviewBytes": 129511115,
+          "tgReads": 27670
+        },
+        {
+          "label": "pan streets",
+          "tgAndOverviewBytes": 129568379,
+          "tgReads": 27709
+        },
+        {
+          "label": "return",
+          "tgAndOverviewBytes": 129568379,
+          "tgReads": 27709
+        }
+      ],
+      "lean": [
+        {
+          "label": "Germany",
+          "tgAndOverviewBytes": 47217,
+          "tgReads": 0
+        },
+        {
+          "label": "zoom out",
+          "tgAndOverviewBytes": 47217,
+          "tgReads": 0
+        },
+        {
+          "label": "pan east",
+          "tgAndOverviewBytes": 47217,
+          "tgReads": 0
+        },
+        {
+          "label": "whole map",
+          "tgAndOverviewBytes": 47217,
+          "tgReads": 0
+        },
+        {
+          "label": "Kiel",
+          "tgAndOverviewBytes": 35595536,
+          "tgReads": 886
+        },
+        {
+          "label": "zoom in",
+          "tgAndOverviewBytes": 36560732,
+          "tgReads": 1280
+        },
+        {
+          "label": "pan streets",
+          "tgAndOverviewBytes": 36791707,
+          "tgReads": 1372
+        },
+        {
+          "label": "return",
+          "tgAndOverviewBytes": 36791707,
+          "tgReads": 1372
+        }
+      ],
+      "trial": [
+        {
+          "label": "Germany",
+          "tgAndOverviewBytes": 47217,
+          "tgReads": 0
+        },
+        {
+          "label": "zoom out",
+          "tgAndOverviewBytes": 47217,
+          "tgReads": 0
+        },
+        {
+          "label": "pan east",
+          "tgAndOverviewBytes": 47217,
+          "tgReads": 0
+        },
+        {
+          "label": "whole map",
+          "tgAndOverviewBytes": 47217,
+          "tgReads": 0
+        },
+        {
+          "label": "Kiel",
+          "tgAndOverviewBytes": 35100523,
+          "tgReads": 747
+        },
+        {
+          "label": "zoom in",
+          "tgAndOverviewBytes": 35439157,
+          "tgReads": 993
+        },
+        {
+          "label": "pan streets",
+          "tgAndOverviewBytes": 35496421,
+          "tgReads": 1032
+        },
+        {
+          "label": "return",
+          "tgAndOverviewBytes": 35496421,
+          "tgReads": 1032
+        }
+      ]
+    },
+    "verification_inputs": {
+      "combinedBytes": 258123,
+      "fingerprintFiles": 11,
+      "markerBytes": 5851,
+      "receiptBytes": 2435,
+      "rendererFingerprintBytes": 249837
+    }
+  },
+  "needs": "",
+  "next_test": "Try additional viewport sizes and languages. Measure total startup and first paint on slower devices including all metadata checks.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Serve the German opening view before opening TG07",
+  "updates": [
+    "G55",
+    "G56"
+  ]
+}

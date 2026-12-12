@@ -1,0 +1,461 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/clicks.cjs"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/coverage.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/first.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/history.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/second.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/selection/verify.py"
+    }
+  ],
+  "finding": "On #610, queuing Germany and then New York addresses fetched a state map despite the installed US map. The same extra 1,100,369 fixture bytes were requested after returning to Setup. With the state archive unavailable the original queue stalled. The candidate obtained New York addresses using the installed map. Reverse order, a state update and two other controls stayed unchanged.",
+  "id": "S55",
+  "limits": "The ten paired Chromium scenarios used generated regional libraries. The extra bytes belong to that fixture. Both changes ran together in the browser. The separate Python test failed with only the queue history fix.",
+  "metrics": {
+    "checks": {
+      "both_checks": {
+        "node_count": 28,
+        "node_failing": [],
+        "python_count": 12,
+        "python_failing": [],
+        "sha256": "b8e5839e59cddcedb5f48e19d0f45b18203f0e13dd8a1b1ddd71b1871d6b0b08"
+      },
+      "coverage": "eb78dbcfda451fcd4042b7b2d37bbd5a33d2340d1cc564219fb399824370890f",
+      "coverage_checks": {
+        "node_count": 28,
+        "node_failing": [
+          "a removed address search can be queued again"
+        ],
+        "python_count": 12,
+        "python_failing": [],
+        "sha256": "e0d227f0378b926cd8a0df6f783289375f0ae8ea1a35115867cc8fcd18c556b0"
+      },
+      "history": "3e1687c8cccbb0e614d91ff44c630206cd443b0ff4ec4d8e594f1e98e64e4286",
+      "history_checks": {
+        "node_count": 28,
+        "node_failing": [],
+        "python_count": 12,
+        "python_failing": [
+          "test_us_addresses_after_adding_another_country"
+        ],
+        "sha256": "21aca51c1b82d38c33a4ef041f2b2cd74626c06559c33d18611d9dfcdbb164ef"
+      },
+      "original_checks": {
+        "node_count": 28,
+        "node_failing": [
+          "a removed address search can be queued again"
+        ],
+        "python_count": 12,
+        "python_failing": [
+          "test_us_addresses_after_adding_another_country"
+        ],
+        "sha256": "d3537d7c42453b217c142a53de3c9434707f52e632b4f61f5f1a5d3e9ebe7cb5"
+      }
+    },
+    "chromium": "151.0.7922.34",
+    "contexts": 20,
+    "extra_archive_bytes": 1100369,
+    "results": [
+      {
+        "address_requests": [
+          [
+            null,
+            "NY"
+          ],
+          [
+            null,
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            "eu-de",
+            "NY"
+          ],
+          [
+            "eu-de",
+            null
+          ]
+        ],
+        "name": "queued",
+        "needed_reload": [
+          false,
+          false
+        ],
+        "payload": [
+          2450927,
+          1350558
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            "NY",
+            "NY"
+          ],
+          [
+            "NY",
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            "NY",
+            null
+          ],
+          [
+            "NY",
+            null
+          ]
+        ],
+        "name": "readd",
+        "needed_reload": [
+          true,
+          false
+        ],
+        "payload": [
+          1600741,
+          1600741
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            "NY",
+            null
+          ],
+          [
+            "NY",
+            null
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            null,
+            "eu-de"
+          ],
+          [
+            null,
+            "eu-de"
+          ]
+        ],
+        "name": "reverse",
+        "needed_reload": [
+          false,
+          false
+        ],
+        "payload": [
+          1350558,
+          1350558
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            null,
+            "NY"
+          ],
+          [
+            null,
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          false,
+          true
+        ],
+        "map_requests": [
+          [
+            "eu-de",
+            "NY"
+          ],
+          [
+            "eu-de",
+            null
+          ]
+        ],
+        "name": "missing",
+        "needed_reload": [
+          false,
+          false
+        ],
+        "payload": [
+          1100372,
+          1350558
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            "NY"
+          ],
+          [
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            "NY"
+          ],
+          [
+            null
+          ]
+        ],
+        "name": "return",
+        "needed_reload": [
+          false,
+          false
+        ],
+        "payload": [
+          1350555,
+          250186
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            "NY"
+          ],
+          [
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            "NY"
+          ],
+          [
+            "NY"
+          ]
+        ],
+        "name": "update",
+        "needed_reload": [
+          false,
+          false
+        ],
+        "payload": [
+          1350555,
+          1350555
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            "NY",
+            "CA",
+            "NY"
+          ],
+          [
+            "NY",
+            "CA",
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            "NY",
+            "CA",
+            null
+          ],
+          [
+            "NY",
+            "CA",
+            null
+          ]
+        ],
+        "name": "multiple",
+        "needed_reload": [
+          true,
+          false
+        ],
+        "payload": [
+          2951296,
+          2951296
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            "NY",
+            "DE",
+            "DE"
+          ],
+          [
+            "NY",
+            "DE",
+            "DE"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ]
+        ],
+        "name": "states",
+        "needed_reload": [
+          true,
+          false
+        ],
+        "payload": [
+          750558,
+          750558
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            null,
+            "DE"
+          ],
+          [
+            null,
+            "DE"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            "eu-de",
+            "DE"
+          ],
+          [
+            "eu-de",
+            "DE"
+          ]
+        ],
+        "name": "base",
+        "needed_reload": [
+          false,
+          false
+        ],
+        "payload": [
+          2450927,
+          2450927
+        ]
+      },
+      {
+        "address_requests": [
+          [
+            "CA",
+            "NY"
+          ],
+          [
+            "CA",
+            "NY"
+          ]
+        ],
+        "first_finished": [
+          true,
+          true
+        ],
+        "map_requests": [
+          [
+            null,
+            "NY"
+          ],
+          [
+            null,
+            "NY"
+          ]
+        ],
+        "name": "medium",
+        "needed_reload": [
+          false,
+          false
+        ],
+        "payload": [
+          1600741,
+          1600741
+        ]
+      }
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat with a real national pack and an out-of-date state map before changing the coverage check.",
+  "replaces": [],
+  "round": "U",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Keep national US map coverage when Setup activates another country",
+  "updates": []
+}

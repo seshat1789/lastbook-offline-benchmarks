@@ -1,0 +1,146 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A59"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/smoke.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/find.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/find-no-vfs.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/triangle.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_guard.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/tx_triangle.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/txaddress/README.md"
+    }
+  ],
+  "finding": "The G210 limit of 8,191 slabs rejected 160,253 first links across 9,283 Texas slabs. Both a wider link and a folded encoding restored the complete directory. Folding saved another 598,016 installed bytes and 262,687 ZIP bytes over A59. All layouts matched 356 ordered queries under each of two ranking policies, with and without instrumented reads.",
+  "id": "A60",
+  "limits": "Logical bytes requested fell about 52% on the stress-inclusive batches. Some qualified lookups and misses regressed. Four of 32 synthetic cases per policy retained an existing null-sort error. No such error appeared in the real selections. This variant needs a different reader and is excluded from the integrated results.",
+  "metrics": {
+    "boundary_cases": {
+      "boundary_links": 98280,
+      "invalid_links_rejected": 10
+    },
+    "full_batch": {
+      "centered": {
+        "calls": 356,
+        "nonempty": 291,
+        "null_sort_exceptions": 0,
+        "origin": {
+          "bytes": 845630224,
+          "opens": 356,
+          "packet_bytes": 18845508,
+          "packet_requests": 62549,
+          "reads": 103578
+        },
+        "results": 1428,
+        "triangle": {
+          "bytes": 400345872,
+          "opens": 356,
+          "packet_bytes": 9745113,
+          "packet_requests": 22788,
+          "reads": 49222
+        },
+        "wide": {
+          "bytes": 404065040,
+          "opens": 356,
+          "packet_bytes": 9745113,
+          "packet_requests": 22788,
+          "reads": 49676
+        }
+      },
+      "order640": {
+        "calls": 356,
+        "nonempty": 291,
+        "null_sort_exceptions": 0,
+        "origin": {
+          "bytes": 838740752,
+          "opens": 356,
+          "packet_bytes": 18649909,
+          "packet_requests": 61945,
+          "reads": 102737
+        },
+        "results": 1428,
+        "triangle": {
+          "bytes": 399133456,
+          "opens": 356,
+          "packet_bytes": 9658683,
+          "packet_requests": 22691,
+          "reads": 49074
+        },
+        "wide": {
+          "bytes": 402852624,
+          "opens": 356,
+          "packet_bytes": 9658683,
+          "packet_requests": 22691,
+          "reads": 49528
+        }
+      }
+    },
+    "physical": {
+      "origin": {
+        "installed": 89653248,
+        "zip": 81160329
+      },
+      "stock": {
+        "installed": 1557028864,
+        "zip": 498058820
+      },
+      "triangle": {
+        "installed": 89055232,
+        "zip": 80897642
+      },
+      "wide": {
+        "installed": 89907200,
+        "zip": 81331126
+      }
+    },
+    "rejected_links": 160253,
+    "slabs": 9283
+  },
+  "needs": "",
+  "next_test": "Investigate the sort exception separately. Compare the exact folded links on neighboring states and benchmark ordinary queries, including misses.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Represent all Texas address slabs in the number filter",
+  "updates": [
+    "G210",
+    "A58"
+  ]
+}

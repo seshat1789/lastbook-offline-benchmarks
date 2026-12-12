@@ -1,0 +1,119 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    }
+  ],
+  "finding": "Reusing 3,289 label tuples and storing integer offsets reduced the US places file from 31,490,048 to 15,454,208 bytes. All 222,333 ordered rows retained their names, row IDs and exact coordinates. Matched level-9 DEFLATE streams fell from 8,971,795 to 6,235,945 bytes.",
+  "id": "G214",
+  "limits": "The integrated package uses level 6 and retains token counts. Omitting counts yielded 13,000,704 installed bytes but may require extra tokenization for ranking. These results cover one verified US places file. Equal regional member signatures do not establish equal contents.",
+  "metrics": {
+    "lean": {
+      "bytes": 13000704,
+      "bytes_saved": 18489344,
+      "deflate": 5631588,
+      "deflate_saved": 3340207,
+      "labels": 3289,
+      "plan": [
+        "SCAN f VIRTUAL TABLE INDEX 0:M2",
+        "SEARCH p USING INTEGER PRIMARY KEY (rowid=?)",
+        "SEARCH l USING INTEGER PRIMARY KEY (rowid=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "sha256": "c16ab46ee49d489164b2b10f36269893214cf8d1818e1a505c6adc4d00f34aee",
+      "small_pairs": 184629,
+      "tables": {
+        "label": 253952,
+        "place_fts_config": 4096,
+        "place_fts_data": 6025216,
+        "place_fts_idx": 16384,
+        "point": 6696960,
+        "sqlite_schema": 4096
+      },
+      "verified": true
+    },
+    "projection": {
+      "kinds": {
+        "ZIP code area": 33791,
+        "county": 3222,
+        "town or neighborhood": 185320
+      },
+      "logical_sha256": "332771490ea1fd853ee62a0604dc61efdd21441e2c204409d1d99d946f72f396",
+      "rows": 222333
+    },
+    "ranked": {
+      "bytes": 15454208,
+      "bytes_saved": 16035840,
+      "deflate": 6235945,
+      "deflate_saved": 2735850,
+      "labels": 3289,
+      "plan": [
+        "SCAN f VIRTUAL TABLE INDEX 0:M2",
+        "SEARCH p USING INTEGER PRIMARY KEY (rowid=?)",
+        "SEARCH l USING INTEGER PRIMARY KEY (rowid=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "sha256": "01860b82ab2203c49b55f851c474333110cdfb489ef1db18d4c880894e9e4411",
+      "small_pairs": 184629,
+      "tables": {
+        "label": 253952,
+        "place_fts_config": 4096,
+        "place_fts_data": 6025216,
+        "place_fts_docsize": 2453504,
+        "place_fts_idx": 16384,
+        "point": 6696960,
+        "sqlite_schema": 4096
+      },
+      "verified": true
+    },
+    "source": {
+      "bytes": 31490048,
+      "deflate": 8971795,
+      "plan": [
+        "SCAN f VIRTUAL TABLE INDEX 0:M2",
+        "SEARCH p USING INTEGER PRIMARY KEY (rowid=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "sha256": "32abd967a9799ec2e66e3b468b76faa34f5db1e8fda4ba7f5c3d6ac6d2694fa3",
+      "tables": {
+        "place": 21995520,
+        "place_fts_config": 4096,
+        "place_fts_data": 6205440,
+        "place_fts_docsize": 2453504,
+        "place_fts_idx": 24576,
+        "sqlite_schema": 4096
+      }
+    },
+    "sqlite": "3.53.1",
+    "zlib": "1.3.2"
+  },
+  "needs": "",
+  "next_test": "Test a different places database such as California and reject any coordinate whose exact precision cannot be restored.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Keep ordinary place queries while storing repeated labels and coordinates more compactly",
+  "updates": [
+    "Q08",
+    "Q09",
+    "G102"
+  ]
+}

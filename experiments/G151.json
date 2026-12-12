@@ -1,0 +1,71 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "G149",
+    "G150"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/lines.mjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/reopen.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/update/review.py"
+    }
+  ],
+  "finding": "The 157-box replay matched 239,150 ordered rows. Sharing geometry saved another 430,362,803 peak bytes over sharing whole files alone. On PP14, read calls rose from 20,418 to 40,322 and geometry bytes from 114,749,072 to 118,856,458. LP12 rose from 19,960 to 39,287 calls.",
+  "id": "G151",
+  "limits": "Geometry reads include one extra 31,840-byte table at opening. The figures exclude pointer checks, address access, OS behavior and elapsed device time. Nearly doubling calls could matter on seek-sensitive media.",
+  "metrics": {
+    "after": {
+      "independentWholeFile": {
+        "readBytes": 114749072,
+        "readCalls": 20418
+      },
+      "test": {
+        "readBytes": 118856458,
+        "readCalls": 40322
+      }
+    },
+    "seed": {
+      "independentWholeFile": {
+        "readBytes": 113212184,
+        "readCalls": 19960
+      },
+      "test": {
+        "readBytes": 117123172,
+        "readCalls": 39287
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Benchmark the simpler whole-file option on slow storage before adding the split reader.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Count the extra read calls when geometry spans two files",
+  "updates": [
+    "G125",
+    "G128"
+  ]
+}

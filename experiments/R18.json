@@ -1,0 +1,193 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/folder-index.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/reopen-saved.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/reopen.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/reopen.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/saved/no-parser.json"
+    }
+  ],
+  "finding": "Opening the folder omitted the available transcript in both desktop bridge modes. Explicitly opening index.htm worked. The candidate restored the folder lookup and retained index.html precedence when both files existed.",
+  "id": "R18",
+  "limits": "Generated pages and two desktop bridge paths. The combined patch includes the optional transcript fix. Each change can be reviewed alone.",
+  "metrics": {
+    "no_parser": {
+      "buffer": {
+        "after": {
+          "explicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          },
+          "html_wins_if_both": true,
+          "implicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          }
+        },
+        "before": {
+          "explicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          },
+          "html_wins_if_both": true,
+          "implicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": false,
+            "status": 200
+          }
+        }
+      },
+      "stream": {
+        "after": {
+          "explicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          },
+          "html_wins_if_both": true,
+          "implicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          }
+        },
+        "before": {
+          "explicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          },
+          "html_wins_if_both": true,
+          "implicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": false,
+            "status": 200
+          }
+        }
+      }
+    },
+    "normal": {
+      "buffer": {
+        "after": {
+          "explicit": {
+            "body_present": true,
+            "link_local": true,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          },
+          "html_wins_if_both": true,
+          "implicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          }
+        },
+        "before": {
+          "explicit": {
+            "body_present": true,
+            "link_local": true,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          },
+          "html_wins_if_both": true,
+          "implicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": false,
+            "status": 200
+          }
+        }
+      },
+      "stream": {
+        "after": {
+          "explicit": {
+            "body_present": true,
+            "link_local": true,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          },
+          "html_wins_if_both": true,
+          "implicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          }
+        },
+        "before": {
+          "explicit": {
+            "body_present": true,
+            "link_local": true,
+            "new_track": false,
+            "old_track": true,
+            "status": 200
+          },
+          "html_wins_if_both": true,
+          "implicit": {
+            "body_present": true,
+            "link_local": false,
+            "new_track": false,
+            "old_track": false,
+            "status": 200
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check nested saved pages and a browser history restore with each filename.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Find transcripts for saved folders containing index.htm",
+  "updates": []
+}

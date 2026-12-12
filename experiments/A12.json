@@ -1,0 +1,257 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "alternative",
+  "depends_on": [
+    "A10"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/measure.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/measure.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/prefix.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct-after-prefix.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/census.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/census.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/reviewed-proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/tests.json"
+    }
+  ],
+  "finding": "For 36 selected broad prefixes, adding the short-name shortcut reduced median time from 355.86 to 10.19 ms. The slowest harder case rose from 711.86 to 727.28 ms.",
+  "id": "A12",
+  "limits": "Separate optimization timed without duplicate fallback. Missing terms can incur a second scan. Twelve selected prefixes drove the broad set.",
+  "metrics": {
+    "differences_de_to_de_prefix": 0,
+    "latency_ms": {
+      "city": {
+        "de": {
+          "max": 429.663,
+          "median": 114.48,
+          "n": 16
+        },
+        "de_prefix": {
+          "max": 458.311,
+          "median": 99.265,
+          "n": 16
+        },
+        "stock": {
+          "max": 486.206,
+          "median": 119.181,
+          "n": 16
+        }
+      },
+      "exact": {
+        "de": {
+          "max": 342.575,
+          "median": 57.088,
+          "n": 80
+        },
+        "de_prefix": {
+          "max": 335.802,
+          "median": 59.28,
+          "n": 80
+        },
+        "stock": {
+          "max": 215.849,
+          "median": 53.483,
+          "n": 80
+        }
+      },
+      "hard_prefix": {
+        "de": {
+          "max": 711.86,
+          "median": 126.269,
+          "n": 34
+        },
+        "de_prefix": {
+          "max": 727.276,
+          "median": 108.662,
+          "n": 34
+        },
+        "stock": {
+          "max": 709.252,
+          "median": 161.979,
+          "n": 34
+        }
+      },
+      "high_limit": {
+        "de": {
+          "max": 172.668,
+          "median": 88.827,
+          "n": 12
+        },
+        "de_prefix": {
+          "max": 171.158,
+          "median": 95.619,
+          "n": 12
+        },
+        "stock": {
+          "max": 145.592,
+          "median": 87.444,
+          "n": 12
+        }
+      },
+      "no_center": {
+        "de": {
+          "max": 163.707,
+          "median": 58.626,
+          "n": 80
+        },
+        "de_prefix": {
+          "max": 192.441,
+          "median": 56.091,
+          "n": 80
+        },
+        "stock": {
+          "max": 164.912,
+          "median": 56.002,
+          "n": 80
+        }
+      },
+      "postcode": {
+        "de": {
+          "max": 77.25,
+          "median": 9.053,
+          "n": 15
+        },
+        "de_prefix": {
+          "max": 50.228,
+          "median": 10.572,
+          "n": 15
+        },
+        "stock": {
+          "max": 72.123,
+          "median": 13.846,
+          "n": 15
+        }
+      },
+      "prefix_limits": {
+        "de": {
+          "max": 195.001,
+          "median": 140.955,
+          "n": 10
+        },
+        "de_prefix": {
+          "max": 147.857,
+          "median": 127.468,
+          "n": 10
+        },
+        "stock": {
+          "max": 153.534,
+          "median": 127.023,
+          "n": 10
+        }
+      },
+      "reverse": {
+        "de": {
+          "max": 152.673,
+          "median": 70.687,
+          "n": 16
+        },
+        "de_prefix": {
+          "max": 201.89,
+          "median": 62.696,
+          "n": 16
+        },
+        "stock": {
+          "max": 140.215,
+          "median": 54.978,
+          "n": 16
+        }
+      },
+      "shift": {
+        "de": {
+          "max": 140.595,
+          "median": 68.995,
+          "n": 16
+        },
+        "de_prefix": {
+          "max": 194.741,
+          "median": 65.865,
+          "n": 16
+        },
+        "stock": {
+          "max": 214.17,
+          "median": 61.122,
+          "n": 16
+        }
+      },
+      "short_prefix": {
+        "de": {
+          "max": 3015.634,
+          "median": 355.862,
+          "n": 36
+        },
+        "de_prefix": {
+          "max": 47.921,
+          "median": 10.192,
+          "n": 36
+        },
+        "stock": {
+          "max": 3887.066,
+          "median": 346.539,
+          "n": 36
+        }
+      }
+    },
+    "queries_per_reader": 315
+  },
+  "needs": "",
+  "next_test": "Benchmark misses and flat regional indexes before proposing it.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Prefer short names for short prefixes",
+  "updates": []
+}

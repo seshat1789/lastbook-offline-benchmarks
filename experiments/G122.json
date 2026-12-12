@@ -1,0 +1,161 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G121"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/review.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/capture.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/pins/evidence.json"
+    }
+  ],
+  "finding": "Four additional layouts hit both caches. Two different aspect ratios missed the pin cache and needed 7,935,673 selected bytes each. Adding those two keys after evaluation cost 14,422,416 one-time SQLite read bytes and 32 stored bytes. Eight direct lookups then matched. A delayed map response added 98,604 SQLite bytes to the combined variant.",
+  "id": "G122",
+  "limits": "The two added keys were checked by direct readback after seeing misses. They have no independent browser validation yet. Eleven early chat resize events occurred across the 37 desktop browser sessions.",
+  "metrics": {
+    "earlyResizeEvents": 11,
+    "extra": {
+      "desktop980": {
+        "bundle-extra": {
+          "cache": {
+            "bytes": 9049,
+            "hits": 3,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 718321,
+          "sqlCalls": 17
+        },
+        "control-extra": {
+          "cache": {},
+          "selectedReadBytes": 8326548,
+          "sqlCalls": 1883
+        }
+      },
+      "phone395": {
+        "bundle-extra": {
+          "cache": {
+            "bytes": 9049,
+            "hits": 3,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 718321,
+          "sqlCalls": 17
+        },
+        "control-extra": {
+          "cache": {},
+          "selectedReadBytes": 8326548,
+          "sqlCalls": 1883
+        }
+      },
+      "phone430": {
+        "bundle-extra": {
+          "cache": {
+            "bytes": 9049,
+            "hits": 3,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 718321,
+          "sqlCalls": 17
+        },
+        "control-extra": {
+          "cache": {},
+          "selectedReadBytes": 8326548,
+          "sqlCalls": 1883
+        }
+      },
+      "short980": {
+        "bundle-extra": {
+          "cache": {
+            "bytes": 9049,
+            "hits": 1,
+            "misses": 2,
+            "state": "verified"
+          },
+          "selectedReadBytes": 7935673,
+          "sqlCalls": 1781
+        },
+        "control-extra": {
+          "cache": {},
+          "selectedReadBytes": 8326548,
+          "sqlCalls": 1883
+        }
+      },
+      "tablet840": {
+        "bundle-extra": {
+          "cache": {
+            "bytes": 9049,
+            "hits": 3,
+            "misses": 0,
+            "state": "verified"
+          },
+          "selectedReadBytes": 789737,
+          "sqlCalls": 17
+        },
+        "control-extra": {
+          "cache": {},
+          "selectedReadBytes": 8348812,
+          "sqlCalls": 1871
+        }
+      },
+      "tall360": {
+        "bundle-extra": {
+          "cache": {
+            "bytes": 9049,
+            "hits": 1,
+            "misses": 2,
+            "state": "verified"
+          },
+          "selectedReadBytes": 7935673,
+          "sqlCalls": 1781
+        },
+        "control-extra": {
+          "cache": {},
+          "selectedReadBytes": 8277396,
+          "sqlCalls": 1871
+        }
+      }
+    },
+    "postEvaluation": {
+      "delta": 32,
+      "exactLookups": 8,
+      "extraBuildReads": 14422416,
+      "missed": [
+        "tall360",
+        "short980"
+      ],
+      "updatedBytes": 9081
+    },
+    "sessions": 37
+  },
+  "needs": "",
+  "next_test": "Hold back more aspect ratios, initial centers and device scale factors before growing the key set.",
+  "replaces": [],
+  "round": "O",
+  "superseded_by": [],
+  "title": "Recheck the cache at six extra screen sizes and during delayed opening",
+  "updates": [
+    "G106"
+  ]
+}

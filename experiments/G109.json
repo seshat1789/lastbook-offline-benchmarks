@@ -1,0 +1,85 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G107"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/stage.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/trial.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/ordinary/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/reserved/trial.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/ordinary/reopen.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/reserved/reopen.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/upgrade.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/stage/upgrade.json"
+    }
+  ],
+  "finding": "Each full staging trial resumed after six worker exits. The reopened selections agreed across 157 geometry calls and 239,150 ordered rows. On a separate small upgrade fixture, exiting after preparation retained the old generation, exiting after commit reopened the new one and rollback restored the old selection.",
+  "id": "G109",
+  "limits": "These tests interrupted worker processes. No physical power cut. The upgrade fixture used 27,648 and 29,696 bytes. A complete German upgrade remains untested.",
+  "metrics": {
+    "reopen": {
+      "addresses": {
+        "address_hits": 19,
+        "address_queries": 6,
+        "boxes": 157,
+        "sha256": "af4a634fc89e8571a4ca341e26f078ab86c4fe719723cc494ff7d0755e485475"
+      },
+      "geometry": {
+        "queries": 157,
+        "rows": 239150,
+        "wire_sha256": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56"
+      }
+    },
+    "upgrade": {
+      "after_commit_exit": "new",
+      "after_prepare_exit": "old",
+      "after_rollback": "old",
+      "new_bytes": 29696,
+      "new_sha256": "065f0d379dad5b879b7fb550f12e2047048b60ccad6b7d1e969ad580b04d6f4a",
+      "old_bytes": 27648,
+      "old_sha256": "aed5b959c549240e81ad333c37626c4f890559330c7202403f5c812b205dbd2e",
+      "original_identity_and_digest_preserved": true
+    }
+  },
+  "needs": "",
+  "next_test": "Measure full upgrade high-water space and verify readers held across rollback.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Resume interrupted staging and test switching generations separately",
+  "updates": [
+    "G95",
+    "G96"
+  ]
+}

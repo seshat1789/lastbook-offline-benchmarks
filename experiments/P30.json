@@ -1,0 +1,99 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "P28"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/control/results.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/control/find-kind.txt"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/control/find-kind-pr610.txt"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/replay.py"
+    }
+  ],
+  "finding": "A broader grouping change displaced 12 existing keys on main and 16 on #610 across 48 selected probes. It split a synthetic city from a co-located geographic alias and changed a main locality control.",
+  "id": "P30",
+  "limits": "This earlier experiment is a comparison only. The key displacement is specific to these requests and the result cap.",
+  "metrics": {
+    "e245f2a": {
+      "after_count": 480,
+      "automatic_after": 0,
+      "automatic_before": 10,
+      "before_count": 444,
+      "displaced_keys": 16,
+      "extra_choices": 52,
+      "old_first_changed": 0,
+      "one_to_several": 10,
+      "queries": 48,
+      "reordered": 4,
+      "representative_changes": 0,
+      "unchanged": 5
+    },
+    "fd72652": {
+      "after_count": 480,
+      "automatic_after": 0,
+      "automatic_before": 10,
+      "before_count": 444,
+      "displaced_keys": 12,
+      "extra_choices": 48,
+      "old_first_changed": 0,
+      "one_to_several": 10,
+      "queries": 48,
+      "reordered": 4,
+      "representative_changes": 0,
+      "unchanged": 7
+    },
+    "prepared_644": {
+      "after_count": 480,
+      "automatic_after": 0,
+      "automatic_before": 10,
+      "before_count": 444,
+      "displaced_keys": 12,
+      "extra_choices": 48,
+      "old_first_changed": 0,
+      "one_to_several": 10,
+      "queries": 48,
+      "reordered": 4,
+      "representative_changes": 0,
+      "unchanged": 7
+    },
+    "prepared_combined": {
+      "after_count": 480,
+      "automatic_after": 0,
+      "automatic_before": 10,
+      "before_count": 444,
+      "displaced_keys": 16,
+      "extra_choices": 52,
+      "old_first_changed": 0,
+      "one_to_several": 10,
+      "queries": 48,
+      "reordered": 4,
+      "representative_changes": 0,
+      "unchanged": 5
+    }
+  },
+  "needs": "",
+  "next_test": "Use the narrower single-match experiment in P29 for review.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Reject adding kind to every display key",
+  "updates": []
+}

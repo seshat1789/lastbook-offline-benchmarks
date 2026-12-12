@@ -1,0 +1,232 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G25",
+    "G26"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/build.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/check.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/linked.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/uspair/water-verified.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/ri-linked.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/de-linked.json"
+    }
+  ],
+  "finding": "Five physical ZIPs for Rhode Island and Delaware totaled 573,430,538 bytes against 1,713,600,830 published. Installed size fell from 3,903,935,580 to 643,101,970 bytes. All 42,085 ordered features across 352 tiles matched.",
+  "id": "G33",
+  "limits": "A common base and two separate map and address pairs. Independent state contexts. The totals include G25, G26, T10 and T11. No unified search, stock installation or rendering.",
+  "metrics": {
+    "negative_checks_per_state": 20,
+    "regions": {
+      "de": {
+        "address_hits": 50,
+        "address_nonempty": 48,
+        "address_queries": 64,
+        "every_terrain_tile": {
+          "height_pixels": 138280960,
+          "tiles": 2110
+        },
+        "geometry": {
+          "base": {
+            "sha256": "d9b16864eceae2e7a57a249a5b8b97b8c270a4baf509ba91faba2c75e5f58fb1",
+            "size": 286720937
+          },
+          "cutoff": 8,
+          "detail": {
+            "sha256": "c70bd46bae63494c7044311faba2aafe68d5ff76175f0cf8928de55249de0225",
+            "size": 13539201
+          },
+          "format": "RG04",
+          "records": 4564608,
+          "source_sha256": "c43e0284472106e9a992f567569cb59b153118420e876817c1b54180ab391a04",
+          "state": "DE"
+        },
+        "importance_sql": 170,
+        "linked_targets": 16,
+        "matches_g23": true,
+        "nonempty_tiles": 175,
+        "nonempty_z12": 16,
+        "nonempty_z15": 143,
+        "nonempty_z16": 16,
+        "ordered_features": 22263,
+        "ordered_tile_sha256": "b47fcb14baeba8e7e852aac76a7d5af89e854da3ff0c2d9c2a08a787ed2e70af",
+        "place_hits": 173,
+        "place_queries": 9,
+        "poi_queries": 448,
+        "poi_rows": 4169,
+        "terrain_png_decoded": 16,
+        "tile_queries": 176,
+        "unmodified_engine_matches": 64,
+        "water_hits": 23
+      },
+      "ri": {
+        "address_hits": 54,
+        "address_nonempty": 48,
+        "address_queries": 64,
+        "every_terrain_tile": {
+          "height_pixels": 129564672,
+          "tiles": 1977
+        },
+        "geometry": {
+          "base": {
+            "sha256": "d9b16864eceae2e7a57a249a5b8b97b8c270a4baf509ba91faba2c75e5f58fb1",
+            "size": 286720937
+          },
+          "cutoff": 8,
+          "detail": {
+            "sha256": "2729c8409f6898245be58e62a98844d2499bf94feadb56c802f3e816e6caebbf",
+            "size": 10111303
+          },
+          "format": "RG04",
+          "records": 4409630,
+          "source_sha256": "269551c107739d6574e9bf3753542fe2f12107047c7f23a3673d5f6a93f0cdf2",
+          "state": "RI"
+        },
+        "importance_sql": 158,
+        "linked_targets": 16,
+        "matches_g23": true,
+        "nonempty_tiles": 173,
+        "nonempty_z12": 16,
+        "nonempty_z15": 141,
+        "nonempty_z16": 16,
+        "ordered_features": 19822,
+        "ordered_tile_sha256": "a234f3e8538d3e41259a7b930de5577be4df55e69906990483a1385fd4a9963d",
+        "place_hits": 128,
+        "place_queries": 9,
+        "poi_queries": 448,
+        "poi_rows": 3251,
+        "terrain_png_decoded": 16,
+        "tile_queries": 176,
+        "unmodified_engine_matches": 64,
+        "water_hits": 21
+      }
+    },
+    "totals": {
+      "both": {
+        "bytes": {
+          "additional_vs_g23": 587787437,
+          "addresses": 9585315,
+          "base": 448649216,
+          "extensions": 115196007,
+          "g23": 1161217975,
+          "pct_saved": 66.53652,
+          "pct_saved_vs_g23": 50.61818,
+          "published": 1713600830,
+          "saved": 1140170292,
+          "trial": 573430538
+        },
+        "installed": {
+          "additional_vs_g23": 833520040,
+          "addresses": 12214272,
+          "base": 482785737,
+          "extensions": 148101961,
+          "g23": 1476622010,
+          "pct_saved": 83.52683,
+          "pct_saved_vs_g23": 56.44776,
+          "published": 3903935580,
+          "saved": 3260833610,
+          "trial": 643101970
+        }
+      },
+      "de": {
+        "bytes": {
+          "additional_vs_g23": 70441460,
+          "addresses": 5442741,
+          "base": 448649216,
+          "extensions": 71212252,
+          "g23": 595745669,
+          "pct_saved": 40.17024,
+          "pct_saved_vs_g23": 11.82408,
+          "published": 877998175,
+          "saved": 352693966,
+          "trial": 525304209
+        },
+        "installed": {
+          "additional_vs_g23": 176212781,
+          "addresses": 7118848,
+          "base": 482785737,
+          "extensions": 89711811,
+          "g23": 755829177,
+          "pct_saved": 70.97983,
+          "pct_saved_vs_g23": 23.31384,
+          "published": 1997287983,
+          "saved": 1417671587,
+          "trial": 579616396
+        }
+      },
+      "ri": {
+        "bytes": {
+          "additional_vs_g23": 68696761,
+          "addresses": 4142574,
+          "base": 448649216,
+          "extensions": 43983755,
+          "g23": 565472306,
+          "pct_saved": 40.54883,
+          "pct_saved_vs_g23": 12.14856,
+          "published": 835602655,
+          "saved": 338827110,
+          "trial": 496775545
+        },
+        "installed": {
+          "additional_vs_g23": 174521522,
+          "addresses": 5095424,
+          "base": 482785737,
+          "extensions": 58390150,
+          "g23": 720792833,
+          "pct_saved": 71.34912,
+          "pct_saved_vs_g23": 24.21244,
+          "published": 1906647597,
+          "saved": 1360376286,
+          "trial": 546271311
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test a second installation order, interrupted updates and removal of the final shared dependency.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Package both US states with shared dependencies",
+  "updates": [
+    "G23",
+    "T12"
+  ]
+}

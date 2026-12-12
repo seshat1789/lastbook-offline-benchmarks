@@ -1,0 +1,378 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A30",
+    "A31"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/de-costs.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/us-costs.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/find.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/candidates.py"
+    }
+  ],
+  "finding": "Twelve short German prefixes accounted for the packet savings, with 220 decodes against 1,924. Both scoped and retained variants roughly halved German thread CPU in two measured batches. On 24 US probes three retained connections cut opens from 71 to three with no packet reduction.",
+  "id": "A32",
+  "limits": "One German handle retained 267,984 SQLite bytes after 106 queries and three US handles retained 802,536 after 88. The SQLite allocation change returned to zero on close. These counts exclude other process memory. CPU counters were coarse on Windows.",
+  "metrics": {
+    "de": {
+      "activity": {
+        "current": {
+          "calls": 42,
+          "file_opens": 75,
+          "packet_bytes": 1682258,
+          "packet_calls": 2058,
+          "selects": 3513
+        },
+        "hold": {
+          "calls": 42,
+          "file_opens": 1,
+          "packet_bytes": 839492,
+          "packet_calls": 354,
+          "selects": 787
+        },
+        "scoped": {
+          "calls": 42,
+          "file_opens": 42,
+          "packet_bytes": 839492,
+          "packet_calls": 354,
+          "selects": 787
+        }
+      },
+      "calls_per_batch": 234,
+      "cpu_thread_ms": {
+        "current": [
+          1468.75,
+          1343.75
+        ],
+        "cut": [
+          718.75,
+          625.0
+        ],
+        "hold": [
+          671.875,
+          656.25
+        ],
+        "prior": [
+          1281.25,
+          1328.125
+        ],
+        "scoped": [
+          687.5,
+          640.625
+        ],
+        "tx": [
+          1312.5,
+          1156.25
+        ]
+      },
+      "retained_bytes": {
+        "current": {
+          "after_106": {
+            "idle_handles": 0,
+            "python_live": 1564,
+            "python_peak": 2502496,
+            "sqlite_live": 0,
+            "sqlite_peak": 4359816
+          },
+          "after_4": {
+            "idle_handles": 0,
+            "python_live": 1124,
+            "python_peak": 339255,
+            "sqlite_live": 0,
+            "sqlite_peak": 1698032
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 1710,
+            "python_peak": 2502496,
+            "sqlite_live": 0,
+            "sqlite_peak": 4359816
+          }
+        },
+        "cut": {
+          "after_106": {
+            "idle_handles": 0,
+            "python_live": 1564,
+            "python_peak": 2512112,
+            "sqlite_live": 0,
+            "sqlite_peak": 2412264
+          },
+          "after_4": {
+            "idle_handles": 0,
+            "python_live": 1124,
+            "python_peak": 340455,
+            "sqlite_live": 0,
+            "sqlite_peak": 1698032
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 1058,
+            "python_peak": 2512112,
+            "sqlite_live": 0,
+            "sqlite_peak": 2412264
+          }
+        },
+        "hold": {
+          "after_106": {
+            "idle_handles": 1,
+            "python_live": 24617,
+            "python_peak": 2527553,
+            "sqlite_live": 267984,
+            "sqlite_peak": 846480
+          },
+          "after_4": {
+            "idle_handles": 1,
+            "python_live": 10525,
+            "python_peak": 342277,
+            "sqlite_live": 343176,
+            "sqlite_peak": 449328
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 1346,
+            "python_peak": 2527553,
+            "sqlite_live": 0,
+            "sqlite_peak": 846480
+          }
+        },
+        "prior": {
+          "after_106": {
+            "idle_handles": 0,
+            "python_live": 1562,
+            "python_peak": 2509298,
+            "sqlite_live": 0,
+            "sqlite_peak": 4358952
+          },
+          "after_4": {
+            "idle_handles": 0,
+            "python_live": 1122,
+            "python_peak": 340384,
+            "sqlite_live": 0,
+            "sqlite_peak": 1680864
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 1708,
+            "python_peak": 2509298,
+            "sqlite_live": 0,
+            "sqlite_peak": 4358952
+          }
+        },
+        "scoped": {
+          "after_106": {
+            "idle_handles": 0,
+            "python_live": 3347,
+            "python_peak": 2506510,
+            "sqlite_live": 0,
+            "sqlite_peak": 518816
+          },
+          "after_4": {
+            "idle_handles": 0,
+            "python_live": 2907,
+            "python_peak": 342277,
+            "sqlite_live": 0,
+            "sqlite_peak": 436896
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 1282,
+            "python_peak": 2506510,
+            "sqlite_live": 0,
+            "sqlite_peak": 518816
+          }
+        },
+        "tx": {
+          "after_106": {
+            "idle_handles": 0,
+            "python_live": 1564,
+            "python_peak": 2511320,
+            "sqlite_live": 0,
+            "sqlite_peak": 4361160
+          },
+          "after_4": {
+            "idle_handles": 0,
+            "python_live": 1124,
+            "python_peak": 340119,
+            "sqlite_live": 0,
+            "sqlite_peak": 1698032
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 1058,
+            "python_peak": 2511320,
+            "sqlite_live": 0,
+            "sqlite_peak": 4361160
+          }
+        }
+      }
+    },
+    "us": {
+      "activity": {
+        "current": {
+          "calls": 24,
+          "file_opens": 71,
+          "packet_bytes": 320004,
+          "packet_calls": 526,
+          "selects": 1379
+        },
+        "hold": {
+          "calls": 24,
+          "file_opens": 3,
+          "packet_bytes": 320004,
+          "packet_calls": 526,
+          "selects": 1379
+        },
+        "scoped": {
+          "calls": 24,
+          "file_opens": 58,
+          "packet_bytes": 320004,
+          "packet_calls": 526,
+          "selects": 1379
+        }
+      },
+      "calls_per_batch": 216,
+      "cpu_thread_ms": {
+        "current": [
+          1375.0,
+          1046.875
+        ],
+        "hold": [
+          968.75,
+          984.375
+        ],
+        "prior": [
+          1015.625,
+          1000.0
+        ],
+        "scoped": [
+          1312.5,
+          1406.25
+        ]
+      },
+      "retained_bytes": {
+        "current": {
+          "after_4": {
+            "idle_handles": 0,
+            "python_live": 2030,
+            "python_peak": 91516,
+            "sqlite_live": 0,
+            "sqlite_peak": 3305032
+          },
+          "after_88": {
+            "idle_handles": 0,
+            "python_live": 2470,
+            "python_peak": 285251,
+            "sqlite_live": 0,
+            "sqlite_peak": 4244336
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 2615,
+            "python_peak": 285251,
+            "sqlite_live": 0,
+            "sqlite_peak": 4244336
+          }
+        },
+        "hold": {
+          "after_4": {
+            "idle_handles": 3,
+            "python_live": 38482,
+            "python_peak": 95655,
+            "sqlite_live": 736800,
+            "sqlite_peak": 835944
+          },
+          "after_88": {
+            "idle_handles": 3,
+            "python_live": 56494,
+            "python_peak": 311259,
+            "sqlite_live": 802536,
+            "sqlite_peak": 936736
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 1537,
+            "python_peak": 311259,
+            "sqlite_live": 0,
+            "sqlite_peak": 936736
+          }
+        },
+        "prior": {
+          "after_4": {
+            "idle_handles": 0,
+            "python_live": 1967,
+            "python_peak": 90905,
+            "sqlite_live": 0,
+            "sqlite_peak": 3321560
+          },
+          "after_88": {
+            "idle_handles": 0,
+            "python_live": 2407,
+            "python_peak": 293341,
+            "sqlite_live": 0,
+            "sqlite_peak": 4362824
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 2552,
+            "python_peak": 293341,
+            "sqlite_live": 0,
+            "sqlite_peak": 4362824
+          }
+        },
+        "scoped": {
+          "after_4": {
+            "idle_handles": 0,
+            "python_live": 8737,
+            "python_peak": 95127,
+            "sqlite_live": 0,
+            "sqlite_peak": 822856
+          },
+          "after_88": {
+            "idle_handles": 0,
+            "python_live": 9177,
+            "python_peak": 295019,
+            "sqlite_live": 0,
+            "sqlite_peak": 889480
+          },
+          "after_close": {
+            "idle_handles": 0,
+            "python_live": 1473,
+            "python_peak": 295019,
+            "sqlite_live": 0,
+            "sqlite_peak": 889480
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Start with scoped transactions for Germany. Time a bound on total idle handles across desktop workers before retaining US connections.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Price the address shortcuts in packet work and idle memory",
+  "updates": []
+}

@@ -1,0 +1,177 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "N28"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/results.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/coherent-shell.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/offline/coherent-shell-610.patch"
+    }
+  ],
+  "finding": "Shipping both changes together left the old worker controlling the first interrupted visit. New application code ran with the previous helper and Save failed. The next navigation recovered. Updating the worker ahead of the scripts preserved the old coherent page on the same interruption. An interrupted downgrade kept the newer shell available and the original worker read three bookmarks after rollback.",
+  "id": "N29",
+  "limits": "Readers can skip a worker-only release. Neither order updates a tab already open, and an older coherent page can still overwrite a new bookmark. The two branch patches differ in their incoming cache generation.",
+  "metrics": {
+    "e245f2a": {
+      "first_upgrade_interrupted": {
+        "app": false,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 16,
+        "failed": "/ui/video-moments.js",
+        "failure": "connection closed",
+        "helper": false,
+        "host": "candidate",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "stock",
+        "worker": "sg-shell-v25"
+      },
+      "interrupted_rollback": {
+        "app": true,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 8,
+        "failed": "/ui/app.js",
+        "failure": "connection closed",
+        "helper": true,
+        "host": "stock",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "candidate",
+        "worker": "sg-shell-v25"
+      },
+      "legacy_first_load": {
+        "app": true,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 35,
+        "failed": "/ui/video-moments.js?v=1",
+        "failure": "connection closed",
+        "helper": false,
+        "host": "candidate",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "candidate",
+        "worker": "sg-shell-v25"
+      },
+      "legacy_next_load": {
+        "app": true,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 18,
+        "helper": true,
+        "host": "candidate",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "candidate",
+        "worker": "sg-shell-v25"
+      },
+      "original_worker_rollback": {
+        "app": false,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 37,
+        "helper": false,
+        "host": "legacy",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "legacy",
+        "worker": "sg-shell-v24"
+      }
+    },
+    "fd72652": {
+      "first_upgrade_interrupted": {
+        "app": false,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 17,
+        "failed": "/ui/video-moments.js",
+        "failure": "connection closed",
+        "helper": false,
+        "host": "candidate",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "stock",
+        "worker": "sg-shell-v25"
+      },
+      "interrupted_rollback": {
+        "app": true,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 9,
+        "failed": "/ui/app.js",
+        "failure": "connection closed",
+        "helper": true,
+        "host": "stock",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "candidate",
+        "worker": "sg-shell-v25"
+      },
+      "legacy_first_load": {
+        "app": true,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 35,
+        "failed": "/ui/video-moments.js?v=1",
+        "failure": "connection closed",
+        "helper": false,
+        "host": "candidate",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "candidate",
+        "worker": "sg-shell-v25"
+      },
+      "legacy_next_load": {
+        "app": true,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 18,
+        "helper": true,
+        "host": "candidate",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "candidate",
+        "worker": "sg-shell-v25"
+      },
+      "original_worker_rollback": {
+        "app": false,
+        "cache_members_checked": 18,
+        "delivered_static_requests": 37,
+        "helper": false,
+        "host": "legacy",
+        "i18n": true,
+        "page_responses_checked": 17,
+        "release": "legacy",
+        "worker": "sg-shell-v23"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Protect the first interrupted visit for a reader skipping the worker-only version and test a pending save in another window.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check a first visit that replaces both the worker and the application",
+  "updates": [
+    "N17",
+    "N23",
+    "N24"
+  ]
+}

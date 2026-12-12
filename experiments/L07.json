@@ -1,0 +1,206 @@
+{
+  "area": "Startup and guide loading",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/inventory.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/model.cjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/model.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/results.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/wiki-idle.patch"
+    }
+  ],
+  "finding": "Across about 2.2 seconds with 32 wide tables, the browser recorded 21 idle polls and 672 horizontal position reads on stock. The event-driven candidate made none. Navigation, restored position, toolbar and table-edge checks passed.",
+  "id": "L07",
+  "limits": "Generated articles and same-origin frames. The desktop fallback retained the visible polling loop. The hidden path was simulated. A drop in checks does not quantify energy saved.",
+  "metrics": {
+    "browser": "151.0.7922.34",
+    "candidateLF": "62166a8c8c6b9fcc4b6df7c330b612c4617ac279abb87399dd4735f5c48e5812",
+    "node": "v24.22.1",
+    "patchLF": "14b43d7571430a3e67dec14810588ac0f2ef7565dc9ca4e6b03149ac7c913658",
+    "rows": [
+      {
+        "afterLeave": {
+          "horizontal": 0,
+          "ms": 216,
+          "vertical": 0,
+          "watches": 0
+        },
+        "frameNavigation": true,
+        "hidden": {
+          "horizontal": 0,
+          "ms": 810,
+          "vertical": 8,
+          "watches": 8
+        },
+        "idle": {
+          "horizontal": 0,
+          "ms": 2221,
+          "vertical": 21,
+          "watches": 21
+        },
+        "pageErrors": 0,
+        "restoredPosition": true,
+        "resumeReadback": true,
+        "tableEdges": null,
+        "tables": 0,
+        "unexpectedRequests": 0,
+        "variant": "stock",
+        "verticalToolbar": true
+      },
+      {
+        "afterLeave": {
+          "horizontal": 0,
+          "ms": 215,
+          "vertical": 0,
+          "watches": 0
+        },
+        "frameNavigation": true,
+        "hidden": {
+          "horizontal": 0,
+          "ms": 802,
+          "vertical": 0,
+          "watches": 0
+        },
+        "idle": {
+          "horizontal": 0,
+          "ms": 2216,
+          "vertical": 0,
+          "watches": 0
+        },
+        "pageErrors": 0,
+        "restoredPosition": true,
+        "resumeReadback": true,
+        "tableEdges": null,
+        "tables": 0,
+        "unexpectedRequests": 0,
+        "variant": "candidate",
+        "verticalToolbar": true
+      },
+      {
+        "afterLeave": {
+          "horizontal": 0,
+          "ms": 217,
+          "vertical": 0,
+          "watches": 0
+        },
+        "frameNavigation": true,
+        "hidden": {
+          "horizontal": 0,
+          "ms": 814,
+          "vertical": 0,
+          "watches": 0
+        },
+        "idle": {
+          "horizontal": 0,
+          "ms": 2216,
+          "vertical": 0,
+          "watches": 0
+        },
+        "pageErrors": 0,
+        "restoredPosition": true,
+        "resumeReadback": true,
+        "tableEdges": true,
+        "tables": 32,
+        "unexpectedRequests": 0,
+        "variant": "candidate",
+        "verticalToolbar": true
+      },
+      {
+        "afterLeave": {
+          "horizontal": 0,
+          "ms": 216,
+          "vertical": 0,
+          "watches": 0
+        },
+        "frameNavigation": true,
+        "hidden": {
+          "horizontal": 256,
+          "ms": 803,
+          "vertical": 8,
+          "watches": 8
+        },
+        "idle": {
+          "horizontal": 672,
+          "ms": 2216,
+          "vertical": 21,
+          "watches": 21
+        },
+        "pageErrors": 0,
+        "restoredPosition": true,
+        "resumeReadback": true,
+        "tableEdges": true,
+        "tables": 32,
+        "unexpectedRequests": 0,
+        "variant": "stock",
+        "verticalToolbar": true
+      },
+      {
+        "afterLeave": {
+          "horizontal": 0,
+          "ms": 203,
+          "vertical": 0,
+          "watches": 0
+        },
+        "frameNavigation": true,
+        "hidden": {
+          "horizontal": 0,
+          "ms": 816,
+          "vertical": 0,
+          "watches": 0
+        },
+        "idle": {
+          "horizontal": 672,
+          "ms": 2216,
+          "vertical": 21,
+          "watches": 21
+        },
+        "pageErrors": 0,
+        "restoredPosition": true,
+        "resumeReadback": true,
+        "tableEdges": true,
+        "tables": 32,
+        "unexpectedRequests": 0,
+        "variant": "fallback",
+        "verticalToolbar": true
+      }
+    ],
+    "scenario": "Generated offline same-origin frames with original ZIM CSP. Synthetic visibility events on active Chromium. Counts, not energy measurements.",
+    "sourceLF": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef"
+  },
+  "needs": "",
+  "next_test": "Check inertial scrolling, restored positions and power draw in each supported desktop shell.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Stop polling a resting encyclopedia article",
+  "updates": []
+}

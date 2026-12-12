@@ -1,0 +1,197 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G167",
+    "G169"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/README.md"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/apply.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/lookup.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/next.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/review.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/whole/catalog.py"
+    }
+  ],
+  "finding": "After writing 17,825,809 bytes of the address database to a new path, a fresh lookup still used the complete old file. The resumed copy allowed PP14 to open without the old directory. All six openings returned 19 hits across six searches and the same map request digest. Separating the files needed 495,923,343 more logical bytes at peak.",
+  "id": "G170",
+  "limits": "The stops were orderly process boundaries. No hard exit, competing installer or power failure was attempted. The earlier installation remained on disk. A successful check at selection time assumes files cannot subsequently change.",
+  "metrics": {
+    "detachPeak": [
+      1823415620,
+      1825841312
+    ],
+    "openings": {
+      "again": {
+        "active": "shared",
+        "addressOwner": "legacy",
+        "boxes": {
+          "bytes": 11653,
+          "sha256": "af4a634fc89e8571a4ca341e26f078ab86c4fe719723cc494ff7d0755e485475"
+        },
+        "geometry": "derived/geo/national.pp14",
+        "geometryOwner": "standalone",
+        "hits": 19,
+        "missingLegacyRefused": true,
+        "noLegacyConfigured": false,
+        "queries": 6,
+        "readOnlyOpens": 7,
+        "sizeCheck": {
+          "manifest": 2741,
+          "marker": 6770,
+          "pointer": 66,
+          "sizeChecks": 16
+        },
+        "tag": "pp14"
+      },
+      "detach": {
+        "active": "standalone",
+        "addressOwner": "standalone",
+        "boxes": {
+          "bytes": 11653,
+          "sha256": "af4a634fc89e8571a4ca341e26f078ab86c4fe719723cc494ff7d0755e485475"
+        },
+        "geometry": "derived/geo/national.pp14",
+        "geometryOwner": "standalone",
+        "hits": 19,
+        "missingLegacyRefused": false,
+        "noLegacyConfigured": true,
+        "queries": 6,
+        "readOnlyOpens": 7,
+        "sizeCheck": {
+          "manifest": 2741,
+          "marker": 6770,
+          "pointer": 66,
+          "sizeChecks": 16
+        },
+        "tag": "pp14"
+      },
+      "hold": {
+        "active": "shared",
+        "addressOwner": "legacy",
+        "boxes": {
+          "bytes": 11653,
+          "sha256": "af4a634fc89e8571a4ca341e26f078ab86c4fe719723cc494ff7d0755e485475"
+        },
+        "geometry": "derived/geo/national.pp14",
+        "geometryOwner": "standalone",
+        "hits": 19,
+        "missingLegacyRefused": true,
+        "noLegacyConfigured": false,
+        "queries": 6,
+        "readOnlyOpens": 7,
+        "sizeCheck": {
+          "manifest": 2741,
+          "marker": 6770,
+          "pointer": 66,
+          "sizeChecks": 16
+        },
+        "tag": "pp14"
+      },
+      "publish": {
+        "active": "shared",
+        "addressOwner": "legacy",
+        "boxes": {
+          "bytes": 11653,
+          "sha256": "af4a634fc89e8571a4ca341e26f078ab86c4fe719723cc494ff7d0755e485475"
+        },
+        "geometry": "derived/geo/national.pp14",
+        "geometryOwner": "standalone",
+        "hits": 19,
+        "missingLegacyRefused": true,
+        "noLegacyConfigured": false,
+        "queries": 6,
+        "readOnlyOpens": 7,
+        "sizeCheck": {
+          "manifest": 2741,
+          "marker": 6770,
+          "pointer": 66,
+          "sizeChecks": 16
+        },
+        "tag": "pp14"
+      },
+      "rollback": {
+        "active": "legacy",
+        "addressOwner": "legacy",
+        "boxes": {
+          "bytes": 11653,
+          "sha256": "af4a634fc89e8571a4ca341e26f078ab86c4fe719723cc494ff7d0755e485475"
+        },
+        "geometry": "derived/geo/national.lp12",
+        "geometryOwner": "legacy",
+        "hits": 19,
+        "missingLegacyRefused": false,
+        "noLegacyConfigured": false,
+        "queries": 6,
+        "readOnlyOpens": 7,
+        "sizeCheck": {
+          "manifest": 2741,
+          "marker": 6769,
+          "pointer": 66,
+          "sizeChecks": 16
+        },
+        "tag": "lp12"
+      },
+      "stage": {
+        "active": "legacy",
+        "addressOwner": "legacy",
+        "boxes": {
+          "bytes": 11653,
+          "sha256": "af4a634fc89e8571a4ca341e26f078ab86c4fe719723cc494ff7d0755e485475"
+        },
+        "geometry": "derived/geo/national.lp12",
+        "geometryOwner": "legacy",
+        "hits": 19,
+        "missingLegacyRefused": false,
+        "noLegacyConfigured": false,
+        "queries": 6,
+        "readOnlyOpens": 7,
+        "sizeCheck": {
+          "manifest": 0,
+          "marker": 6769,
+          "pointer": 0,
+          "sizeChecks": 16
+        },
+        "tag": "lp12"
+      }
+    },
+    "standalone": [
+      1823415554,
+      1823424672
+    ]
+  },
+  "needs": "",
+  "next_test": "Kill the process during each switch and resume while an earlier reader remains active.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Pause a copy of the shared address file and then detach the library",
+  "updates": [
+    "G149",
+    "G150"
+  ]
+}

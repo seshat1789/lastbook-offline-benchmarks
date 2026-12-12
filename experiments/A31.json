@@ -1,0 +1,321 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "A29"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/us-bind.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/us-time.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/us-costs.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/find.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/candidates.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/RI.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/DE.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/NY.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/region_packet.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/region_reader.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/indexlab/us_session.py"
+    }
+  ],
+  "finding": "Each of two ranking modes matched all 624 ordered searches. On the newer US page format the standard median fell from 2.53 to 1.12 ms with three retained handles. Standard p95 was 11.63 ms with retention and 11.12 ms with request-scoped reads.",
+  "id": "A31",
+  "limits": "The US reader tests connection lifetime independently of the German prefix shortcut. Scoped reads increased measured US batch CPU and centered p95. A retained connection needs an owning worker and shutdown before file replacement.",
+  "metrics": {
+    "centered": {
+      "counts": {
+        "nonempty": 550,
+        "ordered": 624
+      },
+      "order": "067b8a2599645ed3306a58271de50b4245870beb42760f87d98cd7b56a33d942",
+      "wall": {
+        "current": {
+          "max_ms": 48.957,
+          "median_ms": 3.1292,
+          "n": 624,
+          "p95_ms": 13.604,
+          "total_ms": 2952.6
+        },
+        "flat": {
+          "max_ms": 54.539,
+          "median_ms": 3.005,
+          "n": 624,
+          "p95_ms": 7.2387,
+          "total_ms": 2388.77
+        },
+        "hold": {
+          "max_ms": 54.8,
+          "median_ms": 1.5435,
+          "n": 624,
+          "p95_ms": 13.0785,
+          "total_ms": 2126.93
+        },
+        "prior": {
+          "max_ms": 39.194,
+          "median_ms": 3.0602,
+          "n": 624,
+          "p95_ms": 13.929,
+          "total_ms": 3002.46
+        },
+        "scoped": {
+          "max_ms": 53.959,
+          "median_ms": 2.7416,
+          "n": 624,
+          "p95_ms": 14.1287,
+          "total_ms": 2765.18
+        }
+      }
+    },
+    "extra": {
+      "counts": {
+        "nonempty": 12,
+        "ordered": 24
+      },
+      "order": "2c2d62be2f299d934611c64b6355e529852d2071986b663ce5d33dabe468f47e",
+      "wall": {
+        "current": {
+          "max_ms": 22.018,
+          "median_ms": 3.4485,
+          "n": 24,
+          "p95_ms": 20.1678,
+          "total_ms": 143.05
+        },
+        "hold": {
+          "max_ms": 18.323,
+          "median_ms": 2.1257,
+          "n": 24,
+          "p95_ms": 16.4427,
+          "total_ms": 99.28
+        },
+        "prior": {
+          "max_ms": 17.203,
+          "median_ms": 3.7084,
+          "n": 24,
+          "p95_ms": 14.6436,
+          "total_ms": 123.68
+        },
+        "scoped": {
+          "max_ms": 18.465,
+          "median_ms": 2.9345,
+          "n": 24,
+          "p95_ms": 18.0892,
+          "total_ms": 126.43
+        }
+      }
+    },
+    "immediate": {
+      "counts": {
+        "nonempty": 112,
+        "ordered": 128
+      },
+      "order": "27134cd6a99619d937f5e69ffc5008de728e8a66fac7b4c0b0412fedd090414a",
+      "wall": {
+        "current": {
+          "max_ms": 18.172,
+          "median_ms": 2.8858,
+          "n": 128,
+          "p95_ms": 9.2009,
+          "total_ms": 456.28
+        },
+        "hold": {
+          "max_ms": 18.954,
+          "median_ms": 1.3274,
+          "n": 128,
+          "p95_ms": 7.0387,
+          "total_ms": 278.96
+        },
+        "prior": {
+          "max_ms": 24.767,
+          "median_ms": 2.6665,
+          "n": 128,
+          "p95_ms": 9.2729,
+          "total_ms": 458.88
+        },
+        "scoped": {
+          "max_ms": 20.513,
+          "median_ms": 2.4314,
+          "n": 128,
+          "p95_ms": 8.6775,
+          "total_ms": 409.95
+        }
+      }
+    },
+    "limits": {
+      "counts": {
+        "nonempty": 56,
+        "ordered": 56
+      },
+      "order": "9f114f5cb69a39167756095731c24a11c4ee09e423ec48b8e21c54ffd4b0cdbb",
+      "wall": {
+        "current": {
+          "max_ms": 12.071,
+          "median_ms": 3.0459,
+          "n": 56,
+          "p95_ms": 10.6413,
+          "total_ms": 251.57
+        },
+        "hold": {
+          "max_ms": 10.263,
+          "median_ms": 2.3103,
+          "n": 56,
+          "p95_ms": 9.4647,
+          "total_ms": 186.72
+        },
+        "prior": {
+          "max_ms": 11.147,
+          "median_ms": 2.5874,
+          "n": 56,
+          "p95_ms": 8.6427,
+          "total_ms": 208.81
+        },
+        "scoped": {
+          "max_ms": 12.454,
+          "median_ms": 2.8376,
+          "n": 56,
+          "p95_ms": 11.1806,
+          "total_ms": 234.98
+        }
+      }
+    },
+    "reset_each_call": {
+      "counts": {
+        "nonempty": 21,
+        "ordered": 24
+      },
+      "order": "b65c0d8f6bb0a5d5acfffcfeb7bfe5ad2613476a8a8d91ee515b70cd1265b315",
+      "wall": {
+        "current": {
+          "max_ms": 18.946,
+          "median_ms": 4.711,
+          "n": 24,
+          "p95_ms": 10.5239,
+          "total_ms": 134.63
+        },
+        "hold": {
+          "max_ms": 18.262,
+          "median_ms": 3.4034,
+          "n": 24,
+          "p95_ms": 9.9806,
+          "total_ms": 112.24
+        },
+        "prior": {
+          "max_ms": 21.466,
+          "median_ms": 4.5051,
+          "n": 24,
+          "p95_ms": 12.9445,
+          "total_ms": 139.49
+        },
+        "scoped": {
+          "max_ms": 19.191,
+          "median_ms": 3.8601,
+          "n": 24,
+          "p95_ms": 10.2224,
+          "total_ms": 127.47
+        }
+      }
+    },
+    "stock_order": {
+      "counts": {
+        "nonempty": 550,
+        "ordered": 624
+      },
+      "order": "8b5c269b5191991786d8fbf1a0f288bbc77e75818057718bad6e6642a34b7607",
+      "wall": {
+        "current": {
+          "max_ms": 130.86,
+          "median_ms": 2.5298,
+          "n": 624,
+          "p95_ms": 13.4326,
+          "total_ms": 2893.97
+        },
+        "flat": {
+          "max_ms": 57.683,
+          "median_ms": 2.5135,
+          "n": 624,
+          "p95_ms": 10.2622,
+          "total_ms": 2326.72
+        },
+        "hold": {
+          "max_ms": 86.66,
+          "median_ms": 1.1155,
+          "n": 624,
+          "p95_ms": 11.63,
+          "total_ms": 1871.43
+        },
+        "prior": {
+          "max_ms": 195.945,
+          "median_ms": 2.3799,
+          "n": 624,
+          "p95_ms": 15.6653,
+          "total_ms": 3072.08
+        },
+        "prior_hold": {
+          "max_ms": 184.151,
+          "median_ms": 1.0528,
+          "n": 624,
+          "p95_ms": 14.4155,
+          "total_ms": 2251.45
+        },
+        "scoped": {
+          "max_ms": 47.141,
+          "median_ms": 2.0709,
+          "n": 624,
+          "p95_ms": 11.1207,
+          "total_ms": 2168.48
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare bounded retention against the request-scoped path while switching states and changing installed files.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Reuse read-only address handles across Rhode Island, Delaware and New York",
+  "updates": [
+    "A26",
+    "A27"
+  ]
+}

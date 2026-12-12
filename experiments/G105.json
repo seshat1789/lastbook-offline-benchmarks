@@ -1,0 +1,112 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/check.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/contents.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/contract.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/generation.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/observe.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/review.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/service.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/contents.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/lazy/pack.json"
+    }
+  ],
+  "finding": "The two ZIPs measured 1,813,703,179 bytes and extracted to 1,884,122,994. LP12, the overviews, metadata and marker added 536,622 ZIP bytes and 306,914 installed bytes over G72. All 16 members were verified, including the unchanged v3 address database.",
+  "id": "G105",
+  "limits": "This pair uses LP12 and includes G74 and G97. It excludes PG13. Keeping both archives during extraction needs 3,697,826,173 logical bytes. The experimental marker is incompatible with released clients.",
+  "metrics": {
+    "both_with_extraction": 3697826173,
+    "difference": {
+      "extracted_bytes": 306914,
+      "zip_bytes": 536622
+    },
+    "generation": "3296f1c35666c2d3990e87d1ed19dc375f8ccc3998b84e498a6280089ff392d8",
+    "totals": {
+      "extracted_bytes": 1884122994,
+      "zip_bytes": 1813703179
+    }
+  },
+  "needs": "",
+  "next_test": "Test a coordinated offline upgrade with stale optional files, rollback and accurate free-space quotes.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Bind both overviews and verified contents to the German LP12 pair",
+  "updates": [
+    "G72",
+    "G74",
+    "G83",
+    "G97"
+  ]
+}

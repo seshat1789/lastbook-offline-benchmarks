@@ -1,0 +1,50 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "parked",
+  "depends_on": [
+    "T03"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/ri-mixed-result.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/de-us-mixed-result.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/ri-mixed-bench.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/de-us-mixed-bench.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/terrain/README.md"
+    }
+  ],
+  "finding": "Keeping PNGs under 4 KiB reduced LBT1 first-pass mean response size to 154 KB in Rhode Island and 171 KB in Delaware, with no consistent latency win.",
+  "id": "T04",
+  "limits": "Threshold result is limited to the first carrier on those two inputs.",
+  "metrics": {
+    "de-us": {
+      "extra_database_bytes": 65536,
+      "mean_first_response_bytes": 171248
+    },
+    "ri": {
+      "extra_database_bytes": 63488,
+      "mean_first_response_bytes": 154250
+    }
+  },
+  "needs": "",
+  "next_test": "Revisit only if the new carrier needs a device-specific threshold.",
+  "replaces": [],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Small PNG fallback"
+}

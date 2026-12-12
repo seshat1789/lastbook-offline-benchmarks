@@ -1,0 +1,314 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G187"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/capture.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/media.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/samples.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/slowview/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/bridge/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/browser.json"
+    }
+  ],
+  "finding": "All 288 settled frames matched across 72 offline Chromium sessions. Queuing groups of one, five and six tiles completed zoom-in sooner in 23 of 24 pairs. It improved the first visible tile and center-plus-75% coverage on opening in only 11 pairs each. With both slowdowns the median paired opening reached 75% coverage 43 ms later and completed 252 ms earlier. Sending the other eleven tiles in one immediate batch delayed 75% coverage on every opening.",
+  "id": "G189",
+  "limits": "This measured animation-frame callbacks on one headless desktop route. Each condition had six repetitions per client. CPU throttling slowed the page fourfold. The paced handler added modeled storage time to host work. Host activity ranged from 39.4% to 97.7%. Coverage is a proxy. Physical display, battery and phone performance remain unmeasured.",
+  "metrics": {
+    "combined": {
+      "immediate": {
+        "opening": {
+          "complete": [
+            3122.3,
+            3247.75,
+            3626.6
+          ],
+          "first": [
+            1734.3,
+            1983.2,
+            2108.1
+          ],
+          "firstArea": 18.21,
+          "fromReady": {
+            "complete": 1910.8,
+            "first": 492.4,
+            "usable": 1910.8
+          },
+          "usable": [
+            3122.3,
+            3247.75,
+            3626.6
+          ],
+          "usableArea": 100.0
+        },
+        "zoom": {
+          "complete": [
+            658.5,
+            750.75,
+            865.1
+          ],
+          "first": [
+            218.7,
+            266.55,
+            330.2
+          ],
+          "firstArea": 18.21,
+          "usable": [
+            658.5,
+            750.65,
+            864.9
+          ],
+          "usableArea": 100.0
+        }
+      },
+      "individual": {
+        "opening": {
+          "complete": [
+            3049.1,
+            3256.7,
+            3483.9
+          ],
+          "first": [
+            1503.3,
+            1762.1,
+            2045.4
+          ],
+          "firstArea": 18.21,
+          "fromReady": {
+            "complete": 1990.95,
+            "first": 492.15,
+            "usable": 1059.15
+          },
+          "usable": [
+            2090.2,
+            2367.15,
+            2572.9
+          ],
+          "usableArea": 76.03
+        },
+        "zoom": {
+          "complete": [
+            844.8,
+            1105.2,
+            1194.3
+          ],
+          "first": [
+            207.3,
+            274.45,
+            304.8
+          ],
+          "firstArea": 18.21,
+          "usable": [
+            608.3,
+            698.25,
+            788.2
+          ],
+          "usableArea": 95.86
+        }
+      },
+      "queued": {
+        "opening": {
+          "complete": [
+            2401.4,
+            2890.5,
+            3235.2
+          ],
+          "first": [
+            1698.7,
+            1951.65,
+            2232.2
+          ],
+          "firstArea": 18.21,
+          "fromReady": {
+            "complete": 1555.65,
+            "first": 517.95,
+            "usable": 1040.1
+          },
+          "usable": [
+            2068.5,
+            2454.6,
+            2628.7
+          ],
+          "usableArea": 81.79
+        },
+        "zoom": {
+          "complete": [
+            459.3,
+            791.55,
+            950.7
+          ],
+          "first": [
+            223.9,
+            287.65,
+            364.6
+          ],
+          "firstArea": 18.21,
+          "usable": [
+            459.3,
+            791.5,
+            808.3
+          ],
+          "usableArea": 100.0
+        }
+      }
+    },
+    "conditions": {
+      "bytesPerSecond": 25000000,
+      "currentAreaMinimum": 0.75,
+      "lruBytes": 1048576,
+      "op18Opening": 125043,
+      "page": 65536,
+      "seekMs": 3,
+      "throttle": 4
+    },
+    "frames": 288,
+    "pairs": {
+      "immediate": {
+        "completeSum": 14,
+        "east": {
+          "complete": 10,
+          "first": 11,
+          "usable": 11
+        },
+        "of": 24,
+        "saved": {
+          "complete": 11,
+          "first": 9,
+          "usable": 0
+        },
+        "west": {
+          "complete": 6,
+          "first": 10,
+          "usable": 10
+        },
+        "zoom": {
+          "complete": 22,
+          "first": 15,
+          "usable": 4
+        }
+      },
+      "queued": {
+        "completeSum": 21,
+        "east": {
+          "complete": 10,
+          "first": 12,
+          "usable": 12
+        },
+        "of": 24,
+        "saved": {
+          "complete": 18,
+          "first": 11,
+          "usable": 11
+        },
+        "west": {
+          "complete": 10,
+          "first": 13,
+          "usable": 13
+        },
+        "zoom": {
+          "complete": 23,
+          "first": 13,
+          "usable": 13
+        }
+      }
+    },
+    "range": [
+      39.4,
+      69.8,
+      97.7
+    ],
+    "reference": {
+      "east": {
+        "bytes": 144511,
+        "camera": {
+          "canvas": "f0f86557ab8edf4c534de606ecc0769f2ddd6e19d72863af35116f5e43383516",
+          "lat": 52.51558,
+          "lon": 13.39294,
+          "z": 16
+        },
+        "sha": "70865982b3ba7334573a3a777bb045d88e854c3ad1e5b4dab83942ac5cde592a",
+        "tiles": 3
+      },
+      "saved": {
+        "bytes": 822595,
+        "camera": {
+          "canvas": "fa6f8b4d8dd256f9c7cb7e68241fa7a45608a2ebd11d930f336a37f06528138c",
+          "lat": 52.51558,
+          "lon": 13.38651,
+          "z": 16
+        },
+        "sha": "53d57c366558d5c11dcd298fa790d7d389767c4a488b28e757ced9f24596498e",
+        "tiles": 12
+      },
+      "west": {
+        "bytes": 47222,
+        "camera": {
+          "canvas": "e29501e53b8385fe50d59c7f0ee5fe5d594b3959421a5a6c89964496e5822bc8",
+          "lat": 52.51558,
+          "lon": 13.38973,
+          "z": 17
+        },
+        "sha": "ca1f017d8d257f3321c31405f96c63d7408ecc8887a837836f88cd683006930d",
+        "tiles": 3
+      },
+      "zoom": {
+        "bytes": 212389,
+        "camera": {
+          "canvas": "2e8f1d1b3fb0e224984c205b745b9245e96bd78911dbaf5dcb0b5e7875458844",
+          "lat": 52.51558,
+          "lon": 13.39294,
+          "z": 17
+        },
+        "sha": "ece610b6eec882643f6c4b8b4f95669ca75dd552f291df4ec8c6c92c13309f6a",
+        "tiles": 12
+      }
+    },
+    "sessions": 72
+  },
+  "needs": "",
+  "next_test": "Compare a zoom-only schedule with the ordinary client on a physical low-end device. G193 checks it on this host.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Measure what is visible while the saved Berlin map opens and zooms",
+  "updates": [
+    "G132",
+    "G133",
+    "G146",
+    "G147",
+    "G165"
+  ]
+}

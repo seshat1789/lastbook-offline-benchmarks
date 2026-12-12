@@ -1,0 +1,193 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G124"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/compare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/compare.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/replay.mjs"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/physical/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/runs.json"
+    }
+  ],
+  "finding": "All schedules agreed on 115 views, 1,497 tiles, 995,162 ordered rows and 48,405,360 words. After opening, individual requests read 185,819,076 bytes in 22,324 calls. Groups of eight used 111,330,679 in 10,398 calls. Full views used 84,250,493 in 7,491 calls, cutting bytes 54.66% and 24.32% respectively.",
+  "id": "G125",
+  "limits": "Fixed map and decoder with empty reader caches at screen transitions. The line-oriented service still requests one tile at a time. Viewport sharing requires coordination above that interface. No latency or battery result follows from byte counts alone.",
+  "metrics": {
+    "comparisons": {
+      "controls": {
+        "LP12small": {
+          "demand": {
+            "bytes": 87567992,
+            "calls": 7569
+          },
+          "open": {
+            "bytes": 98374,
+            "calls": 2
+          },
+          "physicalMinusPrior": {
+            "bytes": -60710248,
+            "demand": {
+              "bytes": -3317499,
+              "calls": -78,
+              "pctBytes": -3.79,
+              "pctCalls": -1.03
+            },
+            "opening": {
+              "bytes": 9881,
+              "calls": 0,
+              "pctBytes": 10.04,
+              "pctCalls": 0
+            }
+          },
+          "size": 1388026280
+        },
+        "PG13": {
+          "demand": {
+            "bytes": 108634524,
+            "calls": 7060
+          },
+          "open": {
+            "bytes": 312444,
+            "calls": 9
+          },
+          "physicalMinusPrior": {
+            "bytes": 149288,
+            "demand": {
+              "bytes": -24384031,
+              "calls": 431,
+              "pctBytes": -22.45,
+              "pctCalls": 6.1
+            },
+            "opening": {
+              "bytes": -204189,
+              "calls": -7,
+              "pctBytes": -65.35,
+              "pctCalls": -77.78
+            }
+          },
+          "size": 1327166744
+        },
+        "PP14small": {
+          "demand": {
+            "bytes": 84250493,
+            "calls": 7491
+          },
+          "open": {
+            "bytes": 108255,
+            "calls": 2
+          },
+          "physicalMinusPrior": {
+            "bytes": 0,
+            "demand": {
+              "bytes": 0,
+              "calls": 0,
+              "pctBytes": 0,
+              "pctCalls": 0
+            },
+            "opening": {
+              "bytes": 0,
+              "calls": 0,
+              "pctBytes": 0,
+              "pctCalls": 0
+            }
+          },
+          "size": 1327316032
+        }
+      },
+      "matchedAllQueries": true,
+      "matchedOpenAndRouteCounts": true,
+      "matchedVirtualRuns": 3,
+      "physicalSchedules": {
+        "eightMinusTile": {
+          "bytes": -74488397,
+          "calls": -11926,
+          "pctBytes": -40.09,
+          "pctCalls": -53.42
+        },
+        "viewportMinusEight": {
+          "bytes": -27080186,
+          "calls": -2907,
+          "pctBytes": -24.32,
+          "pctCalls": -27.96
+        },
+        "viewportMinusTile": {
+          "bytes": -101568583,
+          "calls": -14833,
+          "pctBytes": -54.66,
+          "pctCalls": -66.44
+        }
+      }
+    },
+    "totals": {
+      "eight": {
+        "bytes": 111330679,
+        "calls": 10398,
+        "frames": 234,
+        "highOnCoarse": 0,
+        "lowOnCoarse": 32949,
+        "rows": 995162,
+        "tiles": 1497,
+        "views": 115,
+        "words": 48405360
+      },
+      "tile": {
+        "bytes": 185819076,
+        "calls": 22324,
+        "frames": 1497,
+        "highOnCoarse": 0,
+        "lowOnCoarse": 46466,
+        "rows": 995162,
+        "tiles": 1497,
+        "views": 115,
+        "words": 48405360
+      },
+      "viewport": {
+        "bytes": 84250493,
+        "calls": 7491,
+        "frames": 115,
+        "highOnCoarse": 0,
+        "lowOnCoarse": 27337,
+        "rows": 995162,
+        "tiles": 1497,
+        "views": 115,
+        "words": 48405360
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure first visible tiles and completion time when the desktop handler coordinates batches and cancels abandoned views.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Compare individual tiles, batches of eight and full views on the same file",
+  "updates": [
+    "G116"
+  ]
+}

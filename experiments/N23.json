@@ -1,0 +1,267 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/check_waits.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/locks.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/results.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/transition.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/cachecheck/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slides-and-links.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/notes-confirmed.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-lock.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/serialized-saves.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cards.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cues.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/resume.patch"
+    }
+  ],
+  "finding": "A clean restart retained the old bookmark, saved another and reopened both after rollback on main and #610. Leaving a previously loaded page open changed the result. The old Save button still looked unpressed after another tab saved that page. Clicking it removed the new bookmark even though storage had already updated.",
+  "id": "N23",
+  "limits": "Disposable desktop Chromium profiles and a local server that stayed on the same origin. The stale tab case required no injected errors. It requires the older page to remain open during an update. This is a compatibility check on a proposed combination.",
+  "metrics": {
+    "branches": {
+      "e245f2a": {
+        "interrupted": {
+          "app_interrupted": {
+            "action": {
+              "new_save_confirmed": true,
+              "old_button_still_unpressed": true,
+              "stale_click_removed_new_save": true
+            },
+            "cache_equal": true,
+            "interrupted": "/ui/app.js?v=37",
+            "locked": true,
+            "new_button": false,
+            "origin": "candidate",
+            "served": {
+              "app.js": "stock",
+              "chat.js": "candidate",
+              "index.html": "candidate",
+              "video-moments.js": "candidate"
+            },
+            "worker": true
+          },
+          "chat_interrupted": {
+            "cache_equal": true,
+            "interrupted": "/ui/chat.js?v=23",
+            "locked": true,
+            "new_button": true,
+            "origin": "candidate",
+            "served": {
+              "app.js": "candidate",
+              "chat.js": "stock",
+              "index.html": "candidate",
+              "video-moments.js": "candidate"
+            },
+            "worker": true
+          },
+          "helper_interrupted": {
+            "action": {
+              "prior_data_unchanged": true,
+              "save_blocked": true,
+              "toast": "VideoMoments.updateSaved is not a function"
+            },
+            "cache_equal": true,
+            "interrupted": "/ui/video-moments.js?v=1",
+            "locked": false,
+            "new_button": true,
+            "origin": "candidate",
+            "served": {
+              "app.js": "candidate",
+              "chat.js": "candidate",
+              "index.html": "candidate",
+              "video-moments.js": "stock"
+            },
+            "worker": true
+          },
+          "query_only": {
+            "action": {
+              "prior_data_unchanged": true,
+              "save_blocked": true,
+              "toast": "VideoMoments.updateSaved is not a function"
+            },
+            "cache_equal": true,
+            "interrupted": "/ui/video-moments.js?v=2",
+            "locked": false,
+            "new_button": true,
+            "origin": "bump",
+            "served": {
+              "app.js": "candidate",
+              "chat.js": "candidate",
+              "index.html": "bump",
+              "video-moments.js": "stock"
+            },
+            "worker": true
+          }
+        },
+        "older": {
+          "new_save_confirmed": true,
+          "old_button_still_unpressed": true,
+          "stale_click_removed_new_save": true
+        },
+        "ordinary": {
+          "read_old_list": true,
+          "read_updated_list_on_rollback": true,
+          "save_on_upgrade": true
+        }
+      },
+      "fd72652": {
+        "interrupted": {
+          "app_interrupted": {
+            "action": {
+              "new_save_confirmed": true,
+              "old_button_still_unpressed": true,
+              "stale_click_removed_new_save": true
+            },
+            "cache_equal": true,
+            "interrupted": "/ui/app.js?v=37",
+            "locked": true,
+            "new_button": false,
+            "origin": "candidate",
+            "served": {
+              "app.js": "stock",
+              "chat.js": "candidate",
+              "index.html": "candidate",
+              "video-moments.js": "candidate"
+            },
+            "worker": true
+          },
+          "chat_interrupted": {
+            "cache_equal": true,
+            "interrupted": "/ui/chat.js?v=23",
+            "locked": true,
+            "new_button": true,
+            "origin": "candidate",
+            "served": {
+              "app.js": "candidate",
+              "chat.js": "stock",
+              "index.html": "candidate",
+              "video-moments.js": "candidate"
+            },
+            "worker": true
+          },
+          "helper_interrupted": {
+            "action": {
+              "prior_data_unchanged": true,
+              "save_blocked": true,
+              "toast": "VideoMoments.updateSaved is not a function"
+            },
+            "cache_equal": true,
+            "interrupted": "/ui/video-moments.js?v=1",
+            "locked": false,
+            "new_button": true,
+            "origin": "candidate",
+            "served": {
+              "app.js": "candidate",
+              "chat.js": "candidate",
+              "index.html": "candidate",
+              "video-moments.js": "stock"
+            },
+            "worker": true
+          },
+          "query_only": {
+            "action": {
+              "prior_data_unchanged": true,
+              "save_blocked": true,
+              "toast": "VideoMoments.updateSaved is not a function"
+            },
+            "cache_equal": true,
+            "interrupted": "/ui/video-moments.js?v=2",
+            "locked": false,
+            "new_button": true,
+            "origin": "bump",
+            "served": {
+              "app.js": "candidate",
+              "chat.js": "candidate",
+              "index.html": "bump",
+              "video-moments.js": "stock"
+            },
+            "worker": true
+          }
+        },
+        "older": {
+          "new_save_confirmed": true,
+          "old_button_still_unpressed": true,
+          "stale_click_removed_new_save": true
+        },
+        "ordinary": {
+          "read_old_list": true,
+          "read_updated_list_on_rollback": true,
+          "save_on_upgrade": true
+        }
+      }
+    },
+    "patches": {
+      "cards.patch": "bb63591eb998f30fc6f4a1dfbcb82225b79b06e086236462981fd1392fd8df7e",
+      "cues.patch": "96cae3ba6580eb27d66500e883b99e02a1b2c4cd4486957600fa3d0cab8d6039",
+      "history-lock.patch": "5fb14c2e27b1b252ee271c65f327c8104e46a2f372dc187a36103b68ca81da3b",
+      "notes-confirmed.patch": "fc665a6b8235cae8698d0bfa8c123b39a6c7055c5608b3b3719277526ec776e7",
+      "resume.patch": "cae1d340c8159b1ea188306c53918db97932fedc7d27bf8dda6f6a877b2d0088",
+      "serialized-saves.patch": "ae943c2e8237f48ed73cddd4d5926b0b05310ecde7eb7f57c8b1cf242ab8686d",
+      "slides-and-links.patch": "a755f882ebaeac0f13816f94a7b0f1a77a24601b1bfa816665bf32bab0fa0707"
+    }
+  },
+  "needs": "",
+  "next_test": "Plan the update so every open window reloads its handlers and explicitly test older webviews that remain alive.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Reopen a seven-change build with an older bookmark tab still running",
+  "updates": [
+    "N12",
+    "N13",
+    "N17",
+    "N19"
+  ]
+}

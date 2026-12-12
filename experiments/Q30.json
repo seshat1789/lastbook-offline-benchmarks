@@ -1,0 +1,198 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cards.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cues.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/host.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/page.js"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/pr610.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/resume.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/video_presence_test.mjs"
+    }
+  ],
+  "finding": "Twenty newer clips from another library hid all 40 available resume points. Checking membership before the limit restored the first 12 entries. For 128 distinct items, the first lookup fell from 128 requests to 4, with catalog calls falling from 384 to 4. A changed catalog and exclusions refreshed correctly.",
+  "id": "Q30",
+  "limits": "Generated libraries and real desktop handler functions in offline Chromium. A repeat now needs four small requests instead of zero. The server must notice the catalog change. A listed video may still be unreadable. Older handlers use the fallback.",
+  "metrics": {
+    "candidate": {
+      "A": {
+        "bulk": 2,
+        "catalog_calls": 2,
+        "correct": true,
+        "count": 20,
+        "full_items": 0,
+        "requests": 2,
+        "response_bytes": 222
+      },
+      "B": {
+        "bulk": 1,
+        "catalog_calls": 1,
+        "correct": true,
+        "count": 20,
+        "full_items": 0,
+        "requests": 1,
+        "response_bytes": 101
+      },
+      "after_change_correct": true,
+      "cold": {
+        "bulk": 4,
+        "catalog_calls": 4,
+        "full_items": 0,
+        "requests": 4,
+        "response_bytes": 644
+      },
+      "hide": {
+        "bulk": 3,
+        "catalog_calls": 3,
+        "correct": true,
+        "count": 20,
+        "full_items": 0,
+        "requests": 3,
+        "response_bytes": 324
+      },
+      "large": {
+        "bulk": 1,
+        "catalog_calls": 1,
+        "correct": true,
+        "count": 20,
+        "full_items": 0,
+        "requests": 1,
+        "response_bytes": 101
+      },
+      "repeat": {
+        "bulk": 4,
+        "catalog_calls": 4,
+        "full_items": 0,
+        "requests": 4,
+        "response_bytes": 644
+      },
+      "visible_resume": 12
+    },
+    "stock": {
+      "A": {
+        "bulk": 0,
+        "catalog_calls": 20,
+        "correct": false,
+        "count": 0,
+        "full_items": 0,
+        "requests": 20,
+        "response_bytes": 1040
+      },
+      "B": {
+        "bulk": 0,
+        "catalog_calls": 0,
+        "correct": false,
+        "count": 0,
+        "full_items": 0,
+        "requests": 0,
+        "response_bytes": 0
+      },
+      "after_change_correct": false,
+      "cold": {
+        "bulk": 0,
+        "catalog_calls": 384,
+        "full_items": 128,
+        "requests": 128,
+        "response_bytes": 78511
+      },
+      "hide": {
+        "bulk": 0,
+        "catalog_calls": 0,
+        "correct": false,
+        "count": 0,
+        "full_items": 0,
+        "requests": 0,
+        "response_bytes": 0
+      },
+      "large": {
+        "bulk": 0,
+        "catalog_calls": 0,
+        "correct": false,
+        "count": 0,
+        "full_items": 0,
+        "requests": 0,
+        "response_bytes": 0
+      },
+      "repeat": {
+        "bulk": 0,
+        "catalog_calls": 0,
+        "full_items": 0,
+        "requests": 0,
+        "response_bytes": 0
+      },
+      "visible_resume": 0
+    },
+    "tests": {
+      "all": {
+        "video_moments_test.mjs": 21,
+        "video_presence_test.mjs": "passed",
+        "video_watched_test.mjs": 8
+      },
+      "cards": {
+        "video_moments_test.mjs": 21,
+        "video_watched_test.mjs": 8
+      },
+      "cues": {
+        "video_moments_test.mjs": 21,
+        "video_watched_test.mjs": 8
+      },
+      "resume": {
+        "video_moments_test.mjs": 21,
+        "video_presence_test.mjs": "passed",
+        "video_watched_test.mjs": 8
+      },
+      "stock": {
+        "video_moments_test.mjs": 21,
+        "video_presence_test.mjs": "reproduced missing local progress",
+        "video_watched_test.mjs": 8
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Try mixed client versions, a disappearing volume and a catalog edit that preserves the timestamp.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Find local resume points after switching offline video libraries",
+  "updates": []
+}

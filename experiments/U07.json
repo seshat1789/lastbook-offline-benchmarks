@@ -1,0 +1,58 @@
+{
+  "area": "Upgrades",
+  "confidence": "conditional",
+  "decision": "model",
+  "depends_on": [
+    "U06"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/model.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/model.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/combine/README.md"
+    }
+  ],
+  "finding": "Medium → All projects to 60.792 GB less traffic in 1,300 requests. The projected transfer is still 327.09 GB.",
+  "id": "U07",
+  "limits": "The estimate includes predicted headers and assumes intact files, correct reconstruction, byte ranges and no retries.",
+  "metrics": {
+    "medium-all": {
+      "bytes_requested": 327086415379,
+      "bytes_saved": 60792156240,
+      "eligible": 60944063406,
+      "local_payload": 60785393813,
+      "predicted_headers": 6762427,
+      "requests": 1300
+    },
+    "small-all": {
+      "bytes_requested": 382579559580,
+      "bytes_saved": 5299012039,
+      "eligible": 5740732730,
+      "local_payload": 5298978042,
+      "predicted_headers": 33997,
+      "requests": 1465
+    },
+    "small-medium": {
+      "bytes_requested": 62193022478,
+      "bytes_saved": 5299011560,
+      "eligible": 5740769596,
+      "local_payload": 5298978042,
+      "predicted_headers": 33518,
+      "requests": 273
+    }
+  },
+  "needs": "",
+  "next_test": "Replay a full upgrade from verified inputs before claiming release savings.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Existing ZIPs"
+}

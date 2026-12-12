@@ -1,0 +1,264 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/centered-us.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/check.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/real.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/real.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/reader.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/edges.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/search/edges.json"
+    }
+  ],
+  "finding": "On 96 difficult known-point queries the first result was correct 35 times under #640 and 96 times after ranking earlier. All 209 centered cases matched uncapped ranking. Median NY compact lookup rose from 3.092 to 3.830 ms.",
+  "id": "A18",
+  "limits": "Queries target difficult examples across RI, DE and NY. The miss rate does not estimate normal use. No desktop or mobile UI.",
+  "metrics": {
+    "by_state": {
+      "DE": {
+        "cases": {
+          "city": 8,
+          "limit_24": 8,
+          "offset": 8,
+          "plain": 8,
+          "point_default": 8,
+          "point_first": 8,
+          "point_fourth": 8,
+          "point_last": 8,
+          "postcode": 8,
+          "prefix": 8,
+          "single": 8
+        },
+        "latency_ms": {
+          "center_flat": {
+            "max": 6.218,
+            "median": 2.1,
+            "n": 88
+          },
+          "center_view": {
+            "max": 6.431,
+            "median": 2.572,
+            "n": 88
+          },
+          "rowid_flat": {
+            "max": 4.644,
+            "median": 1.732,
+            "n": 88
+          },
+          "rowid_view": {
+            "max": 5.597,
+            "median": 2.239,
+            "n": 88
+          },
+          "stock_flat": {
+            "max": 4.533,
+            "median": 1.79,
+            "n": 88
+          },
+          "stock_view": {
+            "max": 5.051,
+            "median": 2.303,
+            "n": 88
+          }
+        },
+        "overall": {
+          "center_layout_differences": 0,
+          "center_point_first": 32,
+          "center_vs_uncapped": 0,
+          "exact_point_available": 32,
+          "flat_rowid_to_center_changes": 58,
+          "flat_stock_to_rowid_changes": 0,
+          "nonempty": 88,
+          "rowid_layout_differences": 0,
+          "rowid_point_first": 8,
+          "rowid_vs_uncapped": 58,
+          "stock_layout_differences": 0
+        }
+      },
+      "NY": {
+        "cases": {
+          "city": 8,
+          "limit_24": 8,
+          "offset": 8,
+          "plain": 8,
+          "point_default": 8,
+          "point_first": 8,
+          "point_fourth": 8,
+          "point_last": 8,
+          "postcode": 8,
+          "prefix": 8,
+          "single": 8
+        },
+        "latency_ms": {
+          "center_flat": {
+            "max": 5.551,
+            "median": 2.97,
+            "n": 88
+          },
+          "center_view": {
+            "max": 17.658,
+            "median": 3.83,
+            "n": 88
+          },
+          "rowid_flat": {
+            "max": 6.681,
+            "median": 2.104,
+            "n": 88
+          },
+          "rowid_view": {
+            "max": 17.851,
+            "median": 3.092,
+            "n": 88
+          },
+          "stock_flat": {
+            "max": 5.246,
+            "median": 2.065,
+            "n": 88
+          },
+          "stock_view": {
+            "max": 19.516,
+            "median": 2.842,
+            "n": 88
+          }
+        },
+        "overall": {
+          "center_layout_differences": 0,
+          "center_point_first": 32,
+          "center_vs_uncapped": 0,
+          "exact_point_available": 32,
+          "flat_rowid_to_center_changes": 54,
+          "flat_stock_to_rowid_changes": 0,
+          "nonempty": 88,
+          "rowid_layout_differences": 0,
+          "rowid_point_first": 11,
+          "rowid_vs_uncapped": 54,
+          "stock_layout_differences": 0
+        }
+      },
+      "RI": {
+        "cases": {
+          "city": 1,
+          "limit_24": 8,
+          "offset": 8,
+          "plain": 8,
+          "point_default": 8,
+          "point_first": 8,
+          "point_fourth": 8,
+          "point_last": 8,
+          "postcode": 8,
+          "prefix": 8,
+          "single": 8
+        },
+        "latency_ms": {
+          "center_flat": {
+            "max": 2.81,
+            "median": 1.511,
+            "n": 81
+          },
+          "center_view": {
+            "max": 3.828,
+            "median": 1.927,
+            "n": 81
+          },
+          "rowid_flat": {
+            "max": 2.868,
+            "median": 1.407,
+            "n": 81
+          },
+          "rowid_view": {
+            "max": 3.808,
+            "median": 1.839,
+            "n": 81
+          },
+          "stock_flat": {
+            "max": 3.63,
+            "median": 1.422,
+            "n": 81
+          },
+          "stock_view": {
+            "max": 4.338,
+            "median": 1.835,
+            "n": 81
+          }
+        },
+        "overall": {
+          "center_layout_differences": 0,
+          "center_point_first": 32,
+          "center_vs_uncapped": 0,
+          "exact_point_available": 32,
+          "flat_rowid_to_center_changes": 16,
+          "flat_stock_to_rowid_changes": 0,
+          "nonempty": 81,
+          "rowid_layout_differences": 0,
+          "rowid_point_first": 16,
+          "rowid_vs_uncapped": 16,
+          "stock_layout_differences": 0
+        }
+      }
+    },
+    "centered": 209,
+    "overall": {
+      "center_layout_differences": 0,
+      "center_point_first": 96,
+      "center_vs_uncapped": 0,
+      "exact_point_available": 96,
+      "flat_rowid_to_center_changes": 128,
+      "flat_stock_to_rowid_changes": 0,
+      "nonempty": 257,
+      "rowid_layout_differences": 0,
+      "rowid_point_first": 35,
+      "rowid_vs_uncapped": 128,
+      "stock_layout_differences": 0
+    },
+    "rowid_sha256": "91ff52a44d2f3e7e509b34998a76cd3f7fea4a3ba58aa74b4e576ee727ba1d00",
+    "synthetic": {
+      "all_differs_from_uncapped": 0,
+      "center_differs_from_uncapped": 0,
+      "centered": 144,
+      "layout_checks": 72,
+      "rowid_differs_from_uncapped": 114
+    },
+    "without_center": 48
+  },
+  "needs": "Matching #640 desktop changes for the reported comparison.",
+  "next_test": "Compare p95 with broad prefixes and several installed states after the #640 ordering decision.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Rank US addresses by proximity before truncation",
+  "updates": [
+    "A13"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/cards.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/main-cards.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/main-ocr.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/ocr_probe.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/scan-title-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/scan-title.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/staging-cards.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/staging-ocr.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/librarysearch/staging.json"
+    }
+  ],
+  "finding": "The reader opened a generated scan from the shelf but omitted it from title search. On both snapshots exact-title searches located the intended scan in 32 of 32 cases versus zero on stock. Six card checks included Japanese and punctuation. The reader link did not claim a matching page and the keyword search supplied zero passages. The nine focused tests passed with the candidate.",
+  "id": "Q36",
+  "limits": "This is a catalog fallback for exact normalized titles. It does not recognize text on an image or provide new evidence to Chat. The checks use a synthetic library and an isolated renderer. A crowded result list can lose its final lower-ranked result.",
+  "metrics": {
+    "cards": {
+      "cjk-all": {
+        "displayed": "Results for “青い花と紙”",
+        "link": "#/read/kanji?from=search",
+        "located": true,
+        "offeredNote": false
+      },
+      "cjk-read": {
+        "displayed": "Results for “青い花と紙”",
+        "link": "#/read/kanji?from=search",
+        "located": true,
+        "offeredNote": false
+      },
+      "escape-all": {
+        "displayed": "Results for “Ink & Paper <2024>”",
+        "link": "#/read/mark?from=search",
+        "located": true,
+        "offeredNote": false
+      },
+      "escape-read": {
+        "displayed": "Results for “Ink & Paper <2024>”",
+        "link": "#/read/mark?from=search",
+        "located": true,
+        "offeredNote": false
+      },
+      "lead-all": {
+        "displayed": "Results for “Café des aquarelles”",
+        "link": "#/read/scan?from=search",
+        "located": true,
+        "offeredNote": false
+      },
+      "lead-read": {
+        "displayed": "Results for “Café des aquarelles”",
+        "link": "#/read/scan?from=search",
+        "located": true,
+        "offeredNote": false
+      }
+    },
+    "fixtures": {
+      "fts_rows": 39,
+      "image_only_flag": 14,
+      "pdf_with_no_text": 13,
+      "pdfium": "5.13.0",
+      "records": 52,
+      "reportlab": "4.4.9",
+      "summary_indexed_units": 53,
+      "textless_in_fts": 0
+    },
+    "patches": [
+      "80f2364bf93f778d8adc957e536d5a66c9f2635006ef7ec1e2aeb70e78842a6f",
+      "65497e64c6e63aaf425bed3b1724f545af890645bc8ba79ad2512c1430d6eeff"
+    ],
+    "search": {
+      "amended": {
+        "db_unchanged": true,
+        "document": "Café des aquarelles",
+        "keyword_passages": 0,
+        "limit_checks": 18,
+        "located": 32,
+        "page_png_bytes": [
+          709,
+          712
+        ],
+        "rank": {
+          "Garden album": {
+            "count": 2,
+            "first": [
+              "copy-a",
+              "copy-b"
+            ]
+          },
+          "Paper sketchbook": {
+            "count": 30,
+            "first": [
+              "crowded",
+              "html-0",
+              "html-1",
+              "html-10"
+            ]
+          },
+          "Two colour prints": {
+            "count": 3,
+            "first": [
+              "printed",
+              "same",
+              "second"
+            ]
+          }
+        },
+        "search_before_or_after": [
+          "scan"
+        ],
+        "shelf": 1,
+        "target_cases": 32
+      },
+      "original": {
+        "db_unchanged": true,
+        "document": "Café des aquarelles",
+        "keyword_passages": 0,
+        "limit_checks": 18,
+        "located": 0,
+        "page_png_bytes": [
+          709,
+          712
+        ],
+        "rank": {
+          "Garden album": {
+            "count": 0,
+            "first": []
+          },
+          "Paper sketchbook": {
+            "count": 30,
+            "first": [
+              "html-0",
+              "html-1",
+              "html-10",
+              "html-11"
+            ]
+          },
+          "Two colour prints": {
+            "count": 1,
+            "first": [
+              "printed"
+            ]
+          }
+        },
+        "search_before_or_after": [],
+        "shelf": 1,
+        "target_cases": 32
+      },
+      "with_refresh": {
+        "db_unchanged": true,
+        "document": "Café des aquarelles",
+        "keyword_passages": 0,
+        "limit_checks": 18,
+        "located": 32,
+        "page_png_bytes": [
+          709,
+          712
+        ],
+        "rank": {
+          "Garden album": {
+            "count": 2,
+            "first": [
+              "copy-a",
+              "copy-b"
+            ]
+          },
+          "Paper sketchbook": {
+            "count": 30,
+            "first": [
+              "crowded",
+              "html-0",
+              "html-1",
+              "html-10"
+            ]
+          },
+          "Two colour prints": {
+            "count": 3,
+            "first": [
+              "printed",
+              "same",
+              "second"
+            ]
+          }
+        },
+        "search_before_or_after": [
+          "scan"
+        ],
+        "shelf": 1,
+        "target_cases": 32
+      }
+    },
+    "unchanged": 103
+  },
+  "needs": "",
+  "next_test": "Measure the title map on a large library and check the same entry in a packaged reader.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Find an image-only PDF by its catalog title",
+  "updates": [
+    "Q10",
+    "Q12",
+    "Q17"
+  ]
+}

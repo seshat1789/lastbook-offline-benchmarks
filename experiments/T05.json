@@ -1,0 +1,66 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/terrain-rowid.patch"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/de-exact.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/ri-exact.json"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/exact_builder_check.py"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/terrain2/README.md"
+    }
+  ],
+  "finding": "One table definition cut median Windows bridge time 49.8% in Germany and 47.7% in Rhode Island. All 10,456 paired PNG responses matched.",
+  "id": "T05",
+  "limits": "Fresh builds only. Warm OS cache on one Windows machine. Timed handler returns, excluding rendering. These two exact-schema runs take precedence over the first nullable-column benchmark.",
+  "metrics": {
+    "de": {
+      "median_ms": [
+        0.9576,
+        0.4811
+      ],
+      "new_bytes": 48672768,
+      "old_bytes": 49225728,
+      "p95_ms": [
+        1.636,
+        0.942
+      ],
+      "pairs": 2548
+    },
+    "ri": {
+      "median_ms": [
+        0.8917,
+        0.4665
+      ],
+      "new_bytes": 122425344,
+      "old_bytes": 123858944,
+      "p95_ms": [
+        1.6459,
+        0.9837
+      ],
+      "pairs": 7908
+    }
+  },
+  "needs": "Matching original terrain inputs. Existing reader unchanged.",
+  "next_test": "Measure build, checkpoint and query cost on a larger map.",
+  "replaces": [],
+  "round": "C",
+  "superseded_by": [],
+  "title": "Stock rowid table"
+}

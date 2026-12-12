@@ -1,0 +1,124 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/topics/610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/topics/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/topics/analyze.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/topics/build.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/topics/check.cjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/topics/main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/topics/observed.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/topics/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/opening/apporigin/topics.json"
+    }
+  ],
+  "finding": "With the original renderer and a withheld guide response, all six blocked comparisons showed the revised map completing independently while the original waited. The 36 sessions returned to the same map after Guides. On eight ordinary paired requests the map completed earlier in seven pairs by a median paired change of 32 ms. One completed 73 ms later. The same 44,482 guide bytes were still fetched. Four additional app-layout sessions reproduced the held-response result.",
+  "id": "G205",
+  "limits": "This route change ran separately from the outline patch. Controlled response order is stronger evidence than the small timing sample. It cannot remove a delay before the browser reaches the application shell.",
+  "metrics": {
+    "blockedControlPairs": 6,
+    "cache": "56c69d86e1e7b6b87508d2aed08f8d41b4c80145dac5e31bd256d429dd4e3ebc",
+    "completeMs": {
+      "base": 504.0,
+      "pairedDeltaMinMedianMax": [
+        -59,
+        -32.0,
+        73
+      ],
+      "pairsEarlier": 7,
+      "patch": 468.0
+    },
+    "firstMs": {
+      "base": 340.5,
+      "pairedDeltaMinMedianMax": [
+        -85,
+        -25.0,
+        64
+      ],
+      "pairsEarlier": 6,
+      "patch": 303.5
+    },
+    "guide": "1b8ebd5b0cd109ba68eac04dba23e457e64280854bae29d7d8f5ce1d49cec2aa",
+    "knownResize": 0,
+    "map": "e1543ebfd331a6d2d42a03f4a88012cd86302c953dee44d322693c8e2452d9e6",
+    "naturalPairs": 8,
+    "scenarioOrder": [
+      "natural",
+      "held",
+      "cached",
+      "absent",
+      "stale",
+      "natural",
+      "natural",
+      "natural",
+      "recovered"
+    ],
+    "sessions": 36,
+    "sources": {
+      "610": {
+        "app": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef",
+        "candidate": "e169871b3ff5f140a8466e8d6868d03193b9716bba5ddd0a6aa12247098f541d",
+        "patch": "3eeb4cd12cd18bcc8f64f48e91100dabcf172f6b423146d5ccb667f248d0a660"
+      },
+      "main": {
+        "app": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef",
+        "candidate": "e169871b3ff5f140a8466e8d6868d03193b9716bba5ddd0a6aa12247098f541d",
+        "patch": "3eeb4cd12cd18bcc8f64f48e91100dabcf172f6b423146d5ccb667f248d0a660"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Combine the route and outline changes, then check offline support, rapid navigation and a failing guide request in the installed application.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Let a direct map link open while the guide list is loading",
+  "updates": [
+    "L01",
+    "G165",
+    "G189",
+    "G193"
+  ]
+}

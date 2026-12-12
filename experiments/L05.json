@@ -1,0 +1,107 @@
+{
+  "area": "Startup and guide loading",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/optional-index.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/results.json"
+    }
+  ],
+  "finding": "With no usable model, a read-only semantic database blocked keyword search. The revised patch preserved coverage details and returned the expected result in all three startup cases, including a damaged database and blocked folder.",
+  "id": "L05",
+  "limits": "One read-only Windows file on an otherwise writable drive. An active model with a corrupted index can still block startup.",
+  "metrics": {
+    "blocked": {
+      "file_unchanged": true,
+      "original": {
+        "blocked": "FileExistsError",
+        "sqlite": null
+      },
+      "trial": {
+        "coverage": 0,
+        "final": "off",
+        "gaps": {},
+        "hits": [],
+        "indexed": 0,
+        "initial": "off",
+        "keyword": "bcfbf973999c48e50923bc154528ed03dc3547d9f032d0ce3b1133a15ec6472e",
+        "numpy": false
+      }
+    },
+    "corrupt_active": {
+      "blocked": "DatabaseError",
+      "sqlite": "SQLITE_NOTADB"
+    },
+    "damaged": {
+      "file_unchanged": true,
+      "original": {
+        "blocked": "DatabaseError",
+        "sqlite": "SQLITE_NOTADB"
+      },
+      "trial": {
+        "coverage": 0,
+        "final": "off",
+        "gaps": {},
+        "hits": [],
+        "indexed": 0,
+        "initial": "off",
+        "keyword": "bcfbf973999c48e50923bc154528ed03dc3547d9f032d0ce3b1133a15ec6472e",
+        "numpy": false
+      }
+    },
+    "patch_sha256": "64d0945ff767b5b9503fd2dc1309c59e238dd4916ec1fb6b9a5ab981a4bd5fcd",
+    "readonly": {
+      "file_unchanged": true,
+      "original": {
+        "blocked": "OperationalError",
+        "sqlite": "SQLITE_READONLY"
+      },
+      "trial": {
+        "coverage": 1,
+        "final": "off",
+        "gaps": {
+          "empty": "no extractable text"
+        },
+        "hits": [],
+        "indexed": 0,
+        "initial": "off",
+        "keyword": "bcfbf973999c48e50923bc154528ed03dc3547d9f032d0ce3b1133a15ec6472e",
+        "numpy": false
+      }
+    },
+    "tests": {
+      "existing-tests": {
+        "numpy": true,
+        "passed": 8
+      },
+      "new-tests": {
+        "numpy": false,
+        "passed": 3
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with a locked WAL database and the packaging startup sequence.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Keep offline keyword search available with a read-only index",
+  "updates": [
+    "L03"
+  ]
+}

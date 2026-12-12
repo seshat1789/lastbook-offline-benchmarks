@@ -1,0 +1,152 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "P17"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/overlap.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/overlap.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/poi-view-overlap-pr610.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/map-service-classes.patch"
+    }
+  ],
+  "finding": "A compact point-of-interest view lacks the implicit rowid used in overlap handling. Across two map orders it produced 32 errors in pins and members. The #610 proposal restored the same results as ordinary tables. Nearby requests passed in both versions.",
+  "id": "P18",
+  "limits": "Deliberately overlapping sources and an experimental compact SQL view. The service-label change provided the same eight classes on both sides. The older layout uses ordinary tables.",
+  "metrics": {
+    "alpha": {
+      "table": {
+        "after": {
+          "digest": "724783d6c606a2ed5bf817214e4584bb120c251b1f6057579092c9a698cb500e",
+          "errors": {},
+          "ok": {
+            "members": 8,
+            "near": 8,
+            "pins": 8
+          }
+        },
+        "before": {
+          "digest": "724783d6c606a2ed5bf817214e4584bb120c251b1f6057579092c9a698cb500e",
+          "errors": {},
+          "ok": {
+            "members": 8,
+            "near": 8,
+            "pins": 8
+          }
+        }
+      },
+      "view": {
+        "after": {
+          "digest": "724783d6c606a2ed5bf817214e4584bb120c251b1f6057579092c9a698cb500e",
+          "errors": {},
+          "ok": {
+            "members": 8,
+            "near": 8,
+            "pins": 8
+          }
+        },
+        "before": {
+          "digest": "36ee742c54ba70410b358fdb64c36741b48daacf08b61f8eb7a87fd5e334f178",
+          "errors": {
+            "members": 8,
+            "pins": 8
+          },
+          "ok": {
+            "near": 8
+          }
+        }
+      }
+    },
+    "beta": {
+      "table": {
+        "after": {
+          "digest": "724783d6c606a2ed5bf817214e4584bb120c251b1f6057579092c9a698cb500e",
+          "errors": {},
+          "ok": {
+            "members": 8,
+            "near": 8,
+            "pins": 8
+          }
+        },
+        "before": {
+          "digest": "724783d6c606a2ed5bf817214e4584bb120c251b1f6057579092c9a698cb500e",
+          "errors": {},
+          "ok": {
+            "members": 8,
+            "near": 8,
+            "pins": 8
+          }
+        }
+      },
+      "view": {
+        "after": {
+          "digest": "724783d6c606a2ed5bf817214e4584bb120c251b1f6057579092c9a698cb500e",
+          "errors": {},
+          "ok": {
+            "members": 8,
+            "near": 8,
+            "pins": 8
+          }
+        },
+        "before": {
+          "digest": "36ee742c54ba70410b358fdb64c36741b48daacf08b61f8eb7a87fd5e334f178",
+          "errors": {
+            "members": 8,
+            "pins": 8
+          },
+          "ok": {
+            "near": 8
+          }
+        }
+      }
+    },
+    "fixed": {
+      "failures": [],
+      "skipped": 0,
+      "total": 13
+    },
+    "original_db": "ee2bc6eb14474d0e10ea4ef3b1787a305b68a697cf7a9946e1f306b62f07a950",
+    "patch": "64dc929d18b59244d5270c0f9161b8e17f86a665dd2193a212a80d7a0af71ebd",
+    "server": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27",
+    "sqlite": "3.53.1",
+    "unpatched": {
+      "failures": [
+        "app.tests.test_map_sets.MapSetsTest.test_poi_view_uses_its_id_for_overlap_with_a_legacy_table (view='alpha')",
+        "app.tests.test_map_sets.MapSetsTest.test_poi_view_uses_its_id_for_overlap_with_a_legacy_table (view='beta')"
+      ],
+      "skipped": 0,
+      "total": 13
+    },
+    "view_db": "de3dc66390835be2ed7d430badfb1891f6cbc1c4ce66c13ff816cfe791823e1c"
+  },
+  "needs": "",
+  "next_test": "Check mixed-generation packs with genuine overlaps and replace one pack while preserving cached results.",
+  "replaces": [],
+  "round": "K",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Use explicit point IDs for overlapping map views on #610",
+  "updates": [
+    "G47",
+    "G53",
+    "P10"
+  ]
+}

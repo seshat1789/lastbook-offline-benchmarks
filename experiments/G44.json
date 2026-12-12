@@ -1,0 +1,503 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G43"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/canvas.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/canvas.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/draw.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/emit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/engine.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/projected.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/build.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/joint.c"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/joint.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/metadata.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/ordered-frame.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/ordered-lazy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/rg04.c"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/rg04.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/split.c"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/readers/split.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/route.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/route.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/sessions.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/sources.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/tile.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/web.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/media/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/germany/build.json"
+    }
+  ],
+  "finding": "All readers matched 597,793 ordered results across 995 requested tiles. Median active-view totals were 3.521 s for RG04, 4.875 s for TG07 and 4.701 s for ZG09. Their p95 times were 197, 242 and 225 ms respectively.",
+  "id": "G44",
+  "limits": "Three runs per reader on a busy Windows host. Timings cover 75 active views. Screen sizes and sessions are synthetic. Batches of up to eight omit drawing, HTTP, input handling and app scheduling.",
+  "metrics": {
+    "cache": [
+      {
+        "dpr": 2,
+        "h": 780,
+        "limit": 8,
+        "peakCanvasBytes": 206569472,
+        "requests": 197,
+        "screen": "phone",
+        "slots": 287,
+        "w": 390
+      },
+      {
+        "dpr": 2,
+        "h": 1080,
+        "limit": 8,
+        "peakCanvasBytes": 272629760,
+        "requests": 417,
+        "screen": "tablet",
+        "slots": 610,
+        "w": 820
+      },
+      {
+        "dpr": 1,
+        "h": 704,
+        "limit": 8,
+        "peakCanvasBytes": 68157440,
+        "requests": 381,
+        "screen": "laptop",
+        "slots": 581,
+        "w": 1152
+      }
+    ],
+    "distinct_tiles": 955,
+    "observed": {
+      "RG04": {
+        "host_busy": [
+          72.858,
+          90.973,
+          91.626
+        ],
+        "memory": {
+          "fallback": 0,
+          "peakGeometry": 1048576,
+          "peakHeap": 23957384,
+          "peakIndexAndGeometrySample": 1226428,
+          "peakMemo": 1048576,
+          "peakRSS": 98627584,
+          "peakSlots": 96,
+          "residentBuffersAfterGC": 1788051,
+          "residentHeapAfterGC": 6622128,
+          "scratch": 1179648
+        },
+        "open": {
+          "bytes": 99460,
+          "calls": 7,
+          "missBytes": 114688,
+          "missCalls": 5,
+          "ms": {
+            "max": 5.433,
+            "median": 4.169,
+            "min": 3.725
+          }
+        },
+        "starts": [
+          {
+            "bytes": 5008333,
+            "calls": 762,
+            "missBytes": 6766592,
+            "missCalls": 751,
+            "ms": {
+              "max": 422.182,
+              "median": 223.22,
+              "min": 210.498
+            },
+            "screen": "phone"
+          },
+          {
+            "bytes": 6495415,
+            "calls": 1063,
+            "missBytes": 9011200,
+            "missCalls": 1049,
+            "ms": {
+              "max": 550.666,
+              "median": 353.259,
+              "min": 244.559
+            },
+            "screen": "tablet"
+          },
+          {
+            "bytes": 3708660,
+            "calls": 533,
+            "missBytes": 4718592,
+            "missCalls": 522,
+            "ms": {
+              "max": 185.126,
+              "median": 142.575,
+              "min": 114.491
+            },
+            "screen": "laptop"
+          }
+        ],
+        "timing": {
+          "bytes": 81449717,
+          "calls": 10822,
+          "decoded_words": 53263573,
+          "firstBatchP95Ms": {
+            "max": 178.867,
+            "median": 105.073,
+            "min": 94.358
+          },
+          "mainCPUms": {
+            "max": 3094,
+            "median": 3000,
+            "min": 2952
+          },
+          "p50Ms": {
+            "max": 20.916,
+            "median": 19.817,
+            "min": 19.614
+          },
+          "p95Ms": {
+            "max": 308.5,
+            "median": 196.902,
+            "min": 162.745
+          },
+          "processCPUms": {
+            "max": 4588,
+            "median": 4457,
+            "min": 4280
+          },
+          "wallMs": {
+            "max": 4308.699,
+            "median": 3520.927,
+            "min": 3297.988
+          }
+        }
+      },
+      "TG07": {
+        "host_busy": [
+          88.933,
+          68.067,
+          85.43
+        ],
+        "memory": {
+          "fallback": 0,
+          "peakGeometry": 1048576,
+          "peakHeap": 22698528,
+          "peakIndexAndGeometrySample": 1226428,
+          "peakMemo": 1048576,
+          "peakRSS": 101957632,
+          "peakSlots": 96,
+          "residentBuffersAfterGC": 1702131,
+          "residentHeapAfterGC": 6672992,
+          "scratch": 2949120
+        },
+        "open": {
+          "bytes": 205956,
+          "calls": 9,
+          "missBytes": 221184,
+          "missCalls": 6,
+          "ms": {
+            "max": 6.655,
+            "median": 6.253,
+            "min": 5.493
+          }
+        },
+        "starts": [
+          {
+            "bytes": 4077409,
+            "calls": 676,
+            "missBytes": 5685248,
+            "missCalls": 654,
+            "ms": {
+              "max": 547.693,
+              "median": 355.881,
+              "min": 271.94
+            },
+            "screen": "phone"
+          },
+          {
+            "bytes": 5031739,
+            "calls": 898,
+            "missBytes": 7352320,
+            "missCalls": 868,
+            "ms": {
+              "max": 684.125,
+              "median": 400.423,
+              "min": 268.005
+            },
+            "screen": "tablet"
+          },
+          {
+            "bytes": 2913093,
+            "calls": 436,
+            "missBytes": 3719168,
+            "missCalls": 421,
+            "ms": {
+              "max": 327.167,
+              "median": 141.662,
+              "min": 133.917
+            },
+            "screen": "laptop"
+          }
+        ],
+        "timing": {
+          "bytes": 65676787,
+          "calls": 9346,
+          "decoded_words": 53263573,
+          "firstBatchP95Ms": {
+            "max": 286.262,
+            "median": 141.417,
+            "min": 111.478
+          },
+          "mainCPUms": {
+            "max": 5353,
+            "median": 4503,
+            "min": 3688
+          },
+          "p50Ms": {
+            "max": 25.048,
+            "median": 22.928,
+            "min": 21.272
+          },
+          "p95Ms": {
+            "max": 350.691,
+            "median": 241.879,
+            "min": 157.137
+          },
+          "processCPUms": {
+            "max": 6704,
+            "median": 5965,
+            "min": 4825
+          },
+          "wallMs": {
+            "max": 6476.189,
+            "median": 4874.749,
+            "min": 3654.876
+          }
+        }
+      },
+      "ZG09": {
+        "host_busy": [
+          82.395,
+          59.921,
+          98.584
+        ],
+        "memory": {
+          "fallback": 0,
+          "peakGeometry": 1048556,
+          "peakHeap": 24110120,
+          "peakIndexAndGeometrySample": 1226842,
+          "peakMemo": 1048576,
+          "peakRSS": 102326272,
+          "peakSlots": 96,
+          "residentBuffersAfterGC": 2060445,
+          "residentHeapAfterGC": 6712656,
+          "scratch": 2949120
+        },
+        "open": {
+          "bytes": 205956,
+          "calls": 9,
+          "missBytes": 221184,
+          "missCalls": 6,
+          "ms": {
+            "max": 9.778,
+            "median": 6.882,
+            "min": 5.584
+          }
+        },
+        "starts": [
+          {
+            "bytes": 4092152,
+            "calls": 676,
+            "missBytes": 5677056,
+            "missCalls": 658,
+            "ms": {
+              "max": 413.231,
+              "median": 281.21,
+              "min": 166.218
+            },
+            "screen": "phone"
+          },
+          {
+            "bytes": 5039576,
+            "calls": 895,
+            "missBytes": 7270400,
+            "missCalls": 874,
+            "ms": {
+              "max": 472.374,
+              "median": 326.322,
+              "min": 231.092
+            },
+            "screen": "tablet"
+          },
+          {
+            "bytes": 2926093,
+            "calls": 436,
+            "missBytes": 3764224,
+            "missCalls": 424,
+            "ms": {
+              "max": 288.4,
+              "median": 170.171,
+              "min": 75.505
+            },
+            "screen": "laptop"
+          }
+        ],
+        "timing": {
+          "bytes": 65829383,
+          "calls": 9462,
+          "decoded_words": 20178156,
+          "firstBatchP95Ms": {
+            "max": 235.702,
+            "median": 118.188,
+            "min": 61.651
+          },
+          "mainCPUms": {
+            "max": 3895,
+            "median": 3618,
+            "min": 2376
+          },
+          "p50Ms": {
+            "max": 27.303,
+            "median": 24.73,
+            "min": 16.691
+          },
+          "p95Ms": {
+            "max": 288.4,
+            "median": 225.337,
+            "min": 113.788
+          },
+          "processCPUms": {
+            "max": 5566,
+            "median": 5314,
+            "min": 3699
+          },
+          "wallMs": {
+            "max": 4964.718,
+            "median": 4700.737,
+            "min": 2500.202
+          }
+        }
+      }
+    },
+    "views": 99,
+    "visible_tiles": 1478
+  },
+  "needs": "",
+  "next_test": "Repeat with real request concurrency and cold storage on low-memory hardware. Measure the first visible frame.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Replay 99 German views with bounded caches",
+  "updates": [
+    "G39"
+  ]
+}

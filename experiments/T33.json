@@ -1,0 +1,180 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T36"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/DE.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/RI.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/TX.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/de-ranges.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/inventory.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/layers.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/profile.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/ranges.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/restore.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/restore.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/catalog/tx-ranges.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/nationwide/census.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/ingest/tx-extracted.json"
+    }
+  ],
+  "finding": "Rhode Island, Delaware and Texas share 1,700 low-zoom PNGs with 219,269,030 duplicate bytes across three copies. Reusing 112,250,880 local Rhode Island bytes and reading 743,708,192 bytes from five Delaware ranges reproduced the complete Delaware ZIP digest. A separate shared PNG database reduced the two smaller states from 253,091,840 to 140,849,152 bytes installed.",
+  "id": "T33",
+  "limits": "The 52 standalone archives contain 34,648,145,920 terrain bytes. Matching low zoom in all 52 would imply 5,591,360,265 duplicate PNG bytes. Only three archives have been checked. The reconstruction was local. The shared database adds a small overhead for either state alone.",
+  "metrics": {
+    "database": {
+      "new": 140849152,
+      "old": 253091840,
+      "reduction": 112242688,
+      "replay": {
+        "DE": {
+          "original": 129232896,
+          "payload": 125976874,
+          "rows": 2110,
+          "withSeparateBase": 129249280
+        },
+        "RI": {
+          "original": 123858944,
+          "payload": 120874124,
+          "rows": 1977,
+          "withSeparateBase": 123871232
+        }
+      }
+    },
+    "low_zoom": {
+      "bytes": 109634515,
+      "rows": 1700,
+      "sha256": "b35b17e9e5bc63b025d8afe6f61e9789bfe54127d5e1bd00b5af3cbd5d2b04d6"
+    },
+    "measured": {
+      "copies": 3,
+      "duplicatedPNGBytes": 219269030,
+      "samePositionBytes": 224501760
+    },
+    "profiles_tested": 3,
+    "regional_terrain": 34648145920,
+    "untested": 49,
+    "zip": {
+      "DEread": 743708192,
+      "RIread": 112250880,
+      "completeArchiveBytes": 855959072,
+      "fromDEEndExclusive": [
+        [
+          0,
+          615369026
+        ],
+        [
+          693725506,
+          693729602
+        ],
+        [
+          718657858,
+          718661954
+        ],
+        [
+          727615810,
+          727619906
+        ],
+        [
+          727632194,
+          855959072
+        ]
+      ],
+      "fromRIEndExclusive": [
+        [
+          8192,
+          78364672
+        ],
+        [
+          78368768,
+          103297024
+        ],
+        [
+          103301120,
+          112254976
+        ],
+        [
+          112259072,
+          112271360
+        ]
+      ],
+      "sha256": "50ad2e0332da02f6d1657204655208371562d64527d4042018c7dc80a0b8ded6"
+    }
+  },
+  "needs": "",
+  "next_test": "Measure range support, resume across edition changes and digest failure fallback. Count duplicate PNGs once when comparing replacement codecs.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Recover the original Delaware ZIP using Rhode Island terrain pages",
+  "updates": [
+    "G216",
+    "T21"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G13"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/measurements.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/measure.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/instrument.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/lazy.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/regions.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/switch.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/startup/openmap/switching.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/media/trace.json"
+    }
+  ],
+  "finding": "Demand paging cut Germany open requests from 56,624,552 to 99,460 bytes. Three readers opened with 136,077 bytes in total and matched all 408,513 results. Eight failed switches preserved the previous map.",
+  "id": "G14",
+  "limits": "Requested bytes in the JavaScript reader. Extra small reads, delayed error discovery and filesystem read-ahead can affect latency.",
+  "metrics": {
+    "metadata_cache_bytes": 262144,
+    "regional": {
+      "interleaved": {
+        "Delaware": {
+          "open": 18463,
+          "orderedHash": "2d7983ba572c5da84d972a0c8b85d4936fbe169cceebbf29f7344b5c80699452",
+          "rows": 17672,
+          "throughFirstView": 170788,
+          "tiles": 54,
+          "total": 375121
+        },
+        "Germany": {
+          "open": 99460,
+          "orderedHash": "7a0a525238770141bd25d38e704ce8493db453701cc312a178499da9ec21846c",
+          "rows": 368454,
+          "throughFirstView": 605152,
+          "tiles": 648,
+          "total": 16813003
+        },
+        "Rhode Island": {
+          "open": 18154,
+          "orderedHash": "8a0df740bc8149422ce548eb035be1ded21ac8fcf5d84a9112f1e99eed47be2c",
+          "rows": 22387,
+          "throughFirstView": 290573,
+          "tiles": 54,
+          "total": 396429
+        }
+      },
+      "isolated": {
+        "Delaware": {
+          "open": 3976835,
+          "orderedHash": "2d7983ba572c5da84d972a0c8b85d4936fbe169cceebbf29f7344b5c80699452",
+          "rows": 17672,
+          "throughFirstView": 4096392,
+          "tiles": 54,
+          "total": 4280245
+        },
+        "Germany": {
+          "open": 56624552,
+          "orderedHash": "7a0a525238770141bd25d38e704ce8493db453701cc312a178499da9ec21846c",
+          "rows": 368454,
+          "throughFirstView": 57044228,
+          "tiles": 648,
+          "total": 69987567
+        },
+        "Rhode Island": {
+          "open": 3842150,
+          "orderedHash": "8a0df740bc8149422ce548eb035be1ded21ac8fcf5d84a9112f1e99eed47be2c",
+          "rows": 22387,
+          "throughFirstView": 4065417,
+          "tiles": 54,
+          "total": 4154889
+        }
+      },
+      "node": "v24.22.1",
+      "switching": {
+        "cacheClearedBeforeRetest": true,
+        "closedRefused": true,
+        "failedCandidatesWithOriginalPreserved": [
+          [
+            "Germany",
+            "truncated"
+          ],
+          [
+            "Germany",
+            "invalid page span"
+          ],
+          [
+            "Rhode Island",
+            "truncated"
+          ],
+          [
+            "Rhode Island",
+            "invalid page span"
+          ],
+          [
+            "Delaware",
+            "truncated"
+          ],
+          [
+            "Delaware",
+            "invalid page span"
+          ],
+          [
+            "Germany",
+            "truncated"
+          ],
+          [
+            "Germany",
+            "invalid page span"
+          ]
+        ],
+        "successes": 4
+      }
+    },
+    "totals": {
+      "interleaved": {
+        "open": 136077,
+        "rows": 408513,
+        "throughFirstView": 1066513,
+        "tiles": 756,
+        "total": 17584553
+      },
+      "isolated": {
+        "open": 64443537,
+        "rows": 408513,
+        "throughFirstView": 65206037,
+        "tiles": 756,
+        "total": 78422701
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check the first rendered view, including validation and recovery from deferred read failures on slow storage.",
+  "replaces": [],
+  "round": "F",
+  "superseded_by": [],
+  "title": "Load map metadata on demand across three regions",
+  "updates": []
+}

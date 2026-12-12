@@ -1,0 +1,39 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "baseline",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "check.py"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "check-results.txt"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "REPLAY.md"
+    }
+  ],
+  "finding": "A one-byte SQLite edit reduced one address hit to zero. Check found no damage and Setup refused to reinstall.",
+  "id": "R01",
+  "limits": "Controlled local archive and generated SQLite index. A separate map had its own gap.",
+  "metrics": {
+    "catalog_damage_control": 1,
+    "hits": [
+      1,
+      0
+    ],
+    "reported_damage": 0,
+    "short_map_damage_control": 1
+  },
+  "needs": "Disposable test library.",
+  "next_test": "Use the same fixture on the newest installer.",
+  "replaces": [],
+  "round": "A",
+  "superseded_by": [],
+  "title": "False clean address check"
+}

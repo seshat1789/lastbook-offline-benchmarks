@@ -1,0 +1,263 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [
+    "G272"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/history.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/results.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/metrics.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/remainder.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/pages.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/water/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/water/forecast.json"
+    }
+  ],
+  "finding": "The California regional layer exceeded its frozen forecast by 5.99% installed and 1.88% compressed. Opposite errors for resources and outlines partly canceled. Across California, Florida and North Carolina, adding counts alone increased summed absolute compressed error from 1,824,371 to 3,458,064 bytes. Estimating the remaining outline share separately reduced it to 1,025,933 bytes.",
+  "id": "G273",
+  "limits": "Only California was prospective for the last diagnostic. Florida and North Carolina informed its design. Counts available after extraction do not replace a forecast from public lengths alone.",
+  "metrics": {
+    "diagnostics": {
+      "CA": {
+        "countDiagnostic": {
+          "error": [
+            639634,
+            184022
+          ],
+          "points": [
+            8757041,
+            1869475
+          ],
+          "regional": [
+            20320061,
+            12081531
+          ],
+          "relativeToDiagnostic": [
+            0.03147796,
+            0.01523168
+          ]
+        },
+        "outlinesError": [
+          -138813,
+          -250313
+        ],
+        "outlinesPrediction": [
+          11563020,
+          10212056
+        ],
+        "pointsError": [
+          1322921,
+          476141
+        ],
+        "pointsPrediction": [
+          8212567,
+          1827669
+        ],
+        "regionalError": [
+          1184108,
+          225828
+        ],
+        "relativeToForecast": [
+          0.05987726,
+          0.01875691
+        ]
+      },
+      "FL": {
+        "countDiagnostic": {
+          "error": [
+            4688585,
+            2081639
+          ],
+          "points": [
+            15129623,
+            3199036
+          ],
+          "regional": [
+            48870953,
+            34610195
+          ],
+          "relativeToDiagnostic": [
+            0.09593807,
+            0.06014525
+          ]
+        },
+        "outlinesError": [
+          4581088,
+          1855705
+        ],
+        "outlinesPrediction": [
+          33741330,
+          31411159
+        ],
+        "pointsError": [
+          -11656414,
+          -2925038
+        ],
+        "pointsPrediction": [
+          26893534,
+          6350008
+        ],
+        "regionalError": [
+          -7075326,
+          -1069333
+        ],
+        "relativeToForecast": [
+          -0.11668742,
+          -0.02831833
+        ]
+      },
+      "NC": {
+        "countDiagnostic": {
+          "error": [
+            -1052394,
+            -1192403
+          ],
+          "points": [
+            19893837,
+            4193031
+          ],
+          "regional": [
+            36285839,
+            17422752
+          ],
+          "relativeToDiagnostic": [
+            -0.02900288,
+            -0.06843942
+          ]
+        },
+        "outlinesError": [
+          -2863261,
+          -1507714
+        ],
+        "outlinesPrediction": [
+          16392002,
+          13229721
+        ],
+        "pointsError": [
+          9424649,
+          2036924
+        ],
+        "pointsPrediction": [
+          12280055,
+          2471418
+        ],
+        "regionalError": [
+          6561388,
+          529210
+        ],
+        "relativeToForecast": [
+          0.2288426,
+          0.0337052
+        ]
+      }
+    },
+    "pins": {
+      "history.json": "34faa8f1b30c1c10bf891ee3f0c135ccccee62561a7bec3da38cae963a55662a",
+      "metrics.py": "0f0696cc507d119577ccd331f4da028880e48f73493150b50bb75e512207e21e",
+      "remainder.py": "0e62877c1a822426cdd690017cbe711516f2ef9f4f1d180762b4fa11da69d452"
+    },
+    "remainderDiagnostic": {
+      "CA": {
+        "error": [
+          755943,
+          205070
+        ],
+        "outlines": [
+          11446711,
+          10191008
+        ],
+        "regional": [
+          20203752,
+          12060483
+        ],
+        "relativeToDiagnostic": [
+          0.03741597,
+          0.01700346
+        ]
+      },
+      "FL": {
+        "error": [
+          2175600,
+          495233
+        ],
+        "outlines": [
+          36254315,
+          32997565
+        ],
+        "regional": [
+          51383938,
+          36196601
+        ],
+        "relativeToDiagnostic": [
+          0.04234008,
+          0.01368175
+        ]
+      },
+      "NC": {
+        "error": [
+          574049,
+          -325630
+        ],
+        "outlines": [
+          14765559,
+          12362948
+        ],
+        "regional": [
+          34659396,
+          16555979
+        ],
+        "relativeToDiagnostic": [
+          0.01656258,
+          -0.01966842
+        ]
+      }
+    },
+    "sumAbsoluteError": {
+      "frozen": [
+        14820822,
+        1824371
+      ],
+      "pointsOnly": [
+        6380613,
+        3458064
+      ],
+      "remainder": [
+        3505592,
+        1025933
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Test the diagnostic without refitting on additional regions and measure the cost of obtaining resource counts.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Separate errors for named water resources and outlines",
+  "updates": [
+    "G258",
+    "G259"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [
+    "G07",
+    "A06"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/blocks.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/compare_blocks.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/linked.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/linked.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/probes.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/rebuild.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/seq.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/tight.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/germany/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/germany/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/tight.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/check_all.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/repack.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/read_v2.py"
+    }
+  ],
+  "finding": "The rebuilt pair used 3,051,875,814 ZIP bytes and 3,492,266,242 extracted. Updating the map marker added 15 and 34 bytes to G08’s estimate. All 20,397,572 address rows matched.",
+  "id": "G09",
+  "limits": "Measured against G07, saving 59,915,642 transfer and 93,629,406 extracted bytes. Same geometry and terrain. G09 retains the legacy 500-candidate limit. Neither prototype ZIP can be used as a release.",
+  "metrics": {
+    "all_member_crc_sha_and_extracted_files_verified": true,
+    "below_original_pct": 76.26513,
+    "below_prior_compact_pct": 39.11224,
+    "blocks": {
+      "blocks": 415848,
+      "dictionaries_equal": true,
+      "identical_row_bytes": 489541728,
+      "ordered_row_sha256": "98ed9332b66796ae064e01f04dbb46d73670d341939829d3940742bf8f043b2a",
+      "rows": 20397572,
+      "seconds": 70.093
+    },
+    "copied_local_record_bytes": 2727918699,
+    "database_bytes": 347267072,
+    "database_sha256": "791466d6deeaa611ca11489cd5c213b845dd32f70126d71d90cf181538d0fa88",
+    "extra_marker_extracted_bytes": 34,
+    "extra_marker_zip_bytes": 15,
+    "linked": {
+      "adapter_schemes_distinguished": true,
+      "mirrors_legacy_near_limit": true,
+      "original_v1_v2_equal": true,
+      "probe_totals_match_round_4": true,
+      "synthetic_mismatches_rejected": [
+        "v1_archive",
+        "v1_member",
+        "v1_layout",
+        "wrong_count",
+        "wrong_page_size",
+        "zero_digest"
+      ],
+      "three_way_calls": {
+        "find_addresses": 918,
+        "is_german_postcode_query": 120
+      },
+      "v2_binds": true
+    },
+    "marker_matches_address_archive": true,
+    "new_pair": {
+      "extracted_bytes": 3492266242,
+      "zip_bytes": 3051875814
+    },
+    "old_pair": {
+      "extracted_bytes": 3585895648,
+      "zip_bytes": 3111791456
+    },
+    "original_before_compaction": 14713651785,
+    "original_compact": {
+      "extracted_bytes": 5735579761,
+      "zip_bytes": 4372357396
+    },
+    "probes": {
+      "addresses": {
+        "nonempty": 902,
+        "ordered_comparisons": 1032
+      },
+      "geometry": {
+        "ordered_hits": 99304,
+        "queries": 108
+      },
+      "linked_locations": 6,
+      "terrain": {
+        "compact": 637,
+        "pixels_both_paths": 41746432,
+        "tile_pairs": 637
+      }
+    },
+    "projection": {
+      "address_unmarked_zip_bytes": [
+        383869206,
+        323953549
+      ],
+      "address_unpacked_bytes": [
+        440896512,
+        347267072
+      ],
+      "measured_pair_unpacked_bytes": 3585895648,
+      "measured_pair_zip_bytes": 3111791456,
+      "projected_unpacked_bytes": 3492266208,
+      "projected_zip_bytes": 3051875799
+    },
+    "python": "3.12.14",
+    "saved_vs_prior": {
+      "extracted_bytes": 93629406,
+      "zip_bytes": 59915642
+    },
+    "sqlite": "3.53.1",
+    "verified": {
+      "binary64_compared": true,
+      "elapsed_seconds": 129.341,
+      "maximum_rows_per_page": 4998,
+      "pages": 415848,
+      "rows": 20397572,
+      "sqlite_integrity": true,
+      "street_and_locality_tables": true
+    },
+    "zlib": "1.3.2"
+  },
+  "needs": "Trusted compact and previous experimental data, extracted D bundle, geometry draft, C pilots and matching source.",
+  "next_test": "Test a compatible reader with corrected rankings, installer migration and rollback.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Germany with tight v2 address blocks",
+  "updates": [
+    "G08"
+  ]
+}

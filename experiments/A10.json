@@ -1,0 +1,150 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "deepen",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/measure.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/measure.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/prefix.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/distinct-after-prefix.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/census.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/census.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/combine.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/reviewed-proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/tests.json"
+    }
+  ],
+  "finding": "The order change found 80/80 exact targets versus 48/80. Across 16 deliberately crowded names, median distance at shifted centers fell 13,101 → 11.12 m.",
+  "id": "A10",
+  "limits": "The timing trial used the order change before the duplicate fallback. The full database has just 67 excess duplicates, too few for the eight-result shortfall in A11.",
+  "metrics": {
+    "cases": {
+      "city": 16,
+      "exact": 80,
+      "hard_prefix": 34,
+      "high_limit": 12,
+      "no_center": 80,
+      "postcode": 15,
+      "prefix_limits": 10,
+      "reverse": 16,
+      "shift": 16,
+      "short_prefix": 36
+    },
+    "census": {
+      "bytes": 1307557888,
+      "counts_by_multiplicity": {
+        "1": 20397438,
+        "2": 67
+      },
+      "duplicate_rows": 67,
+      "keys": 20397505,
+      "max_per_key": 2,
+      "normalized_names": 384336,
+      "rows": 20397572,
+      "seconds": 238.7,
+      "sqlite": "3.53.1"
+    },
+    "differences_de_to_uncapped": {
+      "city": 0,
+      "exact": 0,
+      "hard_prefix": 0,
+      "high_limit": 0,
+      "postcode": 0,
+      "reverse": 0,
+      "shift": 0
+    },
+    "exact_first": {
+      "de": 80,
+      "de_prefix": 80,
+      "stock": 48
+    },
+    "offset_distance_m": {
+      "de": {
+        "max": 11.12,
+        "median": 11.12,
+        "n": 16
+      },
+      "de_prefix": {
+        "max": 11.12,
+        "median": 11.12,
+        "n": 16
+      },
+      "stock": {
+        "max": 74059.001,
+        "median": 13101.21,
+        "n": 16
+      }
+    },
+    "queries_per_reader": 315,
+    "uncapped_checks": {
+      "city": 16,
+      "exact": 80,
+      "hard_prefix": 17,
+      "high_limit": 8,
+      "postcode": 15,
+      "reverse": 16,
+      "shift": 16
+    }
+  },
+  "needs": "",
+  "next_test": "Use the reviewed German variant in A11 for integration.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "Nearby hits on the stock German index",
+  "updates": [
+    "A04"
+  ]
+}

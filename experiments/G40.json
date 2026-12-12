@@ -1,0 +1,436 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "hold",
+  "depends_on": [
+    "G39"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/results.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/runs.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.json"
+    }
+  ],
+  "finding": "At triple engine cost, 20 MiB/s and 1 ms per missed read, modeled TG07 trip time including open fell to 11.55 s against 12.44 s for RG04. The first view took 370 vs 299 ms and p95 was higher.",
+  "id": "G40",
+  "limits": "Serial replay of measured requests and desktop reader timings. No read-ahead, queueing or compute overlap. No battery measurements.",
+  "metrics": {
+    "break_even": {
+      "eagerWithOpen": {
+        "deltaNetMs": 2178.765,
+        "passDeltaNetMs": [
+          2260.834,
+          2096.698
+        ],
+        "savedBytes": 30050435,
+        "savedCalls": 246,
+        "thresholds": [
+          {
+            "delay": 0.01,
+            "individualPassMiBs": [
+              12.69,
+              13.684
+            ],
+            "thresholdMiBs": 13.168
+          },
+          {
+            "delay": 0.05,
+            "individualPassMiBs": [
+              12.745,
+              13.749
+            ],
+            "thresholdMiBs": 13.228
+          },
+          {
+            "delay": 0.1,
+            "individualPassMiBs": [
+              12.815,
+              13.831
+            ],
+            "thresholdMiBs": 13.304
+          },
+          {
+            "delay": 1,
+            "individualPassMiBs": [
+              14.224,
+              15.485
+            ],
+            "thresholdMiBs": 14.828
+          }
+        ]
+      },
+      "lazyTrip": {
+        "deltaNetMs": 1863.977,
+        "passDeltaNetMs": [
+          1118.211,
+          2609.744
+        ],
+        "savedBytes": 8900608,
+        "savedCalls": 714,
+        "thresholds": [
+          {
+            "delay": 0.01,
+            "individualPassMiBs": [
+              7.64,
+              3.261
+            ],
+            "thresholdMiBs": 4.571
+          },
+          {
+            "delay": 0.05,
+            "individualPassMiBs": [
+              7.841,
+              3.298
+            ],
+            "thresholdMiBs": 4.643
+          },
+          {
+            "delay": 0.1,
+            "individualPassMiBs": [
+              8.109,
+              3.344
+            ],
+            "thresholdMiBs": 4.735
+          },
+          {
+            "delay": 1,
+            "individualPassMiBs": [
+              21,
+              4.478
+            ],
+            "thresholdMiBs": 7.381
+          }
+        ]
+      },
+      "lazyWithOpen": {
+        "deltaNetMs": 1871.036,
+        "passDeltaNetMs": [
+          1124.187,
+          2617.887
+        ],
+        "savedBytes": 8792195,
+        "savedCalls": 713,
+        "thresholds": [
+          {
+            "delay": 0.01,
+            "individualPassMiBs": [
+              7.506,
+              3.212
+            ],
+            "thresholdMiBs": 4.499
+          },
+          {
+            "delay": 0.05,
+            "individualPassMiBs": [
+              7.703,
+              3.247
+            ],
+            "thresholdMiBs": 4.568
+          },
+          {
+            "delay": 0.1,
+            "individualPassMiBs": [
+              7.964,
+              3.293
+            ],
+            "thresholdMiBs": 4.659
+          },
+          {
+            "delay": 1,
+            "individualPassMiBs": [
+              20.392,
+              4.402
+            ],
+            "thresholdMiBs": 7.241
+          }
+        ]
+      },
+      "wasmTrip": {
+        "deltaNetMs": 97.789,
+        "passDeltaNetMs": [
+          412.414,
+          -216.836
+        ],
+        "savedBytes": 8953856,
+        "savedCalls": 774,
+        "thresholds": [
+          {
+            "delay": 0.01,
+            "individualPassMiBs": [
+              21.101,
+              null
+            ],
+            "thresholdMiBs": 94.827
+          },
+          {
+            "delay": 0.05,
+            "individualPassMiBs": [
+              22.849,
+              null
+            ],
+            "thresholdMiBs": 144.512
+          },
+          {
+            "delay": 0.1,
+            "individualPassMiBs": [
+              25.489,
+              null
+            ],
+            "thresholdMiBs": 418.807
+          },
+          {
+            "delay": 1,
+            "individualPassMiBs": [
+              null,
+              null
+            ],
+            "thresholdMiBs": null
+          }
+        ]
+      },
+      "wasmWithOpen": {
+        "deltaNetMs": 100.937,
+        "passDeltaNetMs": [
+          416.323,
+          -214.45
+        ],
+        "savedBytes": 8845443,
+        "savedCalls": 773,
+        "thresholds": [
+          {
+            "delay": 0.01,
+            "individualPassMiBs": [
+              20.646,
+              null
+            ],
+            "thresholdMiBs": 90.505
+          },
+          {
+            "delay": 0.05,
+            "individualPassMiBs": [
+              22.336,
+              null
+            ],
+            "thresholdMiBs": 135.432
+          },
+          {
+            "delay": 0.1,
+            "individualPassMiBs": [
+              24.882,
+              null
+            ],
+            "thresholdMiBs": 356.884
+          },
+          {
+            "delay": 1,
+            "individualPassMiBs": [
+              null,
+              null
+            ],
+            "thresholdMiBs": null
+          }
+        ]
+      }
+    },
+    "sensitivity": {
+      "wasm_RG04": [
+        {
+          "delay": 0.01,
+          "mib": 1000,
+          "opening": 2.705,
+          "scale": 1,
+          "throughFirst": 55.44,
+          "throughTrip": 1699.019,
+          "trip": 1696.314,
+          "viewMs": [
+            10.19,
+            52.735,
+            172.092
+          ]
+        },
+        {
+          "delay": 0.05,
+          "mib": 250,
+          "opening": 3.224,
+          "scale": 1,
+          "throughFirst": 61.845,
+          "throughTrip": 2052.672,
+          "trip": 2049.448,
+          "viewMs": [
+            11.515,
+            61.648,
+            204.055
+          ]
+        },
+        {
+          "delay": 0.1,
+          "mib": 120,
+          "opening": 3.936,
+          "scale": 1,
+          "throughFirst": 70.357,
+          "throughTrip": 2522.725,
+          "trip": 2518.789,
+          "viewMs": [
+            14.932,
+            77.13,
+            246.414
+          ]
+        },
+        {
+          "delay": 1,
+          "mib": 20,
+          "opening": 12.876,
+          "scale": 1,
+          "throughFirst": 192.036,
+          "throughTrip": 9240.494,
+          "trip": 9227.618,
+          "viewMs": [
+            49.39,
+            301.879,
+            859.126
+          ]
+        },
+        {
+          "delay": 0.05,
+          "mib": 250,
+          "opening": 8.32,
+          "scale": 3,
+          "throughFirst": 169.088,
+          "throughTrip": 5249.895,
+          "trip": 5241.574,
+          "viewMs": [
+            31.126,
+            160.767,
+            530.198
+          ]
+        },
+        {
+          "delay": 1,
+          "mib": 20,
+          "opening": 17.972,
+          "scale": 3,
+          "throughFirst": 299.279,
+          "throughTrip": 12437.717,
+          "trip": 12419.745,
+          "viewMs": [
+            69.846,
+            395.2,
+            1185.268
+          ]
+        }
+      ],
+      "wasm_TG07": [
+        {
+          "delay": 0.01,
+          "mib": 1000,
+          "opening": 5.966,
+          "scale": 1,
+          "throughFirst": 83.879,
+          "throughTrip": 1783.789,
+          "trip": 1777.824,
+          "viewMs": [
+            10.717,
+            67.498,
+            134.878
+          ]
+        },
+        {
+          "delay": 0.05,
+          "mib": 250,
+          "opening": 6.836,
+          "scale": 1,
+          "throughFirst": 89.599,
+          "throughTrip": 2081.215,
+          "trip": 2074.38,
+          "viewMs": [
+            11.978,
+            77.849,
+            160.872
+          ]
+        },
+        {
+          "delay": 0.1,
+          "mib": 120,
+          "opening": 8.045,
+          "scale": 1,
+          "throughFirst": 97.214,
+          "throughTrip": 2476.064,
+          "trip": 2468.019,
+          "viewMs": [
+            14.115,
+            89.169,
+            195.518
+          ]
+        },
+        {
+          "delay": 1,
+          "mib": 20,
+          "opening": 22.194,
+          "scale": 1,
+          "throughFirst": 205.239,
+          "throughTrip": 8146.647,
+          "trip": 8124.453,
+          "viewMs": [
+            46.343,
+            289.762,
+            685.027
+          ]
+        },
+        {
+          "delay": 0.05,
+          "mib": 250,
+          "opening": 18.227,
+          "scale": 3,
+          "throughFirst": 254.097,
+          "throughTrip": 5480.31,
+          "trip": 5462.083,
+          "viewMs": [
+            32.62,
+            206.998,
+            415.786
+          ]
+        },
+        {
+          "delay": 1,
+          "mib": 20,
+          "opening": 33.585,
+          "scale": 3,
+          "throughFirst": 369.738,
+          "throughTrip": 11545.742,
+          "trip": 11512.157,
+          "viewMs": [
+            68.074,
+            418.911,
+            939.94
+          ]
+        }
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Retest on physical removable media with time to first useful view and repeated navigation.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Separate first view from total trip on modeled storage",
+  "updates": [
+    "G28"
+  ]
+}

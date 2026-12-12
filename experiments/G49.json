@@ -1,0 +1,88 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G48",
+    "A23"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/archive.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/personal/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/package/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/payload.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/personal/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/build.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/search/slim.json"
+    }
+  ],
+  "finding": "Using the measured v3 address replacement with the packed, ranked SQL option in G48 projects 1,941,549,507 extracted bytes and 1,866,774,537 ZIP bytes. This leaves 58,450,493 bytes before the extracted total reaches 2 GB.",
+  "id": "G49",
+  "limits": "The ZIP and database savings come from the address package alone. The projected map still uses TG07 and the earlier marker length. A24 records mixed search timings.",
+  "metrics": {
+    "address_reductions": {
+      "database": {
+        "pct_saved": 19.62209,
+        "saved": 68141056,
+        "v2": 347267072,
+        "v3": 279126016
+      },
+      "payload": {
+        "pct_saved": 21.69882,
+        "saved": 67252277,
+        "v2": 309935252,
+        "v3": 242682975
+      },
+      "zip": {
+        "pct_saved": 20.52095,
+        "saved": 66478352,
+        "v2": 323953615,
+        "v3": 257475263
+      }
+    },
+    "options": {
+      "build": {
+        "logical": 1941549507,
+        "zip": 1866774537
+      },
+      "slim": {
+        "logical": 1935114691,
+        "zip": 1865021979
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Build the proposed pair, verify the final manifest and compare its full routing and search behavior.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Estimate the same ranked map with a physical v3 address archive",
+  "updates": [
+    "P04"
+  ]
+}

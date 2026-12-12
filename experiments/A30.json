@@ -1,0 +1,391 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "A28",
+    "A29"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/de-bind.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/de-time.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/find.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/candidates.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/packet.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/reader_v3.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/read_v2.py"
+    }
+  ],
+  "finding": "All 1,032 standard and 141 centered searches agreed with their respective controls. Starting from v3, median time fell from 1.44 to 1.03 ms with request-scoped reads and 0.71 ms retaining one connection. Across 42 extra probes p95 fell from 87.71 to 13.96 ms.",
+  "id": "A30",
+  "limits": "These variants also change transaction handling. Holding a v2 handle gave a slightly lower standard median, and v2 still had a lower centered p95. The centered control uses the prior page reader. Reopening connections does not empty the OS cache.",
+  "metrics": {
+    "centered": {
+      "counts": {
+        "nonempty": 136,
+        "ordered": 141
+      },
+      "order": "92437393ab8c366bcc27b11f38a227be0d1b510e25425e9fc2b54c67e39ce37d",
+      "wall": {
+        "current": {
+          "max_ms": 297.674,
+          "median_ms": 1.7764,
+          "n": 141,
+          "p95_ms": 19.675,
+          "total_ms": 916.97
+        },
+        "cut": {
+          "max_ms": 67.383,
+          "median_ms": 1.4772,
+          "n": 141,
+          "p95_ms": 19.011,
+          "total_ms": 579.26
+        },
+        "hold": {
+          "max_ms": 70.46,
+          "median_ms": 0.9435,
+          "n": 141,
+          "p95_ms": 19.0762,
+          "total_ms": 481.85
+        },
+        "prior": {
+          "max_ms": 300.377,
+          "median_ms": 1.6128,
+          "n": 141,
+          "p95_ms": 17.2932,
+          "total_ms": 839.07
+        },
+        "scoped": {
+          "max_ms": 70.102,
+          "median_ms": 1.3933,
+          "n": 141,
+          "p95_ms": 18.989,
+          "total_ms": 567.94
+        }
+      }
+    },
+    "extra": {
+      "counts": {
+        "nonempty": 28,
+        "ordered": 42
+      },
+      "order": "526af1a3a547c858d63e74c1a6d0720aa904098a932c4208ba256f90da9bf309",
+      "wall": {
+        "current": {
+          "max_ms": 190.129,
+          "median_ms": 7.2081,
+          "n": 42,
+          "p95_ms": 87.7051,
+          "total_ms": 976.38
+        },
+        "cut": {
+          "max_ms": 71.067,
+          "median_ms": 5.2845,
+          "n": 42,
+          "p95_ms": 14.3494,
+          "total_ms": 341.42
+        },
+        "hold": {
+          "max_ms": 87.044,
+          "median_ms": 3.1507,
+          "n": 42,
+          "p95_ms": 13.9648,
+          "total_ms": 302.8
+        },
+        "prior": {
+          "max_ms": 212.631,
+          "median_ms": 5.6896,
+          "n": 42,
+          "p95_ms": 107.966,
+          "total_ms": 1008.29
+        },
+        "scoped": {
+          "max_ms": 71.346,
+          "median_ms": 4.4003,
+          "n": 42,
+          "p95_ms": 14.6515,
+          "total_ms": 312.69
+        },
+        "tx": {
+          "max_ms": 179.308,
+          "median_ms": 6.9362,
+          "n": 42,
+          "p95_ms": 102.6089,
+          "total_ms": 975.29
+        }
+      }
+    },
+    "immediate": {
+      "counts": {
+        "nonempty": 110,
+        "ordered": 128
+      },
+      "order": "85b5090cdb8470b11c56abe46cfe7c49b83f72abcc93d9d03e7301ca2e5a0d09",
+      "wall": {
+        "current": {
+          "max_ms": 16.14,
+          "median_ms": 1.092,
+          "n": 128,
+          "p95_ms": 4.7539,
+          "total_ms": 218.62
+        },
+        "cut": {
+          "max_ms": 15.774,
+          "median_ms": 0.9133,
+          "n": 128,
+          "p95_ms": 4.4021,
+          "total_ms": 199.5
+        },
+        "hold": {
+          "max_ms": 14.938,
+          "median_ms": 0.5348,
+          "n": 128,
+          "p95_ms": 4.2903,
+          "total_ms": 146.98
+        },
+        "prior": {
+          "max_ms": 15.051,
+          "median_ms": 0.9895,
+          "n": 128,
+          "p95_ms": 5.0519,
+          "total_ms": 193.11
+        },
+        "scoped": {
+          "max_ms": 15.55,
+          "median_ms": 0.8603,
+          "n": 128,
+          "p95_ms": 4.9315,
+          "total_ms": 187.33
+        },
+        "tx": {
+          "max_ms": 15.923,
+          "median_ms": 0.9166,
+          "n": 128,
+          "p95_ms": 4.33,
+          "total_ms": 197.57
+        }
+      }
+    },
+    "limits": {
+      "counts": {
+        "nonempty": 52,
+        "ordered": 56
+      },
+      "order": "19715722697444ec6ebe19083c3445db653f15018cc402301a325d3f6280399d",
+      "wall": {
+        "current": {
+          "max_ms": 10.009,
+          "median_ms": 6.2736,
+          "n": 56,
+          "p95_ms": 9.7275,
+          "total_ms": 312.42
+        },
+        "cut": {
+          "max_ms": 9.58,
+          "median_ms": 6.1117,
+          "n": 56,
+          "p95_ms": 8.8317,
+          "total_ms": 286.86
+        },
+        "hold": {
+          "max_ms": 8.545,
+          "median_ms": 5.1994,
+          "n": 56,
+          "p95_ms": 7.4078,
+          "total_ms": 241.49
+        },
+        "prior": {
+          "max_ms": 8.063,
+          "median_ms": 5.0189,
+          "n": 56,
+          "p95_ms": 7.7241,
+          "total_ms": 255.53
+        },
+        "scoped": {
+          "max_ms": 9.296,
+          "median_ms": 5.9255,
+          "n": 56,
+          "p95_ms": 8.0005,
+          "total_ms": 277.2
+        },
+        "tx": {
+          "max_ms": 10.487,
+          "median_ms": 6.4822,
+          "n": 56,
+          "p95_ms": 8.9086,
+          "total_ms": 302.65
+        }
+      }
+    },
+    "reset_each_call": {
+      "counts": {
+        "nonempty": 21,
+        "ordered": 24
+      },
+      "order": "0019765c499c4e321c95a91f5e2190fd3218250ecffdb56237e03326d358fc47",
+      "wall": {
+        "current": {
+          "max_ms": 21.797,
+          "median_ms": 1.7534,
+          "n": 24,
+          "p95_ms": 5.8409,
+          "total_ms": 69.32
+        },
+        "cut": {
+          "max_ms": 17.703,
+          "median_ms": 1.543,
+          "n": 24,
+          "p95_ms": 5.6386,
+          "total_ms": 61.98
+        },
+        "hold": {
+          "max_ms": 19.218,
+          "median_ms": 1.173,
+          "n": 24,
+          "p95_ms": 5.8294,
+          "total_ms": 53.53
+        },
+        "prior": {
+          "max_ms": 17.71,
+          "median_ms": 1.6869,
+          "n": 24,
+          "p95_ms": 6.7093,
+          "total_ms": 65.89
+        },
+        "scoped": {
+          "max_ms": 21.28,
+          "median_ms": 1.1711,
+          "n": 24,
+          "p95_ms": 6.2753,
+          "total_ms": 56.24
+        },
+        "tx": {
+          "max_ms": 22.47,
+          "median_ms": 1.4659,
+          "n": 24,
+          "p95_ms": 6.3128,
+          "total_ms": 64.66
+        }
+      }
+    },
+    "stock_order": {
+      "counts": {
+        "nonempty": 902,
+        "ordered": 1032
+      },
+      "order": "8ba16e4056a34c15b90ac2655995dde67baf8275f02d7f8be8955765ea8157bc",
+      "wall": {
+        "current": {
+          "max_ms": 267.553,
+          "median_ms": 1.4444,
+          "n": 1032,
+          "p95_ms": 7.4216,
+          "total_ms": 3416.05
+        },
+        "cut": {
+          "max_ms": 57.491,
+          "median_ms": 1.1804,
+          "n": 1032,
+          "p95_ms": 5.5406,
+          "total_ms": 2251.66
+        },
+        "flat": {
+          "max_ms": 3735.231,
+          "median_ms": 2.1124,
+          "n": 1032,
+          "p95_ms": 64.3063,
+          "total_ms": 21583.25
+        },
+        "hold": {
+          "max_ms": 62.158,
+          "median_ms": 0.7103,
+          "n": 1032,
+          "p95_ms": 5.2808,
+          "total_ms": 1669.98
+        },
+        "prior": {
+          "max_ms": 346.584,
+          "median_ms": 1.3696,
+          "n": 1032,
+          "p95_ms": 6.1703,
+          "total_ms": 3189.2
+        },
+        "prior_hold": {
+          "max_ms": 234.953,
+          "median_ms": 0.6683,
+          "n": 1032,
+          "p95_ms": 5.9406,
+          "total_ms": 2438.59
+        },
+        "prior_tx": {
+          "max_ms": 279.405,
+          "median_ms": 1.088,
+          "n": 1032,
+          "p95_ms": 5.4859,
+          "total_ms": 2642.64
+        },
+        "scoped": {
+          "max_ms": 50.699,
+          "median_ms": 1.0299,
+          "n": 1032,
+          "p95_ms": 5.3058,
+          "total_ms": 2015.77
+        },
+        "tx": {
+          "max_ms": 232.731,
+          "median_ms": 1.195,
+          "n": 1032,
+          "p95_ms": 6.7504,
+          "total_ms": 2847.75
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check end-to-end Find and address replacement under memory pressure before retaining handles.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Compare shorter prefix scans and handle reuse across Germany",
+  "updates": [
+    "A24",
+    "A25"
+  ]
+}

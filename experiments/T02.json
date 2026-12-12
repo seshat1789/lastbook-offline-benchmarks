@@ -1,0 +1,46 @@
+{
+  "area": "Terrain",
+  "confidence": "conditional",
+  "decision": "open",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "measurements.json"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "sample.py"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "ranges.tsv"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "terrain.py"
+    },
+    {
+      "archive": "Lastbook-experiments.zip",
+      "member": "pack-results.txt"
+    }
+  ],
+  "finding": "The All terrain database is 54.22 GB. Twelve sampled tile payloads shrank 32.6%.",
+  "id": "T02",
+  "limits": "Only zoom 11–12 with a bias toward larger records. Applying this rate nationwide would overstate what is known.",
+  "metrics": {
+    "database_bytes": 54218235904,
+    "payload_bytes": [
+      546773,
+      368441
+    ],
+    "tiles": 12
+  },
+  "needs": "Publisher snapshot or stratified sample.",
+  "next_test": "Measure every zoom or the entire national file.",
+  "replaces": [],
+  "round": "A",
+  "superseded_by": [],
+  "title": "National terrain sample"
+}

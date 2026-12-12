@@ -1,0 +1,540 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G76"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/compact.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/normal.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/analyze.mjs"
+    }
+  ],
+  "finding": "The main route took 2,153 ms on small-cache HG11, 1,689 on RG04 and 1,584 on ZG09. HG11 needed the fewest calls. It beat RG04 on the two other routes with the smaller cache, yet high zoom remained slower on every route at both cache limits. All three routes matched across 1,497 tiles and 995,162 ordered rows.",
+  "id": "G78",
+  "limits": "Three rotated passes for each map at each cache size. Node on shared Windows. The 64 MiB old-space limit does not cap total RSS. Timings across cache profiles include different host load. Battery and transfer to the renderer remain unmeasured.",
+  "metrics": {
+    "large": {
+      "HG11": {
+        "routes": {
+          "extra": {
+            "bytes": 24553553,
+            "calls": 1378,
+            "elapsed": {
+              "p50": 20.921,
+              "p95": 76.466,
+              "total": 632.594,
+              "worst": 81.042
+            },
+            "firstEight": {
+              "p50": 16.443,
+              "p95": 47.217,
+              "total": 470.159,
+              "worst": 52.022
+            },
+            "high": {
+              "p50": 9.25,
+              "p95": 40.482,
+              "total": 172.679,
+              "worst": 63.935
+            },
+            "processMs": 872,
+            "rss": 100864000
+          },
+          "fresh": {
+            "bytes": 14730499,
+            "calls": 912,
+            "elapsed": {
+              "p50": 18.914,
+              "p95": 85.374,
+              "total": 415.559,
+              "worst": 109.989
+            },
+            "firstEight": {
+              "p50": 16.453,
+              "p95": 69.182,
+              "total": 336.882,
+              "worst": 87.314
+            },
+            "high": {
+              "p50": 5.09,
+              "p95": 55.234,
+              "total": 119.788,
+              "worst": 66.844
+            },
+            "processMs": 669,
+            "rss": 106127360
+          },
+          "main": {
+            "bytes": 62586503,
+            "calls": 3794,
+            "elapsed": {
+              "p50": 15.055,
+              "p95": 73.619,
+              "total": 1702.846,
+              "worst": 140.485
+            },
+            "firstEight": {
+              "p50": 10.773,
+              "p95": 61.445,
+              "total": 1222.02,
+              "worst": 116.181
+            },
+            "high": {
+              "p50": 4.774,
+              "p95": 36.966,
+              "total": 409.28,
+              "worst": 52.269
+            },
+            "processMs": 2223,
+            "rss": 112549888
+          }
+        },
+        "start": {
+          "openBytes": 312444,
+          "openMs": 5.522,
+          "openPlusFirst": 104.202
+        }
+      },
+      "RG04": {
+        "routes": {
+          "extra": {
+            "bytes": 23485187,
+            "calls": 1757,
+            "elapsed": {
+              "p50": 14.196,
+              "p95": 86.132,
+              "total": 566.479,
+              "worst": 117.298
+            },
+            "firstEight": {
+              "p50": 10.553,
+              "p95": 49.534,
+              "total": 398.837,
+              "worst": 70.229
+            },
+            "high": {
+              "p50": 7.234,
+              "p95": 31.629,
+              "total": 124.328,
+              "worst": 34.002
+            },
+            "processMs": 794,
+            "rss": 101797888
+          },
+          "fresh": {
+            "bytes": 14607345,
+            "calls": 1259,
+            "elapsed": {
+              "p50": 15.117,
+              "p95": 78.557,
+              "total": 367.736,
+              "worst": 96.182
+            },
+            "firstEight": {
+              "p50": 13.299,
+              "p95": 62.271,
+              "total": 296.397,
+              "worst": 81.702
+            },
+            "high": {
+              "p50": 3.498,
+              "p95": 36.481,
+              "total": 86.066,
+              "worst": 41.74
+            },
+            "processMs": 455,
+            "rss": 109158400
+          },
+          "main": {
+            "bytes": 64716969,
+            "calls": 5165,
+            "elapsed": {
+              "p50": 12.354,
+              "p95": 94.144,
+              "total": 1870.106,
+              "worst": 177.963
+            },
+            "firstEight": {
+              "p50": 8.806,
+              "p95": 63.897,
+              "total": 1324.259,
+              "worst": 139.862
+            },
+            "high": {
+              "p50": 3.546,
+              "p95": 26.942,
+              "total": 275.495,
+              "worst": 39.264
+            },
+            "processMs": 2613,
+            "rss": 100499456
+          }
+        },
+        "start": {
+          "openBytes": 99460,
+          "openMs": 3.357,
+          "openPlusFirst": 118.538
+        }
+      },
+      "ZG09": {
+        "routes": {
+          "extra": {
+            "bytes": 19830253,
+            "calls": 1411,
+            "elapsed": {
+              "p50": 12.548,
+              "p95": 53.388,
+              "total": 442.51,
+              "worst": 60.399
+            },
+            "firstEight": {
+              "p50": 11.417,
+              "p95": 31.383,
+              "total": 310.482,
+              "worst": 34.544
+            },
+            "high": {
+              "p50": 7.849,
+              "p95": 32.422,
+              "total": 138.38,
+              "worst": 33.609
+            },
+            "processMs": 580,
+            "rss": 97263616
+          },
+          "fresh": {
+            "bytes": 11989519,
+            "calls": 961,
+            "elapsed": {
+              "p50": 15.536,
+              "p95": 59.009,
+              "total": 296.788,
+              "worst": 63.009
+            },
+            "firstEight": {
+              "p50": 13.734,
+              "p95": 44.37,
+              "total": 236.865,
+              "worst": 47.975
+            },
+            "high": {
+              "p50": 4.192,
+              "p95": 43.855,
+              "total": 96.94,
+              "worst": 48.106
+            },
+            "processMs": 295,
+            "rss": 101486592
+          },
+          "main": {
+            "bytes": 54458096,
+            "calls": 4078,
+            "elapsed": {
+              "p50": 12.834,
+              "p95": 57.238,
+              "total": 1460.091,
+              "worst": 113.157
+            },
+            "firstEight": {
+              "p50": 10.068,
+              "p95": 45.574,
+              "total": 1020.476,
+              "worst": 94.223
+            },
+            "high": {
+              "p50": 5.695,
+              "p95": 34.149,
+              "total": 368.581,
+              "worst": 44.579
+            },
+            "processMs": 2268,
+            "rss": 112128000
+          }
+        },
+        "start": {
+          "openBytes": 205956,
+          "openMs": 5.712,
+          "openPlusFirst": 96.375
+        }
+      }
+    },
+    "small": {
+      "HG11": {
+        "routes": {
+          "extra": {
+            "bytes": 26545830,
+            "calls": 1550,
+            "elapsed": {
+              "p50": 19.662,
+              "p95": 81.909,
+              "total": 628.117,
+              "worst": 113.29
+            },
+            "firstEight": {
+              "p50": 16.493,
+              "p95": 49.674,
+              "total": 462.173,
+              "worst": 71.078
+            },
+            "high": {
+              "p50": 12.118,
+              "p95": 33.655,
+              "total": 172.582,
+              "worst": 37.618
+            },
+            "processMs": 720,
+            "rss": 99450880
+          },
+          "fresh": {
+            "bytes": 16469207,
+            "calls": 1071,
+            "elapsed": {
+              "p50": 18.47,
+              "p95": 83.616,
+              "total": 462.59,
+              "worst": 100.718
+            },
+            "firstEight": {
+              "p50": 16.375,
+              "p95": 67.52,
+              "total": 371.689,
+              "worst": 82.918
+            },
+            "high": {
+              "p50": 8.88,
+              "p95": 62.664,
+              "total": 151.251,
+              "worst": 66.904
+            },
+            "processMs": 564,
+            "rss": 119881728
+          },
+          "main": {
+            "bytes": 68830490,
+            "calls": 4491,
+            "elapsed": {
+              "p50": 15.246,
+              "p95": 107.048,
+              "total": 2152.516,
+              "worst": 175.512
+            },
+            "firstEight": {
+              "p50": 12.239,
+              "p95": 69.178,
+              "total": 1572.447,
+              "worst": 133.362
+            },
+            "high": {
+              "p50": 7.433,
+              "p95": 43.949,
+              "total": 472.732,
+              "worst": 66.138
+            },
+            "processMs": 2875,
+            "rss": 98832384
+          }
+        },
+        "start": {
+          "openBytes": 312444,
+          "openMs": 7.852,
+          "openPlusFirst": 160.305
+        }
+      },
+      "RG04": {
+        "routes": {
+          "extra": {
+            "bytes": 26564148,
+            "calls": 2397,
+            "elapsed": {
+              "p50": 26.176,
+              "p95": 103.937,
+              "total": 910.109,
+              "worst": 189.93
+            },
+            "firstEight": {
+              "p50": 20.103,
+              "p95": 57.803,
+              "total": 657.264,
+              "worst": 121.298
+            },
+            "high": {
+              "p50": 9.939,
+              "p95": 31.82,
+              "total": 149.366,
+              "worst": 34.474
+            },
+            "processMs": 1061,
+            "rss": 100171776
+          },
+          "fresh": {
+            "bytes": 17427216,
+            "calls": 1815,
+            "elapsed": {
+              "p50": 16.631,
+              "p95": 129.351,
+              "total": 541.295,
+              "worst": 134.602
+            },
+            "firstEight": {
+              "p50": 14.754,
+              "p95": 99.595,
+              "total": 452.993,
+              "worst": 114.974
+            },
+            "high": {
+              "p50": 5.69,
+              "p95": 34.345,
+              "total": 95.889,
+              "worst": 40.969
+            },
+            "processMs": 546,
+            "rss": 100487168
+          },
+          "main": {
+            "bytes": 73833714,
+            "calls": 7013,
+            "elapsed": {
+              "p50": 12.118,
+              "p95": 79.861,
+              "total": 1688.56,
+              "worst": 304.795
+            },
+            "firstEight": {
+              "p50": 9.316,
+              "p95": 55.88,
+              "total": 1188.382,
+              "worst": 196.672
+            },
+            "high": {
+              "p50": 4.902,
+              "p95": 23.959,
+              "total": 289.875,
+              "worst": 32.84
+            },
+            "processMs": 2636,
+            "rss": 98197504
+          }
+        },
+        "start": {
+          "openBytes": 99460,
+          "openMs": 3.839,
+          "openPlusFirst": 130.545
+        }
+      },
+      "ZG09": {
+        "routes": {
+          "extra": {
+            "bytes": 22075797,
+            "calls": 1914,
+            "elapsed": {
+              "p50": 21.628,
+              "p95": 80.465,
+              "total": 738.648,
+              "worst": 113.758
+            },
+            "firstEight": {
+              "p50": 16.353,
+              "p95": 48.378,
+              "total": 524.85,
+              "worst": 67.423
+            },
+            "high": {
+              "p50": 12.237,
+              "p95": 33.941,
+              "total": 176.475,
+              "worst": 65.127
+            },
+            "processMs": 826,
+            "rss": 98099200
+          },
+          "fresh": {
+            "bytes": 14325649,
+            "calls": 1417,
+            "elapsed": {
+              "p50": 23.438,
+              "p95": 106.205,
+              "total": 500.057,
+              "worst": 153.61
+            },
+            "firstEight": {
+              "p50": 20.643,
+              "p95": 88.074,
+              "total": 401.686,
+              "worst": 121.056
+            },
+            "high": {
+              "p50": 13.195,
+              "p95": 77.97,
+              "total": 188.39,
+              "worst": 120.841
+            },
+            "processMs": 750,
+            "rss": 116801536
+          },
+          "main": {
+            "bytes": 61237498,
+            "calls": 5583,
+            "elapsed": {
+              "p50": 12.031,
+              "p95": 62.1,
+              "total": 1583.602,
+              "worst": 148.063
+            },
+            "firstEight": {
+              "p50": 10.968,
+              "p95": 47.312,
+              "total": 1096.472,
+              "worst": 107.271
+            },
+            "high": {
+              "p50": 7.227,
+              "p95": 40.401,
+              "total": 440.177,
+              "worst": 87.989
+            },
+            "processMs": 2499,
+            "rss": 99930112
+          }
+        },
+        "start": {
+          "openBytes": 205956,
+          "openMs": 5.843,
+          "openPlusFirst": 104.974
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Keep ZG09 as the latency control for the smaller HG11 download. Measure opening and high zoom on a low-end device.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Compare HG11 against equally scheduled RG04 and ZG09",
+  "updates": [
+    "G64",
+    "G62"
+  ]
+}

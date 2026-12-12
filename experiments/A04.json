@@ -1,0 +1,255 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/check.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/after.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/addressqa/compact-proximity.patch"
+    },
+    {
+      "archive": "Lastbook-next-pilots.zip",
+      "member": "Lastbook-next/addresses/desktop-address-pages.patch"
+    }
+  ],
+  "finding": "Exact locations ranked first in 120/120 cases, up from 72. At shifted centers median distance fell from 9.952 km to 11.1 m. All 120 no-center controls matched.",
+  "id": "A04",
+  "limits": "365 queries per reader, partly overlapping A03. Corrected compact medians rose from 7.93 to 16.76 ms on crowded names. These are selected German cases.",
+  "metrics": {
+    "base": {
+      "old_engine_failed_regression": true
+    },
+    "cases": {
+      "city": 24,
+      "exact": 120,
+      "offset": 24,
+      "postcode": 21,
+      "prefix": 24,
+      "reversed": 24,
+      "short_prefix": 8,
+      "without_center": 120
+    },
+    "differing_before_after": {
+      "exact": 48,
+      "offset": 24,
+      "prefix": 24,
+      "reversed": 24
+    },
+    "disagreements_by_layout": {},
+    "exact_target_first_of_120": {
+      "next": 120,
+      "prior": 72,
+      "revised": 120,
+      "stock": 72
+    },
+    "hashes": {
+      "compact-proximity.patch": "dd521d1002f038cda27c6d1d4171f73f73ef32b7152c81a0932fe0f566a1d46b",
+      "proximity.patch": "4aaac6e6e6a8d1b03c68111a44d57051207a8fc053484b2442ef3b8e1ba9cdbf"
+    },
+    "latency_ms": {
+      "city": {
+        "next": {
+          "max": 114.5407,
+          "median": 29.2717
+        },
+        "prior": {
+          "max": 97.2238,
+          "median": 32.8107
+        },
+        "revised": {
+          "max": 160.8313,
+          "median": 58.3865
+        },
+        "stock": {
+          "max": 126.7725,
+          "median": 54.0874
+        }
+      },
+      "exact": {
+        "next": {
+          "max": 59.728,
+          "median": 16.7629
+        },
+        "prior": {
+          "max": 47.0547,
+          "median": 7.9304
+        },
+        "revised": {
+          "max": 110.3105,
+          "median": 27.0146
+        },
+        "stock": {
+          "max": 96.0911,
+          "median": 25.9469
+        }
+      },
+      "offset": {
+        "next": {
+          "max": 67.436,
+          "median": 15.5234
+        },
+        "prior": {
+          "max": 12.0948,
+          "median": 8.0267
+        },
+        "revised": {
+          "max": 87.3323,
+          "median": 27.6221
+        },
+        "stock": {
+          "max": 84.3203,
+          "median": 28.9285
+        }
+      },
+      "postcode": {
+        "next": {
+          "max": 10.3828,
+          "median": 3.8399
+        },
+        "prior": {
+          "max": 9.0109,
+          "median": 3.8637
+        },
+        "revised": {
+          "max": 12.8879,
+          "median": 5.7511
+        },
+        "stock": {
+          "max": 20.18,
+          "median": 5.9784
+        }
+      },
+      "prefix": {
+        "next": {
+          "max": 53.3712,
+          "median": 16.075
+        },
+        "prior": {
+          "max": 22.0174,
+          "median": 8.7079
+        },
+        "revised": {
+          "max": 103.1938,
+          "median": 27.0489
+        },
+        "stock": {
+          "max": 97.8023,
+          "median": 29.0685
+        }
+      },
+      "reversed": {
+        "next": {
+          "max": 51.5138,
+          "median": 17.986
+        },
+        "prior": {
+          "max": 12.6654,
+          "median": 7.8951
+        },
+        "revised": {
+          "max": 82.1517,
+          "median": 33.9688
+        },
+        "stock": {
+          "max": 74.8298,
+          "median": 26.0489
+        }
+      },
+      "short_prefix": {
+        "next": {
+          "max": 162.168,
+          "median": 49.0772
+        },
+        "prior": {
+          "max": 130.1613,
+          "median": 22.3534
+        },
+        "revised": {
+          "max": 858.8706,
+          "median": 128.2074
+        },
+        "stock": {
+          "max": 949.6909,
+          "median": 127.052
+        }
+      },
+      "without_center": {
+        "next": {
+          "max": 16.7659,
+          "median": 8.32
+        },
+        "prior": {
+          "max": 16.7866,
+          "median": 8.3022
+        },
+        "revised": {
+          "max": 116.3544,
+          "median": 26.1431
+        },
+        "stock": {
+          "max": 109.3909,
+          "median": 25.4115
+        }
+      }
+    },
+    "next": {
+      "expected_failures": 11,
+      "tests": 57,
+      "unexpected_failures": 0
+    },
+    "offset_distance_km": {
+      "next": {
+        "max": 0.0111,
+        "median": 0.0111
+      },
+      "prior": {
+        "max": 74.059,
+        "median": 9.9518
+      },
+      "revised": {
+        "max": 0.0111,
+        "median": 0.0111
+      },
+      "stock": {
+        "max": 74.059,
+        "median": 9.9518
+      }
+    },
+    "queries_per_reader": 365,
+    "revised": {
+      "expected_failures": 11,
+      "tests": 57,
+      "unexpected_failures": 0
+    }
+  },
+  "needs": "Use proximity.patch alone for stock. For the compact reader, apply the A02 patch first, then proximity.patch and compact-proximity.patch.",
+  "next_test": "Test ties across installed files, other regions and broader prefixes.",
+  "replaces": [
+    "A03"
+  ],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Rank before discarding ties"
+}

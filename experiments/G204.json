@@ -1,0 +1,49 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G201"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/planner.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/planner.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/pair.patch"
+    }
+  ],
+  "finding": "Across 1,360 synthetic schedules the paired iterator emitted the same eligible descriptors in order and covered the requested bytes. Of 56,356 pages, 50,190 were eligible. Pairing planned fewer calls in 365 schedules and fewer bytes in 772. Neither measure increased. Maximum read length reached 65,536 bytes.",
+  "id": "G204",
+  "limits": "Cache membership was fixed. The cases exercised gaps near 2 and 4 KiB and entry limits, with oversized individual reads excluded. G201 checks live routes with changing cache contents.",
+  "metrics": {
+    "cases": 1360,
+    "eligible": 50190,
+    "fewerBytes": 772,
+    "fewerCalls": 365,
+    "maxRead": 65536,
+    "pages": 56356,
+    "patch": "31f83f45ca765bab09e4def3f2ca65a333876fa8160b2c9734da0a8a20e0ce04"
+  },
+  "needs": "",
+  "next_test": "Repeat with cancellation and explicit large-page cases, then check for wasted reads under overlapping requests.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check read pairing around gaps and buffer boundaries",
+  "updates": [
+    "G171",
+    "G172"
+  ]
+}

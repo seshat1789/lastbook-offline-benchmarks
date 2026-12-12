@@ -1,0 +1,905 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/library/main.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/library/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/library/transcript.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/library/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/library/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/library/README.md"
+    }
+  ],
+  "finding": "Four unusable tracks hid an available transcript and two real Windows file locks caused 500 responses despite usable alternatives. The candidate restored all six in each desktop snapshot. Healthy primary captions kept their timestamps and attribution. All four focused tests passed, including alongside Q39.",
+  "id": "V15",
+  "limits": "A locked sole copy still failed. The first nonempty alternative can use a different language and receives a neutral credit. Search retrieval can still select a metadata-only track. The reader does not repair underlying files.",
+  "metrics": {
+    "main": {
+      "candidate": {
+        "retrieval": {
+          "loader": [
+            "vtt",
+            "metadata.vtt"
+          ],
+          "windows": 0
+        },
+        "routes": {
+          "blank_only": {
+            "attempts": [
+              "empty.vtt"
+            ],
+            "cues": [],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "broken_plain": {
+            "attempts": [
+              "broken.vtt"
+            ],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_alt": {
+            "attempts": [
+              "main.vtt",
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "busy_alt_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_only": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "status": 500
+          },
+          "busy_only_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "busy_plain": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_plain_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "empty_alt": {
+            "attempts": [
+              "empty.vtt",
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "healthy": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "missing_alt": {
+            "attempts": [
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "missing_plain": {
+            "attempts": [],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "none": {
+            "attempts": [],
+            "cues": [],
+            "notes": null,
+            "source": null,
+            "status": 200
+          },
+          "note_alt": {
+            "attempts": [
+              "metadata.vtt",
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "note_plain": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "same_file": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "unknown": {
+            "attempts": [],
+            "status": 404
+          }
+        },
+        "tests": {
+          "count": 4,
+          "errors": [],
+          "failures": []
+        }
+      },
+      "combined_matches": true,
+      "lock": "native Windows byte-range lock",
+      "stock": {
+        "retrieval": {
+          "loader": [
+            "vtt",
+            "metadata.vtt"
+          ],
+          "windows": 0
+        },
+        "routes": {
+          "blank_only": {
+            "attempts": [
+              "empty.vtt"
+            ],
+            "cues": [],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "broken_plain": {
+            "attempts": [
+              "broken.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_alt": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "status": 500
+          },
+          "busy_alt_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_only": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "status": 500
+          },
+          "busy_only_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "busy_plain": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "status": 500
+          },
+          "busy_plain_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "empty_alt": {
+            "attempts": [
+              "empty.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "healthy": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "missing_alt": {
+            "attempts": [
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "missing_plain": {
+            "attempts": [],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "none": {
+            "attempts": [],
+            "cues": [],
+            "notes": null,
+            "source": null,
+            "status": 200
+          },
+          "note_alt": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "note_plain": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "same_file": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "unknown": {
+            "attempts": [],
+            "status": 404
+          }
+        },
+        "tests": {
+          "count": 4,
+          "errors": [
+            "test_busy_primary_uses_plain_text_and_recovers_on_reopen"
+          ],
+          "failures": [
+            "test_second_track_has_its_own_words_without_borrowing_credit"
+          ]
+        }
+      },
+      "unchanged_inputs": true
+    },
+    "staging": {
+      "candidate": {
+        "retrieval": {
+          "loader": [
+            "vtt",
+            "metadata.vtt"
+          ],
+          "windows": 0
+        },
+        "routes": {
+          "blank_only": {
+            "attempts": [
+              "empty.vtt"
+            ],
+            "cues": [],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "broken_plain": {
+            "attempts": [
+              "broken.vtt"
+            ],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_alt": {
+            "attempts": [
+              "main.vtt",
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "busy_alt_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_only": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "status": 500
+          },
+          "busy_only_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "busy_plain": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_plain_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "empty_alt": {
+            "attempts": [
+              "empty.vtt",
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "healthy": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "missing_alt": {
+            "attempts": [
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "missing_plain": {
+            "attempts": [],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "none": {
+            "attempts": [],
+            "cues": [],
+            "notes": null,
+            "source": null,
+            "status": 200
+          },
+          "note_alt": {
+            "attempts": [
+              "metadata.vtt",
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "note_plain": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "same_file": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "unknown": {
+            "attempts": [],
+            "status": 404
+          }
+        },
+        "tests": {
+          "count": 4,
+          "errors": [],
+          "failures": []
+        }
+      },
+      "combined_matches": true,
+      "lock": "native Windows byte-range lock",
+      "stock": {
+        "retrieval": {
+          "loader": [
+            "vtt",
+            "metadata.vtt"
+          ],
+          "windows": 0
+        },
+        "routes": {
+          "blank_only": {
+            "attempts": [
+              "empty.vtt"
+            ],
+            "cues": [],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "broken_plain": {
+            "attempts": [
+              "broken.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_alt": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "status": 500
+          },
+          "busy_alt_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "busy_only": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "status": 500
+          },
+          "busy_only_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": null,
+            "source": "captions",
+            "status": 200
+          },
+          "busy_plain": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "status": 500
+          },
+          "busy_plain_reopen": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "empty_alt": {
+            "attempts": [
+              "empty.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "healthy": {
+            "attempts": [
+              "main.vtt"
+            ],
+            "cues": [
+              [
+                20,
+                "Publisher words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "missing_alt": {
+            "attempts": [
+              "alt.vtt"
+            ],
+            "cues": [
+              [
+                7,
+                "Alternative words"
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "missing_plain": {
+            "attempts": [],
+            "cues": [
+              [
+                null,
+                "Saved words."
+              ],
+              [
+                null,
+                "Second paragraph."
+              ]
+            ],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "none": {
+            "attempts": [],
+            "cues": [],
+            "notes": null,
+            "source": null,
+            "status": 200
+          },
+          "note_alt": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "note_plain": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "same_file": {
+            "attempts": [
+              "metadata.vtt"
+            ],
+            "cues": [],
+            "notes": "Publisher attribution",
+            "source": "authored",
+            "status": 200
+          },
+          "unknown": {
+            "attempts": [],
+            "status": 404
+          }
+        },
+        "tests": {
+          "count": 4,
+          "errors": [
+            "test_busy_primary_uses_plain_text_and_recovers_on_reopen"
+          ],
+          "failures": [
+            "test_second_track_has_its_own_words_without_borrowing_credit"
+          ]
+        }
+      },
+      "unchanged_inputs": true
+    }
+  },
+  "needs": "",
+  "next_test": "Check alternate-language handling and exercise retrieval and playback together on real saved libraries.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Use saved transcript alternatives when the preferred track is empty or busy",
+  "updates": []
+}

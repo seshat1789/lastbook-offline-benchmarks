@@ -1,0 +1,194 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/adoption.csv"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/check.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/control.txt"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/counts.csv"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/counts.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/model.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/results.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/selections.csv"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/status.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/support.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/support.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/regions/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/checks.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/dependencies.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/newyork/packages.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/model.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/review/november.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/uspair/find.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/poi/residual.json"
+    }
+  ],
+  "finding": "The New York companion preserved 77,047 points of interest and 10,550 ranking rows in 8,101,888 bytes. Rhode Island and Delaware reproduced their earlier companion hashes. Together with four UG11 geometry files the three companions totaled 412,368,625 installed and 407,046,717 compressed member bytes.",
+  "id": "G101",
+  "limits": "Physical component measurements only. The comparison covers national geometry, points and ranking. No complete New York package was assembled. Other layers, metadata and archive overhead remain separate.",
+  "metrics": {
+    "components": {
+      "de": {
+        "exact_rows": {
+          "feat": 7942,
+          "feat_idx": 7942,
+          "meta": 1,
+          "poi": 6603,
+          "rankplace": 7942
+        },
+        "matches_prior_full_package": true,
+        "member_deflate6": 604765,
+        "projected": {
+          "bytes": 1179648,
+          "sha256": "5b59407a466ef34e1007b9fe02f3afe5525929c3813dc67e4593818ffcd3f4e6"
+        },
+        "reduced_before_ranking": "3aed7d7feb7b113e93cb20ba7b64244c07a1faf6d5801b1b68c292b4159eb73b",
+        "source": {
+          "bytes": 1474560,
+          "sha256": "989de0a62fa0b5bca3c1fa1aa5a5d7a9555b2c548de2b3572b7c452bfaa72314"
+        }
+      },
+      "ny": {
+        "exact_rows": {
+          "feat": 10550,
+          "feat_idx": 10550,
+          "meta": 1,
+          "poi": 77047,
+          "rankplace": 10550
+        },
+        "matches_prior_full_package": false,
+        "member_deflate6": 4241712,
+        "projected": {
+          "bytes": 8101888,
+          "sha256": "d3bfa1ca1ce425354044b0618779f81aed337d3fd5f1db89c953ae297b222a5b"
+        },
+        "reduced_before_ranking": "15b247f157ae0ea51fb58ac879432d46ce9198dc7f058ea7fc4493bb6d60e69f",
+        "source": {
+          "bytes": 11436032,
+          "sha256": "5f9ca11051e06f05b578a81397dfe9f14f3fc6bc9706d113e36297aadeaa5cc9"
+        }
+      },
+      "ri": {
+        "exact_rows": {
+          "feat": 7910,
+          "feat_idx": 7910,
+          "meta": 1,
+          "poi": 3471,
+          "rankplace": 7910
+        },
+        "matches_prior_full_package": true,
+        "member_deflate6": 445775,
+        "projected": {
+          "bytes": 876544,
+          "sha256": "ada5711fdca4494710fd974d7f468d9e8762aaa47ae6e36ef93b2e9a2df06ba7"
+        },
+        "reduced_before_ranking": "f8f1532ec3a593cb65e86556ebe3e50096e58eb5bd574e3797202fc64dabcd4b",
+        "source": {
+          "bytes": 1032192,
+          "sha256": "68288a6d4d467673712ada46d5729b8946fb63c56aa4c925b503309ace57716b"
+        }
+      }
+    },
+    "compressed_members": 407046717,
+    "geometry": {
+      "actual_member": 401754465,
+      "installed": 402210545,
+      "installed_saved": 56665686,
+      "original": 458876231,
+      "original_member": 455496081,
+      "zip_bytes": 401756602,
+      "zip_member_saved": 53741616
+    },
+    "installed": 412368625
+  },
+  "needs": "",
+  "next_test": "Verify water, terrain, overlays and search dependencies before building the complete third state.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Rebuild the New York companion and compare all three national layers",
+  "updates": [
+    "G89",
+    "G90",
+    "G86"
+  ]
+}

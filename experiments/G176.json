@@ -1,0 +1,179 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G163",
+    "A50"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/REPLAY.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/addresses.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/audit.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/catalog.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/check.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/contents.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/generation.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/increment.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/increment.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/marker.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/origin.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/prior-archives.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/prior-catalog.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/prior-marker.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/routes.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/tests.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/zip_tail.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/recommended.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/archives.json"
+    }
+  ],
+  "finding": "The complete German research pair now totals 1,689,601,401 ZIP bytes and 1,749,442,964 logical installed bytes. Against G163 that saves 32,756,307 and 35,725,176 bytes respectively, after 80 extra map ZIP bytes and 136 extra marker bytes. Keeping the two ZIPs and the extraction requires 3,439,044,365 logical bytes.",
+  "id": "G176",
+  "limits": "Use these physical totals for the two research archives together. They already include the German part of A50. The map uses the original OP18 geometry. No later startup model change or update recipe is included. Released clients lack the new readers.",
+  "metrics": {
+    "archives": {
+      "RESEARCH-ONLY-DE-ALL-origin-addresses.zip": {
+        "bytes": 216242865,
+        "sha256": "2392fc5a198ed749085f1d32ce960d05dece36e2895c210ed57d02524f0c9a56"
+      },
+      "RESEARCH-ONLY-germany-op18-origin-map.zip": {
+        "bytes": 1473358536,
+        "sha256": "8711cfb1d7216f570c51e8ba0ac68e654d9c441d1167cd50ee5dcecf129ca3dc"
+      }
+    },
+    "current": {
+      "extracted_bytes": 1749442964,
+      "zip_bytes": 1689601401
+    },
+    "pp14": {
+      "extracted_bytes": 1823412747,
+      "zip_bytes": 1752972269
+    },
+    "prior": {
+      "extracted_bytes": 1785168140,
+      "zip_bytes": 1722357708
+    },
+    "saved": {
+      "extracted_bytes": 35725176,
+      "zip_bytes": 32756307
+    }
+  },
+  "needs": "",
+  "next_test": "Measure a real update from G163 including the installed address reader, verification and rollback.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Rebind the physical German OP18 map to the compact address packets",
+  "updates": [
+    "G126",
+    "G163",
+    "A50",
+    "A51"
+  ]
+}

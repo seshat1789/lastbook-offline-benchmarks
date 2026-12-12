@@ -1,0 +1,97 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G53",
+    "G54"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/backend.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/check.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/check.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/browser/geometry.mjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/native/archives.json"
+    }
+  ],
+  "finding": "The stock reader failed all 13 vector requests on these experimental files. With adapters, Aach and Kiel each produced 20 results and the Berlin address produced three. All 61 vector requests succeeded through zoom and pan. The Berlin view reopened at zoom 16.",
+  "id": "G55",
+  "limits": "Offline Chromium used desktop handlers, experimental adapters and a pack metadata fixture. A fresh process received only the saved view. The overview still described US coverage. Packaging remains untested.",
+  "metrics": {
+    "chromium": "151.0.7922.34",
+    "finds": [
+      {
+        "kind": "village",
+        "name": "Aach",
+        "onMap": true,
+        "query": "Aach",
+        "results": 20,
+        "sha256": "5405920d513bf775cf8591b8429a64b1de174bb8e0a864afa34d19801b8a1ba1"
+      },
+      {
+        "kind": "city",
+        "name": "Kiel",
+        "onMap": true,
+        "query": "Kiel",
+        "results": 20,
+        "sha256": "5beb8dcb9ab88cb943453b597ef06398938c4cd5f768c85711cdc2261467a09f"
+      },
+      {
+        "kind": "Street address",
+        "name": "Unter den Linden 77",
+        "onMap": true,
+        "query": "Unter den Linden 77, 10117 Berlin",
+        "results": 3,
+        "sha256": "784f5ddc80bcc84dedb69ab4bdcdcce17cec4eb6263a45a38fc93cb8937fb0a4"
+      }
+    ],
+    "geometry": {
+      "bytes": 96532630,
+      "geometryMisses": 27283,
+      "hits": 137599,
+      "indexMisses": 27203,
+      "peakGeometryBytes": 6759784,
+      "peakMemoBytes": 3121952,
+      "reads": 27732,
+      "tiles": 61
+    },
+    "saved": "{\"lat\":52.516088700000005,\"lon\":13.386318101635766,\"z\":16}",
+    "stock_errors": {
+      "no such column: f.geom": 13
+    }
+  },
+  "needs": "",
+  "next_test": "Test a real installation with region-aware labels, saved locations and a missing adapter.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Open the German pair in a browser and follow Find into the map",
+  "updates": []
+}

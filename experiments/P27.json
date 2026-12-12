@@ -1,0 +1,420 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "P26"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/measurements.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/idle.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/pixels.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/page.js"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/canvas/analyze.cjs"
+    }
+  ],
+  "finding": "With a 1.25-second pause at the turnaround, delayed trimming added 60 requests and raised initially uncovered positions from 120 to 180. Immediate trimming made the same extra requests without a pause and added eight on the phone route. All 403 settled frames matched.",
+  "id": "P27",
+  "limits": "The alternatives are independent. Immediate trimming lowered the observed tablet peak from 260 to 96 canvases. At an intentionally tiny four-tile limit, three of eleven sampled loading images differed and 41 extra requests were needed.",
+  "metrics": {
+    "continuous": {
+      "candidate": {
+        "allParentDraws": 93,
+        "distinct": 156,
+        "dpr": 2,
+        "idleCount": 96,
+        "idleMiB": 96,
+        "idlePixels": 25165824,
+        "initialExact": 780,
+        "initialParents": 36,
+        "initialUncovered": 120,
+        "lostCoverage": 0,
+        "paints": 92,
+        "peakMiB": 156,
+        "peakPixels": 40894464,
+        "pendingPeak": 8,
+        "requests": 156
+      },
+      "changedRequests": [],
+      "control": {
+        "allParentDraws": 74,
+        "distinct": 156,
+        "dpr": 2,
+        "idleCount": 156,
+        "idleMiB": 156,
+        "idlePixels": 40894464,
+        "initialExact": 780,
+        "initialParents": 36,
+        "initialUncovered": 120,
+        "lostCoverage": 0,
+        "paints": 91,
+        "peakMiB": 156,
+        "peakPixels": 40894464,
+        "pendingPeak": 8,
+        "requests": 156
+      },
+      "firstComparisons": 1,
+      "firstMatches": 1,
+      "settledMatches": 39,
+      "views": 39
+    },
+    "immediate": {
+      "phone": {
+        "candidate": {
+          "allParentDraws": 212,
+          "distinct": 197,
+          "dpr": 2,
+          "idleCount": 96,
+          "idleMiB": 96,
+          "idlePixels": 25165824,
+          "initialExact": 82,
+          "initialParents": 154,
+          "initialUncovered": 51,
+          "lostCoverage": 0,
+          "paints": 85,
+          "peakMiB": 96,
+          "peakPixels": 25165824,
+          "pendingPeak": 8,
+          "requests": 205
+        },
+        "changedRequests": [
+          {
+            "candidate": 8,
+            "control": 0,
+            "index": 32,
+            "label": "revisit"
+          }
+        ],
+        "control": {
+          "allParentDraws": 212,
+          "distinct": 197,
+          "dpr": 2,
+          "idleCount": 197,
+          "idleMiB": 197,
+          "idlePixels": 51642368,
+          "initialExact": 90,
+          "initialParents": 154,
+          "initialUncovered": 43,
+          "lostCoverage": 0,
+          "paints": 83,
+          "peakMiB": 197,
+          "peakPixels": 51642368,
+          "pendingPeak": 8,
+          "requests": 197
+        },
+        "firstComparisons": 7,
+        "firstMatches": 7,
+        "settledMatches": 33,
+        "views": 33
+      },
+      "stress": {
+        "candidate": {
+          "allParentDraws": 64,
+          "distinct": 73,
+          "dpr": 2,
+          "idleCount": 4,
+          "idleMiB": 4,
+          "idlePixels": 1048576,
+          "initialExact": 79,
+          "initialParents": 25,
+          "initialUncovered": 81,
+          "lostCoverage": 0,
+          "paints": 50,
+          "peakMiB": 30,
+          "peakPixels": 7864320,
+          "pendingPeak": 8,
+          "requests": 134
+        },
+        "changedRequests": [
+          {
+            "candidate": 5,
+            "control": 0,
+            "index": 3,
+            "label": "back"
+          },
+          {
+            "candidate": 20,
+            "control": 0,
+            "index": 4,
+            "label": "zoom-out"
+          },
+          {
+            "candidate": 16,
+            "control": 0,
+            "index": 8,
+            "label": "enlarge"
+          }
+        ],
+        "control": {
+          "allParentDraws": 64,
+          "distinct": 73,
+          "dpr": 2,
+          "idleCount": 73,
+          "idleMiB": 73,
+          "idlePixels": 19136512,
+          "initialExact": 120,
+          "initialParents": 25,
+          "initialUncovered": 40,
+          "lostCoverage": 0,
+          "paints": 42,
+          "peakMiB": 73,
+          "peakPixels": 19136512,
+          "pendingPeak": 8,
+          "requests": 93
+        },
+        "firstComparisons": 11,
+        "firstMatches": 8,
+        "settledMatches": 11,
+        "views": 11
+      },
+      "tablet": {
+        "candidate": {
+          "allParentDraws": 663,
+          "distinct": 397,
+          "dpr": 2,
+          "idleCount": 96,
+          "idleMiB": 96,
+          "idlePixels": 25165824,
+          "initialExact": 193,
+          "initialParents": 305,
+          "initialUncovered": 112,
+          "lostCoverage": 0,
+          "paints": 121,
+          "peakMiB": 96,
+          "peakPixels": 25165824,
+          "pendingPeak": 8,
+          "requests": 417
+        },
+        "changedRequests": [],
+        "control": {
+          "allParentDraws": 663,
+          "distinct": 397,
+          "dpr": 2,
+          "idleCount": 234,
+          "idleMiB": 234,
+          "idlePixels": 61341696,
+          "initialExact": 193,
+          "initialParents": 305,
+          "initialUncovered": 112,
+          "lostCoverage": 0,
+          "paints": 121,
+          "peakMiB": 260,
+          "peakPixels": 68157440,
+          "pendingPeak": 8,
+          "requests": 417
+        },
+        "firstComparisons": 7,
+        "firstMatches": 7,
+        "settledMatches": 33,
+        "views": 33
+      },
+      "walk": {
+        "candidate": {
+          "allParentDraws": 93,
+          "distinct": 156,
+          "dpr": 2,
+          "idleCount": 96,
+          "idleMiB": 96,
+          "idlePixels": 25165824,
+          "initialExact": 720,
+          "initialParents": 36,
+          "initialUncovered": 180,
+          "lostCoverage": 0,
+          "paints": 106,
+          "peakMiB": 96,
+          "peakPixels": 25165824,
+          "pendingPeak": 8,
+          "requests": 216
+        },
+        "changedRequests": [
+          {
+            "candidate": 6,
+            "control": 0,
+            "index": 32,
+            "label": "pan-5"
+          },
+          {
+            "candidate": 6,
+            "control": 0,
+            "index": 33,
+            "label": "pan-4"
+          },
+          {
+            "candidate": 6,
+            "control": 0,
+            "index": 34,
+            "label": "pan-3"
+          },
+          {
+            "candidate": 6,
+            "control": 0,
+            "index": 35,
+            "label": "pan-2"
+          },
+          {
+            "candidate": 6,
+            "control": 0,
+            "index": 36,
+            "label": "pan-1"
+          },
+          {
+            "candidate": 6,
+            "control": 0,
+            "index": 37,
+            "label": "pan-0"
+          },
+          {
+            "candidate": 24,
+            "control": 0,
+            "index": 38,
+            "label": "parent-return"
+          }
+        ],
+        "control": {
+          "allParentDraws": 93,
+          "distinct": 156,
+          "dpr": 2,
+          "idleCount": 156,
+          "idleMiB": 156,
+          "idlePixels": 40894464,
+          "initialExact": 780,
+          "initialParents": 36,
+          "initialUncovered": 120,
+          "lostCoverage": 0,
+          "paints": 90,
+          "peakMiB": 156,
+          "peakPixels": 40894464,
+          "pendingPeak": 8,
+          "requests": 156
+        },
+        "firstComparisons": 1,
+        "firstMatches": 1,
+        "settledMatches": 39,
+        "views": 39
+      }
+    },
+    "paused": {
+      "candidate": {
+        "afterPause": {
+          "canvas": 96,
+          "pixels": 25165824
+        },
+        "allParentDraws": 93,
+        "distinct": 156,
+        "dpr": 2,
+        "idleCount": 96,
+        "idleMiB": 96,
+        "idlePixels": 25165824,
+        "initialExact": 720,
+        "initialParents": 36,
+        "initialUncovered": 180,
+        "lostCoverage": 0,
+        "paints": 109,
+        "peakMiB": 156,
+        "peakPixels": 40894464,
+        "pendingPeak": 8,
+        "requests": 216
+      },
+      "changedRequests": [
+        {
+          "candidate": 6,
+          "control": 0,
+          "index": 32,
+          "label": "pan-5"
+        },
+        {
+          "candidate": 6,
+          "control": 0,
+          "index": 33,
+          "label": "pan-4"
+        },
+        {
+          "candidate": 6,
+          "control": 0,
+          "index": 34,
+          "label": "pan-3"
+        },
+        {
+          "candidate": 6,
+          "control": 0,
+          "index": 35,
+          "label": "pan-2"
+        },
+        {
+          "candidate": 6,
+          "control": 0,
+          "index": 36,
+          "label": "pan-1"
+        },
+        {
+          "candidate": 6,
+          "control": 0,
+          "index": 37,
+          "label": "pan-0"
+        },
+        {
+          "candidate": 24,
+          "control": 0,
+          "index": 38,
+          "label": "parent-return"
+        }
+      ],
+      "control": {
+        "afterPause": {
+          "canvas": 156,
+          "pixels": 40894464
+        },
+        "allParentDraws": 93,
+        "distinct": 156,
+        "dpr": 2,
+        "idleCount": 156,
+        "idleMiB": 156,
+        "idlePixels": 40894464,
+        "initialExact": 780,
+        "initialParents": 36,
+        "initialUncovered": 120,
+        "lostCoverage": 0,
+        "paints": 93,
+        "peakMiB": 156,
+        "peakPixels": 40894464,
+        "pendingPeak": 8,
+        "requests": 156
+      },
+      "firstComparisons": 1,
+      "firstMatches": 1,
+      "settledMatches": 39,
+      "views": 39
+    },
+    "views": 403
+  },
+  "needs": "",
+  "next_test": "Compare a longer idle grace period against memory retention and return-trip traffic.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Count extra tile requests after a pause or immediate trimming",
+  "updates": []
+}

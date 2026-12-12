@@ -1,0 +1,172 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/matrix.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/main.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/review/main-compare.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/review/suite.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/slidecheck/slides-and-links.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/restart/notes-confirmed.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-lock.patch"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/saves/serialized-saves.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cards.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/cues.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/playback/resume.patch"
+    }
+  ],
+  "finding": "All 19 additions passed across 1,163 collected tests. All 1,144 original identifiers remained. Both runs reported 19 skips, eleven expected failures, no errors and the same test_roots_only count failure. The seven patches changed 15 files in 60 hunks. Composing them in reverse produced identical bytes.",
+  "id": "I14",
+  "limits": "The baseline comes from the earlier pinned main run. The suite remains red. Playback, browser persistence and interruption behavior need their own replays. No desktop binary was rebuilt.",
+  "metrics": {
+    "changed_files": 15,
+    "combined_sha256": "5c3fe76a304518f4898f4f663c17cea33be9d0df8ca6a8f887e025177864602f",
+    "comparison": {
+      "added": [
+        "test_a_failed_edit_releases_the_lock (app.tests.test_notes.Notes.test_a_failed_edit_releases_the_lock)",
+        "test_an_interrupted_answer_explains_the_empty_reply (app.tests.test_chat_steps.SavedChat.test_an_interrupted_answer_explains_the_empty_reply)",
+        "test_another_writer_in_the_settings_folder (app.tests.test_notes.Notes.test_another_writer_in_the_settings_folder)",
+        "test_completed_answer_fits_with_all_its_sources (app.tests.test_chat_steps.SavedChat.test_completed_answer_fits_with_all_its_sources)",
+        "test_confirmed_delete_after_a_lost_reply (app.tests.test_notes.Notes.test_confirmed_delete_after_a_lost_reply)",
+        "test_confirmed_delete_at_the_retention_limit (app.tests.test_notes.Notes.test_confirmed_delete_at_the_retention_limit)",
+        "test_confirmed_list_cannot_clear_a_different_note (app.tests.test_notes.Notes.test_confirmed_list_cannot_clear_a_different_note)",
+        "test_do_not_discard_earlier_history (app.tests.test_chat_steps.SavedChat.test_do_not_discard_earlier_history)",
+        "test_failed_read_does_not_replace_notes (app.tests.test_notes.Notes.test_failed_read_does_not_replace_notes)",
+        "test_failure_to_replace_is_reported (app.tests.test_notes.Notes.test_failure_to_replace_is_reported)",
+        "test_keep_incomplete_or_distinct_previews (app.tests.test_chat_steps.SavedChat.test_keep_incomplete_or_distinct_previews)",
+        "test_notes_client (app.tests.test_notes.Notes.test_notes_client)",
+        "test_partial_or_unrecognized_file_is_preserved (app.tests.test_notes.Notes.test_partial_or_unrecognized_file_is_preserved)",
+        "test_retry_after_a_failed_write_leaves_a_later_deletion_alone (app.tests.test_chat_steps.ChatWindows.test_retry_after_a_failed_write_leaves_a_later_deletion_alone)",
+        "test_retry_success_clears_the_error_without_rewriting (app.tests.test_chat_steps.SavedChat.test_retry_success_clears_the_error_without_rewriting)",
+        "test_slide_search_keeps_the_number_past_a_blank_slide (app.tests.test_video_transcripts.VideoSearch.test_slide_search_keeps_the_number_past_a_blank_slide)",
+        "test_two_writers_to_one_chat_cannot_both_claim_success (app.tests.test_chat_steps.ChatWindows.test_two_writers_to_one_chat_cannot_both_claim_success)",
+        "test_unavailable_is_not_an_empty_list (app.tests.test_notes.Notes.test_unavailable_is_not_an_empty_list)",
+        "test_unversioned_list_remains_writable (app.tests.test_notes.Notes.test_unversioned_list_remains_writable)"
+      ],
+      "added_passes": [
+        "test_a_failed_edit_releases_the_lock (app.tests.test_notes.Notes.test_a_failed_edit_releases_the_lock)",
+        "test_an_interrupted_answer_explains_the_empty_reply (app.tests.test_chat_steps.SavedChat.test_an_interrupted_answer_explains_the_empty_reply)",
+        "test_another_writer_in_the_settings_folder (app.tests.test_notes.Notes.test_another_writer_in_the_settings_folder)",
+        "test_completed_answer_fits_with_all_its_sources (app.tests.test_chat_steps.SavedChat.test_completed_answer_fits_with_all_its_sources)",
+        "test_confirmed_delete_after_a_lost_reply (app.tests.test_notes.Notes.test_confirmed_delete_after_a_lost_reply)",
+        "test_confirmed_delete_at_the_retention_limit (app.tests.test_notes.Notes.test_confirmed_delete_at_the_retention_limit)",
+        "test_confirmed_list_cannot_clear_a_different_note (app.tests.test_notes.Notes.test_confirmed_list_cannot_clear_a_different_note)",
+        "test_do_not_discard_earlier_history (app.tests.test_chat_steps.SavedChat.test_do_not_discard_earlier_history)",
+        "test_failed_read_does_not_replace_notes (app.tests.test_notes.Notes.test_failed_read_does_not_replace_notes)",
+        "test_failure_to_replace_is_reported (app.tests.test_notes.Notes.test_failure_to_replace_is_reported)",
+        "test_keep_incomplete_or_distinct_previews (app.tests.test_chat_steps.SavedChat.test_keep_incomplete_or_distinct_previews)",
+        "test_notes_client (app.tests.test_notes.Notes.test_notes_client)",
+        "test_partial_or_unrecognized_file_is_preserved (app.tests.test_notes.Notes.test_partial_or_unrecognized_file_is_preserved)",
+        "test_retry_after_a_failed_write_leaves_a_later_deletion_alone (app.tests.test_chat_steps.ChatWindows.test_retry_after_a_failed_write_leaves_a_later_deletion_alone)",
+        "test_retry_success_clears_the_error_without_rewriting (app.tests.test_chat_steps.SavedChat.test_retry_success_clears_the_error_without_rewriting)",
+        "test_slide_search_keeps_the_number_past_a_blank_slide (app.tests.test_video_transcripts.VideoSearch.test_slide_search_keeps_the_number_past_a_blank_slide)",
+        "test_two_writers_to_one_chat_cannot_both_claim_success (app.tests.test_chat_steps.ChatWindows.test_two_writers_to_one_chat_cannot_both_claim_success)",
+        "test_unavailable_is_not_an_empty_list (app.tests.test_notes.Notes.test_unavailable_is_not_an_empty_list)",
+        "test_unversioned_list_remains_writable (app.tests.test_notes.Notes.test_unversioned_list_remains_writable)"
+      ],
+      "baseline": {
+        "errors": 0,
+        "expected_failures": 11,
+        "failures": 1,
+        "skips": 19,
+        "total": 1144,
+        "unexpected_successes": 0
+      },
+      "baseline_issues": [
+        "test_roots_only (app.tests.test_setup.Downloads.test_roots_only)"
+      ],
+      "baseline_names_sha256": "f6a6961659df30003e77add549fd8b0bc00e026c82b82d12a24425354b2ff71f",
+      "baseline_patches": [],
+      "combined": {
+        "errors": 0,
+        "expected_failures": 11,
+        "failures": 1,
+        "skips": 19,
+        "total": 1163,
+        "unexpected_successes": 0
+      },
+      "combined_issues": [
+        "test_roots_only (app.tests.test_setup.Downloads.test_roots_only)"
+      ],
+      "combined_names_sha256": "b5f4013804cbf469b32c32c2e779e13a86266c88d7eea1860f67cee621ee25cc",
+      "matched_problem_lists": true,
+      "missing": [],
+      "newly_flagged": [],
+      "same_module_list": true,
+      "same_root_count_message": true
+    },
+    "hunks": 60,
+    "patches": {
+      "Lastbook-notes-confirmed.patch": "fc665a6b8235cae8698d0bfa8c123b39a6c7055c5608b3b3719277526ec776e7",
+      "Lastbook-slide-links.patch": "a755f882ebaeac0f13816f94a7b0f1a77a24601b1bfa816665bf32bab0fa0707",
+      "cards.patch": "bb63591eb998f30fc6f4a1dfbcb82225b79b06e086236462981fd1392fd8df7e",
+      "cues.patch": "96cae3ba6580eb27d66500e883b99e02a1b2c4cd4486957600fa3d0cab8d6039",
+      "history-lock.patch": "5fb14c2e27b1b252ee271c65f327c8104e46a2f372dc187a36103b68ca81da3b",
+      "resume.patch": "cae1d340c8159b1ea188306c53918db97932fedc7d27bf8dda6f6a877b2d0088",
+      "serialized-saves.patch": "ae943c2e8237f48ed73cddd4d5926b0b05310ecde7eb7f57c8b1cf242ab8686d"
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the contributor run on each change selected for review. Keep the notes, slides, chat, Saved and playback contributions separate.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Check seven desktop changes together on the full main test list",
+  "updates": [
+    "I12",
+    "Q24",
+    "N11",
+    "N16",
+    "N17",
+    "Q30",
+    "Q31",
+    "Q32"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [
+    "R10",
+    "R11"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/README.md"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/exercise.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/run.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geographic-pair.patch"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/retry/geo_fixture.py"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/personal/reader-on-guard.patch"
+    }
+  ],
+  "finding": "A separate #610 reader matched all 768 features and the same Find and tile responses without SQLite feature tables. A second replacement released both mapped files.",
+  "id": "R12",
+  "limits": "Generated LBIX and LBG2 only. The companion retains metadata and places of interest. RG04 uses a different format.",
+  "metrics": {
+    "checked_rows": 768,
+    "find_queries_per_stage": 21,
+    "identical_to_legacy_responses": true,
+    "nonempty_tiles_per_stage": 6,
+    "other_map_byte_identical": true,
+    "previous_released_other_still_open": true,
+    "reinstall_released_both_mappings": true,
+    "rejections": {
+      "crossed.lbgeom": {
+        "original_handle_retained": true,
+        "reason": "The staged map has an invalid geometry pair (Geometry blocks checksum mismatch).",
+        "same_bytes_including_registry": true,
+        "same_responses": true
+      },
+      "crossed.lbix": {
+        "original_handle_retained": true,
+        "reason": "The staged map has an invalid geometry pair (Spatial index checksum mismatch).",
+        "same_bytes_including_registry": true,
+        "same_responses": true
+      },
+      "oversized": {
+        "original_handle_retained": true,
+        "reason": "The staged map has an invalid geometry pair (Oversized inflated geometry block).",
+        "same_bytes_including_registry": true,
+        "same_responses": true
+      }
+    },
+    "reopened_in_new_process": {
+      "checked_rows": 768,
+      "same_find_and_tile_responses": true,
+      "unchanged_installed_files": true
+    },
+    "stages": 3
+  },
+  "needs": "",
+  "next_test": "Set a companion compatibility policy and test large real maps before proposing a reader.",
+  "replaces": [],
+  "round": "F",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Read LBIX and LBG2 without SQLite feature tables",
+  "updates": []
+}

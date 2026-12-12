@@ -1,0 +1,391 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "A56",
+    "A57",
+    "G210"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/adversary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/adversary.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/desktop-main.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/desktop-stage.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/desktop.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/exercise.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/joint.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/ordinary.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/ordinary.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/prior.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/prior.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/results.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/results.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/jointfind/samples.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/addresses/whole-street-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/gate.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/find/results.json"
+    }
+  ],
+  "finding": "The compact reader retained all 588 corrected results in each tested ranking. Both ordinary main order and centered #610 order matched the corresponding compact results. Each desktop comparison returned all 36 labels and 35 sampled points. Raising the limit to 256 again recovered all ten points missing at the default limit.",
+  "id": "A58",
+  "limits": "Four of 456 generated calls gained Delaware matches and agreed with the corrected reference. The other 452 stayed unchanged. The #610 ranking used an in-memory stage. These comparisons do not measure speed. The G220 package keeps the A45 layout.",
+  "metrics": {
+    "challenge": {
+      "centered": {
+        "crowded": 132,
+        "negative": 156,
+        "nonempty": 204,
+        "ordered": 444,
+        "policy": 60,
+        "positive": 96
+      },
+      "corrected_source_hashes": {
+        "centered": "c81c9ef8d855a363ebeafdcf53a95cf96085a54646e1bd938f96536101653614",
+        "main": "448392e0faa48250912825a751886e46431772751b0c84b3fe19493039779f0a",
+        "rowid": "a55593fe84fb3486bc2f1883c653fbc4adb2cd516023a8ed463c2a9ce4c729a2",
+        "stage": "4c82bd16ae103315fa55ddf0831ed3de36a0eb079b56a34d9c057c48b748ddf7"
+      },
+      "files": {
+        "gate.py": "17071ba37a3616439deb20f86a2ed19b3072a978171db1fd528a02d879d6fc89",
+        "joint.py": "b0e3833308bfb3ea7fa266c63602ed56b64fabaf7c68262e7ce3131774109741",
+        "replay.py": "817b2c3782df25d3b599775354f537e13590e2a8b3ae4faca07158c65a7ae137"
+      },
+      "main": {
+        "crowded": 132,
+        "negative": 156,
+        "nonempty": 204,
+        "ordered": 444,
+        "policy": 60,
+        "positive": 96
+      },
+      "rowid": {
+        "crowded": 132,
+        "negative": 156,
+        "nonempty": 204,
+        "ordered": 444,
+        "policy": 60,
+        "positive": 96
+      },
+      "stage": {
+        "crowded": 132,
+        "negative": 156,
+        "nonempty": 204,
+        "ordered": 444,
+        "policy": 60,
+        "positive": 96
+      }
+    },
+    "controls": {
+      "centered": {
+        "limits": {
+          "counts": {
+            "nonempty": 60,
+            "ordered": 60
+          },
+          "matches": true,
+          "ordered_sha256": "1debd168c10d04a9410a5ad6f31cf3b03ecfa11630c3689117519ba0f784324a"
+        },
+        "public": {
+          "counts": {
+            "nonempty": 550,
+            "ordered": 624
+          },
+          "matches": true,
+          "ordered_sha256": "067b8a2599645ed3306a58271de50b4245870beb42760f87d98cd7b56a33d942"
+        },
+        "stress": {
+          "counts": {
+            "nonempty": 22,
+            "ordered": 28
+          },
+          "matches": true,
+          "ordered_sha256": "a25bdd4ba9e0da1e8d34bc59b1a382ba7c4b2ec23e707b5b7f97223778fcc8b9"
+        }
+      },
+      "corrected_source_hashes": {
+        "centered": "c81c9ef8d855a363ebeafdcf53a95cf96085a54646e1bd938f96536101653614",
+        "main": "448392e0faa48250912825a751886e46431772751b0c84b3fe19493039779f0a",
+        "rowid": "a55593fe84fb3486bc2f1883c653fbc4adb2cd516023a8ed463c2a9ce4c729a2",
+        "stage": "4c82bd16ae103315fa55ddf0831ed3de36a0eb079b56a34d9c057c48b748ddf7"
+      },
+      "files": {
+        "gate.py": "17071ba37a3616439deb20f86a2ed19b3072a978171db1fd528a02d879d6fc89",
+        "joint.py": "b0e3833308bfb3ea7fa266c63602ed56b64fabaf7c68262e7ce3131774109741",
+        "replay.py": "817b2c3782df25d3b599775354f537e13590e2a8b3ae4faca07158c65a7ae137"
+      },
+      "rowid": {
+        "fresh": {
+          "counts": {
+            "nonempty": 21,
+            "ordered": 24
+          },
+          "matches": true,
+          "ordered_sha256": "b65c0d8f6bb0a5d5acfffcfeb7bfe5ad2613476a8a8d91ee515b70cd1265b315"
+        },
+        "immediate": {
+          "counts": {
+            "nonempty": 82,
+            "ordered": 96
+          },
+          "matches": true,
+          "ordered_sha256": "fa5f2d2721a07a79f118015ab5d33066fc0acef5227df319f901f2a7350524c7"
+        },
+        "limits": {
+          "counts": {
+            "nonempty": 60,
+            "ordered": 60
+          },
+          "matches": true,
+          "ordered_sha256": "640a4f56d359c12d8baa65da842e1a7592bc8527f11e60ece388ef839b0eafa2"
+        },
+        "public": {
+          "counts": {
+            "nonempty": 550,
+            "ordered": 624
+          },
+          "matches": true,
+          "ordered_sha256": "8b5c269b5191991786d8fbf1a0f288bbc77e75818057718bad6e6642a34b7607"
+        },
+        "stress": {
+          "counts": {
+            "nonempty": 44,
+            "ordered": 56
+          },
+          "matches": true,
+          "ordered_sha256": "c601af548a20d148529c5cfe03ee7b009f0725659c3d390036e94a33eafff619"
+        }
+      }
+    },
+    "desktop": {
+      "main": {
+        "corrected_source_hashes": {
+          "centered": "c81c9ef8d855a363ebeafdcf53a95cf96085a54646e1bd938f96536101653614",
+          "main": "448392e0faa48250912825a751886e46431772751b0c84b3fe19493039779f0a",
+          "rowid": "a55593fe84fb3486bc2f1883c653fbc4adb2cd516023a8ed463c2a9ce4c729a2",
+          "stage": "4c82bd16ae103315fa55ddf0831ed3de36a0eb079b56a34d9c057c48b748ddf7"
+        },
+        "counts": {
+          "ordered": 36,
+          "returned": 36,
+          "sample_point": 35
+        },
+        "files": {
+          "gate.py": "17071ba37a3616439deb20f86a2ed19b3072a978171db1fd528a02d879d6fc89",
+          "joint.py": "b0e3833308bfb3ea7fa266c63602ed56b64fabaf7c68262e7ce3131774109741",
+          "replay.py": "817b2c3782df25d3b599775354f537e13590e2a8b3ae4faca07158c65a7ae137"
+        },
+        "ordered_sha256": "da600b9201eb1608fa565d653052d7f44c29a3ab188e910631ce6d7dd693e8b7"
+      },
+      "stage": {
+        "corrected_source_hashes": {
+          "centered": "c81c9ef8d855a363ebeafdcf53a95cf96085a54646e1bd938f96536101653614",
+          "main": "448392e0faa48250912825a751886e46431772751b0c84b3fe19493039779f0a",
+          "rowid": "a55593fe84fb3486bc2f1883c653fbc4adb2cd516023a8ed463c2a9ce4c729a2",
+          "stage": "4c82bd16ae103315fa55ddf0831ed3de36a0eb079b56a34d9c057c48b748ddf7"
+        },
+        "counts": {
+          "ordered": 36,
+          "returned": 36,
+          "sample_point": 35
+        },
+        "files": {
+          "gate.py": "17071ba37a3616439deb20f86a2ed19b3072a978171db1fd528a02d879d6fc89",
+          "joint.py": "b0e3833308bfb3ea7fa266c63602ed56b64fabaf7c68262e7ce3131774109741",
+          "replay.py": "817b2c3782df25d3b599775354f537e13590e2a8b3ae4faca07158c65a7ae137"
+        },
+        "ordered_sha256": "0218a983750688e7ed5c9c8edb51df49e11e2060fbcad5bb86fdde60ba16b3b2"
+      }
+    },
+    "samples": {
+      "centered": {
+        "control": 45,
+        "diagnostic": 10,
+        "negative": 72,
+        "recovered_at_256": 10,
+        "returned": 588,
+        "sample": 588,
+        "sample_first": 546,
+        "sample_point": 578
+      },
+      "main": {
+        "control": 45,
+        "diagnostic": 10,
+        "negative": 72,
+        "recovered_at_256": 10,
+        "returned": 588,
+        "sample": 588,
+        "sample_first": 547,
+        "sample_point": 578
+      },
+      "rowid": {
+        "control": 45,
+        "diagnostic": 10,
+        "negative": 72,
+        "recovered_at_256": 10,
+        "returned": 588,
+        "sample": 588,
+        "sample_first": 547,
+        "sample_point": 578
+      },
+      "stage": {
+        "control": 45,
+        "diagnostic": 10,
+        "negative": 72,
+        "recovered_at_256": 10,
+        "returned": 588,
+        "sample": 588,
+        "sample_first": 542,
+        "sample_point": 578
+      },
+      "stage_near": {
+        "control": 45,
+        "diagnostic": 10,
+        "negative": 72,
+        "recovered_at_256": 10,
+        "returned": 588,
+        "sample": 588,
+        "sample_first": 546,
+        "sample_point": 578
+      }
+    },
+    "summary": {
+      "adversarial": 1776,
+      "bridge_per_snapshot": 36,
+      "bridge_targets_per_snapshot": 35,
+      "corrected_pairs": {
+        "centered": {
+          "control": 45,
+          "diagnostic": 10,
+          "negative": 72,
+          "recovered_at_256": 10,
+          "returned": 588,
+          "sample": 588,
+          "sample_first": 546,
+          "sample_point": 578
+        },
+        "main": {
+          "control": 45,
+          "diagnostic": 10,
+          "negative": 72,
+          "recovered_at_256": 10,
+          "returned": 588,
+          "sample": 588,
+          "sample_first": 547,
+          "sample_point": 578
+        },
+        "rowid": {
+          "control": 45,
+          "diagnostic": 10,
+          "negative": 72,
+          "recovered_at_256": 10,
+          "returned": 588,
+          "sample": 588,
+          "sample_first": 547,
+          "sample_point": 578
+        },
+        "stage": {
+          "control": 45,
+          "diagnostic": 10,
+          "negative": 72,
+          "recovered_at_256": 10,
+          "returned": 588,
+          "sample": 588,
+          "sample_first": 542,
+          "sample_point": 578
+        },
+        "stage_near": {
+          "control": 45,
+          "diagnostic": 10,
+          "negative": 72,
+          "recovered_at_256": 10,
+          "returned": 588,
+          "sample": 588,
+          "sample_first": 546,
+          "sample_point": 578
+        }
+      },
+      "g210_sha256": "850aea27df28ac0536d301c5df45b3222dd8860e84742b299c0d1adaa7758025",
+      "joint_sha256": "b0e3833308bfb3ea7fa266c63602ed56b64fabaf7c68262e7ce3131774109741",
+      "ordinary_per_snapshot": 624,
+      "prior": {
+        "frozen": 1572,
+        "generated": 456,
+        "generated_new_positives": 4,
+        "generated_unchanged": 452,
+        "mixed_and_same": 720,
+        "numeric_diversity": 72
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with an independently drawn sample and collect ambiguous street examples before considering a combined implementation.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Combine complete street names with the seven-range address reader",
+  "updates": []
+}

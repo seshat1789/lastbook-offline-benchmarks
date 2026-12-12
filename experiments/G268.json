@@ -1,0 +1,155 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G257"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/sparse.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/buildings/README.md"
+    }
+  ],
+  "finding": "A sparse Alaska index cut the candidate from 35,124,183 to 2,097,727 bytes, below the 4,435,968-byte original. Wyoming saved another 445,880 installed bytes against the dense candidate but its compressed member grew by 12,027. The two sparse readers matched all 4,219,110 positions and 24,354 rows.",
+  "id": "G268",
+  "limits": "The older reader rejected the sparse layout. Vermont and DC did not qualify for the sparse build. These outcomes replace the corresponding G257 format choices and cannot be added to them.",
+  "metrics": {
+    "AK": {
+      "dense": {
+        "crc32": 974873148,
+        "deflate_bytes": 2226851,
+        "deflate_sha256": "00c2ce8296859d4a7a59f14da5cffee032d2d9c39aa73697ccca2aa187102118",
+        "raw_bytes": 35124183,
+        "restored_sha256": "ceede815f4e3a9fa7e9640c5e166c012254754113f57816be9091f2bd5c800a0"
+      },
+      "dense_directory": 33048004,
+      "input": "b8b63951ab7012cc57a60710843f8b545170c022433791dd5b31b7d74cb9f3bf",
+      "old_reader_rejected": true,
+      "published": {
+        "bytes": 4435968,
+        "crc32": 2557019617,
+        "sha256": "e8747e4b59277ce4bd7ee2dc3b334c0acb53e904e897ee2966a1c82ed1288d85",
+        "zip_payload": 3295214
+      },
+      "selection": "sparse",
+      "sparse": {
+        "crc32": 3307379486,
+        "deflate_bytes": 2066712,
+        "deflate_sha256": "6ff437db1755c98a6ba4ce7a8cc26d6aa0acad518dbfb1fa11b50002bad36f72",
+        "raw_bytes": 2097727,
+        "restored_sha256": "2c8ea7e9852afaf1948c6664506c063bb6da97ed67754abc376ae28e2332ecd0"
+      },
+      "sparse_directory": 21548,
+      "verified": {
+        "all_slots": 4131000,
+        "empty": 4129205,
+        "expanded": 6246880,
+        "matched_2d_rows": true,
+        "matched_scalar_and_hybrid": true,
+        "occupied": 1795,
+        "ordered_3d_sha256": "3aa73e84b7d8adbdec86c885c145b6d4de7d97610645ed3e5332e5cbdf1cd5f7",
+        "outside": 4,
+        "rows": 1994,
+        "schema_and_metadata": true,
+        "startup": {
+          "bytes": 21948,
+          "reads": 4
+        }
+      }
+    },
+    "DC": {
+      "dense": {
+        "crc32": 1312288753,
+        "deflate_bytes": 15740555,
+        "deflate_sha256": "c4d32f0aa3347dc7c762b00f15029e2892dc3a87e4d57dd6416c204cad1b04e3",
+        "raw_bytes": 15796711,
+        "restored_sha256": "ef9af27f890e62ba6f3308c671832c684c8ef4e829afc4c67d1de9bb40238797"
+      },
+      "dense_directory": 4756,
+      "input": "81a7754a96c6986e65f27f78a0e60dfe48b57f36e67a7f9501d65fef7ceb8918",
+      "published": {
+        "bytes": 30560256,
+        "crc32": 1779985526,
+        "sha256": "0520777fa8204b6c0c4154bb31c887ff1b88079fce7a46ad872071e95bf4443a",
+        "zip_payload": 28898832
+      },
+      "selection": "dense",
+      "sparse_directory": 7136
+    },
+    "VT": {
+      "dense": {
+        "crc32": 1362091814,
+        "deflate_bytes": 16466048,
+        "deflate_sha256": "839901d58e68c9fb94dfb7e1c2e3cc08ed8c424efcd9941fc4cf77d2e9835c1d",
+        "raw_bytes": 16659558,
+        "restored_sha256": "92cd028140d055f06827ab89e4891b73857fa428fb5725ab1ef2f47ea2c4d7cd"
+      },
+      "dense_directory": 129604,
+      "input": "f99c447b5595c40708590dc54a90f92e6f382ab6a60b1e7eb40214061d7c9e24",
+      "published": {
+        "bytes": 47403008,
+        "crc32": 3851698674,
+        "sha256": "6c6c06f8931f9935226e41d99ee061b0ea48aff087b44f355af6ef8e3af19296",
+        "zip_payload": 29841927
+      },
+      "selection": "dense",
+      "sparse_directory": 156608
+    },
+    "WY": {
+      "dense": {
+        "crc32": 2093402245,
+        "deflate_bytes": 7377868,
+        "deflate_sha256": "3827e99177c04a0e9c660b899df701dff2865310ab5af022769f95ae4f796d27",
+        "raw_bytes": 8315476,
+        "restored_sha256": "d9ffea7c2f90dfce477dd964268ab26e7b1ff10e582179cd052fe4e021a46f8b"
+      },
+      "dense_directory": 704884,
+      "input": "920f29e85f234505b44593c4653be0355b93418e3c9ee97c7995aa285ffe2b04",
+      "old_reader_rejected": true,
+      "published": {
+        "bytes": 16875520,
+        "crc32": 3054307779,
+        "sha256": "1127b4fe1796c9df7c60826f78973bbc1c444d16095f3b1af88f0768745c8588",
+        "zip_payload": 12321090
+      },
+      "selection": "sparse",
+      "sparse": {
+        "crc32": 1118792863,
+        "deflate_bytes": 7389895,
+        "deflate_sha256": "b8b24fd1247bc91147a6be0f7be41e2f943509efe756d9f2c15882960c394d94",
+        "raw_bytes": 7869596,
+        "restored_sha256": "eee12b2e16691770606d9ecac6abc2359559209dfab6ebcf9f35102a3c6b22e4"
+      },
+      "sparse_directory": 259004,
+      "verified": {
+        "all_slots": 88110,
+        "empty": 66527,
+        "expanded": 22189000,
+        "matched_2d_rows": true,
+        "matched_scalar_and_hybrid": true,
+        "occupied": 21583,
+        "ordered_3d_sha256": "092e275bee02ee2d3173dc13329b7830b587a8030e9efe82e1d6f05079377ee5",
+        "outside": 4,
+        "rows": 22360,
+        "schema_and_metadata": true,
+        "startup": {
+          "bytes": 259407,
+          "reads": 4
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Test automatic layout selection by both installed and download size, then check first-view latency on sparse and dense inputs.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Store occupied slots for sparse building layers",
+  "updates": []
+}

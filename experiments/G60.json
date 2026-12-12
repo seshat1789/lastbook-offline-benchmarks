@@ -1,0 +1,341 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G58"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/runs.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/storage/evidence.json"
+    }
+  ],
+  "finding": "At 20 MiB/s and 1 ms per missed read, modeled main-route time fell from 16.206 to 9.335 seconds. The held-out route fell from 5.064 to 3.213 seconds. Main-route modeled p95 fell from 801 to 428 ms.",
+  "id": "G60",
+  "limits": "A 256 KiB simulated LRU uses 4 KiB blocks. The model replaces host read time, assumes serialized misses and omits hardware read-ahead, opening, graphics and bridge work.",
+  "metrics": {
+    "candidate-normal": {
+      "extra": {
+        "miss_bytes": 27877376,
+        "misses": 1661,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 137.823,
+            "trip_ms": 959.618
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 198.077,
+            "trip_ms": 1304.071
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 649.599,
+            "trip_ms": 3906.719
+          }
+        ]
+      },
+      "main": {
+        "miss_bytes": 79290368,
+        "misses": 5163,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 169.215,
+            "trip_ms": 3242.996
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 249.256,
+            "trip_ms": 4262.192
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 631.365,
+            "trip_ms": 12059.609
+          }
+        ]
+      }
+    },
+    "candidate-small": {
+      "extra": {
+        "miss_bytes": 33611776,
+        "misses": 2674,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 129.705,
+            "trip_ms": 933.741
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 201.53,
+            "trip_ms": 1409.469
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 744.874,
+            "trip_ms": 5151.681
+          }
+        ]
+      },
+      "main": {
+        "miss_bytes": 95080448,
+        "misses": 8109,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 163.887,
+            "trip_ms": 3476.653
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 244.892,
+            "trip_ms": 4871.419
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 619.507,
+            "trip_ms": 15947.676
+          }
+        ]
+      }
+    },
+    "control-normal": {
+      "extra": {
+        "miss_bytes": 30466048,
+        "misses": 2789,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 122.999,
+            "trip_ms": 879.253
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 215.036,
+            "trip_ms": 1343.331
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 779.808,
+            "trip_ms": 5064.043
+          }
+        ]
+      },
+      "main": {
+        "miss_bytes": 86040576,
+        "misses": 8962,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 170.212,
+            "trip_ms": 3313.17
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 228.602,
+            "trip_ms": 4721.485
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 800.73,
+            "trip_ms": 16206.23
+          }
+        ]
+      }
+    },
+    "control-small": {
+      "extra": {
+        "miss_bytes": 36970496,
+        "misses": 3976,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 141.815,
+            "trip_ms": 1010.617
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 240.63,
+            "trip_ms": 1627.014
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 925.388,
+            "trip_ms": 6674.49
+          }
+        ]
+      },
+      "main": {
+        "miss_bytes": 105517056,
+        "misses": 12582,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 224.025,
+            "trip_ms": 3957.887
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 329.192,
+            "trip_ms": 5828.212
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 913.951,
+            "trip_ms": 21344.883
+          }
+        ]
+      }
+    },
+    "front-normal": {
+      "extra": {
+        "miss_bytes": 22437888,
+        "misses": 1379,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 110.288,
+            "trip_ms": 799.251
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 155.678,
+            "trip_ms": 1080.283
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 497.127,
+            "trip_ms": 3212.985
+          }
+        ]
+      },
+      "main": {
+        "miss_bytes": 61992960,
+        "misses": 3949,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 107.967,
+            "trip_ms": 2528.545
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 142.341,
+            "trip_ms": 3317.51
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 428.346,
+            "trip_ms": 9334.989
+          }
+        ]
+      }
+    },
+    "front-small": {
+      "extra": {
+        "miss_bytes": 24698880,
+        "misses": 1822,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 98.388,
+            "trip_ms": 793.188
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 151.489,
+            "trip_ms": 1129.903
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 546.97,
+            "trip_ms": 3751.148
+          }
+        ]
+      },
+      "main": {
+        "miss_bytes": 68554752,
+        "misses": 5248,
+        "scenarios": [
+          {
+            "latency_ms": 0.01,
+            "mibs": 1000,
+            "p95_ms": 114.516,
+            "trip_ms": 2806.777
+          },
+          {
+            "latency_ms": 0.1,
+            "mibs": 120,
+            "p95_ms": 148.89,
+            "trip_ms": 3758.543
+          },
+          {
+            "latency_ms": 1,
+            "mibs": 20,
+            "p95_ms": 444.794,
+            "trip_ms": 11205.864
+          }
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Run timed reads on real slower storage and compare measured first-view behavior with the model.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Model serial storage delays after prioritizing the first tiles",
+  "updates": [
+    "G51"
+  ]
+}

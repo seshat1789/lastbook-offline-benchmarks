@@ -1,0 +1,47 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/tests.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/candidates.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/find.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/addresses/replay.py"
+    }
+  ],
+  "finding": "The v3 shortcut preserved 216 ordered outputs across prefix, whole-street, postcode, locality, centering and limit variants. One three-result query decoded four packets instead of seven. A repeated-file test preserved the same winners.",
+  "id": "A28",
+  "limits": "Generated street packets. This changes reader work only. The number of groups with the same length can still be large.",
+  "metrics": {
+    "cut_decodes": 4,
+    "full_decodes": 7,
+    "ordered": 216
+  },
+  "needs": "",
+  "next_test": "Replay broad city prefixes on the full extracted file and check every ordered result at multiple limits.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Stop a German prefix search after exhausting all tied lengths",
+  "updates": [
+    "A24",
+    "A25"
+  ]
+}

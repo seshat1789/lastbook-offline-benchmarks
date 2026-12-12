@@ -1,0 +1,94 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G197"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/routes.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/client.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/replay.json"
+    }
+  ],
+  "finding": "Three schedules matched earlier output digests for 115 views, 1,497 tiles, 995,162 ordered results and 48,405,360 words. On OP18, borrowing coarse results for 54 views saved 15 calls and requested 132,384 extra bytes. The same schedule on the sparse OM19 opening saved 33,335 bytes once. The 31-tile Berlin sequence and 12-tile saved view matched with grouped and individual requests.",
+  "id": "G198",
+  "limits": "Borrowed vectors must be consumed before the next synchronous decode. These reader requests include opening. They measure logical ranges and exact output, without measuring frame delivery. OM19 uses the experimental prefix outside the physical G176 archive.",
+  "metrics": {
+    "country": {
+      "OM19Sweep": {
+        "bytes": 82794934,
+        "calls": 7453
+      },
+      "OP18Cached": {
+        "bytes": 82695885,
+        "calls": 7468
+      },
+      "OP18Sweep": {
+        "bytes": 82828269,
+        "calls": 7453
+      }
+    },
+    "input": {
+      "extra": "afe0673bfb316d4a5a018f6a3525093d47335a5a8b3fd493e2d5d84f5eb2bd6d",
+      "fresh": "9b0e35615c9aa7026a39fca29b77928109f23d7d1c303b492ea9ef770efd93ab",
+      "main": "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa"
+    },
+    "saved": {
+      "OM19Sweep": {
+        "bytes": 294038,
+        "calls": 30
+      },
+      "OP18Cached": {
+        "bytes": 327373,
+        "calls": 30
+      },
+      "OP18Sweep": {
+        "bytes": 327373,
+        "calls": 30
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check the tradeoff at a range of read latencies and idle times, with repeated pans and cancellation.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Check the cost of borrowing coarse results instead of copying whole pages",
+  "updates": [
+    "G166",
+    "G184",
+    "G185",
+    "G187",
+    "G192"
+  ]
+}

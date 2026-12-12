@@ -1,0 +1,76 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "moderate",
+  "decision": "deepen",
+  "depends_on": [
+    "R05"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/recovery/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/recovery/result.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/recovery/test_rollback.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/recovery/rollback_lab.py"
+    }
+  ],
+  "finding": "A 4 KiB burst in a 79.70 MB staged file needed 16,536 temporary log bytes. The trial included 13 forced stops.",
+  "id": "R07",
+  "limits": "A private staging simulation with a separate healthy reserve. Rollback restores the prior damage. Process stops cannot establish power-loss safety.",
+  "metrics": {
+    "confirmed_final_sha256": true,
+    "damaged_bytes": 4096,
+    "forced_worker_stops": 13,
+    "other_spans": [
+      {
+        "case": "one flipped bit",
+        "journal": {
+          "allocated": 12288,
+          "logical": 8344
+        }
+      },
+      {
+        "case": "one sector",
+        "journal": {
+          "allocated": 12288,
+          "logical": 8344
+        }
+      },
+      {
+        "case": "partial tail",
+        "journal": {
+          "allocated": 20480,
+          "logical": 16394
+        }
+      }
+    ],
+    "peak_undo": {
+      "allocated": 20480,
+      "logical": 16536
+    },
+    "reserve": {
+      "allocated": 20480,
+      "logical": 17136
+    },
+    "stripe_blocks": 16,
+    "target_bytes": 79699897,
+    "unit": 4194304,
+    "untouched_on_refusal": 7
+  },
+  "needs": "Dedicated offline recovery data for this experiment.",
+  "next_test": "Test filesystem failure and a multi-file interruption before considering activation.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Undo journal for offline repair"
+}

@@ -1,0 +1,142 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G92"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/access.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/tests.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/member.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/test.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/packed/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/integrated/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/summary.json"
+    }
+  ],
+  "finding": "Nine process runs matched all row and logical range digests across 1,654 requests per run. Each used 25,197 application reads for 263,199,447 bytes. Sixteen invalid access cases were rejected. Full verification took 2.10–2.28 seconds for the aligned carrier and 1.50–1.62 for loose geometry.",
+  "id": "G93",
+  "limits": "Includes 157 integrated geometry queries and three mobile traces. Counts exclude startup and verification. OS caches were uncontrolled. Equal logical ranges do not establish equal physical I/O. Only the frame interface was tested.",
+  "metrics": {
+    "guards": {
+      "guards": {
+        "rejected": [
+          "before",
+          "after",
+          "empty",
+          "unsafe",
+          "too_small",
+          "wrong_offset",
+          "wrong_member",
+          "wrong_carrier",
+          "closed",
+          "changed_generation",
+          "invalidated_handle",
+          "same_size_at_remount",
+          "detached",
+          "short_read",
+          "short_read_invalidated",
+          "new_identity"
+        ],
+        "validRead": true
+      },
+      "querySource": {
+        "address_hits": 19,
+        "address_queries": 6,
+        "boxes": 157,
+        "sha256": "af4a634fc89e8571a4ca341e26f078ab86c4fe719723cc494ff7d0755e485475"
+      }
+    },
+    "scans": {
+      "extra": {
+        "blocks": 7788,
+        "bytes": 26545830,
+        "logicalRanges": "d6da6d2fcdbfb4b7905d857197c300788128945bc17e723c96cd6c2df022bba9",
+        "reads": 1550,
+        "rows": 232257,
+        "sha": "afe0673bfb316d4a5a018f6a3525093d47335a5a8b3fd493e2d5d84f5eb2bd6d",
+        "tiles": 326
+      },
+      "fresh": {
+        "blocks": 4861,
+        "bytes": 16469207,
+        "logicalRanges": "39a60a05dadcadeea4ff62121e1c7fa71b62dab36a850458b50d7bd7964ba71b",
+        "reads": 1071,
+        "rows": 165112,
+        "sha": "9b0e35615c9aa7026a39fca29b77928109f23d7d1c303b492ea9ef770efd93ab",
+        "tiles": 176
+      },
+      "main": {
+        "blocks": 20308,
+        "bytes": 68830490,
+        "logicalRanges": "f16ba7783030773a4b556b8bce1e36579897f00fe82b94c2ee9fae5cc4c35c27",
+        "reads": 4491,
+        "rows": 597793,
+        "sha": "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa",
+        "tiles": 995
+      },
+      "wire": {
+        "blocks": 52342,
+        "bytes": 151353920,
+        "logicalRanges": "594d02236032b6c17ae3e4589909c2ff63998e34a98620b3db0ff21e2d094f8c",
+        "reads": 18085,
+        "rows": 239150,
+        "sha": "d4b888ad9570f4f53d3e1d39bd583d848bb6eb81e334d69de625062fc8942c56",
+        "tiles": 157
+      }
+    },
+    "verification_ms": {
+      "extracted": [
+        1295.897,
+        1370.564,
+        1372.216
+      ],
+      "loose": [
+        1541.761,
+        1495.11,
+        1624.553
+      ],
+      "stored": [
+        2283.384,
+        2102.461,
+        2199.871
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Disconnect the storage mid-view in a packaged client and require fresh verification before reuse.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Replay the same reader through loose and aligned file access",
+  "updates": [
+    "G73",
+    "G76"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "R01"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/integrity/address-integrity.patch"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/integrity/README.md"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/README.md"
+    }
+  ],
+  "finding": "Check now identifies the affected state. An explicit local reinstall restored the search. Across 95 selected tests there were 11 existing expected failures.",
+  "id": "R02",
+  "limits": "Relies on a trusted local receipt. Older receipts get limited checks. Result functions were tested without a packaged window.",
+  "metrics": {
+    "after_tests": 95,
+    "before_tests": 91,
+    "expected_failures": 11,
+    "hits": [
+      1,
+      0,
+      1
+    ],
+    "new_tests": 4
+  },
+  "needs": "",
+  "next_test": "Walk through a packaged install, restart, check and targeted replacement.",
+  "replaces": [],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Address receipt patch"
+}

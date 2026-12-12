@@ -1,0 +1,352 @@
+{
+  "area": "US maps",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/alloc.csv"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/build.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/check.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/chunks.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/coarse.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/comparisons.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/count.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/dense.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/direct.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/examine.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/extract.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/paired.csv"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/pins.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/pool.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/rank.patch"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/run.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/run.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/stress.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/loops.csv"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/paired.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/report.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/run.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/tail/summary.csv"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/timing.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/views.csv"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/opening/wins.json"
+    }
+  ],
+  "finding": "Keeping only a final symbol for each group of 32 slots lowered logical lookup storage from 6,455,648 to 2,231,328 bytes across four layers. This reduced median CPU across 24 fresh geometry opens from 1,289 to 976.5 ms. Median first tile time fell from 31.79 to 18.60 ms and p95 from 63.91 to 41.15 ms. Median process peak went from 107,390 to 103,508 KiB. All four reader variants reproduced the same 73 ordered session digests.",
+  "id": "G264",
+  "limits": "Each variant ran four times on one logical CPU. The 80 MiB old-space setting constrained the JavaScript heap only. Peak memory includes preflight work. Files were cached by Windows. The New York map includes only the tested components.",
+  "metrics": {
+    "lookup": {
+      "coarse": {
+        "base": 1779712,
+        "head": 0,
+        "lut": 444928,
+        "remap": 6688,
+        "retained": 2231328
+      },
+      "dense": {
+        "base": 1779712,
+        "head": 0,
+        "lut": 1779712,
+        "remap": 6688,
+        "retained": 3566112
+      },
+      "rank": {
+        "base": 1779712,
+        "head": 1779712,
+        "lut": 444928,
+        "remap": 6688,
+        "retained": 4011040
+      },
+      "reuse": {
+        "base": 1779712,
+        "head": 889856,
+        "lut": 3779392,
+        "remap": 6688,
+        "retained": 6455648
+      }
+    },
+    "medians": {
+      "cold_coarse": {
+        "deTotal": 274.3524,
+        "firstMedian": 18.60272,
+        "firstP95": 41.15145,
+        "laterP95": 93.8256,
+        "laterTotal": 947.4968,
+        "ny0": 97.2869,
+        "ny6": 48.0767,
+        "nyPan": 93.8256,
+        "nyTotal": 617.4694,
+        "nyZoom": 40.83915,
+        "openingMedian": 2.58547,
+        "openingTotal": 74.0462,
+        "other": 48.45888,
+        "peakKiB": 103508.0,
+        "riTotal": 462.1791,
+        "threadMs": 976.5,
+        "viewMedian": 45.13222,
+        "viewP95": 100.83805,
+        "wallMs": 1361.06525
+      },
+      "cold_dense": {
+        "deTotal": 242.725,
+        "firstMedian": 17.83778,
+        "firstP95": 41.0608,
+        "laterP95": 95.0754,
+        "laterTotal": 985.855,
+        "ny0": 93.64345,
+        "ny6": 58.5417,
+        "nyPan": 67.752,
+        "nyTotal": 681.2713,
+        "nyZoom": 38.06715,
+        "openingMedian": 2.41393,
+        "openingTotal": 67.32265,
+        "other": 49.64345,
+        "peakKiB": 102624.0,
+        "riTotal": 436.37225,
+        "threadMs": 1008.0,
+        "viewMedian": 42.41558,
+        "viewP95": 152.10865,
+        "wallMs": 1403.7572
+      },
+      "cold_rank": {
+        "deTotal": 397.854,
+        "firstMedian": 25.95315,
+        "firstP95": 62.7655,
+        "laterP95": 111.25765,
+        "laterTotal": 1363.5948,
+        "ny0": 115.9591,
+        "ny6": 90.2343,
+        "nyPan": 98.6439,
+        "nyTotal": 874.1418,
+        "nyZoom": 51.95275,
+        "openingMedian": 3.78455,
+        "openingTotal": 104.7017,
+        "other": 48.38952,
+        "peakKiB": 104700.0,
+        "riTotal": 684.3374,
+        "threadMs": 1217.5,
+        "viewMedian": 58.31118,
+        "viewP95": 156.40505,
+        "wallMs": 1932.45215
+      },
+      "cold_reuse": {
+        "deTotal": 441.5589,
+        "firstMedian": 31.78888,
+        "firstP95": 63.91285,
+        "laterP95": 129.68045,
+        "laterTotal": 1552.04885,
+        "ny0": 147.1115,
+        "ny6": 106.24215,
+        "nyPan": 125.2804,
+        "nyTotal": 1006.9977,
+        "nyZoom": 57.20475,
+        "openingMedian": 3.87463,
+        "openingTotal": 94.66,
+        "other": 47.89869,
+        "peakKiB": 107390.0,
+        "riTotal": 681.20515,
+        "threadMs": 1289.0,
+        "viewMedian": 71.4758,
+        "viewP95": 164.0297,
+        "wallMs": 2138.19735
+      },
+      "session_coarse": {
+        "deTotal": 97.3157,
+        "firstMedian": 0.3414,
+        "firstP95": 27.24045,
+        "laterP95": 40.01685,
+        "laterTotal": 246.2242,
+        "ny0": 95.13115,
+        "ny6": 50.44945,
+        "nyPan": 11.8432,
+        "nyTotal": 260.74825,
+        "nyZoom": 2.40525,
+        "openingMedian": 3.1691,
+        "openingTotal": 8.50605,
+        "other": 47.3908,
+        "peakKiB": 103508.0,
+        "riTotal": 260.6184,
+        "threadMs": 539.0,
+        "viewMedian": 6.12743,
+        "viewP95": 95.13115,
+        "wallMs": 619.80055
+      },
+      "session_dense": {
+        "deTotal": 125.5016,
+        "firstMedian": 0.48392,
+        "firstP95": 31.16575,
+        "laterP95": 69.3856,
+        "laterTotal": 361.44595,
+        "ny0": 120.8033,
+        "ny6": 69.3856,
+        "nyPan": 17.0217,
+        "nyTotal": 362.92265,
+        "nyZoom": 2.624,
+        "openingMedian": 2.44925,
+        "openingTotal": 8.3168,
+        "other": 47.41568,
+        "peakKiB": 102624.0,
+        "riTotal": 298.24615,
+        "threadMs": 547.5,
+        "viewMedian": 10.46827,
+        "viewP95": 120.8033,
+        "wallMs": 811.3701
+      },
+      "session_rank": {
+        "deTotal": 196.77225,
+        "firstMedian": 0.32327,
+        "firstP95": 46.0016,
+        "laterP95": 60.6654,
+        "laterTotal": 379.0386,
+        "ny0": 163.67345,
+        "ny6": 60.6654,
+        "nyPan": 19.4703,
+        "nyTotal": 394.6685,
+        "nyZoom": 3.5321,
+        "openingMedian": 3.38755,
+        "openingTotal": 10.6611,
+        "other": 49.09909,
+        "peakKiB": 104700.0,
+        "riTotal": 366.2261,
+        "threadMs": 570.0,
+        "viewMedian": 10.97715,
+        "viewP95": 163.67345,
+        "wallMs": 973.3251
+      },
+      "session_reuse": {
+        "deTotal": 207.74735,
+        "firstMedian": 0.34057,
+        "firstP95": 56.1703,
+        "laterP95": 75.61845,
+        "laterTotal": 455.08195,
+        "ny0": 194.27985,
+        "ny6": 97.77065,
+        "nyPan": 21.3362,
+        "nyTotal": 473.6232,
+        "nyZoom": 3.62885,
+        "openingMedian": 3.8496,
+        "openingTotal": 11.052,
+        "other": 47.89049,
+        "peakKiB": 107390.0,
+        "riTotal": 407.267,
+        "threadMs": 609.0,
+        "viewMedian": 10.45082,
+        "viewP95": 194.27985,
+        "wallMs": 1119.21675
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with loading, rendering and pressure from other map layers on a lower-memory device. Recheck retained sessions independently.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Replace mixed lookup tables with compact markers at geometry opening",
+  "updates": [
+    "G230",
+    "G251"
+  ]
+}

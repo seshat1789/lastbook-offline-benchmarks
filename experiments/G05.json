@@ -1,0 +1,46 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "conditional",
+  "decision": "baseline",
+  "depends_on": [
+    "G04"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/transfer.json"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/transfer.py"
+    },
+    {
+      "archive": "Lastbook-pilots.zip",
+      "member": "Lastbook-pilots/evaluation/README.md"
+    }
+  ],
+  "finding": "Swapping just the geometry pair projects 5.736 → 4.470 GB installed and 4.372 → 3.498 GB transfer.",
+  "id": "G05",
+  "limits": "Other layers are held fixed. Includes addresses. Do not add this saving to G06.",
+  "metrics": {
+    "after": {
+      "installed": 4470062843,
+      "stage": "replace geometry pair only",
+      "transfer": 3497859978
+    },
+    "before": {
+      "installed": 5735579761,
+      "stage": "prior compact Germany",
+      "transfer": 4372357396
+    }
+  },
+  "needs": "",
+  "next_test": "Use as the geometry-only subtotal.",
+  "replaces": [
+    "G02"
+  ],
+  "round": "B",
+  "superseded_by": [],
+  "title": "Revised Germany estimate"
+}

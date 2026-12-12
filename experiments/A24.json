@@ -1,0 +1,202 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "A23"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/search.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/search.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/packet.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/uspair/reader_v3.py"
+    }
+  ],
+  "finding": "All 1,032 ordered comparisons and 141 additional centered checks passed. First-pass median rose from 2.065 to 2.124 ms while p95 fell from 12.783 to 8.955 ms. With a 128 KiB SQLite cache and mapping disabled, repeat p95 rose from 12.117 to 16.076 ms.",
+  "id": "A24",
+  "limits": "The reduced-cache comparison covers 96 queries. Opening a connection per call and clearing decoded entries do not make the OS cache cold. These timings describe one desktop run.",
+  "metrics": {
+    "cases": {
+      "leading_zero": 15,
+      "missing": 120,
+      "near": 120,
+      "number_first": 120,
+      "place_only": 120,
+      "plain": 120,
+      "postcode": 120,
+      "prefix": 120,
+      "stress": 21,
+      "stress_near": 21,
+      "suffix": 15,
+      "town": 120
+    },
+    "centered_v2_equivalence": 141,
+    "first_pass": {
+      "normalized": {
+        "max_ms": 1316.6221,
+        "median_ms": 2.3243,
+        "n": 1032,
+        "p95_ms": 22.177
+      },
+      "v2": {
+        "max_ms": 331.7812,
+        "median_ms": 2.0652,
+        "n": 1032,
+        "p95_ms": 12.7833
+      },
+      "v3": {
+        "max_ms": 218.3935,
+        "median_ms": 2.1237,
+        "n": 1032,
+        "p95_ms": 8.9547
+      }
+    },
+    "normal_sqlite": {
+      "empty_start": {
+        "v2": {
+          "cache_entries": 256,
+          "cache_hits": 21,
+          "cache_misses": 703,
+          "cpu_total_ms": 218.75,
+          "wall": {
+            "max_ms": 20.9267,
+            "median_ms": 1.277,
+            "n": 96,
+            "p95_ms": 7.3817
+          }
+        },
+        "v3": {
+          "cache_entries": 256,
+          "cache_hits": 21,
+          "cache_misses": 703,
+          "cpu_total_ms": 234.38,
+          "wall": {
+            "max_ms": 23.6957,
+            "median_ms": 1.3578,
+            "n": 96,
+            "p95_ms": 8.1951
+          }
+        }
+      },
+      "repeat": {
+        "v2": {
+          "cache_entries": 256,
+          "cache_hits": 22,
+          "cache_misses": 702,
+          "cpu_total_ms": 312.5,
+          "wall": {
+            "max_ms": 22.7197,
+            "median_ms": 1.433,
+            "n": 96,
+            "p95_ms": 8.0504
+          }
+        },
+        "v3": {
+          "cache_entries": 256,
+          "cache_hits": 22,
+          "cache_misses": 702,
+          "cpu_total_ms": 203.12,
+          "wall": {
+            "max_ms": 24.2136,
+            "median_ms": 1.4445,
+            "n": 96,
+            "p95_ms": 9.366
+          }
+        }
+      }
+    },
+    "ordered": {
+      "comparisons": 1032,
+      "hits_by_group": {
+        "leading_zero": 15,
+        "missing": 0,
+        "near": 120,
+        "number_first": 120,
+        "place_only": 120,
+        "plain": 120,
+        "postcode": 120,
+        "prefix": 120,
+        "stress": 16,
+        "stress_near": 16,
+        "suffix": 15,
+        "town": 120
+      },
+      "nonempty": 902
+    },
+    "sqlite_128KiB_no_mmap": {
+      "empty_start": {
+        "v2": {
+          "cache_entries": 256,
+          "cache_hits": 21,
+          "cache_misses": 703,
+          "cpu_total_ms": 265.62,
+          "wall": {
+            "max_ms": 25.4295,
+            "median_ms": 1.512,
+            "n": 96,
+            "p95_ms": 8.508
+          }
+        },
+        "v3": {
+          "cache_entries": 256,
+          "cache_hits": 21,
+          "cache_misses": 703,
+          "cpu_total_ms": 281.25,
+          "wall": {
+            "max_ms": 25.0792,
+            "median_ms": 1.6459,
+            "n": 96,
+            "p95_ms": 9.1403
+          }
+        }
+      },
+      "repeat": {
+        "v2": {
+          "cache_entries": 256,
+          "cache_hits": 22,
+          "cache_misses": 702,
+          "cpu_total_ms": 312.5,
+          "wall": {
+            "max_ms": 35.4085,
+            "median_ms": 1.9264,
+            "n": 96,
+            "p95_ms": 12.1167
+          }
+        },
+        "v3": {
+          "cache_entries": 256,
+          "cache_hits": 22,
+          "cache_misses": 702,
+          "cpu_total_ms": 359.38,
+          "wall": {
+            "max_ms": 36.564,
+            "median_ms": 2.0396,
+            "n": 96,
+            "p95_ms": 16.0763
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with more broad prefixes and a longer route on a slower device, separating connection setup and decode work.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Replay German address searches on v3 under a smaller SQLite cache",
+  "updates": [
+    "A09"
+  ]
+}

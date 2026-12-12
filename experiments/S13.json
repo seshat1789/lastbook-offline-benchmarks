@@ -1,0 +1,173 @@
+{
+  "area": "Installation",
+  "confidence": "moderate",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/README.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/local-model.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/map-stock.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/maps-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/startup/results.json"
+    }
+  ],
+  "finding": "A bundled map blocked a refresh even though no old map bytes were copied. The revised quote fell from 131,190 to 65,596 bytes above reserve. A separately installed map still received the full allowance.",
+  "id": "S13",
+  "limits": "Stock fd72652, synthetic maps and reported free space. This is an accounting correction only.",
+  "metrics": {
+    "baseline": {
+      "included": {
+        "at_budget": "no_space",
+        "budget_above_margin": 65596,
+        "copied": 0,
+        "quoted_above_margin": 131190,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 65856,
+            "logical": 65836
+          },
+          "before": {
+            "allocated": 499992,
+            "logical": 492623
+          },
+          "pending": {
+            "allocated": 70408,
+            "logical": 67903
+          }
+        }
+      },
+      "refresh": {
+        "at_budget": "no_space",
+        "budget_above_margin": 65596,
+        "copied": 0,
+        "quoted_above_margin": 131132,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 65856,
+            "logical": 65835
+          },
+          "before": {
+            "allocated": 499824,
+            "logical": 492466
+          },
+          "pending": {
+            "allocated": 70408,
+            "logical": 67895
+          }
+        }
+      },
+      "separate": {
+        "at_budget": "done",
+        "budget_above_margin": 196727,
+        "copied": 131131,
+        "quoted_above_margin": 196727,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 131456,
+            "logical": 131431
+          },
+          "before": {
+            "allocated": 565528,
+            "logical": 558160
+          },
+          "pending": {
+            "allocated": 136008,
+            "logical": 133498
+          }
+        }
+      }
+    },
+    "candidate": {
+      "included": {
+        "at_budget": "done",
+        "budget_above_margin": 65596,
+        "copied": 0,
+        "quoted_above_margin": 65596,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 65856,
+            "logical": 65836
+          },
+          "before": {
+            "allocated": 499992,
+            "logical": 492623
+          },
+          "pending": {
+            "allocated": 70408,
+            "logical": 67903
+          }
+        }
+      },
+      "refresh": {
+        "at_budget": "done",
+        "budget_above_margin": 65596,
+        "copied": 0,
+        "quoted_above_margin": 65596,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 65856,
+            "logical": 65835
+          },
+          "before": {
+            "allocated": 499824,
+            "logical": 492466
+          },
+          "pending": {
+            "allocated": 70408,
+            "logical": 67895
+          }
+        }
+      },
+      "separate": {
+        "at_budget": "done",
+        "budget_above_margin": 196727,
+        "copied": 131131,
+        "quoted_above_margin": 196727,
+        "stage_deltas": {
+          "after_open": {
+            "allocated": 131456,
+            "logical": 131431
+          },
+          "before": {
+            "allocated": 565528,
+            "logical": 558160
+          },
+          "pending": {
+            "allocated": 136008,
+            "logical": 133498
+          }
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check older manifests with missing map ownership fields.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Avoid charging twice for a bundled map",
+  "updates": []
+}

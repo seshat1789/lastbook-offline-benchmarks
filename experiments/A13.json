@@ -1,0 +1,85 @@
+{
+  "area": "Address search",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/mixed.json"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/mixed.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/us-proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/proximity.patch"
+    },
+    {
+      "archive": "Lastbook-round-5.zip",
+      "member": "Lastbook-round-5/search/tests.json"
+    }
+  ],
+  "finding": "Stock differed from uncapped ordering on 10/30 centered US checks. Correcting order fixed those cases, but 24 identical rows still left one result out of eight.",
+  "id": "A13",
+  "limits": "Synthetic mixed-index fixtures. The reviewed German patch leaves the US path untouched.",
+  "metrics": {
+    "cases": {
+      "de_files": 42,
+      "de_files_no_center": 42,
+      "de_number_first_fallback": 12,
+      "de_number_first_fallback_no_center": 12,
+      "us_files": 30,
+      "us_files_no_center": 30
+    },
+    "centered_uncapped_checks": {
+      "de_files": 42,
+      "de_number_first_fallback": 12,
+      "us_files": 30
+    },
+    "fixed_mismatches": 0,
+    "flat_and_reverse_view_agreements": {
+      "de_files": 21,
+      "de_number_first_fallback": 6,
+      "us_files": 15
+    },
+    "pathological_duplicate_results_out_of_8": {
+      "de-1": {
+        "center_order": 1,
+        "stock": 8,
+        "uncapped": 8
+      },
+      "us": {
+        "center_order": 1,
+        "stock": 8,
+        "uncapped": 8
+      }
+    },
+    "stock_mismatches": {
+      "de_files": 29,
+      "de_number_first_fallback": 0,
+      "us_files": 10
+    }
+  },
+  "needs": "",
+  "next_test": "Check genuine US data and retain distinct candidates before adopting the US variant.",
+  "replaces": [],
+  "round": "E",
+  "superseded_by": [],
+  "title": "US ordering and duplicate limits",
+  "updates": []
+}

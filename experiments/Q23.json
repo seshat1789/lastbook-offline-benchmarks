@@ -1,0 +1,147 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/610.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/after.png"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/before.png"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/handler.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/replay.cjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/slides.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/slides/stock.json"
+    }
+  ],
+  "finding": "On main and #610 a link to slide two displayed and spoke slide one without a pager. The change used the existing page controls, requested slide two, passed that slide to Ask and advanced to slide three for speech. Previous, Next, numeric entry and separate saves worked.",
+  "id": "Q23",
+  "limits": "Five Chromium contexts per revision with a generated deck. The speech test observes requested text. It makes no claim about audio quality. Slide one keeps the older bookmark key. Manually created deep links may still share a deck-wide key.",
+  "metrics": {
+    "610": {
+      "controls": {
+        "blankToUnicode": true,
+        "clampedPage": 3,
+        "entireDeck": [
+          "Page 1. Choose paper",
+          "Page 2. Fold in half",
+          "Page 3. Open the card"
+        ],
+        "escapeStops": true,
+        "pdfText": true,
+        "plainText": true,
+        "priorBookmark": true,
+        "reloadPage": 2,
+        "singleSlide": true
+      },
+      "opening": {
+        "context": "doc:deck:2",
+        "pageRequests": [
+          "/api/page/deck/2",
+          "/api/page/deck/2"
+        ],
+        "pager": "2",
+        "recent": "#/read/deck?p=2",
+        "save": "d:deck:2",
+        "scrollWidth": 390,
+        "spoken": "Page 2. Fold in half",
+        "text": "Fold in half",
+        "viewport": 390,
+        "views": 0
+      },
+      "saved": [
+        [
+          "d:deck:3",
+          "#/read/deck?p=3"
+        ],
+        [
+          "d:deck:2",
+          "#/read/deck?p=2"
+        ]
+      ],
+      "widths": [
+        390,
+        320,
+        1280
+      ]
+    },
+    "stock": {
+      "controls": {
+        "blankToUnicode": true,
+        "clampedPage": 3,
+        "entireDeck": [
+          "Page 1. Choose paper",
+          "Page 2. Fold in half",
+          "Page 3. Open the card"
+        ],
+        "escapeStops": true,
+        "pdfText": true,
+        "plainText": true,
+        "priorBookmark": true,
+        "reloadPage": 2,
+        "singleSlide": true
+      },
+      "opening": {
+        "context": "doc:deck:2",
+        "pageRequests": [
+          "/api/page/deck/2",
+          "/api/page/deck/2"
+        ],
+        "pager": "2",
+        "recent": "#/read/deck?p=2",
+        "save": "d:deck:2",
+        "scrollWidth": 390,
+        "spoken": "Page 2. Fold in half",
+        "text": "Fold in half",
+        "viewport": 390,
+        "views": 0
+      },
+      "saved": [
+        [
+          "d:deck:3",
+          "#/read/deck?p=3"
+        ],
+        [
+          "d:deck:2",
+          "#/read/deck?p=2"
+        ]
+      ],
+      "widths": [
+        390,
+        320,
+        1280
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Check a long real course and resume a saved later slide in the packaged desktop reader.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Open and read aloud the requested slide of an offline presentation",
+  "updates": []
+}

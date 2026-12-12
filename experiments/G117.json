@@ -1,0 +1,642 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "hold",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/README.md"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/check.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/example.py"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/guarded.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/terrain-only.patch"
+    },
+    {
+      "archive": "Lastbook-round-15.zip",
+      "member": "Lastbook-round-15/inventorycheck/views.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/seek.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/terrain.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/metadata/610.patch"
+    }
+  ],
+  "finding": "The two R14 query variants changed 10 and 4 of 64 layer results, and 4 and 3 of 6 merged inventories. Choosing a different spelling of equal text could hide a layer when multiple maps were merged. Both variants also missed contours on a computed view where an unreadable row followed a valid zoom.",
+  "id": "G117",
+  "limits": "Generated databases under #610. Results depend on SQLite plans and schema details. Conventional builder definitions worked. No missing layer observed on the previously measured real packs. The independent registry-switch fix is outside this comparison.",
+  "metrics": {
+    "differences": {
+      "base": {
+        "layers": 0,
+        "merged": 0,
+        "terrain": 0
+      },
+      "guarded": {
+        "layers": 0,
+        "merged": 0,
+        "terrain": 0
+      },
+      "guarded_views": {
+        "layers": 0,
+        "merged": 0,
+        "terrain": 0
+      },
+      "inventory": {
+        "layers": 10,
+        "merged": 4,
+        "terrain": 1
+      },
+      "metadata": {
+        "layers": 4,
+        "merged": 3,
+        "terrain": 1
+      },
+      "terrain_only": {
+        "layers": 0,
+        "merged": 0,
+        "terrain": 0
+      }
+    },
+    "layers": {
+      "poi/blob_desc": {
+        "stock": [
+          [
+            "float",
+            "2.0"
+          ],
+          [
+            "int",
+            "1"
+          ]
+        ],
+        "trial": [
+          [
+            "float",
+            "1.0"
+          ],
+          [
+            "int",
+            "2"
+          ]
+        ]
+      },
+      "poi/inherited_view": {
+        "stock": [
+          [
+            "str",
+            "'tree'"
+          ],
+          [
+            "str",
+            "'well'"
+          ]
+        ],
+        "trial": [
+          [
+            "str",
+            "'TREE'"
+          ],
+          [
+            "str",
+            "'WELL'"
+          ]
+        ]
+      },
+      "poi/nocase_desc": {
+        "stock": [
+          [
+            "str",
+            "'tree'"
+          ],
+          [
+            "str",
+            "'well'"
+          ]
+        ],
+        "trial": [
+          [
+            "str",
+            "'TREE'"
+          ],
+          [
+            "str",
+            "'WELL'"
+          ]
+        ]
+      },
+      "poi/rtrim_desc": {
+        "stock": [
+          [
+            "str",
+            "'tree'"
+          ],
+          [
+            "str",
+            "'well'"
+          ]
+        ],
+        "trial": [
+          [
+            "str",
+            "'tree '"
+          ],
+          [
+            "str",
+            "'well '"
+          ]
+        ]
+      },
+      "poi/uppercase_table": {
+        "stock": [
+          [
+            "str",
+            "'tree'"
+          ],
+          [
+            "str",
+            "'well'"
+          ]
+        ],
+        "trial": [
+          [
+            "str",
+            "'TREE'"
+          ],
+          [
+            "str",
+            "'WELL'"
+          ]
+        ]
+      },
+      "resource/blob_desc": {
+        "stock": [
+          [
+            "float",
+            "2.0"
+          ],
+          [
+            "int",
+            "1"
+          ]
+        ],
+        "trial": [
+          [
+            "float",
+            "1.0"
+          ],
+          [
+            "int",
+            "2"
+          ]
+        ]
+      },
+      "resource/inherited_view": {
+        "stock": [
+          [
+            "str",
+            "'tree'"
+          ],
+          [
+            "str",
+            "'well'"
+          ]
+        ],
+        "trial": [
+          [
+            "str",
+            "'TREE'"
+          ],
+          [
+            "str",
+            "'WELL'"
+          ]
+        ]
+      },
+      "resource/nocase_desc": {
+        "stock": [
+          [
+            "str",
+            "'tree'"
+          ],
+          [
+            "str",
+            "'well'"
+          ]
+        ],
+        "trial": [
+          [
+            "str",
+            "'TREE'"
+          ],
+          [
+            "str",
+            "'WELL'"
+          ]
+        ]
+      },
+      "resource/rtrim_desc": {
+        "stock": [
+          [
+            "str",
+            "'tree'"
+          ],
+          [
+            "str",
+            "'well'"
+          ]
+        ],
+        "trial": [
+          [
+            "str",
+            "'tree '"
+          ],
+          [
+            "str",
+            "'well '"
+          ]
+        ]
+      },
+      "resource/uppercase_table": {
+        "stock": [
+          [
+            "str",
+            "'tree'"
+          ],
+          [
+            "str",
+            "'well'"
+          ]
+        ],
+        "trial": [
+          [
+            "str",
+            "'TREE'"
+          ],
+          [
+            "str",
+            "'WELL'"
+          ]
+        ]
+      }
+    },
+    "registry": {
+      "binary": {
+        "differences": {},
+        "refresh": true,
+        "root_shared": true,
+        "stock": {
+          "bounds": [
+            2.0,
+            49.0,
+            3.0,
+            50.0
+          ],
+          "contours": true,
+          "detail": true,
+          "layers": [
+            "RESERVOIR",
+            "Reservoir",
+            "clinic",
+            "corn",
+            "depot",
+            "harbor",
+            "lake",
+            "mine",
+            "rye",
+            "tower",
+            "well"
+          ]
+        }
+      },
+      "computed_terrain": {
+        "differences": {
+          "inventory": {
+            "bounds": [
+              2.0,
+              49.0,
+              3.0,
+              50.0
+            ],
+            "contours": false,
+            "detail": true,
+            "layers": [
+              "RESERVOIR",
+              "Reservoir",
+              "clinic",
+              "corn",
+              "depot",
+              "harbor",
+              "lake",
+              "mine",
+              "rye",
+              "tower",
+              "well"
+            ]
+          },
+          "metadata": {
+            "bounds": [
+              2.0,
+              49.0,
+              3.0,
+              50.0
+            ],
+            "contours": false,
+            "detail": true,
+            "layers": [
+              "RESERVOIR",
+              "Reservoir",
+              "clinic",
+              "corn",
+              "depot",
+              "harbor",
+              "lake",
+              "mine",
+              "rye",
+              "tower",
+              "well"
+            ]
+          }
+        },
+        "refresh": true,
+        "root_shared": true,
+        "stock": {
+          "bounds": [
+            2.0,
+            49.0,
+            3.0,
+            50.0
+          ],
+          "contours": true,
+          "detail": true,
+          "layers": [
+            "RESERVOIR",
+            "Reservoir",
+            "clinic",
+            "corn",
+            "depot",
+            "harbor",
+            "lake",
+            "mine",
+            "rye",
+            "tower",
+            "well"
+          ]
+        }
+      },
+      "date_line": {
+        "differences": {},
+        "refresh": true,
+        "root_shared": true,
+        "stock": {
+          "bounds": null,
+          "contours": true,
+          "detail": true,
+          "layers": [
+            "RESERVOIR",
+            "Reservoir",
+            "clinic",
+            "corn",
+            "depot",
+            "harbor",
+            "lake",
+            "mine",
+            "rye",
+            "tower",
+            "well"
+          ]
+        }
+      },
+      "flat_and_ns": {
+        "differences": {
+          "inventory": {
+            "bounds": [
+              2.0,
+              49.0,
+              3.0,
+              50.0
+            ],
+            "contours": true,
+            "detail": true,
+            "layers": [
+              "RESERVOIR",
+              "clinic",
+              "corn",
+              "depot",
+              "lake",
+              "mine",
+              "rye",
+              "tower",
+              "well"
+            ]
+          },
+          "metadata": {
+            "bounds": [
+              2.0,
+              49.0,
+              3.0,
+              50.0
+            ],
+            "contours": true,
+            "detail": true,
+            "layers": [
+              "RESERVOIR",
+              "clinic",
+              "corn",
+              "depot",
+              "lake",
+              "mine",
+              "rye",
+              "tower",
+              "well"
+            ]
+          }
+        },
+        "refresh": true,
+        "root_shared": false,
+        "stock": {
+          "bounds": [
+            2.0,
+            49.0,
+            3.0,
+            50.0
+          ],
+          "contours": true,
+          "detail": true,
+          "layers": [
+            "RESERVOIR",
+            "Reservoir",
+            "clinic",
+            "corn",
+            "depot",
+            "lake",
+            "mine",
+            "rye",
+            "tower",
+            "well"
+          ]
+        }
+      },
+      "shared": {
+        "differences": {
+          "inventory": {
+            "bounds": [
+              2.0,
+              49.0,
+              3.0,
+              50.0
+            ],
+            "contours": true,
+            "detail": true,
+            "layers": [
+              "RESERVOIR",
+              "clinic",
+              "corn",
+              "depot",
+              "harbor",
+              "lake",
+              "mine",
+              "rye",
+              "tower",
+              "well"
+            ]
+          }
+        },
+        "refresh": true,
+        "root_shared": true,
+        "stock": {
+          "bounds": [
+            2.0,
+            49.0,
+            3.0,
+            50.0
+          ],
+          "contours": true,
+          "detail": true,
+          "layers": [
+            "RESERVOIR",
+            "Reservoir",
+            "clinic",
+            "corn",
+            "depot",
+            "harbor",
+            "lake",
+            "mine",
+            "rye",
+            "tower",
+            "well"
+          ]
+        }
+      },
+      "uppercase_shared": {
+        "differences": {
+          "inventory": {
+            "bounds": [
+              2.0,
+              49.0,
+              3.0,
+              50.0
+            ],
+            "contours": true,
+            "detail": true,
+            "layers": [
+              "RESERVOIR",
+              "clinic",
+              "corn",
+              "depot",
+              "harbor",
+              "lake",
+              "mine",
+              "rye",
+              "tower",
+              "well"
+            ]
+          },
+          "metadata": {
+            "bounds": [
+              2.0,
+              49.0,
+              3.0,
+              50.0
+            ],
+            "contours": true,
+            "detail": true,
+            "layers": [
+              "RESERVOIR",
+              "clinic",
+              "corn",
+              "depot",
+              "harbor",
+              "lake",
+              "mine",
+              "rye",
+              "tower",
+              "well"
+            ]
+          }
+        },
+        "refresh": true,
+        "root_shared": true,
+        "stock": {
+          "bounds": [
+            2.0,
+            49.0,
+            3.0,
+            50.0
+          ],
+          "contours": true,
+          "detail": true,
+          "layers": [
+            "RESERVOIR",
+            "Reservoir",
+            "clinic",
+            "corn",
+            "depot",
+            "harbor",
+            "lake",
+            "mine",
+            "rye",
+            "tower",
+            "well"
+          ]
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with more SQLite versions and mixed old and new packs before adopting the unrestricted query changes.",
+  "replaces": [],
+  "round": "O",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Check map inventory on collations and computed terrain views",
+  "updates": [
+    "G110",
+    "G111",
+    "G112"
+  ]
+}

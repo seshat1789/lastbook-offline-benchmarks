@@ -1,0 +1,74 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/results.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/identity/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/overlap/results.json"
+    }
+  ],
+  "finding": "Across 582,465 matching German place rows, 1,406 display keys merged different kinds of place. Of those groups, 413 had a pair more than 100 m apart and 56 more than 500 m apart. All 896 mixed groups consisting only of rank-four points had distinct original POI identities.",
+  "id": "P28",
+  "limits": "These are possible collisions. A query may return other choices or miss a record because of full-text limits. Nineteen groups were at the same point.",
+  "metrics": {
+    "counts": {
+      "candidate_keys": 575713,
+      "identical_logical_rows": 582465,
+      "legacy_keys": 574292,
+      "legacy_multirow_keys": 7265,
+      "mixed_key_max_over_100m": 413,
+      "mixed_key_max_over_500m": 56,
+      "mixed_key_one_point": 19,
+      "mixed_kind_keys": 1406,
+      "mixed_rank4": 896,
+      "mixed_rank4_verified_multiple_poi_ids": 896,
+      "mixed_rank4_verified_over_100m": 112,
+      "mixed_rank4_verified_over_500m": 8,
+      "mixed_with_other_ranks": 510,
+      "rows_in_groups": 582465,
+      "single_kind_multirow_keys": 5859
+    },
+    "eligible_samples": 45,
+    "primary": {
+      "exact_name_both": true,
+      "fts_order": [
+        "doctors",
+        "clinic"
+      ],
+      "original_poi_ids": 2,
+      "same_cell": true,
+      "same_rank_and_bm25": true,
+      "separation_metres": 189.3
+    },
+    "sha256": {
+      "compact_places": "c4464a61ddc877259d5fc62da0a9745d88ea59b4de31332eb55048bd3e7695c8",
+      "compact_poi": "de3dc66390835be2ed7d430badfb1891f6cbc1c4ce66c13ff816cfe791823e1c",
+      "original_places": "1c0598e170b9e304bfc93eb8af84ce0305e5ade3e47b92e009b409b34a52c8a5",
+      "original_poi": "ee2bc6eb14474d0e10ea4ef3b1787a305b68a697cf7a9946e1f306b62f07a950"
+    }
+  },
+  "needs": "",
+  "next_test": "Sample the effect on actual search choices before changing all grouped results.",
+  "replaces": [],
+  "round": "M",
+  "superseded_by": [],
+  "title": "Count German place groups that merge several types of destination",
+  "updates": [
+    "P25"
+  ]
+}

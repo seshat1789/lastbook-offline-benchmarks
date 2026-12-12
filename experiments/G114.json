@@ -1,0 +1,170 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/audit.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/check.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/check.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/control.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/files.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/pair.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/pair.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/paths.c"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/prepare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/runs.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/select.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/select.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/smoke.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/smoke.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/summary.mjs"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/pathcpu/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/build.json"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/paths/verify.json"
+    }
+  ],
+  "finding": "The complete PP14 byte sequence measured 1,327,316,032 bytes, 60,710,248 below LP12 and 149,288 above PG13. Checking all 509,235 pages and 65,182,057 rows reproduced the PG13 section digest and the original IX03 index digest.",
+  "id": "G114",
+  "limits": "This reader assembles a real prefix, the existing PG13 body and a new directory as one virtual file. The measurement excludes other map layers, ZIP framing and installation.",
+  "metrics": {
+    "pair": {
+      "body": 1308521240,
+      "diff": 385305,
+      "directory": 3055414,
+      "directorySHA": "85307bdb17eb420fbe7c4443244caf8e5ea27eaa6ee1bead008b69c3c7deae29",
+      "fullHeaderAndTreeMatch": true,
+      "lp12": 1388026280,
+      "node": "v24.22.1",
+      "packed": 108255,
+      "pg13": 1327166744,
+      "pgStart": 15590090,
+      "pp14": 1327316032,
+      "prefix": 15739378,
+      "prefixSHA": "3a36b289540cfb2a55ca933f715ebc794b202a22b6bd50be02ebac73b42a36a5",
+      "tree": 15631123,
+      "zlib": "1.3.2.1-motley-285e94b"
+    },
+    "verification": {
+      "allPassed": true,
+      "bodyBytes": 1308521240,
+      "bodySHA": "df10b536045bc51f7a09a2c0bd98cd64c51d5f73302facadd1def82aca9419b6",
+      "decoder": "pp-small",
+      "geometrySHA": "cbb295c99f01783f7d2c2b0f8abf7687f6a4d2041b1d1dd75821f86dfcb015d0",
+      "ixSHA": "27e081296f5206ac2de8eef249b87502ab6b4cbedec7bbb488916d39f2bcba03",
+      "legacy": 17,
+      "linear": 2228224,
+      "maxPacked": 97641,
+      "maxRows": 128,
+      "maxWords": 83044,
+      "node": "v24.22.1",
+      "pages": 509235,
+      "rows": 65182057,
+      "sectionBytes": 2382478293,
+      "sectionSHA": "bcee30b7b9ed9b85b9bca8cd7f32659e60955999cb2d79395d29d7c221fc6ec2",
+      "sectionsBySide": [
+        505664,
+        505664,
+        3571
+      ],
+      "sourceBytes": 1327166744,
+      "sourceSHA": "0659f1288180c842f972987374c9d3c89d3094182722fcb3a1cfdb8576d5adf3",
+      "split": 505664,
+      "streams": 1014899,
+      "stride": 1,
+      "tree": {
+        "blocks": 7957,
+        "bytes": 14103403,
+        "decodedRows": 2036940,
+        "extraRetained": 31832,
+        "hits": 55698,
+        "peakDecoded": 61440,
+        "peakSlots": 10,
+        "seeks": 0
+      },
+      "wide": 4,
+      "wireBytes": 1327316032,
+      "wireSHA": "c7fc3bb0311e32db6d5da918838182f4c4bd057f385a9e934ee53219f57e3179"
+    }
+  },
+  "needs": "",
+  "next_test": "Write a standalone file, recheck both original digests from it and test it through the production loader.",
+  "replaces": [],
+  "round": "N",
+  "superseded_by": [],
+  "title": "Combine the LP12 tree with PG13 geometry streams",
+  "updates": [
+    "G99",
+    "G83"
+  ]
+}

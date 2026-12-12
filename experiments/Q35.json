@@ -1,0 +1,90 @@
+{
+  "area": "Search and reference books",
+  "confidence": "high",
+  "decision": "investigate",
+  "depends_on": [
+    "Q34",
+    "V11"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/study.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/cards.cjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/main.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/staging.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/main-cards.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/evidence/staging-cards.json"
+    }
+  ],
+  "finding": "Across all four variants a single hit at offset 635 reached the model in a 669-character excerpt but appeared on neither card. A later slice restored the visible hit. A page searched again during Chat also returned the requested term through the tool while its citation kept the original opening. Both links targeted the intended page.",
+  "id": "Q35",
+  "limits": "These renderer checks use DOM substitutes. Changing a reused citation globally could alter the evidence for an earlier claim. No new reader change is supplied for this gap.",
+  "metrics": {
+    "diagnostic": {
+      "at": 635,
+      "originalChars": 669,
+      "visibleWhenChangingOnlyFormatterInput": true
+    },
+    "pdf": {
+      "condition_in_prompt": true,
+      "condition_in_source": false,
+      "doc": "paper",
+      "excerpt_hits": 1,
+      "literal_in_origin": true,
+      "marker_on_target": true,
+      "page": 1,
+      "prompt_chars": 3163,
+      "prompt_hits": 1,
+      "rank": {
+        "keyword": 1
+      },
+      "score": 16.39,
+      "tool_hits": 1
+    },
+    "reuse": {
+      "citation": false,
+      "first": false,
+      "tool": true
+    },
+    "single": {
+      "earlierConditionInCitation": false,
+      "leadInCitation": false,
+      "leadInSearch": false,
+      "linkTarget": "#/read/solo?",
+      "samePage": true,
+      "visibleInCitation": false,
+      "visibleInSearch": false
+    }
+  },
+  "needs": "",
+  "next_test": "Bind the displayed evidence to the individual claim and test repeated references to the same page in a real browser.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Distinguish what the model saw from what the citation shows",
+  "updates": [
+    "Q33",
+    "V09"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "area": "Upgrades",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/layers.py"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/uspair/overlap.json"
+    }
+  ],
+  "finding": "Rhode Island and Delaware contained the same 1,700 low-zoom terrain tiles and 137,512 water records. Identical payloads held 109,634,515 and 186,558,804 bytes respectively. Higher-zoom keys did not intersect.",
+  "id": "U09",
+  "limits": "Payload overlap for only two states. Compressed packages, indexes, manifests and how many regions share a file determine actual storage savings.",
+  "metrics": {
+    "terrain": {
+      "common": {
+        "counts_by_zoom": {
+          "4": 41,
+          "5": 112,
+          "6": 344,
+          "7": 1203
+        },
+        "exact_ordered_rows": true,
+        "max_zoom": 7,
+        "ordered_sha256": "a1c7815e7a3a355d5ff849a1198770a19e5904af1ddcc98fa0eb6f5f64948e91",
+        "payload_bytes": 109634515,
+        "rows": 1700
+      },
+      "matching_4KiB_bytes": 112250880,
+      "matching_4KiB_page_hashes": 27405,
+      "metadata_equal": true,
+      "published": {
+        "DE": {
+          "bytes": 129232896,
+          "compressed": 129232896,
+          "sha256": "3f35aba3ee2121458d9caa4cba29e6d9b35bac93e4283a5caf422e32fe452575"
+        },
+        "RI": {
+          "bytes": 123858944,
+          "compressed": 123858944,
+          "sha256": "b22272d1899cbfd9c0b81e8885b216ab83c3fa23f77c41218c1c4f129ea19d58"
+        }
+      },
+      "regional": {
+        "DE": {
+          "ordered_sha256": "1a850d4d5c70fc5aba00a09c7b40e5369a493dca9f6287f707b02d1449746b28",
+          "payload_bytes": 16342359,
+          "rows": 410
+        },
+        "RI": {
+          "ordered_sha256": "d724889fec190e8a3794e4417b793330d8eddfdaca8edacf10c0083c82b94115",
+          "payload_bytes": 11239609,
+          "rows": 277
+        }
+      },
+      "regional_key_intersection": 0,
+      "regional_payload_same_rows": 0,
+      "regional_same_row_hashes": 0
+    },
+    "water": {
+      "common": {
+        "counts_by_zoom": {
+          "5": 3607,
+          "6": 2432,
+          "7": 8329,
+          "8": 28713,
+          "9": 94431
+        },
+        "exact_ordered_rows": true,
+        "max_zoom": 9,
+        "ordered_sha256": "30d7b1bdb3fd0ed8a7cc36961780da79cce269354b3c7bc97f57fc4eb10a5160",
+        "payload_bytes": 186558804,
+        "rows": 137512
+      },
+      "matching_4KiB_bytes": 217858048,
+      "matching_4KiB_page_hashes": 53188,
+      "metadata_equal": true,
+      "published": {
+        "DE": {
+          "bytes": 237735936,
+          "compressed": 111347445,
+          "sha256": "731ac65b703f0612583682ef90e940dd92da370ab4cec0301a95235317d8fc28"
+        },
+        "RI": {
+          "bytes": 237228032,
+          "compressed": 111201506,
+          "sha256": "09542af87cda2cc0134e5f911e4f56ff464525e0e0c1ca8d0d734d5afc4e9182"
+        }
+      },
+      "regional": {
+        "DE": {
+          "ordered_sha256": "b5e9e725bc8f7b0f2902bae44a7995d463b84fa5e4dbd33a33bf4c424098781b",
+          "payload_bytes": 2636444,
+          "rows": 19294
+        },
+        "RI": {
+          "ordered_sha256": "99653f4a31799b3ae4b904266a3a94299600bbb8ab13d042a79e3d832618fbe6",
+          "payload_bytes": 2598840,
+          "rows": 19016
+        }
+      },
+      "regional_key_intersection": 0,
+      "regional_payload_same_rows": 0,
+      "regional_same_row_hashes": 0
+    }
+  },
+  "needs": "",
+  "next_test": "Verify a third region and align update versions before sharing background data.",
+  "replaces": [],
+  "round": "G",
+  "superseded_by": [],
+  "title": "Measure exact low-zoom water and terrain overlap",
+  "updates": [
+    "U08"
+  ]
+}

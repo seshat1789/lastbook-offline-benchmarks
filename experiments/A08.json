@@ -1,0 +1,48 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "parked",
+  "depends_on": [
+    "A01"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/README.md"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/sample.json"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/sample.py"
+    },
+    {
+      "archive": "Lastbook-round-4.zip",
+      "member": "Lastbook-round-4/indexlab/exact_index.py"
+    }
+  ],
+  "finding": "Raising compression from level 3 to 9 reduced a 406,086-house sample by only 36,662 bytes, or about 0.6%.",
+  "id": "A08",
+  "limits": "Every fiftieth page before prefix overhead and the raw-page fallback. This saving cannot be added to A05 or A06.",
+  "metrics": {
+    "blocks_checked": 8317,
+    "previous_table": {
+      "bytes": 413296640,
+      "payload": 365037690,
+      "unused": 40116220
+    },
+    "prior_encoded": 7225829,
+    "projected_zlib3": 6144817,
+    "projected_zlib9": 6108155,
+    "rows": 406086
+  },
+  "needs": "",
+  "next_test": "Revisit only if a full build shows worthwhile gains after encoding cost.",
+  "replaces": [],
+  "round": "D",
+  "superseded_by": [],
+  "title": "Higher DEFLATE setting"
+}

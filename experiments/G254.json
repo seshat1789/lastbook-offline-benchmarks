@@ -1,0 +1,378 @@
+{
+  "area": "US maps",
+  "confidence": "conditional",
+  "decision": "test",
+  "depends_on": [],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/adapt.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/adapt.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/build.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/count-forecast.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/counts.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/draft.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/measured.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/precommit.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/predict.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/rebind.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/rebind.py"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/route.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/score.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/search.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/shared.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/support.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/geometry/verify.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/catalog/inputs.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/joined-selection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/joined.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/package/selection.json"
+    }
+  ],
+  "finding": "The 52 map entries contain 94,692,781,104 bytes of national data and status files. Using the four measured regions to predict detail and Find gives 15,300,015,792 installed bytes with independent bases or 3,118,463,883 with one common base. For Florida detail and Find before status bytes, source size predicted 111,334,224 installed and 108,570,534 compressed bytes. A second forecast based on row counts predicted 104,462,246 and 101,743,591.",
+  "id": "G254",
+  "limits": "The regression uses compressed source size. California, Hawaii and Puerto Rico lie outside the calibration range. The estimate for Puerto Rico clipped at zero, an implausible result. The count alternative retains the original Puerto Rico layer and projects 4,248,700,870 bytes installed when sharing. Sharing assumes identical bases, and New York supplied only the relevant components. No package or whole-library savings follow directly.",
+  "metrics": {
+    "counts": {
+      "FL": {
+        "max_rate": [
+          117406945,
+          111946461
+        ],
+        "min_rate": [
+          97849461,
+          93206358
+        ],
+        "predicted_detail_find": [
+          104462246,
+          101743591
+        ],
+        "rows": 3468769
+      },
+      "conditional_on_common_rows": 4137601,
+      "held_out": {
+        "DE": {
+          "error": [
+            847752,
+            1094465
+          ],
+          "observed": [
+            12045312,
+            11473744
+          ],
+          "predicted": [
+            12893064,
+            12568209
+          ]
+        },
+        "NY": {
+          "error": [
+            1946929,
+            2675014
+          ],
+          "observed": [
+            129033782,
+            125210470
+          ],
+          "predicted": [
+            130980711,
+            127885484
+          ]
+        },
+        "RI": {
+          "error": [
+            -1041542,
+            -820932
+          ],
+          "observed": [
+            9207328,
+            8779104
+          ],
+          "predicted": [
+            8165786,
+            7958172
+          ]
+        },
+        "TX": {
+          "error": [
+            -2056252,
+            -3952122
+          ],
+          "observed": [
+            173052143,
+            169460285
+          ],
+          "predicted": [
+            170995891,
+            165508163
+          ]
+        }
+      },
+      "method": "Pooled control bytes per detail row, includes Find. Keep PR stock in full. Status carried separately.",
+      "order": [
+        "installed",
+        "zip_member_bytes"
+      ],
+      "rate": [
+        30.11507700595533,
+        29.331325062749336
+      ],
+      "rates": {
+        "DE": [
+          28.20869915481479,
+          26.870154353441514
+        ],
+        "NY": [
+          29.846076661667407,
+          28.961727917603834
+        ],
+        "RI": [
+          33.846861915457545,
+          32.27267681019303
+        ],
+        "TX": [
+          30.28339746637587,
+          29.654837417531045
+        ]
+      },
+      "scenarios": {
+        "max_rate": {
+          "independent": [
+            16480468704,
+            15526639901
+          ],
+          "shared": [
+            4537770754,
+            3580336451
+          ]
+        },
+        "min_rate": {
+          "independent": [
+            16043727822,
+            15108152081
+          ],
+          "shared": [
+            4101029872,
+            3161848631
+          ]
+        },
+        "pooled": {
+          "independent": [
+            16191398820,
+            15298798211
+          ],
+          "shared": [
+            4248700870,
+            3352494761
+          ]
+        }
+      },
+      "source_counts_sha256": "6dd17b3b818f91c10421d37666d06189957ea7294b8691fc56693f7ebe54a213"
+    },
+    "regression": {
+      "all_52": {
+        "independent": [
+          15300015792,
+          15223369478
+        ],
+        "marginals": [
+          2879609924,
+          2799213890
+        ],
+        "original": [
+          94692781104,
+          35793036908
+        ],
+        "shared": [
+          3118463883,
+          3038139959
+        ]
+      },
+      "base": [
+        238853959,
+        238926069
+      ],
+      "forecast": {
+        "clipped": false,
+        "extrapolated": false,
+        "first": [
+          350188243,
+          347496655
+        ],
+        "marginal": [
+          111334284,
+          108570586
+        ],
+        "measured": false,
+        "predicted_detail_find": [
+          111334224,
+          108570534
+        ],
+        "source": [
+          2286805052,
+          847831374
+        ]
+      },
+      "held_out": {
+        "DE": {
+          "error": [
+            541939,
+            446652
+          ],
+          "observed": [
+            12045312,
+            11473744
+          ],
+          "predicted": [
+            12587251,
+            11920396
+          ]
+        },
+        "NY": {
+          "error": [
+            3119694,
+            4129031
+          ],
+          "observed": [
+            129033782,
+            125210470
+          ],
+          "predicted": [
+            132153476,
+            129339501
+          ]
+        },
+        "RI": {
+          "error": [
+            -1539098,
+            -1758794
+          ],
+          "observed": [
+            9207328,
+            8779104
+          ],
+          "predicted": [
+            7668230,
+            7020310
+          ]
+        },
+        "TX": {
+          "error": [
+            -4203779,
+            -5554276
+          ],
+          "observed": [
+            173052143,
+            169460285
+          ],
+          "predicted": [
+            168848364,
+            163906009
+          ]
+        }
+      },
+      "model": [
+        {
+          "intercept": -186247263.31819108,
+          "slope": 0.35099138237594874
+        },
+        {
+          "intercept": -182571889.5927736,
+          "slope": 0.3433966361344642
+        }
+      ],
+      "order": [
+        "installed",
+        "zip_member_bytes"
+      ]
+    }
+  },
+  "needs": "",
+  "next_test": "Test Florida without changing the coefficients and use additional small or geographically distinct regions to estimate where the shared base applies.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Forecast the national geometry and search layers from four regions",
+  "updates": [
+    "G227",
+    "G234",
+    "G241"
+  ]
+}

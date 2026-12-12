@@ -1,0 +1,113 @@
+{
+  "area": "Map rendering",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "P12",
+    "P13"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/views.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/views.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/links.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/buildings/features.mjs"
+    }
+  ],
+  "finding": "For six zoom-15 scenes, reading the map first reduced additional 3D geometry reads from 2,614,269 to 601,550 bytes. At zoom 17 the reduction was smaller, from 1,445,206 to 1,124,429. All 55 tile requests matched under both conditions.",
+  "id": "P14",
+  "limits": "Controlled six-city cache replay at three zoom levels. Counts exclude rendering and the priming work itself. Both conditions start with an empty cache per scene.",
+  "metrics": {
+    "cities": 6,
+    "geometry_only": "zero or one priming pass over 2D boxes, then 3D keys with shared TG07 cache",
+    "groups": {
+      "15": {
+        "active": 26,
+        "building_requests": 26,
+        "linked": 21778,
+        "map_bytes": 2776562,
+        "map_pages": 1070,
+        "map_requests": 72,
+        "payload": 389175,
+        "primed_bytes": 601550,
+        "primed_checked": 26,
+        "primed_pages": 277,
+        "primed_reads": 277,
+        "r8_bytes": 758177,
+        "scenes": 6,
+        "shapes": 27227,
+        "unprimed_bytes": 2614269,
+        "unprimed_checked": 26,
+        "unprimed_pages": 1056,
+        "unprimed_reads": 1056
+      },
+      "16": {
+        "active": 18,
+        "building_requests": 18,
+        "linked": 15865,
+        "map_bytes": 1102732,
+        "map_pages": 393,
+        "map_requests": 72,
+        "payload": 303933,
+        "primed_bytes": 1239729,
+        "primed_checked": 18,
+        "primed_pages": 502,
+        "primed_reads": 502,
+        "r8_bytes": 581885,
+        "scenes": 6,
+        "shapes": 20346,
+        "unprimed_bytes": 2093266,
+        "unprimed_checked": 18,
+        "unprimed_pages": 841,
+        "unprimed_reads": 841
+      },
+      "17": {
+        "active": 11,
+        "building_requests": 11,
+        "linked": 9296,
+        "map_bytes": 514634,
+        "map_pages": 160,
+        "map_requests": 72,
+        "payload": 209130,
+        "primed_bytes": 1124429,
+        "primed_checked": 11,
+        "primed_pages": 445,
+        "primed_reads": 445,
+        "r8_bytes": 390529,
+        "scenes": 6,
+        "shapes": 12538,
+        "unprimed_bytes": 1445206,
+        "unprimed_checked": 11,
+        "unprimed_pages": 573,
+        "unprimed_reads": 573
+      }
+    },
+    "scene_cache": "reset before each scene and each condition",
+    "viewport": [
+      768,
+      512
+    ]
+  },
+  "needs": "",
+  "next_test": "Compare the same sequences in a browser with a finite cache shared between the two renderers.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Reuse the page cache after a 2D map view",
+  "updates": []
+}

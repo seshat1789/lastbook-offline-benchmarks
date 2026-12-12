@@ -1,0 +1,237 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/README.md"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/bench.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/seal.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/seek.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/summary.patch"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/inventory/terrain.patch"
+    },
+    {
+      "archive": "Lastbook-round-13.zip",
+      "member": "Lastbook-round-13/streets/evidence.json"
+    }
+  ],
+  "finding": "On #610 the SQL-only changes reduced German inventory reads from 47,391,320 to 23,179,864 bytes. Rhode Island and Delaware each needed 74,228 bytes. The local #644 preparation reproduced the earlier 47,407,904-byte German scan. Each matching warm call required zero extra SQLite reads.",
+  "id": "G110",
+  "limits": "Exact inventory JSON compared on local snapshots using the server functions. Fresh call counts measure SQLite requests. No browser timing or physical flash claim.",
+  "metrics": {
+    "combined": {
+      "base": {
+        "bytes": 48875072,
+        "calls": 11948,
+        "layers": 54,
+        "opens": 16,
+        "warm_extra_calls": 0
+      },
+      "both": {
+        "bytes": 243264,
+        "calls": 75,
+        "layers": 54,
+        "opens": 16,
+        "warm_extra_calls": 0
+      },
+      "live": {
+        "bytes": 23328320,
+        "calls": 5711,
+        "layers": 54,
+        "opens": 16,
+        "warm_extra_calls": 0
+      }
+    },
+    "delaware": {
+      "base": {
+        "bytes": 737780,
+        "calls": 185,
+        "layers": 10,
+        "opens": 5,
+        "warm_extra_calls": 0
+      },
+      "live": {
+        "bytes": 74228,
+        "calls": 23,
+        "layers": 10,
+        "opens": 5,
+        "warm_extra_calls": 0
+      },
+      "no_summary": {
+        "bytes": 74228,
+        "calls": 23,
+        "layers": 10,
+        "opens": 5,
+        "warm_extra_calls": 0
+      },
+      "prepared644": {
+        "bytes": 746072,
+        "calls": 188,
+        "layers": 10,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "seek": {
+        "bytes": 688628,
+        "calls": 173,
+        "layers": 10,
+        "opens": 5,
+        "warm_extra_calls": 0
+      },
+      "terrain": {
+        "bytes": 123380,
+        "calls": 35,
+        "layers": 10,
+        "opens": 5,
+        "warm_extra_calls": 0
+      }
+    },
+    "germany": {
+      "base": {
+        "bytes": 47391320,
+        "calls": 11576,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "both": {
+        "bytes": 94808,
+        "calls": 29,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "live": {
+        "bytes": 23179864,
+        "calls": 5665,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "no_summary": {
+        "bytes": 23179864,
+        "calls": 5665,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "old_reader": {
+        "bytes": 47391320,
+        "calls": 11576,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "prepared644": {
+        "bytes": 47407904,
+        "calls": 11582,
+        "layers": 50,
+        "opens": 8,
+        "warm_extra_calls": 0
+      },
+      "seek": {
+        "bytes": 23179864,
+        "calls": 5665,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "summary": {
+        "bytes": 1770072,
+        "calls": 438,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "terrain": {
+        "bytes": 47391320,
+        "calls": 11576,
+        "layers": 50,
+        "opens": 6,
+        "warm_extra_calls": 0
+      }
+    },
+    "ri": {
+      "base": {
+        "bytes": 745972,
+        "calls": 187,
+        "layers": 7,
+        "opens": 5,
+        "warm_extra_calls": 0
+      },
+      "live": {
+        "bytes": 74228,
+        "calls": 23,
+        "layers": 7,
+        "opens": 5,
+        "warm_extra_calls": 0
+      },
+      "no_summary": {
+        "bytes": 74228,
+        "calls": 23,
+        "layers": 7,
+        "opens": 5,
+        "warm_extra_calls": 0
+      },
+      "prepared644": {
+        "bytes": 754264,
+        "calls": 190,
+        "layers": 7,
+        "opens": 6,
+        "warm_extra_calls": 0
+      },
+      "seek": {
+        "bytes": 737780,
+        "calls": 185,
+        "layers": 7,
+        "opens": 5,
+        "warm_extra_calls": 0
+      },
+      "terrain": {
+        "bytes": 82420,
+        "calls": 25,
+        "layers": 7,
+        "opens": 5,
+        "warm_extra_calls": 0
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check query plans on older SQLite builds and verify pack changes in an already running server.",
+  "replaces": [],
+  "round": "N",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Query existing map files more selectively at startup",
+  "updates": [
+    "G97",
+    "G98"
+  ]
+}

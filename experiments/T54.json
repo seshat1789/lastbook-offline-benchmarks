@@ -1,0 +1,164 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "T44"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/README.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/bind.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/direction.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/direction.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/layouts.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/model.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/pack.py"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/read.mjs"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/locality/sensitivity.csv"
+    },
+    {
+      "archive": "Lastbook-round-23.zip",
+      "member": "Lastbook-round-23/bounded/build.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-cost.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/predict/tx-scatter.json"
+    }
+  ],
+  "finding": "Keeping all 28,209 one-parent records intact, a regional file with a compact directory occupied 685,189,667 bytes, saving 8,472,029 against T44 SQLite. Both 411-request routes matched their earlier ordered digests. Reading across gaps of up to 32 KiB grouped 673 scattered records into 428 payload reads, fetching 2,326,560 additional bytes.",
+  "id": "T54",
+  "limits": "At a modeled 3 ms seek cost p95 fell from 10.10 to 8.24 ms. At 0.2 ms it rose from 4.50 to 4.79 ms. The timing calculations simulate storage. They exclude real device latency and decode cost. Independent records still led the random-access model.",
+  "metrics": {
+    "control": {
+      "sha256": "c2c16b77e41d2d72ada84e90b98ef7da3bc2ba4042d4cb94d6377ec643721907",
+      "size": 693661696
+    },
+    "payload": 684735011,
+    "reads": {
+      "nearby": {
+        "count": 411,
+        "gridCapacity": 8,
+        "hits": 240,
+        "mergeGap": 32768,
+        "missing": 9,
+        "ordered": "db6009d6cbd10272da6ee4536fa4fdae6860efe767516e5146b0c0d0f7153908",
+        "reads": 260,
+        "records": 269,
+        "requested": 9996933,
+        "used": 9934318
+      },
+      "random": {
+        "count": 411,
+        "gridCapacity": 8,
+        "hits": 1,
+        "mergeGap": 32768,
+        "missing": 0,
+        "ordered": "6168332e8b6c2a9346a08c7e54c968563eb589da72d29ea3353e154ed230e2b3",
+        "reads": 428,
+        "records": 673,
+        "requested": 24703885,
+        "used": 22377325
+      }
+    },
+    "regional": {
+      "file": {
+        "sha256": "ffdafda22d3b92479f6916748ea5b2948545fec7625f5b09baf6a21d6a5fd780",
+        "size": 685189667
+      },
+      "header": 454656,
+      "indexBytes": 451344,
+      "inputs": [
+        {
+          "sha256": "92339be3901ccfdb44e7ca99caf0cd451b3f9ec025647e5ab5537a958e73bb05",
+          "size": 916524032
+        },
+        {
+          "sha256": "cfca6419fee53ad3c9392b4b10ac42d3fa096fa28c89a23b5b2ee4670970b10e",
+          "size": 641059840
+        }
+      ],
+      "keys": "a9aca1e2b8ff87ab2809a51d054de9c15918a533216726c32e158d3167358e65",
+      "layout": "center",
+      "lengths": {
+        "sha256": "d63b9d70e0482e533ad7872e4376ff6e5c045a5e469f2ccf1ec65c12c17168e4",
+        "size": 1252745
+      },
+      "metadataBytes": 693,
+      "variants": {
+        "chain": {
+          "dependent": 26797,
+          "payload": 632340139,
+          "records": 28209
+        },
+        "direct": {
+          "dependent": 0,
+          "payload": 834939460,
+          "records": 28209
+        },
+        "fixed": {
+          "dependent": 21187,
+          "payload": 684751684,
+          "records": 28209
+        },
+        "one": {
+          "dependent": 21161,
+          "payload": 684735011,
+          "records": 28209
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Measure this trade on slow and fast devices and select a gap limit only after testing mixed zoom routes.",
+  "replaces": [],
+  "round": "W",
+  "superseded_by": [],
+  "title": "Place Texas terrain parents near the records that use them",
+  "updates": [
+    "T32",
+    "T43"
+  ]
+}

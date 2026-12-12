@@ -1,0 +1,571 @@
+{
+  "area": "Personal data",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "N14",
+    "N15"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/README.md"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/browser.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/disjoint-after-lock.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/pairs.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/pairs.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/queue.json"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/extra/queue.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-lock-after-r13.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-lock.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/history-merge.patch"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/races.cjs"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-17.zip",
+      "member": "Lastbook-round-17/chatmerge/results.json"
+    }
+  ],
+  "finding": "On main, clearing or disabling history from an older window silently erased a newer answer on stock and Round 13. Both proposals blocked stale attempts on main and #610. The optional merge kept both unrelated answers, retried after a real quota failure with just one model request and let both older readers reopen two citations. Both proposals warned on a conflict in the same chat.",
+  "id": "N16",
+  "limits": "Generated chats and responses in desktop Chromium. Eight controlled browser checkpoints on main confirmed two requests waiting for one lock holder. An abrupt close can still discard a pending answer. The guard blocks legitimate independent edits and the optional merge changes how history is combined.",
+  "metrics": {
+    "browser": {
+      "browser": "151.0.7922.34",
+      "errors": [],
+      "guard": {
+        "clear": {
+          "fresh_action_succeeds": true,
+          "keep": "yes",
+          "preserved": true,
+          "warning": true
+        },
+        "disable": {
+          "fresh_action_succeeds": true,
+          "keep": "yes",
+          "preserved": true,
+          "warning": true
+        },
+        "distinct": {
+          "after_requests": [
+            4,
+            2
+          ],
+          "rows": [
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 2,
+              "warning": false
+            },
+            {
+              "attempts": 0,
+              "calls": 1,
+              "export_units": 803,
+              "requests": 2,
+              "warning": true
+            }
+          ],
+          "saved_final_answers": 1
+        },
+        "distinct_quota": {
+          "attempted": [
+            {
+              "units": 699
+            },
+            {
+              "error": "QuotaExceededError",
+              "units": 6459
+            }
+          ],
+          "export_units": 803,
+          "ids": [
+            "open"
+          ],
+          "initial_warning": true,
+          "model_calls": 1,
+          "retry_warning": true,
+          "saved_final_answers": 0
+        },
+        "same": {
+          "after_requests": [
+            4,
+            2
+          ],
+          "rows": [
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 2,
+              "warning": false
+            },
+            {
+              "attempts": 0,
+              "calls": 1,
+              "export_units": 803,
+              "requests": 2,
+              "warning": true
+            }
+          ],
+          "saved_final_answers": 1
+        },
+        "same_quota": {
+          "attempted": [
+            {
+              "units": 699
+            },
+            {
+              "error": "QuotaExceededError",
+              "units": 6459
+            }
+          ],
+          "export_units": 803,
+          "ids": [
+            "other1"
+          ],
+          "initial_warning": true,
+          "model_calls": 1,
+          "retry_warning": true,
+          "saved_final_answers": 0
+        }
+      },
+      "merge": {
+        "clear": {
+          "fresh_action_succeeds": true,
+          "keep": "yes",
+          "preserved": true,
+          "warning": true
+        },
+        "disable": {
+          "fresh_action_succeeds": true,
+          "keep": "yes",
+          "preserved": true,
+          "warning": true
+        },
+        "distinct": {
+          "after_requests": [
+            4,
+            4
+          ],
+          "rows": [
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 2,
+              "warning": false
+            },
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 2,
+              "warning": false
+            }
+          ],
+          "saved_final_answers": 2
+        },
+        "distinct_quota": {
+          "attempted": [
+            {
+              "units": 699
+            },
+            {
+              "error": "QuotaExceededError",
+              "units": 6459
+            }
+          ],
+          "export_units": 803,
+          "ids": [
+            "open"
+          ],
+          "initial_warning": true,
+          "model_calls": 1,
+          "retry_warning": false,
+          "saved_final_answers": 1
+        },
+        "reopen_r13": {
+          "citations": 2,
+          "questions": 2,
+          "visible": true
+        },
+        "reopen_stock": {
+          "citations": 2,
+          "questions": 2,
+          "visible": true
+        },
+        "same": {
+          "after_requests": [
+            4,
+            2
+          ],
+          "rows": [
+            {
+              "attempts": 0,
+              "calls": 1,
+              "export_units": 803,
+              "requests": 2,
+              "warning": true
+            },
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 2,
+              "warning": false
+            }
+          ],
+          "saved_final_answers": 1
+        },
+        "same_quota": {
+          "attempted": [
+            {
+              "units": 699
+            },
+            {
+              "error": "QuotaExceededError",
+              "units": 6459
+            }
+          ],
+          "export_units": 803,
+          "ids": [
+            "other1"
+          ],
+          "initial_warning": true,
+          "model_calls": 1,
+          "retry_warning": true,
+          "saved_final_answers": 0
+        }
+      },
+      "outside": [],
+      "playwright": "1.62.1",
+      "r13": {
+        "clear": {
+          "keep": "yes",
+          "preserved": false,
+          "warning": false
+        },
+        "disable": {
+          "keep": "no",
+          "preserved": false,
+          "warning": false
+        },
+        "distinct": {
+          "after_requests": [
+            4,
+            2
+          ],
+          "rows": [
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 0,
+              "warning": false
+            },
+            {
+              "attempts": 1,
+              "calls": 1,
+              "requests": 0,
+              "warning": true
+            }
+          ],
+          "saved_final_answers": 1
+        },
+        "distinct_quota": {
+          "attempted": [
+            {
+              "units": 699
+            },
+            {
+              "error": "QuotaExceededError",
+              "units": 6459
+            }
+          ],
+          "export_units": 803,
+          "ids": [
+            "open"
+          ],
+          "initial_warning": true,
+          "model_calls": 1,
+          "retry_warning": true,
+          "saved_final_answers": 0
+        },
+        "same": {
+          "after_requests": [
+            4,
+            2
+          ],
+          "rows": [
+            {
+              "attempts": 1,
+              "calls": 1,
+              "requests": 0,
+              "warning": true
+            },
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 0,
+              "warning": false
+            }
+          ],
+          "saved_final_answers": 1
+        },
+        "same_quota": {
+          "attempted": [
+            {
+              "units": 699
+            },
+            {
+              "error": "QuotaExceededError",
+              "units": 6459
+            }
+          ],
+          "export_units": 803,
+          "ids": [
+            "other1"
+          ],
+          "initial_warning": true,
+          "model_calls": 1,
+          "retry_warning": true,
+          "saved_final_answers": 0
+        }
+      },
+      "stock": {
+        "clear": {
+          "keep": "yes",
+          "preserved": false,
+          "warning": false
+        },
+        "disable": {
+          "keep": "no",
+          "preserved": false,
+          "warning": false
+        },
+        "distinct": {
+          "after_requests": [
+            2,
+            4
+          ],
+          "rows": [
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 0,
+              "warning": false
+            },
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 0,
+              "warning": false
+            }
+          ],
+          "saved_final_answers": 1
+        },
+        "distinct_quota": {
+          "attempted": [
+            {
+              "units": 699
+            },
+            {
+              "error": "QuotaExceededError",
+              "units": 12098
+            }
+          ],
+          "ids": [
+            "open"
+          ],
+          "initial_warning": false,
+          "model_calls": 1,
+          "saved_final_answers": 0
+        },
+        "same": {
+          "after_requests": [
+            4,
+            2
+          ],
+          "rows": [
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 0,
+              "warning": false
+            },
+            {
+              "attempts": 2,
+              "calls": 1,
+              "requests": 0,
+              "warning": false
+            }
+          ],
+          "saved_final_answers": 1
+        },
+        "same_quota": {
+          "attempted": [
+            {
+              "units": 699
+            },
+            {
+              "error": "QuotaExceededError",
+              "units": 12098
+            }
+          ],
+          "ids": [
+            "other1"
+          ],
+          "initial_warning": false,
+          "model_calls": 1,
+          "saved_final_answers": 0
+        }
+      }
+    },
+    "gates": [
+      {
+        "held": 1,
+        "model_calls": [
+          0,
+          0
+        ],
+        "pending": 2,
+        "writes": [
+          0,
+          0
+        ]
+      },
+      {
+        "held": 1,
+        "model_calls": [
+          1,
+          1
+        ],
+        "pending": 2,
+        "writes": [
+          1,
+          0
+        ]
+      },
+      {
+        "held": 1,
+        "model_calls": [
+          0,
+          0
+        ],
+        "pending": 2,
+        "writes": [
+          0,
+          0
+        ]
+      },
+      {
+        "held": 1,
+        "model_calls": [
+          1,
+          1
+        ],
+        "pending": 2,
+        "writes": [
+          0,
+          1
+        ]
+      },
+      {
+        "held": 1,
+        "model_calls": [
+          0,
+          0
+        ],
+        "pending": 2,
+        "writes": [
+          0,
+          0
+        ]
+      },
+      {
+        "held": 1,
+        "model_calls": [
+          1,
+          1
+        ],
+        "pending": 2,
+        "writes": [
+          1,
+          0
+        ]
+      },
+      {
+        "held": 1,
+        "model_calls": [
+          0,
+          0
+        ],
+        "pending": 2,
+        "writes": [
+          0,
+          0
+        ]
+      },
+      {
+        "held": 1,
+        "model_calls": [
+          1,
+          1
+        ],
+        "pending": 2,
+        "writes": [
+          1,
+          1
+        ]
+      }
+    ],
+    "unit": {
+      "guard": 30,
+      "merge": 33,
+      "r13": 28,
+      "stock": 23
+    }
+  },
+  "needs": "",
+  "next_test": "Review the guard first. Agree on stale deletion and full-history behavior before considering automatic merging.",
+  "replaces": [],
+  "round": "Q",
+  "superseded_by": [],
+  "title": "Check stale removal and answer recovery in two Chromium windows",
+  "updates": [
+    "N07",
+    "N08",
+    "N09"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G46"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/build_native.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/check_routes.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/controls.txt"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/extract_find.mjs"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/native.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/payload.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/payload.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/projection.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/ranked.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/buildcost/test_native.py"
+    }
+  ],
+  "finding": "Packing 611,565 points of interest reduced the national database from 53,727,232 to 23,621,632 bytes. Retaining 2,320 ranking entries brought it to 23,785,472. Tests covered 139 service calls and 56 Find queries with 970 hits.",
+  "id": "G47",
+  "limits": "Real German national data, with ranking derived from the low-zoom geometry. Sizes are for databases and individual compressed payloads. P9 replaces the same member.",
+  "metrics": {
+    "find": {
+      "geometry_calls": 202,
+      "hits": 970,
+      "importance": {
+        "0": 6,
+        "1": 12,
+        "None": 184
+      },
+      "names": 28,
+      "ordered_response_sha256": "f6c555255a2e25e410b8ff152f2f3fa6dc98d3799984582c54753acd75e3d538",
+      "queries": 56,
+      "unprojected_error": "no such table: feat_idx"
+    },
+    "payload": {
+      "compact": {
+        "bytes": 23621632,
+        "deflated": 14669714,
+        "sha256": "fa55bbaa6078fe39a74e87142ed83c95e85ab602ba1f651e8d76be688e74b0b9"
+      },
+      "compact_with_rank": {
+        "bytes": 23785472,
+        "deflated": 14754822,
+        "sha256": "de3dc66390835be2ed7d430badfb1891f6cbc1c4ce66c13ff816cfe791823e1c"
+      },
+      "original": {
+        "bytes": 53727232,
+        "deflated": 31002543,
+        "sha256": "ee2bc6eb14474d0e10ea4ef3b1787a305b68a697cf7a9946e1f306b62f07a950"
+      },
+      "reference_with_rank": {
+        "bytes": 53891072,
+        "deflated": 31087783,
+        "sha256": "5a01cbe34df0566ff507fd4de9896b16e1d3f057b9b13499481eb0dcb850f185"
+      }
+    },
+    "projection": {
+      "classes": {
+        "city": 85,
+        "town": 2235
+      },
+      "features": 65182057,
+      "low_zoom_features": 1360380,
+      "rank_rows": 2320
+    },
+    "services": {
+      "calls": {
+        "members": 26,
+        "near": 48,
+        "pins": 65
+      },
+      "raw_classes": 44,
+      "raw_rows": 611565
+    }
+  },
+  "needs": "",
+  "next_test": "Build the compact national member into a complete experimental pair and exercise a cold start with real map searches.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Keep German points of interest and place ranking in ordinary SQLite",
+  "updates": []
+}

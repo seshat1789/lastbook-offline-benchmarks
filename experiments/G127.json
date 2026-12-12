@@ -1,0 +1,216 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "high",
+  "decision": "test",
+  "depends_on": [
+    "G126"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/README.md"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/browser.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/comparison.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/probe.json"
+    },
+    {
+      "archive": "Lastbook-round-16.zip",
+      "member": "Lastbook-round-16/opening/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-14.zip",
+      "member": "Lastbook-round-14/complete/browser.json"
+    }
+  ],
+  "finding": "Across 12 sessions, 22 settled views agreed, including address selection and the saved street. On PP14, optional inputs reduced selected reads from 180,547,624 to 8,339,451 bytes on the smaller desktop, from 211,613,396 to 8,361,715 on tablet and from 49,192,779 to 1,760,817 on the saved street. Each fast opening still requested more than its LP12 counterpart.",
+  "id": "G127",
+  "limits": "Selected logical requests include 606,420 verification bytes. Broad views avoided geometry opening. The saved street used live geometry. Four early chat resize events remained. Pin request order varied. Pixel checks covered 2D only. Viewport emulation does not establish phone timing, memory or energy use.",
+  "metrics": {
+    "comparison": {
+      "desktop": {
+        "chargeLP12": 8348812,
+        "chargePP14": 8410867,
+        "frames": 1
+      },
+      "phone360": {
+        "chargeLP12": 8277396,
+        "chargePP14": 8290299,
+        "frames": 1
+      },
+      "phone390": {
+        "chargeLP12": 8277396,
+        "chargePP14": 8290299,
+        "frames": 1
+      },
+      "saved": {
+        "chargeLP12": 1566886,
+        "chargePP14": 1760817,
+        "frames": 1
+      },
+      "smallDesktop": {
+        "chargeLP12": 8277396,
+        "chargePP14": 8339451,
+        "frames": 6
+      },
+      "tablet": {
+        "chargeLP12": 8348812,
+        "chargePP14": 8361715,
+        "frames": 1
+      }
+    },
+    "frames": 22,
+    "openings": {
+      "desktop": {
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 118633,
+          "sqlite": 7684996,
+          "verification": 606420,
+          "wasmAndReaderConfig": 0
+        }
+      },
+      "phone360": {
+        "changed": {
+          "geometryDemand": 124617013,
+          "geometryOpen": 108255,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 55158736,
+          "verification": 606420,
+          "wasmAndReaderConfig": 57200
+        },
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 47217,
+          "sqlite": 7635844,
+          "verification": 606420,
+          "wasmAndReaderConfig": 0
+        }
+      },
+      "phone390": {
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 47217,
+          "sqlite": 7635844,
+          "verification": 606420,
+          "wasmAndReaderConfig": 0
+        }
+      },
+      "saved": {
+        "damaged": {
+          "geometryDemand": 384712,
+          "geometryOpen": 108255,
+          "metadata": 819,
+          "overview": 0,
+          "sqlite": 48056772,
+          "verification": 606420,
+          "wasmAndReaderConfig": 57200
+        },
+        "fast": {
+          "geometryDemand": 384712,
+          "geometryOpen": 108255,
+          "metadata": 818,
+          "overview": 0,
+          "sqlite": 603412,
+          "verification": 606420,
+          "wasmAndReaderConfig": 57200
+        },
+        "live": {
+          "geometryDemand": 384712,
+          "geometryOpen": 108255,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 48036192,
+          "verification": 606420,
+          "wasmAndReaderConfig": 57200
+        },
+        "missing": {
+          "geometryDemand": 384712,
+          "geometryOpen": 108255,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 48056772,
+          "verification": 606420,
+          "wasmAndReaderConfig": 57200
+        }
+      },
+      "smallDesktop": {
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 47217,
+          "sqlite": 7684996,
+          "verification": 606420,
+          "wasmAndReaderConfig": 0
+        },
+        "live": {
+          "geometryDemand": 124617013,
+          "geometryOpen": 108255,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 55158736,
+          "verification": 606420,
+          "wasmAndReaderConfig": 57200
+        }
+      },
+      "tablet": {
+        "fast": {
+          "geometryDemand": 0,
+          "geometryOpen": 0,
+          "metadata": 818,
+          "overview": 118633,
+          "sqlite": 7635844,
+          "verification": 606420,
+          "wasmAndReaderConfig": 0
+        },
+        "live": {
+          "geometryDemand": 155682785,
+          "geometryOpen": 108255,
+          "metadata": 0,
+          "overview": 0,
+          "sqlite": 55158736,
+          "verification": 606420,
+          "wasmAndReaderConfig": 57200
+        }
+      }
+    },
+    "verification": {
+      "backend": 7336,
+      "code": 567791,
+      "elevation": 11852,
+      "marker": 6770,
+      "receipt": 2889,
+      "vfs": 9782
+    }
+  },
+  "needs": "",
+  "next_test": "Keep map requests in the same order across file comparisons and retry after a genuine cold start on limited hardware.",
+  "replaces": [],
+  "round": "P",
+  "superseded_by": [],
+  "title": "Open the PP14 pair in the browser and compare the saved Berlin street",
+  "updates": [
+    "G106"
+  ]
+}

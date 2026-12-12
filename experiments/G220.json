@@ -1,0 +1,217 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "A45",
+    "G208",
+    "G214",
+    "G218",
+    "T21",
+    "T24"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/README.md"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/account.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/assemble.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/checked.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/contribution.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/controls.py"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/selection.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/integrated/verify.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/usstates/archives.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/places/sizes.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/water/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/terrain/verified.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/buildings/build.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/DE-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/RI-pack.json"
+    },
+    {
+      "archive": "Lastbook-round-21.zip",
+      "member": "Lastbook-round-21/paths/verify.json"
+    }
+  ],
+  "finding": "The complete two-state research selection used five ZIPs totaling 470,044,572 bytes and 486,316,869 extracted bytes across 29 members. G159 used 527,447,244 and 594,523,236 bytes. The two original pairs used 1,713,600,830 and 3,903,935,580 bytes. Each state alone also shrank with the entire base charged to it.",
+  "id": "G220",
+  "limits": "The five ZIPs include A45 addresses, UX21 geometry, ranked places, B21 buildings, T21 terrain and WO21 water. This result includes their overlapping savings. Extraction verifies the stored files, without release installation, device performance or compatibility with existing readers.",
+  "metrics": {
+    "controls": {
+      "DE": {
+        "G159": {
+          "download": 482279403,
+          "installed": 534411548
+        },
+        "original": {
+          "download": 877998175,
+          "installed": 1997287983
+        }
+      },
+      "RI": {
+        "G159": {
+          "download": 454362716,
+          "installed": 502121692
+        },
+        "original": {
+          "download": 835602655,
+          "installed": 1906647597
+        }
+      },
+      "RI+DE": {
+        "G159": {
+          "download": 527447244,
+          "installed": 594523236
+        },
+        "original": {
+          "download": 1713600830,
+          "installed": 3903935580
+        }
+      }
+    },
+    "roles": {
+      "base": {
+        "compressed": {
+          "EXPERIMENTAL-integrated.json": 772,
+          "derived/geo/map.sqlite": 622,
+          "derived/geo/places.sqlite": 6266133,
+          "derived/geo/socal-cells.json": 4,
+          "outlines.wo21": 71336597,
+          "rg/national.ux21": 238848451,
+          "terrain-t21.sqlite": 71865977
+        },
+        "download": 388319410,
+        "entries": 7,
+        "installed": 398596340
+      },
+      "de": {
+        "compressed": {
+          "EXPERIMENTAL-integrated.json": 1594,
+          "derived/geo/buildings.b21": 21860731,
+          "derived/geo/crops.sqlite": 681458,
+          "derived/geo/national-find.sqlite": 604765,
+          "derived/geo/national-status.json": 52,
+          "library-data/geography/resources/atlas.sqlite": 16601,
+          "outlines.wo21": 2900537,
+          "points.sqlite": 334985,
+          "rg/national.ux21": 10867840,
+          "terrain-t21.sqlite": 8918926
+        },
+        "download": 46188763,
+        "entries": 10,
+        "installed": 49214867
+      },
+      "deAddress": {
+        "compressed": {
+          "derived/geo/addresses/DE.sqlite": 3722387
+        },
+        "download": 3722613,
+        "entries": 1,
+        "installed": 4456448
+      },
+      "ri": {
+        "compressed": {
+          "EXPERIMENTAL-integrated.json": 1592,
+          "derived/geo/buildings.b21": 10982389,
+          "derived/geo/crops.sqlite": 262299,
+          "derived/geo/national-find.sqlite": 445775,
+          "derived/geo/national-status.json": 52,
+          "library-data/geography/resources/atlas.sqlite": 31283,
+          "outlines.wo21": 2901558,
+          "points.sqlite": 201084,
+          "rg/national.ux21": 8333397,
+          "terrain-t21.sqlite": 6207888
+        },
+        "download": 29368591,
+        "entries": 10,
+        "installed": 31173822
+      },
+      "riAddress": {
+        "compressed": {
+          "derived/geo/addresses/RI.sqlite": 2444969
+        },
+        "download": 2445195,
+        "entries": 1,
+        "installed": 2875392
+      }
+    },
+    "selections": {
+      "DE": {
+        "archives": 3,
+        "download": 438230786,
+        "entries": 18,
+        "installed": 452267655
+      },
+      "RI": {
+        "archives": 3,
+        "download": 420133196,
+        "entries": 18,
+        "installed": 432645554
+      },
+      "RI+DE": {
+        "archives": 5,
+        "download": 470044572,
+        "entries": 29,
+        "installed": 486316869
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise a single offline reader end to end, including map rendering, address search and upgrades with the other state still open.",
+  "replaces": [],
+  "round": "U",
+  "superseded_by": [],
+  "title": "Package and reopen Rhode Island and Delaware together with one shared base",
+  "updates": [
+    "G159",
+    "G194"
+  ]
+}

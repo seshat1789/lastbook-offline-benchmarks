@@ -1,0 +1,61 @@
+{
+  "area": "Terrain",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G86"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/terrain_probe.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/elevations.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/transport.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/usstates/summary.json"
+    }
+  ],
+  "finding": "Across 38 successful terrain responses the ordinary RGB fallback expanded 1,825,853 bytes to 7,483,986. Level-1 compression reduced this to 2,873,330. The direct carrier used 1,285,756 and reproduced all 2,490,368 Float32 heights in the opted-in decoder.",
+  "id": "T17",
+  "limits": "Local response bytes only. The existing G33 adapter already had this cost. The shorter PNG needs a compatible receiver, with ordinary RGB retained for other clients. ZIP savings do not change.",
+  "metrics": {
+    "receiver": {
+      "float32_sha256": "1271b8b0ff2dbf5c264a10fcf07d70db9384768878f7e22d5671b23bdfd42a57",
+      "frames": 38,
+      "heights": 2490368
+    },
+    "totals": {
+      "direct": 1285756,
+      "expanded": 7483986,
+      "missing": 2,
+      "requests": 40,
+      "rgb_level1": 2873330,
+      "rows_171": 38,
+      "stock": 1825853
+    }
+  },
+  "needs": "",
+  "next_test": "Compare CPU and request time for both transports in a browser with fallback negotiation.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Measure hidden terrain response growth after unpacking shared maps",
+  "updates": [
+    "T06",
+    "T10",
+    "G33"
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/README.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/adapt.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/build.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/compact-search.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/compact.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/draft.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/forecast.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/forecast.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/measured.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/misses-ranked.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/misses.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/misses.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/precision.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/precision.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/prepared.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/rebind.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/replay.md"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/route.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/score.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/score.py"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/search.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/shared.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/source.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/support.json"
+    },
+    {
+      "archive": "Lastbook-round-25.zip",
+      "member": "Lastbook-round-25/geometry/verify.json"
+    }
+  ],
+  "finding": "The California national layer and status used 437,589,321 installed bytes and 433,170,147 compressed member bytes including the base. With that base already present, the increment was 198,735,362 and 194,244,078 bytes respectively. All 4,137,601 shared features matched, and all 45,645 pages covering 5,842,520 detail rows passed. The reader matched 216 view tiles and 56 additional windows. The ranked place alternative reproduced the original results across 297 Find and 1,400 point-of-interest queries.",
+  "id": "G269",
+  "limits": "These count the national geometry, Find and status members only. Search controls excluded water and addresses. Both readers agreed in 456 additional precision probes but returned just 139 of 152 target labels. Five misses came from rounding coordinates for duplicate detection. Eight targets ranked beyond 200. A 2,000-candidate diagnostic recovered one. Also removing the importance penalty after 80 cached entries recovered all eight. These in-memory probes do not establish a safe ranking change.",
+  "metrics": {
+    "diagnostic": {
+      "candidate_cap": 8,
+      "missing_all_three": 13,
+      "missing_even_output_limit_300": 13,
+      "records": [
+        {
+          "id": 252637,
+          "matches": 2,
+          "position": 2,
+          "recovered_exact_key": true,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": false,
+          "rounded_name_collision": true
+        },
+        {
+          "id": 249080,
+          "matches": 289,
+          "position": 245,
+          "recovered_exact_key": false,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": true,
+          "rounded_name_collision": false
+        },
+        {
+          "id": 237623,
+          "matches": 858,
+          "position": 548,
+          "recovered_exact_key": false,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": true,
+          "rounded_name_collision": false
+        },
+        {
+          "id": 241501,
+          "matches": 469,
+          "position": 430,
+          "recovered_exact_key": false,
+          "recovered_fts_2000": true,
+          "recovered_fts_2000_neutral_fallback": true,
+          "rounded_name_collision": false
+        },
+        {
+          "id": 243998,
+          "matches": 858,
+          "position": 624,
+          "recovered_exact_key": false,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": true,
+          "rounded_name_collision": false
+        },
+        {
+          "id": 246072,
+          "matches": 858,
+          "position": 708,
+          "recovered_exact_key": false,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": true,
+          "rounded_name_collision": false
+        },
+        {
+          "id": 248495,
+          "matches": 9,
+          "position": 5,
+          "recovered_exact_key": true,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": false,
+          "rounded_name_collision": true
+        },
+        {
+          "id": 253640,
+          "matches": 280,
+          "position": 268,
+          "recovered_exact_key": false,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": true,
+          "rounded_name_collision": false
+        },
+        {
+          "id": 240431,
+          "matches": 618,
+          "position": 423,
+          "recovered_exact_key": false,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": true,
+          "rounded_name_collision": false
+        },
+        {
+          "id": 248568,
+          "matches": 289,
+          "position": 232,
+          "recovered_exact_key": false,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": true,
+          "rounded_name_collision": false
+        },
+        {
+          "id": 249801,
+          "matches": 2,
+          "position": 2,
+          "recovered_exact_key": true,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": false,
+          "rounded_name_collision": true
+        },
+        {
+          "id": 255900,
+          "matches": 13,
+          "position": 13,
+          "recovered_exact_key": true,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": false,
+          "rounded_name_collision": true
+        },
+        {
+          "id": 243479,
+          "matches": 114,
+          "position": 18,
+          "recovered_exact_key": true,
+          "recovered_fts_2000": false,
+          "recovered_fts_2000_neutral_fallback": false,
+          "rounded_name_collision": true
+        }
+      ],
+      "rounded_key": 5,
+      "source_sha256": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+      "stock_places_sha256": "30ba7c2156c4077e19c95616c4e56ece07a1c4f60c0c7a73c0c9055d26118f2e",
+      "tested": 13
+    },
+    "extra": {
+      "boxes": 56,
+      "detailRows": 126365,
+      "low": 16,
+      "rows": 200820,
+      "sha256": "2d08681a1440a4bd380fbe754c819fb48eebab77386d75316e1f39eb05f33948",
+      "words": 3059770
+    },
+    "physical": {
+      "base": [
+        238853959,
+        238926069
+      ],
+      "base_sha256": "7594e6c42a4f1282b6b0ac323be47c7a7c23576052682a45e8353a2835feceb3",
+      "control_zip": {
+        "bytes": 194244488,
+        "overhead": 410,
+        "sha256": "bccfa55d8ab82b5c0ab4e2d4a67f816bdc929b5e33d2e1d8ad8b1a267e2df1de"
+      },
+      "detail_find": [
+        198735302,
+        194244026
+      ],
+      "first": [
+        437589321,
+        433170147
+      ],
+      "marginal": [
+        198735362,
+        194244078
+      ],
+      "members": {
+        "derived/geo/national-find.sqlite": {
+          "bytes": 9486336,
+          "download": 4937437,
+          "sha256": "81dc9e099c37f0fb206f3bacddc98a3ffd28a4b4109e4004b7ae9d478d7cde1c"
+        },
+        "derived/geo/national-status.json": {
+          "bytes": 60,
+          "download": 52,
+          "sha256": "268bac6ad8c2252b652179f7b623c8819a6cf5d772206daeb8aa98761d3fccb6"
+        },
+        "rg/national.uv21": {
+          "bytes": 189248966,
+          "download": 189306589,
+          "sha256": "9cef14d6832995f5d02087714b39eb04daf1acdf19699c673e20abf38e59cfb0"
+        }
+      },
+      "order": [
+        "installed",
+        "zip_member_bytes"
+      ],
+      "source": {
+        "compressed": 1072507789,
+        "crc": 4027510266,
+        "member": "derived/geo/national.sqlite",
+        "sha256": "1088a3abd86be2b7d9145ff534a6e2202b400dfd2f4848a326779f86e5805e99",
+        "size": 2877300736
+      },
+      "source_archive_sha256": "00ce57ce77531e23fa6d9dc6512c3d1678087889062d92f8e31e85be84c9f7dc",
+      "uv_layout": {
+        "body": 187082474,
+        "candidate": {
+          "deflate3": 189306400,
+          "sha256": "9cef14d6832995f5d02087714b39eb04daf1acdf19699c673e20abf38e59cfb0",
+          "size": 189248966
+        },
+        "control": {
+          "deflate3": 189198462,
+          "sha256": "3a51210fd249131d18ba37df633000809da4d4db5423f81b7dc35b626fd27ae6",
+          "size": 189207028
+        },
+        "intermediate": {
+          "gx03": {
+            "sha256": "e465a07e12cf833ba08674c6a2ebde240593eed6233f7efaa161c2ee3f38b469",
+            "size": 226422782
+          },
+          "ix03": {
+            "sha256": "7fe25f49203034646191ba9b0be8d3efb4455b43eb19693ed50a4ca00090e1dd",
+            "size": 88844832
+          }
+        },
+        "pages": 45645,
+        "rows": 5842520
+      },
+      "zlib": "1.3.2"
+    },
+    "precision": {
+      "importance_sql": 3504,
+      "nonempty": 456,
+      "queries": 456,
+      "results": 2431,
+      "target_returned": 139,
+      "targets": 152
+    },
+    "route": {
+      "boxes": 216,
+      "detailRows": 104257,
+      "low": 0,
+      "rows": 109670,
+      "sha256": "1a8a59e7a641636a2aeccc04247b368f66ca9c32218834ff9691e80d5c1ca98c",
+      "words": 1606048
+    },
+    "search": {
+      "address_helper_sha256": "84b8e560e5683f70466e23d835799ceacd82d4a21741ca607d9409aabd6ac2d1",
+      "addresses": false,
+      "queries_sha256": "3db833890d1434a07afd2b5dd119dfa938b80029e1a12ed696793e49ec3d4859",
+      "results_sha256": "5fdf4a96fc3ea9f2bf8eb024e0f973335d78920962981c810d6fa73275c86fe4",
+      "server_sha256": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+      "stats": {
+        "california_labelled_counties": 58,
+        "california_labelled_towns": 6698,
+        "county_queries": 45,
+        "duplicate_queries": 44,
+        "find_empty": 0,
+        "find_hits": 3044,
+        "find_queries": 297,
+        "fts_queries": 192,
+        "fts_rows": 8061,
+        "importance_sql": 2092,
+        "poi_classes": 28,
+        "poi_hits": 18261,
+        "poi_queries": 1400,
+        "punctuation_queries": 28,
+        "town_queries": 180
+      },
+      "water": false
+    },
+    "shared": {
+      "ca_detail": 5842520,
+      "ca_sha256": "1088a3abd86be2b7d9145ff534a6e2202b400dfd2f4848a326779f86e5805e99",
+      "ca_total": 9980121,
+      "cutoff_inclusive": 8,
+      "ny_sha256": "c3d3852c0ca90b16e9774dbef8cf6afcd189892532619c8e4797e701c5bb9587",
+      "same_features": {
+        "count": 4137601,
+        "geometry_bytes": 812462144,
+        "ids_sha256": "b9cb5785b73afb844c3c77cd765bc8c02f1f3e13234651c9564eeaa0f36ef07c"
+      },
+      "spatial_sha256": "ceec3b9e0069a0fab9721450a529a714486e0fa82d64b733ae720649fdea3329"
+    },
+    "verification": {
+      "all_page_bindings_passed": true,
+      "inflated_gx03_payload_bytes": 301188341,
+      "key": "ca",
+      "node": "v24.22.1",
+      "pages": 45645,
+      "restored": {
+        "gx03": {
+          "sha256": "e465a07e12cf833ba08674c6a2ebde240593eed6233f7efaa161c2ee3f38b469",
+          "size": 226422782
+        },
+        "ix03": {
+          "sha256": "7fe25f49203034646191ba9b0be8d3efb4455b43eb19693ed50a4ca00090e1dd",
+          "size": 88844832
+        }
+      },
+      "rows": 5842520,
+      "ux21": {
+        "sha256": "3a51210fd249131d18ba37df633000809da4d4db5423f81b7dc35b626fd27ae6",
+        "size": 189207028
+      },
+      "zlib": "1.3.2.1-motley-285e94b"
+    }
+  },
+  "needs": "",
+  "next_test": "Test precise duplicate keys and larger candidate sets separately against unrelated place names, ranking quality and query cost.",
+  "replaces": [],
+  "round": "Y",
+  "superseded_by": [],
+  "title": "Build California geometry and Find against the existing national base",
+  "updates": [
+    "G234",
+    "G255"
+  ]
+}

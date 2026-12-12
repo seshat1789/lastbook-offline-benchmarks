@@ -1,0 +1,96 @@
+{
+  "area": "Address search",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "A50",
+    "A51"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/projection.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/projection.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/test_projection.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/vector_find.py"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/recommended.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/streets/README.md"
+    }
+  ],
+  "finding": "A shortcut applied 262 times across 1,257 calls. It reduced eligible scans from 24,156 rows to 7,318. The paired CPU totals were higher for ordinary searches and lower for the smaller centered batch. The recommended A50 files exclude this reader change.",
+  "id": "A52",
+  "limits": "Reducing rows scanned did not deliver a consistent CPU benefit. Four measurements per policy on a shared host do not establish device performance.",
+  "metrics": {
+    "coverage": {
+      "calls": 1257,
+      "full_scans": 24156,
+      "projected_scans": 7318,
+      "shortcuts": 262
+    },
+    "sample": {
+      "multi": 1564,
+      "singletons": 84120
+    },
+    "side_by_side": {
+      "centered": {
+        "calls_per_batch": 56,
+        "thread_cpu_ms": {
+          "projection": [
+            859.375,
+            859.375,
+            859.375,
+            718.75
+          ],
+          "vector": [
+            718.75,
+            812.5,
+            937.5,
+            937.5
+          ]
+        }
+      },
+      "stock": {
+        "calls_per_batch": 152,
+        "thread_cpu_ms": {
+          "projection": [
+            937.5,
+            828.125,
+            859.375,
+            890.625
+          ],
+          "vector": [
+            765.625,
+            796.875,
+            843.75,
+            843.75
+          ]
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Profile decoding and filtering separately before adding an extra reader branch.",
+  "replaces": [],
+  "round": "R",
+  "superseded_by": [],
+  "title": "Try skipping rows in sparse address packets",
+  "updates": [
+    "A40"
+  ]
+}

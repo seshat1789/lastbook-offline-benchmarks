@@ -1,0 +1,112 @@
+{
+  "area": "Startup and guide loading",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "L07"
+  ],
+  "evidence": "model",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/inventory.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/inventory.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/model.cjs"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/model.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/wiki-idle.patch"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/idle/README.md"
+    }
+  ],
+  "finding": "With 32 wide tables, a simulated minute at rest generated 600 watcher calls and 19,200 horizontal reads. The candidate generated none. The simulated burst of 200 events coalesced into one check.",
+  "id": "L08",
+  "limits": "Synthetic scheduling model. Source intervals across Windows and macOS represent conditional activity. They cannot be added to estimate system wakeups or battery life.",
+  "metrics": {
+    "candidateLF": "62166a8c8c6b9fcc4b6df7c330b612c4617ac279abb87399dd4735f5c48e5812",
+    "note": "Simulated 60 s rested, 200 coalescible events in a 120 ms window, 60 s hidden with one movement. Timers run exactly, no OS throttling. 32 synthetic boxes.",
+    "rows": [
+      {
+        "afterLeaveListeners": 0,
+        "afterLeaveScheduled": 0,
+        "burst": {
+          "horizontal": 192,
+          "vertical": 6,
+          "watches": 6
+        },
+        "hidden": {
+          "horizontal": 20064,
+          "vertical": 627,
+          "watches": 627
+        },
+        "idle": {
+          "horizontal": 19200,
+          "vertical": 600,
+          "watches": 600
+        },
+        "variant": "stock"
+      },
+      {
+        "afterLeaveListeners": 0,
+        "afterLeaveScheduled": 0,
+        "burst": {
+          "horizontal": 32,
+          "vertical": 1,
+          "watches": 1
+        },
+        "hidden": {
+          "horizontal": 0,
+          "vertical": 0,
+          "watches": 0
+        },
+        "idle": {
+          "horizontal": 0,
+          "vertical": 0,
+          "watches": 0
+        },
+        "variant": "candidate"
+      },
+      {
+        "afterLeaveListeners": 0,
+        "afterLeaveScheduled": 0,
+        "burst": {
+          "horizontal": 192,
+          "vertical": 6,
+          "watches": 6
+        },
+        "hidden": {
+          "horizontal": 0,
+          "vertical": 0,
+          "watches": 0
+        },
+        "idle": {
+          "horizontal": 19200,
+          "vertical": 600,
+          "watches": 600
+        },
+        "variant": "fallback"
+      }
+    ],
+    "sourceLF": "c949bc581fa2f0e2c2c752d190206c3e0e8ec057c6107ea42a4a79a580d6aaef"
+  },
+  "needs": "",
+  "next_test": "Measure real browser background throttling and OS wakeups with a closed article as a control.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Estimate work during longer encyclopedia reading pauses",
+  "updates": []
+}

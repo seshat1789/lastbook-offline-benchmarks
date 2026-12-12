@@ -1,0 +1,249 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [
+    "I19"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/build.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/capacity-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/capacity-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/headroom-610.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/headroom-main.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/headroom.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/results-610.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/results-main.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/capacity/screen.mjs"
+    }
+  ],
+  "finding": "On the simulated 1 TB disk, Small needed 2,008,389,356 bytes. Setup withheld its suggestion until 22,008,389,356 bytes were free. At 11.5 GB both pickers accepted Small, California and addresses. A separate local install activated the map and verified 21,000 address bytes. At 1 GB both blocked installation. Explaining the reserve fixed all three message checks per snapshot and preserved the other outcomes at five capacity points.",
+  "id": "S54",
+  "limits": "The recommendation reserves 5% of disk capacity bounded to 5–20 GB. The backend reason remains English and 11.5 GB still displays as 12 GB. The real Setup scripts used a simulated page, local files and simulated disks. The message change is separate from the test-only adjustment.",
+  "metrics": {
+    "610": {
+      "message": {
+        "alternate_reason": "Small needs 2.0 GB. This disk has 12 GB free. Lastbook recommends keeping 20 GB free on this disk after setup. Lastbook suggests Second. Keep that disk connected. Lastbook reads the library from it.",
+        "failed_cases_candidate": 0,
+        "failed_cases_original": 3,
+        "patch": "3786263fd849528fc460800c3ae75fd0f77ed2c39944b15c9c96975d3a719ce1",
+        "reasons": [
+          "Small needs 2.0 GB. This disk has 1.0 GB free.",
+          "Small needs 2.0 GB. This disk has 12 GB free. Lastbook recommends keeping 20 GB free on this disk after setup.",
+          "Small needs 2.0 GB. This disk has 22 GB free. Lastbook recommends keeping 20 GB free on this disk after setup.",
+          "Small is selected to get started. You can choose a larger library. The local AI needs about 22 GB of this computer’s memory, and it has 8.6 GB. Lastbook works without it: search and reading are the same.",
+          "Small is selected to get started. You can choose a larger library. The local AI needs about 22 GB of this computer’s memory, and it has 8.6 GB. Lastbook works without it: search and reading are the same."
+        ],
+        "same_non_message_outputs": true
+      },
+      "product": {
+        "activated_map": "CA",
+        "margin": 20000000000,
+        "matching_address_bytes": 21000,
+        "pack_map_address_need": 2010232982,
+        "pack_need": 2008389356,
+        "states": [
+          {
+            "address_estimate": false,
+            "disabled": true,
+            "free": 1000000000,
+            "map_estimate": false,
+            "pack": null,
+            "submitted": [],
+            "warning": true,
+            "why": "The smallest library, Small, needs 2.0 GB free, and this computer has 1.0 GB free."
+          },
+          {
+            "address_estimate": false,
+            "disabled": false,
+            "free": 11500000000,
+            "map_estimate": false,
+            "pack": null,
+            "submitted": [
+              "small",
+              "CA",
+              "CA"
+            ],
+            "warning": true,
+            "why": "The smallest library, Small, needs 2.0 GB free, and this computer has 12 GB free."
+          },
+          {
+            "address_estimate": false,
+            "disabled": false,
+            "free": 22008389355,
+            "map_estimate": false,
+            "pack": null,
+            "submitted": [
+              "small",
+              "CA",
+              "CA"
+            ],
+            "warning": true,
+            "why": "The smallest library, Small, needs 2.0 GB free, and this computer has 22 GB free."
+          },
+          {
+            "address_estimate": true,
+            "disabled": false,
+            "free": 22008389356,
+            "map_estimate": true,
+            "pack": "small",
+            "submitted": [
+              "small",
+              "CA",
+              "CA"
+            ],
+            "warning": false,
+            "why": "Small is selected to get started. You can choose a larger library. The local AI needs about 22 GB of this computer’s memory, and it has 8.6 GB. Lastbook works without it: search and reading are the same."
+          },
+          {
+            "address_estimate": true,
+            "disabled": false,
+            "free": 25000000000,
+            "map_estimate": true,
+            "pack": "small",
+            "submitted": [
+              "small",
+              "CA",
+              "CA"
+            ],
+            "warning": false,
+            "why": "Small is selected to get started. You can choose a larger library. The local AI needs about 22 GB of this computer’s memory, and it has 8.6 GB. Lastbook works without it: search and reading are the same."
+          }
+        ]
+      }
+    },
+    "main": {
+      "message": {
+        "alternate_reason": "Small needs 2.0 GB. This disk has 12 GB free. Lastbook recommends keeping 20 GB free on this disk after setup. Lastbook suggests Second. Keep that disk connected. Lastbook reads the library from it.",
+        "failed_cases_candidate": 0,
+        "failed_cases_original": 3,
+        "patch": "978deee3321b4afbeda15a29bf6e5eb9f6673dd164a43ea132bf5897f5416a4f",
+        "reasons": [
+          "Small needs 2.0 GB. This disk has 1.0 GB free.",
+          "Small needs 2.0 GB. This disk has 12 GB free. Lastbook recommends keeping 20 GB free on this disk after setup.",
+          "Small needs 2.0 GB. This disk has 22 GB free. Lastbook recommends keeping 20 GB free on this disk after setup.",
+          "Small is selected to get started. You can choose a larger library. The local AI needs about 22 GB of this computer’s memory, and it has 8.6 GB. Lastbook works without it: search and reading are the same.",
+          "Small is selected to get started. You can choose a larger library. The local AI needs about 22 GB of this computer’s memory, and it has 8.6 GB. Lastbook works without it: search and reading are the same."
+        ],
+        "same_non_message_outputs": true
+      },
+      "product": {
+        "activated_map": "CA",
+        "margin": 20000000000,
+        "matching_address_bytes": 21000,
+        "pack_map_address_need": 2010232982,
+        "pack_need": 2008389356,
+        "states": [
+          {
+            "address_estimate": false,
+            "disabled": true,
+            "free": 1000000000,
+            "map_estimate": false,
+            "pack": null,
+            "submitted": [],
+            "warning": true,
+            "why": "The smallest library, Small, needs 2.0 GB free, and this computer has 1.0 GB free."
+          },
+          {
+            "address_estimate": false,
+            "disabled": false,
+            "free": 11500000000,
+            "map_estimate": false,
+            "pack": null,
+            "submitted": [
+              "small",
+              "CA",
+              "CA"
+            ],
+            "warning": true,
+            "why": "The smallest library, Small, needs 2.0 GB free, and this computer has 12 GB free."
+          },
+          {
+            "address_estimate": false,
+            "disabled": false,
+            "free": 22008389355,
+            "map_estimate": false,
+            "pack": null,
+            "submitted": [
+              "small",
+              "CA",
+              "CA"
+            ],
+            "warning": true,
+            "why": "The smallest library, Small, needs 2.0 GB free, and this computer has 22 GB free."
+          },
+          {
+            "address_estimate": true,
+            "disabled": false,
+            "free": 22008389356,
+            "map_estimate": true,
+            "pack": "small",
+            "submitted": [
+              "small",
+              "CA",
+              "CA"
+            ],
+            "warning": false,
+            "why": "Small is selected to get started. You can choose a larger library. The local AI needs about 22 GB of this computer’s memory, and it has 8.6 GB. Lastbook works without it: search and reading are the same."
+          },
+          {
+            "address_estimate": true,
+            "disabled": false,
+            "free": 25000000000,
+            "map_estimate": true,
+            "pack": "small",
+            "submitted": [
+              "small",
+              "CA",
+              "CA"
+            ],
+            "warning": false,
+            "why": "Small is selected to get started. You can choose a larger library. The local AI needs about 22 GB of this computer’s memory, and it has 8.6 GB. Lastbook works without it: search and reading are the same."
+          }
+        ]
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Check translated reasons and the alternate-drive explanation on a physical installation with little space remaining.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Explain why Setup withholds a suggestion even when the library fits",
+  "updates": []
+}

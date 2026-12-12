@@ -1,0 +1,417 @@
+{
+  "area": "Installation",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/README.md"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/cases.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/results.json"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/update/selection.patch"
+    }
+  ],
+  "finding": "An offline ZIP installed, but a real Windows lock on settings left the old library open. Using the switch result and passing a one-launch selection opened the chosen library on both snapshots. An unavailable target remained pending for the next launch.",
+  "id": "S17",
+  "limits": "Generated libraries and desktop entry-point tests on Windows. The earlier saved preference can still win on a later cold start if writing remains impossible. Explicit user overrides preserve priority.",
+  "metrics": {
+    "pr610": {
+      "baseline": {
+        "both": {
+          "events": [
+            "initialized_old",
+            "confirmed_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_old",
+            "confirmed_old",
+            "library_window_old"
+          ],
+          "pending": false,
+          "saved": "old"
+        },
+        "direct_darwin": {
+          "opened": "old",
+          "passed_once": false,
+          "saved": "old"
+        },
+        "direct_linux": {
+          "opened": "old",
+          "passed_once": false,
+          "saved": "old"
+        },
+        "direct_win32": {
+          "opened": "old",
+          "passed_once": false,
+          "saved": "old"
+        },
+        "explicit_cli": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "explicit_env": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "healthy": {
+          "events": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": false,
+          "saved": "installed"
+        },
+        "locked": {
+          "events": [
+            "initialized_old",
+            "confirmed_old",
+            "library_window_old"
+          ],
+          "pending": false,
+          "saved": "old"
+        },
+        "offline_zip": {
+          "opened": "old",
+          "passed_once": false,
+          "saved": "old"
+        },
+        "unwritable": {
+          "events": [
+            "initialized_old",
+            "confirmed_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": false,
+          "saved": "installed"
+        }
+      },
+      "candidate": {
+        "both": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "direct_darwin": {
+          "opened": "chosen",
+          "passed_once": true,
+          "saved": "chosen"
+        },
+        "direct_linux": {
+          "opened": "chosen",
+          "passed_once": true,
+          "saved": "chosen"
+        },
+        "direct_win32": {
+          "opened": "chosen",
+          "passed_once": true,
+          "saved": "chosen"
+        },
+        "explicit_cli": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "explicit_env": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "healthy": {
+          "events": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": false,
+          "saved": "installed"
+        },
+        "locked": {
+          "events": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": false,
+          "saved": "old"
+        },
+        "offline_zip": {
+          "opened": "chosen",
+          "passed_once": true,
+          "saved": "old"
+        },
+        "unwritable": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        }
+      }
+    },
+    "stock": {
+      "baseline": {
+        "both": {
+          "events": [
+            "initialized_old",
+            "confirmed_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_old",
+            "confirmed_old",
+            "library_window_old"
+          ],
+          "pending": false,
+          "saved": "old"
+        },
+        "direct_darwin": {
+          "opened": "old",
+          "passed_once": false,
+          "saved": "old"
+        },
+        "direct_linux": {
+          "opened": "old",
+          "passed_once": false,
+          "saved": "old"
+        },
+        "direct_win32": {
+          "opened": "old",
+          "passed_once": false,
+          "saved": "old"
+        },
+        "explicit_cli": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "explicit_env": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "healthy": {
+          "events": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": false,
+          "saved": "installed"
+        },
+        "locked": {
+          "events": [
+            "initialized_old",
+            "confirmed_old",
+            "library_window_old"
+          ],
+          "pending": false,
+          "saved": "old"
+        },
+        "offline_zip": {
+          "opened": "old",
+          "passed_once": false,
+          "saved": "old"
+        },
+        "unwritable": {
+          "events": [
+            "initialized_old",
+            "confirmed_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": false,
+          "saved": "installed"
+        }
+      },
+      "candidate": {
+        "both": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "direct_darwin": {
+          "opened": "chosen",
+          "passed_once": true,
+          "saved": "chosen"
+        },
+        "direct_linux": {
+          "opened": "chosen",
+          "passed_once": true,
+          "saved": "chosen"
+        },
+        "direct_win32": {
+          "opened": "chosen",
+          "passed_once": true,
+          "saved": "chosen"
+        },
+        "explicit_cli": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "explicit_env": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        },
+        "healthy": {
+          "events": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": false,
+          "saved": "installed"
+        },
+        "locked": {
+          "events": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": false,
+          "saved": "old"
+        },
+        "offline_zip": {
+          "opened": "chosen",
+          "passed_once": true,
+          "saved": "old"
+        },
+        "unwritable": {
+          "events": [
+            "initialized_old",
+            "library_window_old"
+          ],
+          "next_launch": [
+            "initialized_installed",
+            "confirmed_installed",
+            "library_window_installed"
+          ],
+          "pending": true,
+          "saved": "old"
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Exercise a physical relaunch and a removable library that becomes available after a failed switch.",
+  "replaces": [],
+  "round": "J",
+  "superseded_by": [],
+  "title": "Open the chosen offline library when saving the path fails",
+  "updates": []
+}

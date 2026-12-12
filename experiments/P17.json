@@ -1,0 +1,142 @@
+{
+  "area": "Map rendering",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/README.md"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/attributes.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/attributes.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/bridge.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/bridge_check.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/map-service-classes.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/overlap.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/overlap.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/poi-view-overlap-pr610.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/receipt.py"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/classes/routes.py"
+    }
+  ],
+  "finding": "All 96 focused requests returned records after adding the four missing service labels across two map layouts and both snapshots. The low-zoom count rose from zero to 33,053. The 1,044 control responses stayed identical.",
+  "id": "P17",
+  "limits": "Real regional data with direct route calls and bridge regressions. Six bridge subtests failed before the patch on each snapshot. Server filtering and the displayed All preset have separate controls.",
+  "metrics": {
+    "control": {
+      "e245f2a": {
+        "after": {
+          "errors": 0,
+          "failed": [],
+          "skipped": 0,
+          "total": 5
+        },
+        "before": {
+          "errors": 0,
+          "failed": [
+            "app.tests.test_bridge.StreamTests.test_map_service_classes_survive_request_filtering (route='pins')",
+            "app.tests.test_bridge.StreamTests.test_map_service_classes_survive_request_filtering (route='members')",
+            "app.tests.test_bridge.StreamTests.test_map_service_classes_survive_request_filtering (route='near')",
+            "app.tests.test_bridge.BufferTests.test_map_service_classes_survive_request_filtering (route='pins')",
+            "app.tests.test_bridge.BufferTests.test_map_service_classes_survive_request_filtering (route='members')",
+            "app.tests.test_bridge.BufferTests.test_map_service_classes_survive_request_filtering (route='near')"
+          ],
+          "skipped": 0,
+          "total": 5
+        },
+        "patched_sha256": "e956a6ecaab664fd1f04acf4f4d56e6ce363d08e44294ccd621c9aa8c1917ff0",
+        "server_sha256": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27",
+        "test_sha256": "95c081bd377b4866e3658b580d968cb0c5e1f2e1b2116e09d7a6129dbdbbd23b"
+      },
+      "fd72652": {
+        "after": {
+          "errors": 0,
+          "failed": [],
+          "skipped": 0,
+          "total": 5
+        },
+        "before": {
+          "errors": 0,
+          "failed": [
+            "app.tests.test_bridge.StreamTests.test_map_service_classes_survive_request_filtering (route='pins')",
+            "app.tests.test_bridge.StreamTests.test_map_service_classes_survive_request_filtering (route='members')",
+            "app.tests.test_bridge.StreamTests.test_map_service_classes_survive_request_filtering (route='near')",
+            "app.tests.test_bridge.BufferTests.test_map_service_classes_survive_request_filtering (route='pins')",
+            "app.tests.test_bridge.BufferTests.test_map_service_classes_survive_request_filtering (route='members')",
+            "app.tests.test_bridge.BufferTests.test_map_service_classes_survive_request_filtering (route='near')"
+          ],
+          "skipped": 0,
+          "total": 5
+        },
+        "patched_sha256": "4b7788d04ee1acabdb562f332679c3411764be637ddcdafe1700b4fb3af543c4",
+        "server_sha256": "c08f7359b80531f9c00614ef13d0ef703ab0831b1157f1f4a12606e505f89ec3",
+        "test_sha256": "95c081bd377b4866e3658b580d968cb0c5e1f2e1b2116e09d7a6129dbdbbd23b"
+      },
+      "patch_sha256": "13d5aa6d77ce99c7eefcf49b49819e7fcdda3693d283defd93e3ce7ad4a6540f"
+    },
+    "counts": {
+      "ambulance_station": 3398,
+      "assembly_point": 4925,
+      "water_point": 16865,
+      "water_tank": 7865
+    },
+    "coverage": {
+      "application_cases": 4,
+      "classes": 4,
+      "filtered_service_records": 33053,
+      "focused_route_requests": 96,
+      "overlap_view_failures_after": 0,
+      "overlap_view_failures_before": 32,
+      "unchanged_control_responses": 1044
+    }
+  },
+  "needs": "",
+  "next_test": "Confirm map controls expose the intended classes, including empty results and localized labels.",
+  "replaces": [],
+  "round": "K",
+  "superseded_by": [],
+  "title": "Restore four advertised classes in desktop map requests",
+  "updates": [
+    "P09",
+    "P10"
+  ]
+}

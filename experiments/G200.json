@@ -1,0 +1,299 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G197",
+    "G198"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/README.md"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/adapters.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/check.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/comparisons.csv"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/decoder.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/holdout.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/holdout.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/join.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/pair.patch"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/passes.csv"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/planner.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/planner.mjs"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/prepare.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/profiles.csv"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/proof.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/report.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/storage.csv"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/parity/storage.py"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-20.zip",
+      "member": "Lastbook-round-20/decoder/routes.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/constrained/proof.json"
+    }
+  ],
+  "finding": "With 115 views and the existing OP18 bytes, measured thread CPU fell from 5,265 ms for JavaScript to 4,860 ms with compact vectors, then 3,555 ms for unswept Wasm at identical read totals. Using borrowed coarse results brought Wasm to 3,345 ms and view p95 to 102.8 ms. PP14 Wasm still used 3,000 ms and reached 93.4 ms p95. All route hashes matched.",
+  "id": "G200",
+  "limits": "This shared Windows desktop test used one logical CPU and an 80 MiB V8 old-space cap. The measurements cover reader work after opening. The initial JavaScript control had two timed loops and the other listed readers four. At equal read ranges all four matched comparisons favored Wasm. These are separate runs from G186. No phone or battery measurements.",
+  "metrics": {
+    "controls": {
+      "flags": [
+        "--single-threaded",
+        "--single-threaded-gc",
+        "--v8-pool-size=1",
+        "--max-old-space-size=80",
+        "--max-semi-space-size=4",
+        "--expose-gc"
+      ],
+      "outputs": {
+        "extra": "afe0673bfb316d4a5a018f6a3525093d47335a5a8b3fd493e2d5d84f5eb2bd6d",
+        "fresh": "9b0e35615c9aa7026a39fca29b77928109f23d7d1c303b492ea9ef770efd93ab",
+        "main": "1698a93891c7771a0018e8354119c3e1bda6dd697b24f4259af5e3c943e2feaa"
+      },
+      "rows": 995162,
+      "tiles": 1497,
+      "views": 115,
+      "words": 48405360
+    },
+    "readers": {
+      "OP18-compact": {
+        "blocks": 884,
+        "bodyBytes": 74961831,
+        "bodyCalls": 5098,
+        "bytes": 78002291,
+        "calls": 6671,
+        "firstBytes": 56883484,
+        "firstCalls": 4677,
+        "firstP95": 101.895,
+        "jsTables": 1518656,
+        "loops": 4,
+        "metaBytes": 1506816,
+        "metaCalls": 689,
+        "miss4": 18470,
+        "miss64": 4509,
+        "modelMs4": 15002.125,
+        "modelMs64": 20793.073,
+        "otherBusy": 13.0,
+        "p95Bytes": 2612094,
+        "p95Calls": 197,
+        "p95Ms": 137.678,
+        "processMs": 4891.0,
+        "seek4": 3992,
+        "seek64": 2991,
+        "sweeps": 0,
+        "threadMs": 4859.5,
+        "treeBytes": 1533644,
+        "treeCalls": 884,
+        "vectorScratch": 32768,
+        "wallMs": 5014.238,
+        "wasm": 2228224,
+        "window": 32768
+      },
+      "OP18-js": {
+        "blocks": 884,
+        "bodyBytes": 75120093,
+        "bodyCalls": 5129,
+        "bytes": 78160553,
+        "calls": 6702,
+        "firstBytes": 57040135,
+        "firstCalls": 4707,
+        "firstP95": 101.844,
+        "jsTables": 1518656,
+        "loops": 2,
+        "metaBytes": 1506816,
+        "metaCalls": 689,
+        "miss4": 18470,
+        "miss64": 4508,
+        "modelMs4": 15002.125,
+        "modelMs64": 20787.452,
+        "otherBusy": 16.45,
+        "p95Bytes": 2612094,
+        "p95Calls": 197,
+        "p95Ms": 161.113,
+        "processMs": 5281.5,
+        "seek4": 3992,
+        "seek64": 2990,
+        "sweeps": 0,
+        "threadMs": 5265.0,
+        "treeBytes": 1533644,
+        "treeCalls": 884,
+        "vectorScratch": 0,
+        "wallMs": 5455.822,
+        "wasm": 2228224,
+        "window": 32768
+      },
+      "OP18-unswept": {
+        "blocks": 884,
+        "bodyBytes": 74961831,
+        "bodyCalls": 5098,
+        "bytes": 78002291,
+        "calls": 6671,
+        "firstBytes": 56883484,
+        "firstCalls": 4677,
+        "firstP95": 75.771,
+        "jsTables": 0,
+        "loops": 4,
+        "metaBytes": 1506816,
+        "metaCalls": 689,
+        "miss4": 18470,
+        "miss64": 4509,
+        "modelMs4": 15002.125,
+        "modelMs64": 20793.073,
+        "otherBusy": 17.85,
+        "p95Bytes": 2612094,
+        "p95Calls": 197,
+        "p95Ms": 106.016,
+        "processMs": 3562.0,
+        "seek4": 3992,
+        "seek64": 2991,
+        "sweeps": 0,
+        "threadMs": 3555.0,
+        "treeBytes": 1533644,
+        "treeCalls": 884,
+        "vectorScratch": 0,
+        "wallMs": 3779.588,
+        "wasm": 2883584,
+        "window": 32768
+      },
+      "OP18-wasm": {
+        "blocks": 884,
+        "bodyBytes": 75094215,
+        "bodyCalls": 5083,
+        "bytes": 78134675,
+        "calls": 6656,
+        "firstBytes": 57015868,
+        "firstCalls": 4662,
+        "firstP95": 68.654,
+        "jsTables": 0,
+        "loops": 4,
+        "metaBytes": 1506816,
+        "metaCalls": 689,
+        "miss4": 18470,
+        "miss64": 4510,
+        "modelMs4": 15002.125,
+        "modelMs64": 20798.694,
+        "otherBusy": 22.7,
+        "p95Bytes": 2612094,
+        "p95Calls": 197,
+        "p95Ms": 102.833,
+        "processMs": 3344.0,
+        "seek4": 3992,
+        "seek64": 2992,
+        "sweeps": 54,
+        "threadMs": 3344.5,
+        "treeBytes": 1533644,
+        "treeCalls": 884,
+        "vectorScratch": 0,
+        "wallMs": 3485.654,
+        "wasm": 2883584,
+        "window": 32768
+      },
+      "PP14-io": {
+        "blocks": 884,
+        "bodyBytes": 76686538,
+        "bodyCalls": 5134,
+        "bytes": 79730582,
+        "calls": 6719,
+        "firstBytes": 58181036,
+        "firstCalls": 4705,
+        "firstP95": 64.244,
+        "jsTables": 0,
+        "loops": 4,
+        "metaBytes": 1510400,
+        "metaCalls": 701,
+        "miss4": 18896,
+        "miss64": 4471,
+        "modelMs4": 15110.921,
+        "modelMs64": 20612.458,
+        "otherBusy": 17.85,
+        "p95Bytes": 2664647,
+        "p95Calls": 199,
+        "p95Ms": 93.395,
+        "processMs": 2999.5,
+        "seek4": 4005,
+        "seek64": 2964,
+        "sweeps": 54,
+        "threadMs": 3000.0,
+        "treeBytes": 1533644,
+        "treeCalls": 884,
+        "vectorScratch": 0,
+        "wallMs": 3139.522,
+        "wasm": 2228224,
+        "window": 32768
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat with the actual browser and cold storage before attributing an end-user improvement to the reader.",
+  "replaces": [],
+  "round": "T",
+  "superseded_by": [],
+  "title": "Match German decoder implementations on a single logical CPU",
+  "updates": [
+    "G166",
+    "G186",
+    "G187",
+    "G192"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "area": "Building and verification",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/README.md"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/check_vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/compare.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/compare.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/controls.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/directory.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/directory.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/p9vfs.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/rotation.json"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/vfs/rotation.py"
+    },
+    {
+      "archive": "Lastbook-round-9.zip",
+      "member": "Lastbook-round-9/review/pages.py"
+    }
+  ],
+  "finding": "SQLite read all four experimental P9 databases directly. Each of six layouts matched the original 624 calls and 3,290 rows. All 24 compressed snapshots passed the database checks.",
+  "id": "F04",
+  "limits": "Read-only Python prototype for immutable databases. Includes SQL fixtures and real map databases. A new VFS is required. The block cache and SQLite page cache are separate.",
+  "metrics": {
+    "block_cache_bytes": 1048576,
+    "control": {
+      "crc": {
+        "container_unchanged": true,
+        "wrong_block_crc": "SQLITE_IOERR_READ"
+      },
+      "direct": {
+        "begin": 0,
+        "boundary": 0,
+        "eof": 522,
+        "last": 0,
+        "negative_and_over_limit": "SQLITE_IOERR_READ",
+        "over_4g": 522,
+        "partial": 522,
+        "past": 522,
+        "write_and_truncate": "SQLITE_READONLY",
+        "zero_cache": true
+      },
+      "lifetime": {
+        "held_raw_connection_delays_unregister": true,
+        "nested_registration": true,
+        "payload_limit_refusals": 3
+      },
+      "platform": "win32",
+      "python": "3.12.14",
+      "source_and_store_bytes_unchanged": true,
+      "sql": {
+        "attached_matching_rows": 150,
+        "cache_pages_after_checks": [
+          1,
+          0
+        ],
+        "default_preserved": true,
+        "independent_thread_connections": 6,
+        "refusals": {
+          "CREATE TABLE pending(dummy)": "SQLITE_READONLY",
+          "DELETE FROM other.sample": "SQLITE_READONLY",
+          "DROP TABLE sample": "SQLITE_READONLY",
+          "UPDATE sample SET label=NULL WHERE id=2": "SQLITE_READONLY",
+          "open read-write": "SQLITE_READONLY",
+          "unknown alias": "SQLITE_CANTOPEN"
+        },
+        "unregistered": true
+      },
+      "sqlite": "3.53.1"
+    },
+    "layouts": {
+      "1-128": {
+        "total_bytes": 79185120
+      },
+      "1-16": {
+        "total_bytes": 83809378
+      },
+      "1-64": {
+        "total_bytes": 80023617
+      },
+      "1-8": {
+        "total_bytes": 87392711
+      },
+      "2-16": {
+        "total_bytes": 77123856
+      },
+      "2-64": {
+        "total_bytes": 72118190
+      }
+    },
+    "per_layout": {
+      "calls": 624,
+      "nonempty": 622,
+      "rows": 3290
+    },
+    "sql_cache_kib": 512
+  },
+  "needs": "",
+  "next_test": "Test packaged startup, changing libraries and memory pressure with several connections open.",
+  "replaces": [],
+  "round": "I",
+  "superseded_by": [],
+  "title": "Open compressed SQLite blocks through a read-only virtual filesystem",
+  "updates": []
+}

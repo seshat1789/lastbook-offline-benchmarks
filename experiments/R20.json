@@ -1,0 +1,168 @@
+{
+  "area": "Integrity and repair",
+  "confidence": "high",
+  "decision": "review",
+  "depends_on": [],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/launch/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/launch/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/launch/launch.patch"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/launch/replay.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/launch/worker.py"
+    },
+    {
+      "archive": "Lastbook-round-10.zip",
+      "member": "Lastbook-round-10/maintain/627-setup.patch"
+    },
+    {
+      "archive": "Lastbook-round-11.zip",
+      "member": "Lastbook-round-11/offline/results.json"
+    }
+  ],
+  "finding": "The preferred #627 validation patch still left the first restart looking in the program folder. The independent launch fix opened the selected library immediately. New Rhode Island ranked ahead of Delaware on both restarts. All four rejected updates left installed files and Find results intact.",
+  "id": "R20",
+  "limits": "Use Lastbook-610-map-launch.patch once on #610, separately from the staging validator. Includes the earlier import fix and regression. Fourteen fresh launches with generated maps and simulated window handoff. No packaged binary.",
+  "metrics": {
+    "after": {
+      "active": "RI",
+      "env": "library",
+      "find": [
+        {
+          "detail": "New RI",
+          "kind": "town",
+          "lat": 41.82,
+          "lon": -71.41,
+          "name": "Harbor",
+          "onMap": true,
+          "source": "fixture"
+        },
+        {
+          "detail": "Delaware",
+          "kind": "town",
+          "lat": 39.16,
+          "lon": -75.52,
+          "name": "Harbor",
+          "onMap": true,
+          "source": "fixture"
+        }
+      ],
+      "library": "library",
+      "path_module": "library",
+      "paths_at_switch": false,
+      "pending": false,
+      "retrieval": "library",
+      "rows": [
+        "portable"
+      ],
+      "server": "library",
+      "switch_error": "",
+      "switched": false,
+      "window": true,
+      "window_root": "library"
+    },
+    "attempts": {
+      "blocks": {
+        "archive_sha256": "5aa2ecd3db154c49d5f5c3fd750725f538cea7403f6569b75f6e62cadacf2869",
+        "error": "The staged map has an invalid geometry pair (Geometry blocks checksum mismatch).",
+        "files_and_find_unchanged": true,
+        "opened": true,
+        "pending": false,
+        "registry_sha256": "036dba5a5d9eb6fe8a1b38a9e2d75a380d77f5d4ff52bbf2059de33095f2eb6e"
+      },
+      "index": {
+        "archive_sha256": "f4eaaed822ccef0d9592f3d293b297cca844d9d04dfdb323d94f97aca72ac6f4",
+        "error": "The staged map has an invalid geometry pair (Spatial index checksum mismatch).",
+        "files_and_find_unchanged": true,
+        "opened": true,
+        "pending": false,
+        "registry_sha256": "036dba5a5d9eb6fe8a1b38a9e2d75a380d77f5d4ff52bbf2059de33095f2eb6e"
+      },
+      "legacy": {
+        "archive_sha256": "5fd40a17fe3ac934e5499b65f820537225033e3d830ed44a8da35aa3dae9515b",
+        "error": "The staged map has an invalid geometry pair (This Lastbook version requires national.sqlite alongside the geometry pair).",
+        "files_and_find_unchanged": true,
+        "opened": true,
+        "pending": false,
+        "registry_sha256": "036dba5a5d9eb6fe8a1b38a9e2d75a380d77f5d4ff52bbf2059de33095f2eb6e"
+      },
+      "partial": {
+        "archive_sha256": "ff4c389b874fdafc2bf0d37895774c538a14f9cd1647096bb750149034a6c613",
+        "error": "The staged map has an invalid geometry pair (The geometry pair is incomplete).",
+        "files_and_find_unchanged": true,
+        "opened": true,
+        "pending": false,
+        "registry_sha256": "036dba5a5d9eb6fe8a1b38a9e2d75a380d77f5d4ff52bbf2059de33095f2eb6e"
+      }
+    },
+    "before": {
+      "active": "RI",
+      "env": "library",
+      "error": "missing_program_catalog",
+      "library": "program",
+      "path_module": "program",
+      "paths_at_switch": true,
+      "pending": true,
+      "retrieval": "program",
+      "server": "program",
+      "switch_error": "",
+      "switched": true,
+      "window": false
+    },
+    "sha256": "3ff06bf57377199a6943cf389a64b2eeb646356716c0ce4e5cad9c53b0f2a371",
+    "tests": {
+      "pr610": {
+        "control": {
+          "regression": "expected failure, wrong library root"
+        },
+        "fixed": {
+          "regression": "passed"
+        },
+        "launch_files": {
+          "app/tests/test_map_sets.py": "abaf8232d9d5a773f670d4cfa600acd2c31f551b5b17c4d64a014fb0c0474f0c",
+          "engine/map_sets.py": "b6ea23e3264dcbfee67fa841db5a9354fd98934efceb23620b23a8a8f54e3249"
+        }
+      },
+      "preferred": {
+        "control": {
+          "preset_find": "passed",
+          "regression": "expected failure, wrong library root"
+        },
+        "fixed": {
+          "preset_find": "passed",
+          "regression": "passed"
+        },
+        "launch_files": {
+          "app/tests/test_map_sets.py": "abaf8232d9d5a773f670d4cfa600acd2c31f551b5b17c4d64a014fb0c0474f0c",
+          "engine/map_sets.py": "b6ea23e3264dcbfee67fa841db5a9354fd98934efceb23620b23a8a8f54e3249"
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the first launch from a packaged build on a portable drive, with and without the validation patch.",
+  "replaces": [],
+  "round": "L",
+  "source_snapshot": "e245f2a975299e3ef148b315101c286a9f52174c",
+  "superseded_by": [],
+  "title": "Open the selected library on the first restart with the #627 guard",
+  "updates": [
+    "R16",
+    "R19",
+    "I07"
+  ]
+}

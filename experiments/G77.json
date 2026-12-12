@@ -1,0 +1,204 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [
+    "G76"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/schedule.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/schedule.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/mobile/worker.mjs"
+    }
+  ],
+  "finding": "On the main route the same reader went from 6,468 to 4,491 calls and 97,457,088 to 68,830,490 bytes. Process CPU fell from 3,265 to 2,613 ms. Whole-view p95 fell on three routes, while first-eight p95 rose on two, including 63.6 to 73.8 ms on the main route.",
+  "id": "G77",
+  "limits": "Two passes per order in a separate comparison. Reader callbacks only. OS caches remained uncontrolled. No actual phone or renderer.",
+  "metrics": {
+    "BATCH": {
+      "extra": {
+        "bytes": 35142727,
+        "calls": 2005,
+        "elapsed": {
+          "p50": 22.861,
+          "p95": 98.017,
+          "total": 801.703,
+          "worst": 115.247
+        },
+        "firstEight": {
+          "p50": 15.249,
+          "p95": 40.624,
+          "total": 432.11,
+          "worst": 45.78
+        },
+        "processMs": 977,
+        "tree": {
+          "blocks": 43,
+          "bytes": 9632112,
+          "hits": 1421,
+          "misses": 765,
+          "peakSlots": 128,
+          "seeks": 111
+        }
+      },
+      "fresh": {
+        "bytes": 20832039,
+        "calls": 1319,
+        "elapsed": {
+          "p50": 28.376,
+          "p95": 117.739,
+          "total": 604.009,
+          "worst": 127.863
+        },
+        "firstEight": {
+          "p50": 20.467,
+          "p95": 74.799,
+          "total": 391.841,
+          "worst": 82.628
+        },
+        "processMs": 874.5,
+        "tree": {
+          "blocks": 27,
+          "bytes": 5968001,
+          "hits": 669,
+          "misses": 477,
+          "peakSlots": 128,
+          "seeks": 44
+        }
+      },
+      "main": {
+        "bytes": 97457088,
+        "calls": 6468,
+        "elapsed": {
+          "p50": 18.101,
+          "p95": 110.131,
+          "total": 2455.819,
+          "worst": 162.248
+        },
+        "firstEight": {
+          "p50": 10.485,
+          "p95": 63.626,
+          "total": 1289.139,
+          "worst": 98.799
+        },
+        "processMs": 3264.5,
+        "tree": {
+          "blocks": 111,
+          "bytes": 24346098,
+          "hits": 3855,
+          "misses": 2219,
+          "peakSlots": 128,
+          "seeks": 160
+        }
+      }
+    },
+    "HG11": {
+      "extra": {
+        "bytes": 26545830,
+        "calls": 1550,
+        "elapsed": {
+          "p50": 18.986,
+          "p95": 76.099,
+          "total": 609.406,
+          "worst": 84.984
+        },
+        "firstEight": {
+          "p50": 16.212,
+          "p95": 43.877,
+          "total": 452.663,
+          "worst": 51.308
+        },
+        "processMs": 766,
+        "tree": {
+          "blocks": 32,
+          "bytes": 7148070,
+          "hits": 512,
+          "misses": 791,
+          "peakSlots": 128,
+          "seeks": 111
+        }
+      },
+      "fresh": {
+        "bytes": 16469207,
+        "calls": 1071,
+        "elapsed": {
+          "p50": 19.798,
+          "p95": 77.504,
+          "total": 437.066,
+          "worst": 79.265
+        },
+        "firstEight": {
+          "p50": 16.777,
+          "p95": 62.482,
+          "total": 346.052,
+          "worst": 63.55
+        },
+        "processMs": 740,
+        "tree": {
+          "blocks": 19,
+          "bytes": 4191664,
+          "hits": 444,
+          "misses": 385,
+          "peakSlots": 128,
+          "seeks": 44
+        }
+      },
+      "main": {
+        "bytes": 68830490,
+        "calls": 4491,
+        "elapsed": {
+          "p50": 13.215,
+          "p95": 90.633,
+          "total": 1910.403,
+          "worst": 136.236
+        },
+        "firstEight": {
+          "p50": 11.945,
+          "p95": 73.784,
+          "total": 1407.215,
+          "worst": 111.698
+        },
+        "processMs": 2612.5,
+        "tree": {
+          "blocks": 66,
+          "bytes": 14487568,
+          "hits": 1641,
+          "misses": 2015,
+          "peakSlots": 128,
+          "seeks": 160
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Tune first-tile latency without discarding the remaining work a viewport can share.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Share HG11 reads across the complete viewport",
+  "updates": [
+    "G58",
+    "G60"
+  ]
+}

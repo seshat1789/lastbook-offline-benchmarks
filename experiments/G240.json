@@ -1,0 +1,86 @@
+{
+  "area": "US maps",
+  "confidence": "high",
+  "decision": "pilot",
+  "depends_on": [
+    "G231"
+  ],
+  "evidence": "measured",
+  "files": [
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/support.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/support.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/search.json"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/search.py"
+    },
+    {
+      "archive": "Lastbook-round-22.zip",
+      "member": "Lastbook-round-22/texas/README.md"
+    }
+  ],
+  "finding": "A 7,725,056-byte support database preserved 77,356 points of interest and 9,558 ranked place rows. It matched 297 ordered Find comparisons, 192 full-text candidate lists and 1,450 ordered point-of-interest queries across 29 classes. The support-and-status control ZIP measured 4,083,434 bytes.",
+  "id": "G240",
+  "limits": "These tests isolated ranked places and points of interest. Water and address providers were disabled. This database and status already count toward G241.",
+  "metrics": {
+    "search": {
+      "county_queries": 45,
+      "duplicate_queries": 44,
+      "find_empty": 0,
+      "find_hits": 2909,
+      "find_queries": 297,
+      "fts_queries": 192,
+      "fts_rows": 7362,
+      "importance_sql": 2378,
+      "poi_classes": 29,
+      "poi_hits": 7108,
+      "poi_queries": 1450,
+      "punctuation_queries": 28,
+      "texas_labelled_counties": 254,
+      "texas_labelled_towns": 9306,
+      "town_queries": 180
+    },
+    "support": {
+      "members": {
+        "derived/geo/national-find.sqlite": {
+          "bytes": 7725056,
+          "download": 4083080,
+          "sha256": "405eb4c4a944987c860225075796124debe03594151838912301ab68de23ba40"
+        },
+        "derived/geo/national-status.json": {
+          "bytes": 60,
+          "download": 52,
+          "sha256": "b06f8debd84a99b83aaf98120e7c8911953a21f21ba61fc2a9ba40514a49cfea"
+        }
+      },
+      "reference_schema": "d3bfa1ca1ce425354044b0618779f81aed337d3fd5f1db89c953ae297b222a5b",
+      "rows": {
+        "meta": 1,
+        "poi": 77356,
+        "rankplace": 9558
+      },
+      "source_sha256": "dc854398850c754c1ea302f4232d92e1a5c4e4717b10d70287975d0ac0d0d8f4",
+      "sqlite": "3.53.1",
+      "zip": 4083434
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the ranked comparisons with multiple states, water and address providers enabled. Test a map switch during search.",
+  "replaces": [],
+  "round": "V",
+  "superseded_by": [],
+  "title": "Isolate Texas place ranking and point-of-interest search",
+  "updates": [
+    "G215",
+    "G223"
+  ]
+}

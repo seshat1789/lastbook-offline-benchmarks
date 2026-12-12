@@ -1,0 +1,153 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "G34"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/review/COST.md"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/review/cost.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/review/cost.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/review/choices.json"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/review/choices.mjs"
+    },
+    {
+      "archive": "Lastbook-round-8.zip",
+      "member": "Lastbook-round-8/media/route.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/media/trace.json"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/paths.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/entropy.mjs"
+    },
+    {
+      "archive": "Lastbook-round-7.zip",
+      "member": "Lastbook-round-7/germany/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-6.zip",
+      "member": "Lastbook-round-6/mapscope/fast.mjs"
+    }
+  ],
+  "finding": "Favoring early zoom levels with 50 MB extra lowered independent-route decode p95 from 74.113 to 59.834 ms. A 10 MB visibility rule helped on the original route but raised independent p95 to 92.208 ms.",
+  "id": "G35",
+  "limits": "JavaScript decoder replay in memory for 8,124 distinct pages. Three sweeps, fixed miss order, no storage, cache feedback, index decoding or rendering. Savings in a mixed file remain modeled.",
+  "metrics": {
+    "comparisons": {
+      "control": {
+        "arbitrary50": {
+          "medianCpuMs": 1234,
+          "medianMs": 12.418,
+          "medianTotalMs": 1271.366,
+          "p95Ms": 42.338
+        },
+        "large25": {
+          "medianCpuMs": 1235,
+          "medianMs": 11.145,
+          "medianTotalMs": 1245.345,
+          "p95Ms": 48.417
+        },
+        "rg04": {
+          "medianCpuMs": 563,
+          "medianMs": 5.45,
+          "medianTotalMs": 584.795,
+          "p95Ms": 19.359
+        },
+        "tg07": {
+          "medianCpuMs": 1578,
+          "medianMs": 14.13,
+          "medianTotalMs": 1586.761,
+          "p95Ms": 66.15
+        },
+        "visibility10": {
+          "medianCpuMs": 1266,
+          "medianMs": 11.957,
+          "medianTotalMs": 1283.43,
+          "p95Ms": 48.16
+        },
+        "zoom50": {
+          "medianCpuMs": 1219,
+          "medianMs": 11.217,
+          "medianTotalMs": 1273.556,
+          "p95Ms": 43.133
+        }
+      },
+      "independent": {
+        "arbitrary50": {
+          "medianCpuMs": 2344,
+          "medianMs": 15.918,
+          "medianTotalMs": 2383.808,
+          "p95Ms": 73.753
+        },
+        "large25": {
+          "medianCpuMs": 2516,
+          "medianMs": 15.894,
+          "medianTotalMs": 2561.812,
+          "p95Ms": 70.77
+        },
+        "rg04": {
+          "medianCpuMs": 1000,
+          "medianMs": 6.5,
+          "medianTotalMs": 1021.295,
+          "p95Ms": 29.148
+        },
+        "tg07": {
+          "medianCpuMs": 2719,
+          "medianMs": 17.66,
+          "medianTotalMs": 2819.28,
+          "p95Ms": 74.113
+        },
+        "visibility10": {
+          "medianCpuMs": 2906,
+          "medianMs": 16.802,
+          "medianTotalMs": 3005.576,
+          "p95Ms": 92.208
+        },
+        "zoom50": {
+          "medianCpuMs": 2047,
+          "medianMs": 14.495,
+          "medianTotalMs": 2096.359,
+          "p95Ms": 59.834
+        }
+      }
+    },
+    "rounds": 3,
+    "verified": {
+      "featureRecords": 1039872,
+      "matchingContentSha256": "84680a0a15a759c7c2ecf64607369200ada00fde304394d62f3111b756e80da5",
+      "preloadedLogicalBytes": 50607219,
+      "signedWords": 19945080,
+      "uniquePages": 8124
+    }
+  },
+  "needs": "",
+  "next_test": "Measure an actual mixed file against a native or WebAssembly control on another route.",
+  "replaces": [],
+  "round": "H",
+  "superseded_by": [],
+  "title": "Replay mixed geometry decoding on fixed page misses",
+  "updates": []
+}

@@ -1,0 +1,523 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/README.md"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/audit.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/build.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/check.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/codec.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/collect.py"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/independent.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/mount.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/packed.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/prepare.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/reader.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/receipt.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/replay.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/replay.mjs"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/tables.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/timing.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/model/timing.mjs"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/physical.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/national/build.json"
+    },
+    {
+      "archive": "Lastbook-round-18.zip",
+      "member": "Lastbook-round-18/atlas/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-19.zip",
+      "member": "Lastbook-round-19/directory/archives.json"
+    }
+  ],
+  "finding": "Rebuilding the same 1,518,656-byte lookup tables took a median 5.06 ms versus 11.62 ms. All 4,259,840 entries matched. With the existing OP18 prefix, opening the reader took 13.31 ms with the faster builder versus 24.80 ms with the same adapter and the earlier builder. The preceding stock opening took 25.60 ms. PP14 still opened in 5.08 ms.",
+  "id": "G183",
+  "limits": "This is geometry decoder startup with resident inputs, a warmed runtime and a fresh reader. Opening measurements used 22 groups of three calls with the host about 97% busy. The run did not measure cold media, a browser or startup of a language model.",
+  "metrics": {
+    "build": {
+      "batch": 8,
+      "hostBusy": 0.85921,
+      "ms": {
+        "compact": {
+          "cpuMean": 5.03571,
+          "max": 5.66464,
+          "median": 5.06284,
+          "min": 4.76039,
+          "p90": 5.33391,
+          "raw": [
+            5.12721,
+            4.76039,
+            5.16874,
+            5.07934,
+            4.87089,
+            5.02984,
+            5.00549,
+            4.83848,
+            5.33391,
+            5.06284,
+            5.3081,
+            5.66464,
+            5.14436,
+            5.03837
+          ]
+        },
+        "prior": {
+          "cpuMean": 11.30357,
+          "max": 13.37396,
+          "median": 11.61719,
+          "min": 11.0123,
+          "p90": 13.01576,
+          "raw": [
+            12.19876,
+            11.0123,
+            11.3511,
+            11.18769,
+            11.09171,
+            12.0558,
+            11.37116,
+            12.09131,
+            12.59871,
+            11.61719,
+            11.95451,
+            13.37396,
+            13.01576,
+            11.38704
+          ]
+        }
+      },
+      "rounds": 14
+    },
+    "opening": {
+      "batch": 3,
+      "hostBusy": 0.9736,
+      "ms": {
+        "PP14": {
+          "cpuMean": 4.5,
+          "max": 7.17937,
+          "median": 5.0822,
+          "min": 4.21683,
+          "p90": 5.75307,
+          "raw": [
+            5.0466,
+            4.9151,
+            4.21683,
+            5.0787,
+            4.87083,
+            5.84823,
+            4.91663,
+            4.93437,
+            5.30177,
+            7.17937,
+            5.75307,
+            4.9938,
+            5.3722,
+            5.49423,
+            4.89777,
+            5.23213,
+            5.40873,
+            4.61087,
+            5.13963,
+            5.0822,
+            5.6386,
+            5.11813
+          ]
+        },
+        "combo": {
+          "cpuMean": 24.15152,
+          "max": 36.07733,
+          "median": 26.50787,
+          "min": 23.20577,
+          "p90": 34.4302,
+          "raw": [
+            23.20577,
+            25.70017,
+            24.39437,
+            23.37067,
+            25.32997,
+            34.4302,
+            25.4886,
+            30.64287,
+            36.07733,
+            30.85933,
+            26.50787,
+            26.46863,
+            34.99733,
+            27.29797,
+            29.82753,
+            25.96627,
+            29.69697,
+            26.62013,
+            26.29513,
+            24.494,
+            26.5985,
+            32.42523
+          ]
+        },
+        "comboFast": {
+          "cpuMean": 14.68182,
+          "max": 23.26023,
+          "median": 15.46903,
+          "min": 13.4913,
+          "p90": 19.75453,
+          "raw": [
+            13.50963,
+            22.6139,
+            14.534,
+            13.90877,
+            13.4913,
+            15.6595,
+            14.9714,
+            15.67277,
+            16.76783,
+            16.2509,
+            17.03933,
+            14.90877,
+            19.75453,
+            16.90863,
+            15.15847,
+            14.51167,
+            16.6005,
+            15.07777,
+            16.429,
+            15.2322,
+            15.46903,
+            23.26023
+          ]
+        },
+        "delta": {
+          "cpuMean": 22.78788,
+          "max": 29.44847,
+          "median": 24.39993,
+          "min": 21.6999,
+          "p90": 28.56633,
+          "raw": [
+            23.89003,
+            24.6767,
+            25.04967,
+            22.06597,
+            21.6999,
+            25.22093,
+            23.76817,
+            28.56633,
+            24.33283,
+            29.01997,
+            25.55673,
+            29.44847,
+            24.22497,
+            23.53317,
+            23.01977,
+            24.39993,
+            27.1599,
+            23.2519,
+            23.14897,
+            24.6607,
+            24.78297,
+            28.10323
+          ]
+        },
+        "planes": {
+          "cpuMean": 23.21212,
+          "max": 45.3188,
+          "median": 25.37393,
+          "min": 21.48733,
+          "p90": 30.7779,
+          "raw": [
+            21.92023,
+            26.8083,
+            23.09187,
+            21.48733,
+            23.39257,
+            23.48327,
+            25.37393,
+            26.83093,
+            30.7779,
+            45.3188,
+            31.13073,
+            25.2483,
+            25.73707,
+            25.2633,
+            22.74677,
+            28.4793,
+            28.09537,
+            23.87967,
+            24.11117,
+            25.54667,
+            25.4375,
+            28.56677
+          ]
+        },
+        "planesFast": {
+          "cpuMean": 12.28788,
+          "max": 16.98837,
+          "median": 13.85923,
+          "min": 11.6205,
+          "p90": 15.43503,
+          "raw": [
+            14,
+            14.4441,
+            14.24343,
+            12.7317,
+            14.29703,
+            12.72967,
+            12.6207,
+            14.2849,
+            14.33397,
+            14.85093,
+            16.47487,
+            12.9135,
+            16.98837,
+            12.55797,
+            11.6205,
+            15.43503,
+            13.9487,
+            13.7509,
+            13.17347,
+            12.88303,
+            13.5855,
+            13.85923
+          ]
+        },
+        "raw": {
+          "cpuMean": 22.21212,
+          "max": 33.94297,
+          "median": 24.80273,
+          "min": 22.27747,
+          "p90": 28.3137,
+          "raw": [
+            25.9532,
+            22.55947,
+            23.82367,
+            22.27747,
+            22.93727,
+            33.94297,
+            25.12623,
+            25.84513,
+            26.62,
+            26.6845,
+            25.6977,
+            28.3137,
+            24.605,
+            24.06957,
+            26.26223,
+            24.80273,
+            24.35817,
+            23.27257,
+            24.46053,
+            23.49937,
+            28.96933,
+            27.3787
+          ]
+        },
+        "rawFast": {
+          "cpuMean": 13.74242,
+          "max": 22.1545,
+          "median": 13.309,
+          "min": 12.06743,
+          "p90": 15.12343,
+          "raw": [
+            13.31833,
+            12.06743,
+            12.98257,
+            12.69,
+            12.86627,
+            14.35137,
+            12.57677,
+            15.02847,
+            15.12343,
+            14.3305,
+            13.309,
+            13.8969,
+            12.87673,
+            12.67083,
+            22.1545,
+            13.39317,
+            12.10487,
+            12.47153,
+            13.62713,
+            12.5292,
+            14.83333,
+            16.69917
+          ]
+        },
+        "sparse": {
+          "cpuMean": 23.40909,
+          "max": 54.45457,
+          "median": 25.41743,
+          "min": 21.88423,
+          "p90": 32.4756,
+          "raw": [
+            24.03763,
+            25.41743,
+            24.5622,
+            23.01423,
+            28.5969,
+            32.4756,
+            21.88423,
+            54.45457,
+            45.6352,
+            27.95793,
+            28.31777,
+            26.0026,
+            27.9372,
+            24.82617,
+            24.5065,
+            29.17,
+            23.8626,
+            23.68847,
+            24.361,
+            25.702,
+            24.51537,
+            27.32863
+          ]
+        },
+        "sparseFast": {
+          "cpuMean": 13.06061,
+          "max": 21.49983,
+          "median": 14.01673,
+          "min": 12.1882,
+          "p90": 16.10757,
+          "raw": [
+            13.94803,
+            14.60093,
+            13.26443,
+            15.09967,
+            12.60107,
+            16.03007,
+            12.1882,
+            15.56597,
+            16.10757,
+            13.92743,
+            13.77967,
+            15.73343,
+            21.49983,
+            14.07903,
+            15.02563,
+            14.01673,
+            14.0709,
+            12.82973,
+            12.39897,
+            13.67667,
+            13.7857,
+            16.7466
+          ]
+        },
+        "stock": {
+          "cpuMean": 23.92424,
+          "max": 32.2929,
+          "median": 25.601,
+          "min": 22.3257,
+          "p90": 30.5314,
+          "raw": [
+            24.4252,
+            22.3257,
+            22.93823,
+            23.5342,
+            24.60003,
+            30.5314,
+            23.19493,
+            24.74377,
+            26.4807,
+            32.2929,
+            26.48387,
+            25.601,
+            26.86857,
+            27.77703,
+            22.92193,
+            23.38803,
+            29.58403,
+            26.39933,
+            28.16247,
+            23.83407,
+            28.56777,
+            31.35423
+          ]
+        }
+      },
+      "rounds": 22
+    },
+    "tables": {
+      "OP18": {
+        "retained": 1518656,
+        "slots": 4259840,
+        "tableSHA": "65227fff3433c3532cfbec07f2a898019eda138dcd658c7a6f952be0ce3d323e"
+      },
+      "PP14": {
+        "retained": 735488,
+        "slots": 1703936,
+        "tableSHA": "22c306f0ae7ebaf48c7359fc9eb5008d304bd362032df3850ef2c2a0dd4d31c7"
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Repeat the reader-only change on a slower device, preserving the original map and comparing first visible and completed frames.",
+  "replaces": [],
+  "round": "S",
+  "superseded_by": [],
+  "title": "Build OP18 decoding tables faster without repacking the map",
+  "updates": [
+    "G141",
+    "G142",
+    "G157",
+    "G166"
+  ]
+}

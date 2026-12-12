@@ -1,0 +1,320 @@
+{
+  "area": "Terrain",
+  "confidence": "moderate",
+  "decision": "pilot",
+  "depends_on": [],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/README.md"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/browser.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/check.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/engine.js"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/run.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/source.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/summary.json"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/summary.mjs"
+    },
+    {
+      "archive": "Lastbook-round-24.zip",
+      "member": "Lastbook-round-24/render/time.json"
+    }
+  ],
+  "finding": "The six-view Chromium replay matched 54 displayed tiles and 146,112 contour segments in each of four variants. All discarded one obsolete job. With center-first family order, the center was ready earlier in 16 of 16 matched views without overlap at each load. Median center time on jumps fell from 99 to 27.3 ms at normal work and 222.3 to 52.7 ms under stress.",
+  "id": "T62",
+  "limits": "One short route on a shared host gives no mobile or energy measurement. Time to a useful center differs from complete view time. A different pan direction can favor another order.",
+  "metrics": {
+    "answers": [
+      [
+        "open",
+        1975194894,
+        4008011432,
+        88
+      ],
+      [
+        "pan",
+        4098868533,
+        4211731110,
+        577
+      ],
+      [
+        "zoom",
+        3684936039,
+        1378319048,
+        114
+      ],
+      [
+        "jump",
+        2098946394,
+        1946206173,
+        53080
+      ],
+      [
+        "pan2",
+        3273093025,
+        1123102065,
+        66769
+      ],
+      [
+        "replacement",
+        2230195086,
+        365395688,
+        25484
+      ]
+    ],
+    "controls": {
+      "children": 34,
+      "float_sha256": "c052d05cb447bbe8817787f1d84ffe0714685770bac3fdf6146f7940dbc8b8c3",
+      "height_values": 2818048,
+      "one_calls": 66,
+      "t21_calls": 43
+    },
+    "family": {
+      "base64_payload_chars": 2068468,
+      "bytes": 1551293,
+      "display_peak": 5786896,
+      "earlier_centers_vs_row": 16,
+      "jobs": 43,
+      "jump_center_ms": 27.3,
+      "jump_first_ms": 27.3,
+      "jump_full_ms": 191.6,
+      "lookups": 60,
+      "matched_centers": 16,
+      "open_center_ms": [
+        41,
+        30.3,
+        41.1,
+        41
+      ],
+      "open_full_ms": [
+        160.6,
+        191.6,
+        162.2,
+        164.6
+      ],
+      "open_plus_setup_ms": 41.8,
+      "packet_peak": 78697,
+      "pan_added_ms": 29,
+      "pan_center_ms": 6.8,
+      "pan_full_ms": 77.8,
+      "parent_peak": 4,
+      "route_compute_wait_ms": 462.7,
+      "route_median_ms": 990,
+      "route_ms": [
+        939,
+        1058,
+        995,
+        990
+      ],
+      "route_rpc_ms": 430.7,
+      "setup_ms": 0.9,
+      "task_max_ms": 20.9,
+      "task_n": 168,
+      "task_p50_ms": 10.8,
+      "task_p95_ms": 15.2
+    },
+    "family_stress": {
+      "base64_payload_chars": 2068468,
+      "bytes": 1551293,
+      "display_peak": 5786896,
+      "earlier_centers_vs_row": 16,
+      "jobs": 43,
+      "jump_center_ms": 52.7,
+      "jump_first_ms": 52.7,
+      "jump_full_ms": 355.8,
+      "lookups": 60,
+      "matched_centers": 16,
+      "open_center_ms": [
+        53.9,
+        57,
+        52.4,
+        52.7
+      ],
+      "open_full_ms": [
+        355.8,
+        396.2,
+        332.3,
+        334.6
+      ],
+      "open_plus_setup_ms": 53.6,
+      "packet_peak": 78697,
+      "pan_added_ms": 77.2,
+      "pan_center_ms": 10.2,
+      "pan_full_ms": 144.6,
+      "parent_peak": 1,
+      "route_compute_wait_ms": 1273.6,
+      "route_median_ms": 1708,
+      "route_ms": [
+        1740,
+        1888,
+        1708,
+        1707
+      ],
+      "route_rpc_ms": 341.5,
+      "setup_ms": 0.9,
+      "task_max_ms": 55.7,
+      "task_n": 168,
+      "task_p50_ms": 30.9,
+      "task_p95_ms": 44.1
+    },
+    "row": {
+      "base64_payload_chars": 2068468,
+      "bytes": 1551293,
+      "display_peak": 5786896,
+      "earlier_centers_vs_row": 0,
+      "jobs": 43,
+      "jump_center_ms": 99,
+      "jump_first_ms": 34.4,
+      "jump_full_ms": 184.2,
+      "lookups": 60,
+      "matched_centers": 16,
+      "open_center_ms": [
+        128.8,
+        94.4,
+        95.5,
+        102.2
+      ],
+      "open_full_ms": [
+        206.4,
+        177.8,
+        174.6,
+        179.2
+      ],
+      "open_plus_setup_ms": 96.4,
+      "packet_peak": 81245,
+      "pan_added_ms": 35.8,
+      "pan_center_ms": 5.6,
+      "pan_full_ms": 82,
+      "parent_peak": 4,
+      "route_compute_wait_ms": 476.7,
+      "route_median_ms": 1005,
+      "route_ms": [
+        949,
+        1022,
+        1005,
+        1028
+      ],
+      "route_rpc_ms": 430.1,
+      "setup_ms": 0.9,
+      "task_max_ms": 29.4,
+      "task_n": 168,
+      "task_p50_ms": 10.7,
+      "task_p95_ms": 17.1
+    },
+    "row_stress": {
+      "base64_payload_chars": 2344312,
+      "bytes": 1758174,
+      "display_peak": 5786896,
+      "earlier_centers_vs_row": 0,
+      "jobs": 43,
+      "jump_center_ms": 222.3,
+      "jump_first_ms": 57,
+      "jump_full_ms": 375.5,
+      "lookups": 66,
+      "matched_centers": 16,
+      "open_center_ms": [
+        222.3,
+        250.7,
+        218.8,
+        224.7
+      ],
+      "open_full_ms": [
+        364,
+        366.4,
+        375.5,
+        392.3
+      ],
+      "open_plus_setup_ms": 223.2,
+      "packet_peak": 81245,
+      "pan_added_ms": 53.9,
+      "pan_center_ms": 5.3,
+      "pan_full_ms": 135,
+      "parent_peak": 1,
+      "route_compute_wait_ms": 1332.9,
+      "route_median_ms": 1814,
+      "route_ms": [
+        1779,
+        1817,
+        1814,
+        1909
+      ],
+      "route_rpc_ms": 360.6,
+      "setup_ms": 0.9,
+      "task_max_ms": 62.1,
+      "task_n": 168,
+      "task_p50_ms": 33.6,
+      "task_p95_ms": 43.8
+    },
+    "views": [
+      [
+        "open",
+        12,
+        962,
+        1693
+      ],
+      [
+        "pan",
+        12,
+        963,
+        1693
+      ],
+      [
+        "zoom",
+        11,
+        481,
+        846
+      ],
+      [
+        "jump",
+        12,
+        935,
+        1686
+      ],
+      [
+        "pan2",
+        12,
+        934,
+        1686
+      ],
+      [
+        "replacement",
+        12,
+        946,
+        1652
+      ]
+    ]
+  },
+  "needs": "",
+  "next_test": "Repeat with off-center taps and a continuous pan on constrained hardware. Record abandoned reads as well as visible frames.",
+  "replaces": [],
+  "round": "X",
+  "superseded_by": [],
+  "title": "Schedule the center terrain tile before completing the surrounding view",
+  "updates": [
+    "T35",
+    "T46",
+    "T56"
+  ]
+}

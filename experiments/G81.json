@@ -1,0 +1,329 @@
+{
+  "area": "Germany and geometry",
+  "confidence": "moderate",
+  "decision": "test",
+  "depends_on": [
+    "G80"
+  ],
+  "evidence": "sample",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/evidence.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/worker.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/analyze.mjs"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/runs.json.gz"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/pressure/repeat.json.gz"
+    }
+  ],
+  "finding": "With local waits, mean trip time fell from 3,398 ms on RG04 to 2,889 on cached streaming ZG09. Pooled p95 fell from 153 to 118 ms. Process CPU increased from 1,455 to 1,734 ms. Replacing actual waits with requested waits gave 3.04 versus 2.57 s.",
+  "id": "G81",
+  "limits": "Two passes per reader with synthetic waits added to real host reads. Model uses 40 MiB/s, 0.25 ms and a 64 KiB cache. Timer overshoot and host load affected results. No battery or device measurement.",
+  "metrics": {
+    "bank": {
+      "all": {
+        "fileReadMs": 39.772,
+        "firstP95": 117.051,
+        "ms": 2889.092,
+        "p50": 31.926,
+        "p95": 118.292,
+        "passMs": [
+          2646.858,
+          3131.326
+        ],
+        "processMs": 1734,
+        "sleeps": 171,
+        "sleptMs": 1766.572,
+        "targetAdjustedMs": 2569.661,
+        "targetMs": 1447.141,
+        "threadMs": 1095.5
+      },
+      "cold": {
+        "fileReadMs": 19.781,
+        "firstP95": 127.881,
+        "ms": 1321.435,
+        "p50": 52.858,
+        "p95": 131.448,
+        "passMs": [
+          1198.623,
+          1444.247
+        ],
+        "processMs": 758,
+        "sleeps": 75,
+        "sleptMs": 821.351,
+        "targetAdjustedMs": 1224.154,
+        "targetMs": 724.07,
+        "threadMs": 484
+      },
+      "pan": {
+        "fileReadMs": 5.925,
+        "firstP95": 53.996,
+        "ms": 491.262,
+        "p50": 23.64,
+        "p95": 53.996,
+        "passMs": [
+          476.387,
+          506.138
+        ],
+        "processMs": 196,
+        "sleeps": 33,
+        "sleptMs": 333.907,
+        "targetAdjustedMs": 356.32,
+        "targetMs": 198.965,
+        "threadMs": 118
+      },
+      "repeat": {
+        "fileReadMs": 14.065,
+        "firstP95": 117.124,
+        "ms": 1076.395,
+        "p50": 45.577,
+        "p95": 118.292,
+        "passMs": [
+          971.848,
+          1180.941
+        ],
+        "processMs": 780,
+        "sleeps": 63,
+        "sleptMs": 611.313,
+        "targetAdjustedMs": 989.187,
+        "targetMs": 524.105,
+        "threadMs": 493.5
+      }
+    },
+    "rg": {
+      "all": {
+        "fileReadMs": 43.205,
+        "firstP95": 149.864,
+        "ms": 3397.64,
+        "p50": 35.098,
+        "p95": 153.082,
+        "passMs": [
+          3316.327,
+          3478.953
+        ],
+        "processMs": 1455,
+        "sleeps": 224,
+        "sleptMs": 2402.102,
+        "targetAdjustedMs": 3042.605,
+        "targetMs": 2047.066,
+        "threadMs": 983
+      },
+      "cold": {
+        "fileReadMs": 18.925,
+        "firstP95": 150.349,
+        "ms": 1444.188,
+        "p50": 50.388,
+        "p95": 163.022,
+        "passMs": [
+          1413.581,
+          1474.794
+        ],
+        "processMs": 595,
+        "sleeps": 90,
+        "sleptMs": 1002.54,
+        "targetAdjustedMs": 1317.249,
+        "targetMs": 875.602,
+        "threadMs": 391
+      },
+      "pan": {
+        "fileReadMs": 7.067,
+        "firstP95": 56.777,
+        "ms": 560.283,
+        "p50": 25.711,
+        "p95": 56.777,
+        "passMs": [
+          562.352,
+          558.215
+        ],
+        "processMs": 227.5,
+        "sleeps": 40.5,
+        "sleptMs": 439.55,
+        "targetAdjustedMs": 433.542,
+        "targetMs": 312.809,
+        "threadMs": 163
+      },
+      "repeat": {
+        "fileReadMs": 17.213,
+        "firstP95": 153.082,
+        "ms": 1393.169,
+        "p50": 50.176,
+        "p95": 157.68,
+        "passMs": [
+          1340.394,
+          1445.944
+        ],
+        "processMs": 632.5,
+        "sleeps": 93.5,
+        "sleptMs": 960.011,
+        "targetAdjustedMs": 1291.814,
+        "targetMs": 858.656,
+        "threadMs": 429
+      }
+    },
+    "stream": {
+      "all": {
+        "fileReadMs": 49.417,
+        "firstP95": 127.87,
+        "ms": 3294.65,
+        "p50": 40.078,
+        "p95": 137.108,
+        "passMs": [
+          3130.583,
+          3458.716
+        ],
+        "processMs": 2076.5,
+        "sleeps": 192,
+        "sleptMs": 1995.498,
+        "targetAdjustedMs": 2973.819,
+        "targetMs": 1674.668,
+        "threadMs": 1391.5
+      },
+      "cold": {
+        "fileReadMs": 20.603,
+        "firstP95": 127.87,
+        "ms": 1385.92,
+        "p50": 59.647,
+        "p95": 145.432,
+        "passMs": [
+          1317.778,
+          1454.062
+        ],
+        "processMs": 916,
+        "sleeps": 80.5,
+        "sleptMs": 832.405,
+        "targetAdjustedMs": 1277.585,
+        "targetMs": 724.07,
+        "threadMs": 618.5
+      },
+      "pan": {
+        "fileReadMs": 8.378,
+        "firstP95": 57.293,
+        "ms": 564.258,
+        "p50": 25.77,
+        "p95": 57.293,
+        "passMs": [
+          526.73,
+          601.785
+        ],
+        "processMs": 271.5,
+        "sleeps": 37,
+        "sleptMs": 378.745,
+        "targetAdjustedMs": 441.739,
+        "targetMs": 256.227,
+        "threadMs": 227.5
+      },
+      "repeat": {
+        "fileReadMs": 20.436,
+        "firstP95": 137.108,
+        "ms": 1344.472,
+        "p50": 61.271,
+        "p95": 137.414,
+        "passMs": [
+          1286.075,
+          1402.869
+        ],
+        "processMs": 889,
+        "sleeps": 74.5,
+        "sleptMs": 784.348,
+        "targetAdjustedMs": 1254.495,
+        "targetMs": 694.371,
+        "threadMs": 545.5
+      }
+    },
+    "zg": {
+      "all": {
+        "fileReadMs": 52.533,
+        "firstP95": 144.306,
+        "ms": 3441.039,
+        "p50": 41.331,
+        "p95": 156.998,
+        "passMs": [
+          3167.768,
+          3714.31
+        ],
+        "processMs": 1999.5,
+        "sleeps": 187.5,
+        "sleptMs": 1988.886,
+        "targetAdjustedMs": 3123.282,
+        "targetMs": 1671.129,
+        "threadMs": 1248
+      },
+      "cold": {
+        "fileReadMs": 23.155,
+        "firstP95": 153.576,
+        "ms": 1487.072,
+        "p50": 63.257,
+        "p95": 162.151,
+        "passMs": [
+          1364.941,
+          1609.202
+        ],
+        "processMs": 882.5,
+        "sleeps": 80,
+        "sleptMs": 826.55,
+        "targetAdjustedMs": 1384.592,
+        "targetMs": 724.07,
+        "threadMs": 538
+      },
+      "pan": {
+        "fileReadMs": 7.467,
+        "firstP95": 55.21,
+        "ms": 521.843,
+        "p50": 23.352,
+        "p95": 55.21,
+        "passMs": [
+          491.221,
+          552.464
+        ],
+        "processMs": 281,
+        "sleeps": 33,
+        "sleptMs": 354.217,
+        "targetAdjustedMs": 420.313,
+        "targetMs": 252.688,
+        "threadMs": 178.5
+      },
+      "repeat": {
+        "fileReadMs": 21.911,
+        "firstP95": 156.998,
+        "ms": 1432.125,
+        "p50": 59.25,
+        "p95": 175.057,
+        "passMs": [
+          1311.606,
+          1552.644
+        ],
+        "processMs": 836,
+        "sleeps": 74.5,
+        "sleptMs": 808.118,
+        "targetAdjustedMs": 1318.378,
+        "targetMs": 694.371,
+        "threadMs": 531.5
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Recheck high zoom and pan on a real low-end drive and record energy per route.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Inject waits for slow storage in the same constrained reader",
+  "updates": [
+    "G59"
+  ]
+}

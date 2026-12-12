@@ -1,0 +1,129 @@
+{
+  "area": "Search and reference books",
+  "confidence": "moderate",
+  "decision": "hold",
+  "depends_on": [
+    "Q17"
+  ],
+  "evidence": "fixture",
+  "files": [
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/README.md"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/probe.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/variants.py"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/stock.json"
+    },
+    {
+      "archive": "Lastbook-round-12.zip",
+      "member": "Lastbook-round-12/search/610.json"
+    }
+  ],
+  "finding": "The cursor preserved all tested responses and rankings. It improved the hidden-caption median from 10.65 to 8.31 ms compared with delayed excerpts, while short repeated pages slowed from 19.52 to 24.34 ms.",
+  "id": "Q18",
+  "limits": "FTS can sort all matching keys internally. Python peaks exclude native work. Equal-score ordering can depend on the SQLite build.",
+  "metrics": {
+    "rank_plan": [
+      "SCAN pages VIRTUAL TABLE INDEX 32:rM7"
+    ],
+    "timing": {
+      "read/copperplate": {
+        "cursor": {
+          "median_ms": 8.3126,
+          "python_peak_bytes": 139769,
+          "results": 30
+        },
+        "late": {
+          "median_ms": 10.6506,
+          "python_peak_bytes": 183635,
+          "results": 30
+        },
+        "reference": {
+          "median_ms": 18.3887,
+          "python_peak_bytes": 407792,
+          "results": 30
+        },
+        "snapshot": {
+          "median_ms": 17.094,
+          "python_peak_bytes": 407792,
+          "results": 30
+        },
+        "stock": {
+          "median_ms": 50.803,
+          "python_peak_bytes": 361658,
+          "results": 0
+        }
+      },
+      "read/lavender": {
+        "cursor": {
+          "median_ms": 24.3382,
+          "python_peak_bytes": 241170,
+          "results": 30
+        },
+        "late": {
+          "median_ms": 19.5235,
+          "python_peak_bytes": 202784,
+          "results": 30
+        },
+        "reference": {
+          "median_ms": 21.3089,
+          "python_peak_bytes": 221548,
+          "results": 30
+        },
+        "snapshot": {
+          "median_ms": 22.3322,
+          "python_peak_bytes": 221548,
+          "results": 30
+        },
+        "stock": {
+          "median_ms": 11.5185,
+          "python_peak_bytes": 174301,
+          "results": 1
+        }
+      },
+      "read/singular": {
+        "cursor": {
+          "median_ms": 17.8429,
+          "python_peak_bytes": 198933,
+          "results": 1
+        },
+        "late": {
+          "median_ms": 13.4042,
+          "python_peak_bytes": 155652,
+          "results": 1
+        },
+        "reference": {
+          "median_ms": 13.45,
+          "python_peak_bytes": 172849,
+          "results": 1
+        },
+        "snapshot": {
+          "median_ms": 11.5482,
+          "python_peak_bytes": 172849,
+          "results": 1
+        },
+        "stock": {
+          "median_ms": 8.6289,
+          "python_peak_bytes": 169389,
+          "results": 1
+        }
+      }
+    }
+  },
+  "needs": "",
+  "next_test": "Compare native memory, temporary storage and tie order on devices with smaller caches.",
+  "replaces": [],
+  "round": "L",
+  "superseded_by": [],
+  "title": "Continue a ranked FTS cursor after the initial page window",
+  "updates": []
+}
