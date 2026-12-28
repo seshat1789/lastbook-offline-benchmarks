@@ -1,0 +1,150 @@
+{
+  "cases": {
+    "alone/12/1231/1529": {
+      "bytes": 166348,
+      "ms": {
+        "native": 114.977,
+        "original": 117.082,
+        "standard": 117.766
+      },
+      "sha256": "3b927d43b83628c9fe8f3de5569b50c66aaa225efb5b019fa0c01beaa83db5c3"
+    },
+    "alone/14/4753/6218": {
+      "bytes": 21704,
+      "ms": {
+        "native": 30.777,
+        "original": 16.441,
+        "standard": 15.169
+      },
+      "sha256": "a6b4692895011db472a7bdcad03c291b1977c137c97963d1e29aea7ad27dcca1"
+    },
+    "alone/14/4941/6092": {
+      "bytes": 110310,
+      "ms": {
+        "native": 91.725,
+        "original": 74.322,
+        "standard": 40.888
+      },
+      "sha256": "e837f18c669f2edc8af0f58b6aeb4933da6970617b49e151891a5d08a906cae4"
+    },
+    "alone/14/8647/5411": {
+      "bytes": 20,
+      "ms": {
+        "native": 2.028,
+        "original": 5.109,
+        "standard": 4.348
+      },
+      "sha256": "8184a8e8f07fea0e857cbd8b2c7244fcf59bf75c8c67775558f00431863789d3"
+    },
+    "alone/6/19/23": {
+      "bytes": 80541,
+      "ms": {
+        "native": 1004.431,
+        "original": 701.496,
+        "standard": 481.075
+      },
+      "sha256": "b2965108c76289a56ed58734e719ad62307b8b4cf1d46f20007be92b0ed3d7c4"
+    },
+    "alone/7/38/47": {
+      "bytes": 390755,
+      "ms": {
+        "native": 2360.11,
+        "original": 977.894,
+        "standard": 952.619
+      },
+      "sha256": "e248e167042abed557b99769b1b61d01bbd77a6a3e569214c990887fdc0e6041"
+    },
+    "alone/8/76/95": {
+      "bytes": 398294,
+      "ms": {
+        "native": 2539.225,
+        "original": 3059.664,
+        "standard": 2568.447
+      },
+      "sha256": "b7866806dd32f2c17a625c872f59595ddb9dfdae6cd13d5fa803be5c59690658"
+    },
+    "alone/9/154/190": {
+      "bytes": 299073,
+      "ms": {
+        "native": 985.876,
+        "original": 544.437,
+        "standard": 556.603
+      },
+      "sha256": "e4489fe6e91e9cba3b5d32e417f98a2f285b681f7c6b4f07fc30a42a1f0be5fc"
+    },
+    "mixed/12/1231/1529": {
+      "bytes": 166348,
+      "ms": {
+        "native": 42.821,
+        "original": 39.682,
+        "standard": 57.486
+      },
+      "sha256": "9ff9e1c40ca98f969ebaf4e871c34dbb6bfe4e223aa39806ce3c4618d62ae2c5"
+    },
+    "mixed/14/4753/6218": {
+      "bytes": 67231,
+      "ms": {
+        "native": 22.717,
+        "original": 21.277,
+        "standard": 19.229
+      },
+      "sha256": "bece38aadd9737154d7508d5f4f8704bdc7ba575bc2a4edb430fcce2f3cb5f97"
+    },
+    "mixed/14/4941/6092": {
+      "bytes": 110310,
+      "ms": {
+        "native": 18.318,
+        "original": 30.664,
+        "standard": 26.108
+      },
+      "sha256": "b388e2bb03c9790ca5247bec7449e2f175652fb933e483dd15429e5c5029e87a"
+    },
+    "mixed/14/8647/5411": {
+      "bytes": 20,
+      "ms": {
+        "native": 2.16,
+        "original": 3.707,
+        "standard": 2.555
+      },
+      "sha256": "8184a8e8f07fea0e857cbd8b2c7244fcf59bf75c8c67775558f00431863789d3"
+    },
+    "mixed/6/19/23": {
+      "bytes": 80541,
+      "ms": {
+        "native": 2044.989,
+        "original": 1413.84,
+        "standard": 702.343
+      },
+      "sha256": "b2965108c76289a56ed58734e719ad62307b8b4cf1d46f20007be92b0ed3d7c4"
+    },
+    "mixed/7/38/47": {
+      "bytes": 390755,
+      "ms": {
+        "native": 2077.111,
+        "original": 1196.595,
+        "standard": 1007.545
+      },
+      "sha256": "e248e167042abed557b99769b1b61d01bbd77a6a3e569214c990887fdc0e6041"
+    },
+    "mixed/8/76/95": {
+      "bytes": 398294,
+      "ms": {
+        "native": 1470.12,
+        "original": 1933.169,
+        "standard": 1392.789
+      },
+      "sha256": "b7866806dd32f2c17a625c872f59595ddb9dfdae6cd13d5fa803be5c59690658"
+    },
+    "mixed/9/154/190": {
+      "bytes": 299073,
+      "ms": {
+        "native": 430.81,
+        "original": 367.323,
+        "standard": 402.84
+      },
+      "sha256": "e4489fe6e91e9cba3b5d32e417f98a2f285b681f7c6b4f07fc30a42a1f0be5fc"
+    }
+  },
+  "map_sets": "b6ea23e3264dcbfee67fa841db5a9354fd98934efceb23620b23a8a8f54e3249",
+  "server": "cfbffa9d6c8e792b044d3cf6289fee59e964f5c3b96eb8aec123726517b54e27"
+}

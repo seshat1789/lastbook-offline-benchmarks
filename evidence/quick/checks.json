@@ -1,0 +1,66 @@
+{
+  "complete": {
+    "native": {
+      "features": 4098,
+      "meta": 1,
+      "places": 351,
+      "poi": 1
+    },
+    "standard": {
+      "features": 4098,
+      "meta": 1,
+      "places": 351,
+      "poi": 1
+    }
+  },
+  "offline_reopen": {
+    "controls": [
+      [
+        300,
+        "0792ab9b9238973ff54d91786ff2dee181fc1d8b9eee400219f6b64473764ed1"
+      ],
+      [
+        29,
+        "fdb419c340386b11761deebceb13e05874f2532727a3c37fb0ca329f2d4dc7fa"
+      ]
+    ],
+    "mixed": {
+      "native": {
+        "edges": 16,
+        "paired_order_checks": 10
+      },
+      "standard": {
+        "edges": 16,
+        "paired_order_checks": 10
+      }
+    }
+  },
+  "rejected": [
+    "standard-missing",
+    "standard-truncated",
+    "standard-same-length",
+    "standard-unknown",
+    "standard-unknown-marker",
+    "standard-other-format",
+    "standard-other-format-marker",
+    "standard-interrupted",
+    "standard-interrupted-cleanup",
+    "native-missing",
+    "native-truncated",
+    "native-same-length",
+    "native-unknown",
+    "native-unknown-marker",
+    "native-other-format",
+    "native-other-format-marker",
+    "wrong-decoder",
+    "block-before-decoding",
+    "native-interrupted",
+    "native-interrupted-cleanup"
+  ],
+  "synthetic_ri": true,
+  "verified_open_ms": {
+    "native": 158.28,
+    "original": 2.27,
+    "standard": 9.64
+  }
+}

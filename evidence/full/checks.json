@@ -1,0 +1,45 @@
+{
+  "complete": {
+    "native": {
+      "features": 4409630,
+      "meta": 1,
+      "places": 7910,
+      "poi": 3471
+    },
+    "standard": {
+      "features": 4409630,
+      "meta": 1,
+      "places": 7910,
+      "poi": 3471
+    }
+  },
+  "offline_reopen": {
+    "controls": [
+      [
+        857,
+        "19fc5a85d58a0020acc36be65a83c5a62144af5c5d9155c8bc3330e0e8ad06fb"
+      ],
+      [
+        629,
+        "38e3d53f0b68cefade6a111b163111d616f86028c543c3dff86061048708a2aa"
+      ]
+    ],
+    "mixed": {
+      "native": {
+        "edges": 16,
+        "paired_order_checks": 10
+      },
+      "standard": {
+        "edges": 16,
+        "paired_order_checks": 10
+      }
+    }
+  },
+  "rejected": [],
+  "synthetic_ri": false,
+  "verified_open_ms": {
+    "native": 198.1,
+    "original": 973.04,
+    "standard": 240.88
+  }
+}
