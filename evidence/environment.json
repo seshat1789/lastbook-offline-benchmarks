@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-12-29T13:02:38Z",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "python": "3.13.13",
+  "sqlite": "3.50.4",
+  "zlib": "1.3.1",
+  "work_dir": "D:\\lastbook-builds\\trust-cold-673\\scratch",
+  "local_store_dir": "%LOCALAPPDATA%\\Lastbook-673-probe-store",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) Ultra 7 258V",
+    "volume": {
+      "DriveLetter": "D",
+      "FileSystemLabel": "Elements",
+      "FileSystem": "exFAT",
+      "DriveType": "Fixed",
+      "Size": 6001114742784,
+      "SizeRemaining": 5871151087616
+    },
+    "disks": [
+      {
+        "DeviceId": "1",
+        "FriendlyName": "WD Elements 2667",
+        "MediaType": "HDD",
+        "BusType": "USB",
+        "Size": 6001140957184
+      },
+      {
+        "DeviceId": "0",
+        "FriendlyName": "SAMSUNG MZAL81T0HDLB-00BL2",
+        "MediaType": "SSD",
+        "BusType": "NVMe",
+        "Size": 1024209543168
+      }
+    ],
+    "ram_bytes": 33873780736
+  }
+}
