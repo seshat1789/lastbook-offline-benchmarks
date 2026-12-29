@@ -1,4 +1,4 @@
-# #715 Descriptor-Trust & Cold Removable-Storage Probe (#673)
+# #715 Descriptor Lifecycle and Cold Removable-Storage Probe (#673)
 
 Source-only, Python standard-library-only (`python -B -S`) research kit accompanying
 [Immortal-Protocols/lastbook#673](https://github.com/Immortal-Protocols/lastbook/issues/673) and
@@ -8,7 +8,10 @@ No binaries, no map data, no `#610` changes, and no modifications to `#715` or `
 
 ## Files
 
-- `DESIGN.md` — Two-domain descriptor-trust contract (`NV01` app-local verification store), failure/re-verification
+- [LIFECYCLE.md](LIFECYCLE.md) - Proposed production descriptor, offline discovery, publication,
+  rollback and revocation. The reader stays disabled. `descriptor_lifecycle.py` and
+  `test_descriptor_lifecycle.py` exercise full-file verification against unmodified #715.
+- [DESIGN.md](DESIGN.md) - Earlier `dda4fa9` probe. Two-domain descriptor-trust contract (`NV01` app-local verification store), failure/re-verification
   state machine, and explicit security/latency trade-offs (`strict-full`, `bound-fast`, `bound-support`).
 - `RESULTS.md` — Measured cold vs. warmed OS-cache results on a physical USB external HDD (`WD Elements 2667`,
   `exFAT`) across Rhode Island and Texas, with PhysicalDisk read-byte counter proof.
@@ -28,6 +31,7 @@ Point `LASTBOOK_REPO` at a checkout of PR [#715](https://github.com/Immortal-Pro
 $env:LASTBOOK_REPO = 'C:\path\to\lastbook-pr-715'
 $env:PYTHONIOENCODING = 'ascii:strict'
 $env:PYTHONDONTWRITEBYTECODE = '1'
+python -B -S test_descriptor_lifecycle.py -v
 python -B -S test_binding.py -v
 ```
 
